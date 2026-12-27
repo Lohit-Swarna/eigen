@@ -72,3 +72,45 @@ export const SALES_ROWS: V[][] = [
   ['Wed', 'biryani', 'north', 2, 140],
 ]
 export const SALES = sqlTable('sales', ['day TEXT', 'item TEXT', 'counter TEXT', 'qty INTEGER', 'price INTEGER'], SALES_ROWS)
+
+export const BOOKS_ROWS: V[][] = [
+  [1, 'Wings of Fire', 'Kalam', 3],
+  [2, 'Malgudi Days', 'Narayan', 2],
+  [3, 'The God of Small Things', 'Roy', 1],
+  [4, 'Train to Pakistan', 'Singh', 0],
+]
+export const BOOKS = `CREATE TABLE books (id INTEGER PRIMARY KEY, title TEXT NOT NULL, author TEXT, copies INTEGER DEFAULT 1);\nINSERT INTO books VALUES\n${BOOKS_ROWS.map((r) => ` (${r.map((v) => (typeof v === 'number' ? v : `'${v}'`)).join(',')})`).join(',\n')};\n`
+
+export const ACCOUNTS_ROWS: V[][] = [
+  ['Asha', 5000],
+  ['Ravi', 1200],
+]
+export const ACCOUNTS = `CREATE TABLE accounts (name TEXT PRIMARY KEY, balance INTEGER CHECK (balance >= 0));\nINSERT INTO accounts VALUES ('Asha', 5000), ('Ravi', 1200);\n`
+
+export const RUNS_ROWS: V[][] = [
+  ['Asha', 'Chennai', 212],
+  ['Ravi', 'Pune', 198],
+  ['Meera', 'Chennai', 185],
+  ['Dev', 'Pune', 240],
+  ['Sara', 'Chennai', 226],
+  ['Kabir', 'Pune', 205],
+]
+export const RUNS = sqlTable('results', ['runner TEXT', 'city TEXT', 'minutes INTEGER'], RUNS_ROWS)
+
+export const CHECKINS_ROWS: V[][] = [
+  ['Asha', '2026-11-03'],
+  ['Ravi', '2026-11-18'],
+  ['Asha', '2026-11-29'],
+  ['Meera', '2026-12-02'],
+  ['Asha', '2026-12-05'],
+  ['Ravi', '2026-12-14'],
+  ['Asha', '2026-12-26'],
+]
+export const CHECKINS = sqlTable('checkins', ['member TEXT', 'day TEXT'], CHECKINS_ROWS)
+
+/** A phone book of 20,000 numbers, built by the database itself. */
+export const PHONEBOOK = `CREATE TABLE phonebook (id INTEGER PRIMARY KEY, name TEXT, phone TEXT);
+WITH RECURSIVE n(i) AS (SELECT 1 UNION ALL SELECT i + 1 FROM n WHERE i < 20000)
+INSERT INTO phonebook (name, phone)
+SELECT 'person ' || i, '9' || substr('000000000' || (i * 7919 % 1000000000), -9) FROM n;
+`
