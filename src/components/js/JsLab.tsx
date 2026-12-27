@@ -1,23 +1,29 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { allGroups } from '../../data/groups'
 import { runJs, type JsResult } from '../../lib/js/run'
 import { useProgress } from '../../lib/progress'
 
 /** An editor whose code runs in a sandboxed worker; console.log output appears below. */
-export function JsLab({ initial }: { initial: string }) {
+export function JsLab({ initial, autorun }: { initial: string; autorun?: boolean }) {
   const [code, setCode] = useState(initial)
   const [res, setRes] = useState<JsResult | null>(null)
   const [busy, setBusy] = useState(false)
   const ranCode = useProgress((s) => s.ranPython)
   const award = useProgress((s) => s.award)
-  const go = async () => {
+  const go = async (text = code, counts = true) => {
     setBusy(true)
-    const r = await runJs(code)
+    const r = await runJs(text)
     setRes(r)
     setBusy(false)
-    ranCode()
-    award(allGroups())
+    if (counts) {
+      ranCode()
+      award(allGroups())
+    }
   }
+  useEffect(() => {
+    if (autorun) void go(initial, false)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [autorun, initial])
   return (
     <div className="sql-lab">
       <div className="code" style={{ margin: 0, borderTop: 0, display: 'flex', flexDirection: 'column' }}>

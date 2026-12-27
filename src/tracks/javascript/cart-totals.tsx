@@ -1,235 +1,160 @@
-import { useEffect, useState } from 'react'
-import { Aside, Try, type Step } from '../../components/ChapterShell'
-import { Figure2D, Read } from '../../components/Figure2D'
-import { TrackShell } from '../../components/TrackShell'
+import type { PracticeItem } from '../../components/Practice'
+import { PictureLesson } from '../../components/picture/PictureLesson'
+import { beats, framesPicture } from '../../components/picture/frames'
+import { Belt, C } from '../../components/picture/kit'
 import { JsLab } from '../../components/js/JsLab'
-import { CodeBlock } from '../../components/python/highlight'
-import { indigo, ink, ink2, ink3, paper3, rule, vermilion } from '../../lib/palette'
-import { prefersReducedMotion } from '../../lib/quality'
+import { cap, runIt } from './common'
 
-const CART = [
-  { name: 'Notebook', price: 60, qty: 3, inStock: true },
-  { name: 'Pen set', price: 120, qty: 1, inStock: true },
-  { name: 'Backpack', price: 899, qty: 1, inStock: false },
-  { name: 'Calculator', price: 650, qty: 1, inStock: true },
+const CART = `const cart = [\n  { name: "Notebook", price: 60, qty: 3, inStock: true },\n  { name: "Backpack", price: 1299, qty: 1, inStock: false },\n  { name: "Gel pen", price: 15, qty: 10, inStock: true },\n  { name: "Bottle", price: 349, qty: 1, inStock: true },\n]\n`
+const S = {
+  filter: CART + `const ready = cart.filter((item) => item.inStock)\nconsole.log(ready.map((i) => i.name))`,
+  map: CART + `const lines = cart.map((item) => item.price * item.qty)\nconsole.log(lines)`,
+  reduce: CART + `const total = cart\n  .filter((item) => item.inStock)\n  .map((item) => item.price * item.qty)\n  .reduce((sum, line) => sum + line, 0)\nconsole.log(total)`,
+  lab: CART + `// The cart page. Add a coupon: 10% off if the total is over ₹500.\nconst total = cart\n  .filter((i) => i.inStock)\n  .reduce((sum, i) => sum + i.price * i.qty, 0)\nconsole.log("Total:", total)`,
+}
+const items = [
+  ['Notebook', 60, 3, true],
+  ['Backpack', 1299, 1, false],
+  ['Gel pen', 15, 10, true],
+  ['Bottle', 349, 1, true],
+] as const
+const box = (i: number, x: number, y = 150) => ({ [`c${i}`]: { k: 'crate' as const, x, y, value: items[i][0], kind: `₹${items[i][1]} × ${items[i][2]}`, w: 120, h: 60, size: 14, fill: items[i][3] ? C.paper : C.redSoft } })
+const start = { ...box(0, 20), ...box(1, 165), ...box(2, 310), ...box(3, 455) }
+
+const sieve = framesPicture(
+  beats(
+    { ...start, ...cap('four items in the cart; the backpack is out of stock') },
+    { c1: { y: 40 }, ...cap('filter keeps the items whose test returns true') },
+    { c1: null, c0: { y: 260, fill: C.sageSoft }, c2: { y: 260, fill: C.sageSoft }, c3: { y: 260, fill: C.sageSoft }, ...cap('three come through; the cart itself is untouched', C.sage) },
+  ),
+  'Out-of-stock items are sieved out of a cart',
+  <line x1={10} y1={240} x2={630} y2={240} stroke={C.ink} strokeDasharray="10 8" />,
+)
+
+const stamp = framesPicture(
+  beats(
+    { ...start, ...cap('every item') },
+    { c0: { value: '₹180', kind: 'Notebook', fill: C.ochreSoft }, c1: { value: '₹1299', kind: 'Backpack', fill: C.ochreSoft }, c2: { value: '₹150', kind: 'Gel pen', fill: C.ochreSoft }, c3: { value: '₹349', kind: 'Bottle', fill: C.ochreSoft }, ...cap('map turns each item into price × qty: same count, new values', C.ochre) },
+  ),
+  'Each cart item becomes its line total',
+  <Belt x={10} y={215} w={620} />,
+)
+
+const till = (v: string) => ({ till: { k: 'crate' as const, x: 260, y: 270, value: v, kind: 'sum', w: 120, h: 70, size: 22, fill: C.ochreSoft } })
+const total = framesPicture(
+  beats(
+    { ...start, ...cap('filter, then map, then reduce') },
+    { c1: null, ...cap('filter: drop the backpack') },
+    { c0: { value: '₹180' }, c2: { value: '₹150' }, c3: { value: '₹349' }, ...till('0'), ...cap('map: line totals; reduce starts at 0') },
+    { c0: { x: 280, y: 280 }, ...till('180') },
+    { c0: null, c2: { x: 280, y: 280 }, ...till('330') },
+    { c2: null, c3: { x: 280, y: 280 }, ...till('679') },
+    { c3: null, ...cap('reduce folds the list into one number: ₹679', C.ink2) },
+  ),
+  'A cart filtered, priced and summed into one total',
+)
+
+const practice: PracticeItem[] = [
+  {
+    kind: 'js',
+    prompt: (
+      <>
+        Write <code>cartTotal(cart)</code> that returns the total of <code>price × qty</code> for items that are in stock.
+      </>
+    ),
+    starter: `function cartTotal(cart) {\n  // filter, map, reduce\n  return 0\n}\n`,
+    tests: [
+      { expr: 'cartTotal([{price: 60, qty: 3, inStock: true}, {price: 899, qty: 1, inStock: false}])', expect: '180' },
+      { expr: 'cartTotal([])', expect: '0' },
+    ],
+  },
+  {
+    kind: 'js',
+    prompt: (
+      <>
+        Write <code>names(cart)</code> that returns the names of the in-stock items, in capitals.
+      </>
+    ),
+    starter: `function names(cart) {\n  return []\n}\n`,
+    tests: [{ expr: 'names([{name: "Pen", inStock: true}, {name: "Bag", inStock: false}, {name: "Ink", inStock: true}])', expect: '["PEN", "INK"]' }],
+  },
+  {
+    kind: 'choose',
+    prompt: 'cart has 4 items. How many does cart.map(…) return?',
+    options: ['Fewer, if some are skipped', 'Exactly 4', 'One number'],
+    answer: 1,
+    explain: 'map always gives one result per item. filter drops items; reduce folds them into one value.',
+  },
 ]
 
-/** Items flow through map, filter and reduce, one stage at a time. */
-function Pipeline({ stage }: { stage: 0 | 1 | 2 | 3 }) {
-  const reduced = prefersReducedMotion()
-  const [s, setS] = useState(reduced ? stage : Math.min(stage, 0))
-  useEffect(() => {
-    if (reduced) return setS(stage)
-    setS(0)
-    if (stage === 0) return
-    const ids = [1, 2, 3].filter((k) => k <= stage).map((k) => window.setTimeout(() => setS(k as 1 | 2 | 3), k * 900))
-    return () => ids.forEach((id) => window.clearTimeout(id))
-  }, [stage, reduced])
-  const cols = [60, 250, 440]
-  const labels = ['cart', '.filter(inStock)', '.map(price × qty)']
-  const kept = CART.filter((c) => c.inStock)
-  const total = kept.reduce((a, c) => a + c.price * c.qty, 0)
-  return (
-    <svg viewBox="0 0 680 380" role="img" aria-label="A shopping cart filtered, mapped to line totals, and reduced to one total">
-      {labels.map((l, i) => (
-        <text key={l} x={cols[i]} y={30} fontSize={12} fill={i <= s ? ink : ink3} className="mono">
-          {l}
-        </text>
-      ))}
-      {CART.map((c, i) => {
-        const out = !c.inStock && s >= 1
-        const col = s >= 2 && c.inStock ? 2 : s >= 1 && c.inStock ? 1 : 0
-        const row = col === 0 ? i : kept.indexOf(c)
-        return (
-          <g key={c.name} style={{ transform: `translate(${cols[col]}px, ${48 + row * 58}px)`, opacity: out ? 0.25 : 1, transition: 'transform .8s cubic-bezier(.2,.7,.2,1), opacity .5s' }}>
-            <rect width={170} height={46} fill={col === 2 ? '#faf8f3' : paper3} stroke={out ? vermilion : col === 2 ? indigo : rule} strokeDasharray={out ? '3 3' : undefined} />
-            {col < 2 ? (
-              <>
-                <text x={10} y={19} fontSize={13} fill={ink}>
-                  {c.name}
-                </text>
-                <text x={10} y={36} fontSize={11} fill={ink2} className="mono">
-                  ₹{c.price} × {c.qty}
-                  {c.inStock ? '' : ' · out of stock'}
-                </text>
-              </>
-            ) : (
-              <text x={10} y={29} fontSize={16} fill={indigo} className="mono">
-                {c.price * c.qty}
-              </text>
-            )}
-          </g>
-        )
-      })}
-      {s >= 3 && (
-        <g className="fade">
-          <text x={630} y={30} textAnchor="end" fontSize={12} fill={ink} className="mono">
-            .reduce(add)
-          </text>
-          <path d="M612 70 v120 l8 8 l-8 8 v-8" fill="none" stroke={ink} />
-          <text x={660} y={150} textAnchor="end" fontSize={26} fill={vermilion} className="mono">
-            ₹{total}
-          </text>
-        </g>
-      )}
-    </svg>
-  )
+export const checks = {
+  snippets: S,
+  practice,
+  solutions: [`const cartTotal = (c) => c.filter((i) => i.inStock).map((i) => i.price * i.qty).reduce((a, b) => a + b, 0)`, `const names = (c) => c.filter((i) => i.inStock).map((i) => i.name.toUpperCase())`],
 }
-
-const code = {
-  objects: `const cart = [\n  { name: "Notebook", price: 60, qty: 3, inStock: true },\n  { name: "Pen set", price: 120, qty: 1, inStock: true },\n  { name: "Backpack", price: 899, qty: 1, inStock: false },\n  { name: "Calculator", price: 650, qty: 1, inStock: true },\n];\nconsole.log(cart[0].name, cart.length);`,
-  filter: `const available = cart.filter(item => item.inStock);`,
-  map: `const lineTotals = available.map(item => item.price * item.qty);\n// [180, 120, 650]`,
-  reduce: `const total = lineTotals.reduce((sum, x) => sum + x, 0);\n// 950`,
-}
-
-const lab = `const cart = [
-  { name: "Notebook", price: 60, qty: 3, inStock: true },
-  { name: "Pen set", price: 120, qty: 1, inStock: true },
-  { name: "Backpack", price: 899, qty: 1, inStock: false },
-  { name: "Calculator", price: 650, qty: 1, inStock: true },
-];
-
-const total = cart
-  .filter(item => item.inStock)
-  .map(item => item.price * item.qty)
-  .reduce((sum, x) => sum + x, 0);
-
-const delivery = total >= 999 ? 0 : 49;
-console.log("items:", total, "delivery:", delivery, "pay:", total + delivery);
-`
 
 export default function CartTotals() {
-  const steps: Step[] = [
-    {
-      title: 'A cart is a list of objects',
-      caption: 'Four items, each with a name, price, quantity and stock flag',
-      body: (
-        <>
-          <p>
-            Every shopping site you’ve used runs JavaScript in your browser to keep the cart total up to date. The cart is an <strong>array</strong> of <strong>objects</strong>: each object holds one item’s details as named properties.
-          </p>
-          <CodeBlock code={code.objects} lang="js" />
-          <p>
-            <code>cart[0].name</code> reads the first item’s name. Arrays count from 0, like Python lists.
-          </p>
-        </>
-      ),
-    },
-    {
-      title: 'filter: keep what passes',
-      caption: 'The backpack is out of stock',
-      body: (
-        <>
-          <p>
-            <code>filter</code> builds a new array of the items for which a test returns true. The test is a small arrow function: <code>item =&gt; item.inStock</code>.
-          </p>
-          <CodeBlock code={code.filter} lang="js" />
-        </>
-      ),
-    },
-    {
-      title: 'map: transform each one',
-      caption: 'Each item becomes its line total',
-      body: (
-        <>
-          <p>
-            <code>map</code> builds a new array the same length, with each item transformed. Here every item becomes <code>price × qty</code>.
-          </p>
-          <CodeBlock code={code.map} lang="js" />
-        </>
-      ),
-    },
-    {
-      title: 'reduce: fold into one value',
-      caption: 'Line totals added into one number',
-      body: (
-        <>
-          <p>
-            <code>reduce</code> walks the array carrying a running value. Start at 0, add each line total, and what’s left at the end is the cart total.
-          </p>
-          <CodeBlock code={code.reduce} lang="js" />
-          <Aside>None of the three changes the original cart. Each returns something new, which is why they can be chained one after another.</Aside>
-        </>
-      ),
-    },
-    {
-      title: 'Your turn',
-      caption: 'The whole pipeline, with a delivery rule',
-      body: (
-        <>
-          <p>The lab chains all three and adds a delivery charge for orders under ₹999. Put the backpack back in stock and see the delivery become free.</p>
-          <Try>Add a 10% discount for orders over ₹1,500.</Try>
-        </>
-      ),
-    },
-  ]
-  const stage = (active: number) =>
-    active < 4 ? (
-      <Figure2D read={<Read k="stage" v={['the cart', 'filter', 'map', 'reduce'][active]} />}>
-        <Pipeline stage={active as 0 | 1 | 2 | 3} />
-      </Figure2D>
-    ) : (
-      <JsLab initial={lab} />
-    )
   return (
-    <TrackShell
+    <PictureLesson
       track="javascript"
       lesson="cart-totals"
-      steps={steps}
-      stage={stage}
-      hint="Scroll to run the pipeline"
-      takeaways={[
-        'An array of objects is JavaScript’s everyday table: one object per row, properties for columns.',
-        'filter keeps items that pass a test; map transforms each item; reduce folds them into one value.',
-        'Arrow functions like item => item.price are short functions written inline.',
-        'These methods return new arrays and leave the original alone, so they chain cleanly.',
-      ]}
-      practice={[
+      scenes={[
         {
-          kind: 'choose',
-          prompt: 'What does this log?',
-          code: `const xs = [4, 7, 10];\nconsole.log(xs.map(x => x * 2).filter(x => x > 10));`,
-          lang: 'js',
-          options: [<code>[8, 14, 20]</code>, <code>[14, 20]</code>, <code>[10]</code>],
-          answer: 1,
-          explain: 'map doubles to [8, 14, 20]; filter keeps those above 10.',
-        },
-        {
-          kind: 'js',
-          prompt: (
-            <>
-              Write <code>cartTotal(cart)</code> that returns the total of <code>price × qty</code> for items that are in stock.
-            </>
-          ),
-          starter: `function cartTotal(cart) {\n  // filter, map, reduce\n  return 0;\n}\n`,
-          tests: [
-            { expr: 'cartTotal([{price: 60, qty: 3, inStock: true}, {price: 899, qty: 1, inStock: false}])', expect: '180' },
-            { expr: 'cartTotal([])', expect: '0', label: 'an empty cart totals 0' },
-            { expr: 'cartTotal([{price: 10, qty: 2, inStock: true}, {price: 5, qty: 4, inStock: true}])', expect: '40' },
+          title: 'Keep some: filter',
+          say: 'filter builds a new array of the items that pass a test.',
+          code: S.filter,
+          beats: [
+            { line: 1, note: 'Four items in the cart.' },
+            { line: 7, note: 'Is it in stock?' },
+            { line: 8, note: 'Three pass.' },
           ],
-          hint: <>Give reduce a starting value of 0, so an empty cart still works.</>,
+          picture: sieve,
+          inside: runIt(S.filter),
+          insideLabel: 'Run it',
         },
         {
-          kind: 'js',
-          prompt: (
-            <>
-              Write <code>names(cart)</code> that returns the names of the in-stock items, in capitals.
-            </>
-          ),
-          starter: `function names(cart) {\n  return [];\n}\n`,
-          tests: [{ expr: 'names([{name: "Pen", inStock: true}, {name: "Bag", inStock: false}, {name: "Ink", inStock: true}])', expect: '["PEN", "INK"]' }],
-          hint: <><code>.filter(…).map(item =&gt; item.name.toUpperCase())</code></>,
+          title: 'Change each: map',
+          say: 'map builds a new array with one result per item.',
+          code: S.map,
+          beats: [
+            { line: 1, note: 'Four items.' },
+            { line: 7, note: 'Each becomes price × qty.' },
+          ],
+          picture: stamp,
+          inside: runIt(S.map),
+          insideLabel: 'Run it',
         },
         {
-          kind: 'lines',
-          prompt: 'withTax should be the total with 18% tax on every price, but it comes out too small. Which line is to blame?',
-          code: `const prices = [180, 120, 650];\nconst total = prices.reduce((sum, x) => sum + x);\nconst withTax = prices.reduce((sum, x) => sum + x * 1.18);\nconsole.log(total, withTax);`,
-          lang: 'js',
-          answer: 3,
-          explain: 'With no starting value, reduce uses the first item as the start, so 180 never gets its tax. Give it 0 as the second argument.',
+          title: 'Fold into one: reduce',
+          say: 'reduce carries a running value through the list and returns it at the end.',
+          code: S.reduce,
+          beats: [
+            { line: 7, note: 'A pipeline of three steps.' },
+            { line: 8, note: 'filter: in stock only.' },
+            { line: 9, note: 'map: line totals.' },
+            { line: 10, note: '0 + 180.' },
+            { line: 10, note: '+ 150.' },
+            { line: 10, note: '+ 349.' },
+            { line: 11, note: '₹679.' },
+          ],
+          picture: total,
+          inside: runIt(S.reduce),
+          insideLabel: 'Run it',
         },
       ]}
+      guesses={{
+        0: { at: 0, q: 'Which item does filter drop?', options: ['Backpack', 'Gel pen', 'None'], answer: 0 },
+        1: { at: 0, q: 'The gel pens: ₹15 × 10 becomes…', options: ['150', '25', '1510'], answer: 0 },
+        2: { at: 5, q: 'What’s the final total?', options: ['₹679', '₹1978', '₹529'], answer: 0 },
+      }}
+      examples={[
+        { where: 'Search results', code: 'products.filter((p) => p.name.includes(q))' },
+        { where: 'A list of names on screen', code: 'users.map((u) => u.name)' },
+        { where: 'Average rating', code: 'ratings.reduce((a, b) => a + b, 0) / ratings.length' },
+      ]}
+      lab={{ prompt: 'The cart page. Add a coupon: 10% off when the total is over ₹500.', node: <JsLab initial={S.lab} /> }}
+      remember={['filter keeps; map changes; reduce folds into one.', 'None of them change the original array.', 'Chain them: list.filter(…).map(…).reduce(…).']}
+      practice={practice}
     />
   )
 }

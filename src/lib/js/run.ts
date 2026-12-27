@@ -17,13 +17,19 @@ self.onmessage = async (e) => {
   const console = { log: (...a) => lines.push(a.map(show).join(' ')), error: (...a) => lines.push(a.map(show).join(' ')) }
   const out = { stdout: '', error: null, tests: [] }
   let scope
+  // timers are counted, so the run waits for them (up to 2.5 s) before reporting
+  let pending = 0
+  const fail = (err) => { if (!out.error) out.error = (err && err.name ? err.name + ': ' : '') + (err && err.message ? err.message : String(err)) }
+  const later = (fn, ms, ...a) => { pending++; return self.setTimeout(() => { pending--; try { fn(...a) } catch (err) { fail(err) } }, ms) }
   try {
     const body = code + '\\n;return (expr) => eval(expr)'
     const AsyncFunction = (async () => {}).constructor
-    scope = await (new AsyncFunction('console', '"use strict";' + body))(console)
+    scope = await (new AsyncFunction('console', 'setTimeout', '"use strict";' + body))(console, later)
   } catch (err) {
-    out.error = (err && err.name ? err.name + ': ' : '') + (err && err.message ? err.message : String(err))
+    fail(err)
   }
+  const t0 = Date.now()
+  while (pending > 0 && Date.now() - t0 < 2500) await new Promise((r) => self.setTimeout(r, 15))
   out.stdout = lines.join('\\n')
   if (!out.error) for (const t of tests) {
     try {
