@@ -234,6 +234,7 @@ const LANG: Record<string, Lang> = {
   javascript: 'js',
   rust: 'rust',
   go: 'go',
+  rattle: 'rust',
 }
 
 /** A lesson told in pictures: each idea is a daily-life scene, then the code, then practice. */
