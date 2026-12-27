@@ -24,6 +24,7 @@ interface AccountState {
   error: string | null
   signIn: (p: Provider) => Promise<void>
   signOut: () => Promise<void>
+  signInWithGoogleToken: (token: string, nonce: string) => Promise<void>
 }
 
 const profileOf = (u: User): Profile => {
@@ -48,6 +49,11 @@ export const useAccount = create<AccountState>()((set) => ({
     if (!supabase) return
     sessionStorage.setItem('manifold-return', window.location.hash || '#/')
     const { error } = await supabase.auth.signInWithOAuth({ provider, options: { redirectTo: returnAddress() } })
+    if (error) set({ error: error.message })
+  },
+  signInWithGoogleToken: async (token, nonce) => {
+    if (!supabase) return
+    const { error } = await supabase.auth.signInWithIdToken({ provider: 'google', token, nonce })
     if (error) set({ error: error.message })
   },
   signOut: async () => {

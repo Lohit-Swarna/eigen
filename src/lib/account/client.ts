@@ -16,3 +16,10 @@ export const supabase: SupabaseClient | null = accountsEnabled
 
 /** Where Google or GitHub sends the reader back to: the site's own root. */
 export const returnAddress = () => window.location.origin + import.meta.env.BASE_URL
+
+/**
+ * Google's own sign-in button runs on this site's address, so Google names
+ * the site instead of the Supabase project. The client ID is public by design.
+ */
+export const googleClientId =
+  (import.meta.env.VITE_GOOGLE_CLIENT_ID as string | undefined) || '596403518089-0bq55rjbp79tk58ktd96vrvi3s22lmk6.apps.googleusercontent.com'

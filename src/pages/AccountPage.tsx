@@ -1,6 +1,7 @@
-import { useEffect } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { accountsEnabled } from '../lib/account/client'
+import { renderGoogleButton } from '../lib/account/google'
 import { useAccount, type Provider } from '../lib/account/store'
 import { useProgress } from '../lib/progress'
 import { Footer } from './Home'
@@ -29,12 +30,28 @@ function GitHubGlyph() {
 
 function SignInButtons() {
   const signIn = useAccount((s) => s.signIn)
+  const withToken = useAccount((s) => s.signInWithGoogleToken)
   const go = (p: Provider) => () => void signIn(p)
+  const slot = useRef<HTMLDivElement>(null)
+  // Google's own button names this site on Google's screen; if it can't load,
+  // fall back to the redirect through Supabase.
+  const [googleButton, setGoogleButton] = useState<'loading' | 'ready' | 'failed'>('loading')
+  useEffect(() => {
+    if (!slot.current) return
+    let live = true
+    void renderGoogleButton(slot.current, 240, (token, nonce) => void withToken(token, nonce)).then((ok) => live && setGoogleButton(ok ? 'ready' : 'failed'))
+    return () => {
+      live = false
+    }
+  }, [withToken])
   return (
     <div className="signin-buttons">
-      <button className="btn signin" onClick={go('google')}>
-        <GoogleGlyph /> Continue with Google
-      </button>
+      <div ref={slot} className="google-slot" hidden={googleButton === 'failed'} />
+      {googleButton === 'failed' && (
+        <button className="btn signin" onClick={go('google')}>
+          <GoogleGlyph /> Continue with Google
+        </button>
+      )}
       <button className="btn signin" onClick={go('github')}>
         <GitHubGlyph /> Continue with GitHub
       </button>
