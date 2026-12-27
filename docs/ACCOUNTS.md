@@ -67,3 +67,10 @@ Create `.env.local` (git-ignored) with `VITE_SUPABASE_URL=...` and
   is lost), then saves changes 1.5 s after they happen.
 - `src/pages/AccountPage.tsx` is `#/account`: sign-in buttons, or the reader's
   name, counts, sync state and Sign out.
+
+## Free lessons, then sign-in
+
+`FREE_LESSONS` in `src/lib/access.ts` (now 2) sets how many lessons a visitor can open before
+`LessonGate` asks them to sign in. Lessons they already opened stay open. Signed-in readers see
+everything; with accounts switched off, everything is open. This is a gate in the browser, not
+security: the lessons are part of the static site, so a determined visitor could get around it.

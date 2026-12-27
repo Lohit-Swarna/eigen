@@ -3,6 +3,7 @@ import { Link, useParams } from 'react-router-dom'
 import { chapterComponents } from '../chapters/registry'
 import { topicByLesson } from '../data/curriculum'
 import { Footer } from './Home'
+import { LessonGate } from '../components/LessonGate'
 
 export default function ChapterPage() {
   const { id = '' } = useParams()
@@ -25,9 +26,11 @@ export default function ChapterPage() {
     )
   return (
     <>
-      <Suspense fallback={<div className="loading">Loading lesson</div>}>
-        <Comp key={id} />
-      </Suspense>
+      <LessonGate id={id} title={topic.lesson?.title}>
+        <Suspense fallback={<div className="loading">Loading lesson</div>}>
+          <Comp key={id} />
+        </Suspense>
+      </LessonGate>
       <Footer />
     </>
   )

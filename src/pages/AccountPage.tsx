@@ -29,7 +29,7 @@ function GitHubGlyph() {
   )
 }
 
-function SignInButtons() {
+export function SignInButtons() {
   const signIn = useAccount((s) => s.signIn)
   const withToken = useAccount((s) => s.signInWithGoogleToken)
   const go = (p: Provider) => () => void signIn(p)

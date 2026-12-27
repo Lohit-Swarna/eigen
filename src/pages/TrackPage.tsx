@@ -4,6 +4,7 @@ import { recordId, trackById } from '../data/tracks'
 import { useProgress } from '../lib/progress'
 import { trackComponents } from '../tracks/registry'
 import { Footer } from './Home'
+import { LessonGate } from '../components/LessonGate'
 
 export function TrackIndex() {
   const { track = '' } = useParams()
@@ -88,9 +89,11 @@ export function TrackLessonPage() {
   if (!Comp || !t?.lessons.some((l) => l.id === lesson)) return <Missing />
   return (
     <>
-      <Suspense fallback={<div className="loading">Loading lesson</div>}>
-        <Comp key={track + lesson} />
-      </Suspense>
+      <LessonGate id={recordId(track, lesson)} title={t.lessons.find((l) => l.id === lesson)?.title}>
+        <Suspense fallback={<div className="loading">Loading lesson</div>}>
+          <Comp key={track + lesson} />
+        </Suspense>
+      </LessonGate>
       <Footer />
     </>
   )

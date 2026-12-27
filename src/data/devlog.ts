@@ -12,6 +12,12 @@ export interface DevlogEntry {
 export const devlog: DevlogEntry[] = [
   {
     date: '2026-12-27',
+    title: 'Two free lessons, then sign in',
+    lessons: [],
+    notes: ['Visitors can open two lessons; the next one asks them to sign in with Google or GitHub, and their progress comes with them.'],
+  },
+  {
+    date: '2026-12-27',
     title: 'Dark mode',
     lessons: [],
     notes: [
