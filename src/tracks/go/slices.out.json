@@ -1,0 +1,22 @@
+{
+ "append": {
+  "stdout": "[Kesariya Ilahi Kun Faya Kun] 3\nKesariya Kun Faya Kun\n",
+  "error": null
+ },
+ "window": {
+  "stdout": "[4 6] [0 4 6]\n",
+  "error": null
+ },
+ "shared": {
+  "stdout": "[XX A2 A3 A4]\n",
+  "error": null
+ },
+ "range": {
+  "stdout": "",
+  "error": "panic: runtime error: index out of range [5] with length 3\n"
+ },
+ "lab": {
+  "stdout": "4 passed: [72 88 91 60]\n",
+  "error": null
+ }
+}

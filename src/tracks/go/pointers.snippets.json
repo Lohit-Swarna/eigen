@@ -1,0 +1,6 @@
+{
+ "address": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tbalance := 100\n\tp := &balance\n\t*p = *p + 50\n\tfmt.Println(balance)\n}\n",
+ "func": "package main\n\nimport \"fmt\"\n\nfunc addBonus(score *int) {\n\t*score += 10\n}\n\nfunc main() {\n\tscore := 70\n\taddBonus(&score)\n\tfmt.Println(score)\n}\n",
+ "method": "package main\n\nimport \"fmt\"\n\ntype Account struct {\n\tOwner   string\n\tBalance int\n}\n\nfunc (a *Account) Deposit(n int) {\n\ta.Balance += n\n}\n\nfunc main() {\n\tacc := Account{\"Ravi\", 100}\n\tacc.Deposit(50)\n\tfmt.Println(acc.Balance)\n}\n",
+ "lab": "package main\n\nimport \"fmt\"\n\ntype Counter struct {\n\tVisitors int\n}\n\nfunc (c *Counter) Tick() {\n\tc.Visitors++\n}\n\nfunc main() {\n\tgate := Counter{}\n\tfor i := 0; i < 5; i++ {\n\t\tgate.Tick()\n\t}\n\tfmt.Println(\"visitors:\", gate.Visitors)\n}\n"
+}

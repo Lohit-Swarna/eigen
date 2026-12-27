@@ -1,0 +1,18 @@
+{
+ "shape": {
+  "stdout": "3.14\n12.00\n",
+  "error": null
+ },
+ "stringer": {
+  "stdout": "Rs 249.50\n",
+  "error": null
+ },
+ "missing": {
+  "stdout": "",
+  "error": "main.go:12:16: cannot use Triangle{…} (value of struct type Triangle) as Shape value in variable declaration: Triangle does not implement Shape (missing method Area)"
+ },
+ "lab": {
+  "stdout": "SMS to 98xxxxxx10: Order shipped\nEmail to asha@mail: Order shipped\n",
+  "error": null
+ }
+}

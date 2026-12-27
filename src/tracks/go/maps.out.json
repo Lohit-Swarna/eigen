@@ -1,0 +1,18 @@
+{
+ "menu": {
+  "stdout": "60 3\n0 false\n",
+  "error": null
+ },
+ "count": {
+  "stdout": "Asha 3\nMeera 1\nRavi 2\n",
+  "error": null
+ },
+ "delete": {
+  "stdout": "map[book:1] false\n",
+  "error": null
+ },
+ "lab": {
+  "stdout": "great: 3 slow: 1\n",
+  "error": null
+ }
+}

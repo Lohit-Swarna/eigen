@@ -1,0 +1,6 @@
+{
+ "ifelse": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tbill := 340\n\tif bill >= 500 {\n\t\tfmt.Println(\"free delivery\")\n\t} else if bill >= 300 {\n\t\tfmt.Println(\"delivery Rs 20\")\n\t} else {\n\t\tfmt.Println(\"delivery Rs 40\")\n\t}\n}\n",
+ "for": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tfor i := 1; i <= 3; i++ {\n\t\tfmt.Println(\"table\", i)\n\t}\n\tleft := 25\n\tdays := 0\n\tfor left > 0 {\n\t\tleft -= 10\n\t\tdays++\n\t}\n\tfmt.Println(days, \"days\")\n}\n",
+ "switch": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tfor _, day := range []string{\"Sat\", \"Mon\", \"Sun\"} {\n\t\tswitch day {\n\t\tcase \"Sat\", \"Sun\":\n\t\t\tfmt.Println(day, \"weekend\")\n\t\tdefault:\n\t\t\tfmt.Println(day, \"work\")\n\t\t}\n\t}\n}\n",
+ "lab": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tfor n := 1; n <= 15; n++ {\n\t\tswitch {\n\t\tcase n%15 == 0:\n\t\t\tfmt.Print(\"FizzBuzz \")\n\t\tcase n%3 == 0:\n\t\t\tfmt.Print(\"Fizz \")\n\t\tcase n%5 == 0:\n\t\t\tfmt.Print(\"Buzz \")\n\t\tdefault:\n\t\t\tfmt.Print(n, \" \")\n\t\t}\n\t}\n\tfmt.Println()\n}\n"
+}

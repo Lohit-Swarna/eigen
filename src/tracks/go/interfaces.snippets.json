@@ -1,0 +1,6 @@
+{
+ "shape": "package main\n\nimport \"fmt\"\n\ntype Shape interface {\n\tArea() float64\n}\n\ntype Circle struct{ R float64 }\ntype Rect struct{ W, H float64 }\n\nfunc (c Circle) Area() float64 { return 3.14159 * c.R * c.R }\nfunc (r Rect) Area() float64   { return r.W * r.H }\n\nfunc main() {\n\tshapes := []Shape{Circle{1}, Rect{3, 4}}\n\tfor _, s := range shapes {\n\t\tfmt.Printf(\"%.2f\\n\", s.Area())\n\t}\n}\n",
+ "stringer": "package main\n\nimport \"fmt\"\n\ntype Money int\n\nfunc (m Money) String() string {\n\treturn fmt.Sprintf(\"Rs %d.%02d\", int(m)/100, int(m)%100)\n}\n\nfunc main() {\n\tprice := Money(24950)\n\tfmt.Println(price)\n}\n",
+ "missing": "package main\n\nimport \"fmt\"\n\ntype Shape interface {\n\tArea() float64\n}\n\ntype Triangle struct{ B, H float64 }\n\nfunc main() {\n\tvar s Shape = Triangle{4, 3}\n\tfmt.Println(s)\n}\n",
+ "lab": "package main\n\nimport \"fmt\"\n\ntype Notifier interface {\n\tSend(msg string) string\n}\n\ntype SMS struct{ Phone string }\ntype Email struct{ Addr string }\n\nfunc (s SMS) Send(msg string) string   { return \"SMS to \" + s.Phone + \": \" + msg }\nfunc (e Email) Send(msg string) string { return \"Email to \" + e.Addr + \": \" + msg }\n\nfunc main() {\n\tfor _, n := range []Notifier{SMS{\"98xxxxxx10\"}, Email{\"asha@mail\"}} {\n\t\tfmt.Println(n.Send(\"Order shipped\"))\n\t}\n}\n"
+}

@@ -106,7 +106,7 @@ export default function VectorsAndHashmaps() {
           insideLabel: 'Output',
         },
       ]}
-      guesses={{ 1: { at: 4, q: 'Asha’s locker shows 2. The next ballot is Meera. What changes?', options: ['A new Meera locker with 1', 'Asha goes to 3'], answer: 0 } }}
+      guesses={{ 1: { at: 3, q: 'Asha’s locker shows 2. The next ballot is Meera. What changes?', options: ['A new Meera locker with 1', 'Asha goes to 3'], answer: 0 } }}
       examples={[
         { where: 'A chat history', code: 'let mut messages: Vec<Message> = Vec::new();' },
         { where: 'A cache', code: 'cache.insert(url, page);' },

@@ -1,0 +1,22 @@
+{
+ "declare": {
+  "stdout": "25 seats left\n",
+  "error": null
+ },
+ "zero": {
+  "stdout": "0 \"\" false 0\n",
+  "error": null
+ },
+ "mix": {
+  "stdout": "",
+  "error": "main.go:8:14: invalid operation: km * rate (mismatched types int and float64)"
+ },
+ "convert": {
+  "stdout": "114\n3 3.5\n",
+  "error": null
+ },
+ "lab": {
+  "stdout": "Fare for 12 km: Rs 154.00\n",
+  "error": null
+ }
+}

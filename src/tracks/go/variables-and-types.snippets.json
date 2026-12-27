@@ -1,0 +1,7 @@
+{
+ "declare": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tvar seats int = 40\n\tbooked := 12\n\tbooked = booked + 3\n\tfmt.Println(seats - booked, \"seats left\")\n}\n",
+ "zero": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tvar count int\n\tvar name string\n\tvar paid bool\n\tvar price float64\n\tfmt.Printf(\"%d %q %v %v\\n\", count, name, paid, price)\n}\n",
+ "mix": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tkm := 12\n\trate := 9.5\n\tfmt.Println(km * rate)\n}\n",
+ "convert": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tkm := 12\n\trate := 9.5\n\tfmt.Println(float64(km) * rate)\n\tfmt.Println(7 / 2, 7.0 / 2)\n}\n",
+ "lab": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tconst perKm = 9.5\n\tbase := 40.0\n\tkm := 12\n\tfare := base + float64(km)*perKm\n\tfmt.Printf(\"Fare for %d km: Rs %.2f\\n\", km, fare)\n}\n"
+}

@@ -1,0 +1,7 @@
+{
+ "append": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tplaylist := []string{\"Kesariya\", \"Ilahi\"}\n\tplaylist = append(playlist, \"Kun Faya Kun\")\n\tfmt.Println(playlist, len(playlist))\n\tfmt.Println(playlist[0], playlist[len(playlist)-1])\n}\n",
+ "window": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\truns := []int{4, 6, 1, 0, 4, 6}\n\tlastThree := runs[3:]\n\tfirstTwo := runs[:2]\n\tfmt.Println(firstTwo, lastThree)\n}\n",
+ "shared": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tseats := []string{\"A1\", \"A2\", \"A3\", \"A4\"}\n\tfront := seats[:2]\n\tfront[0] = \"XX\"\n\tfmt.Println(seats)\n}\n",
+ "range": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tseats := []string{\"A1\", \"A2\", \"A3\"}\n\tfmt.Println(seats[5])\n}\n",
+ "lab": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tscores := []int{72, 88, 45, 91, 60}\n\tpassed := []int{}\n\tfor _, s := range scores {\n\t\tif s >= 60 {\n\t\t\tpassed = append(passed, s)\n\t\t}\n\t}\n\tfmt.Println(len(passed), \"passed:\", passed)\n}\n"
+}

@@ -1,0 +1,18 @@
+{
+ "go": {
+  "stdout": "[Delhi ok Pune ok Goa ok]\n",
+  "error": null
+ },
+ "channel": {
+  "stdout": "kitchen got dosa\nkitchen got chai\n",
+  "error": null
+ },
+ "workers": {
+  "stdout": "tickets served: 6\n",
+  "error": null
+ },
+ "lab": {
+  "stdout": "sum of squares: 30\n",
+  "error": null
+ }
+}

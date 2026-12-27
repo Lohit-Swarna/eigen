@@ -1,0 +1,6 @@
+{
+ "hello": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tfmt.Println(\"Namaste from Go\")\n\tfmt.Println(\"2 + 3 =\", 2+3)\n}\n",
+ "printf": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tname := \"Asha\"\n\tmarks := 87.5\n\tfmt.Printf(\"%s scored %.1f\\n\", name, marks)\n\tfmt.Printf(\"[%6s] [%-6s]\\n\", \"right\", \"left\")\n\tfmt.Printf(\"%v %T\\n\", marks, marks)\n}\n",
+ "unused": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tcity := \"Pune\"\n\tfmt.Println(\"hello\")\n}\n",
+ "lab": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\titem := \"Masala chai\"\n\tprice := 30\n\tqty := 3\n\tfmt.Printf(\"%-12s x%d  Rs %d\\n\", item, qty, price*qty)\n}\n"
+}

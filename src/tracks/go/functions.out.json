@@ -1,0 +1,18 @@
+{
+ "basic": {
+  "stdout": "590 1416\n",
+  "error": null
+ },
+ "multi": {
+  "stdout": "333 each, 1 left over\n",
+  "error": null
+ },
+ "variadic": {
+  "stdout": "245\n0\n",
+  "error": null
+ },
+ "lab": {
+  "stdout": "low 28 high 35\n",
+  "error": null
+ }
+}

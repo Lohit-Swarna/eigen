@@ -1,0 +1,14 @@
+{
+ "select": {
+  "stdout": "first: auto\n",
+  "error": null
+ },
+ "timeout": {
+  "stdout": "gave up waiting, showing cached price\n",
+  "error": null
+ },
+ "lab": {
+  "stdout": "got weather\ntimeout after 60ms\n",
+  "error": null
+ }
+}

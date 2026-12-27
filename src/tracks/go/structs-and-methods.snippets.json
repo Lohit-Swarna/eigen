@@ -1,0 +1,6 @@
+{
+ "struct": "package main\n\nimport \"fmt\"\n\ntype Account struct {\n\tOwner   string\n\tBalance int\n}\n\nfunc main() {\n\ta := Account{Owner: \"Asha\", Balance: 500}\n\ta.Balance += 200\n\tfmt.Println(a.Owner, a.Balance)\n\tfmt.Printf(\"%+v\\n\", a)\n}\n",
+ "method": "package main\n\nimport \"fmt\"\n\ntype Rect struct {\n\tW, H float64\n}\n\nfunc (r Rect) Area() float64 {\n\treturn r.W * r.H\n}\n\nfunc main() {\n\troom := Rect{W: 3, H: 4}\n\tfmt.Println(room.Area())\n}\n",
+ "copy": "package main\n\nimport \"fmt\"\n\ntype Account struct {\n\tOwner   string\n\tBalance int\n}\n\nfunc (a Account) Deposit(n int) {\n\ta.Balance += n\n}\n\nfunc main() {\n\tacc := Account{\"Ravi\", 100}\n\tacc.Deposit(50)\n\tfmt.Println(acc.Balance)\n}\n",
+ "lab": "package main\n\nimport \"fmt\"\n\ntype Book struct {\n\tTitle string\n\tPages int\n\tRead  int\n}\n\nfunc (b Book) Left() int {\n\treturn b.Pages - b.Read\n}\n\nfunc main() {\n\tb := Book{\"Godan\", 320, 120}\n\tfmt.Println(b.Title, \"has\", b.Left(), \"pages left\")\n}\n"
+}

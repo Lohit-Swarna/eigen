@@ -1,0 +1,18 @@
+{
+ "ifelse": {
+  "stdout": "delivery Rs 20\n",
+  "error": null
+ },
+ "for": {
+  "stdout": "table 1\ntable 2\ntable 3\n3 days\n",
+  "error": null
+ },
+ "switch": {
+  "stdout": "Sat weekend\nMon work\nSun weekend\n",
+  "error": null
+ },
+ "lab": {
+  "stdout": "1 2 Fizz 4 Buzz Fizz 7 8 Fizz Buzz 11 Fizz 13 14 FizzBuzz \n",
+  "error": null
+ }
+}

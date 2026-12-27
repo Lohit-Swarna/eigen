@@ -1,0 +1,18 @@
+{
+ "struct": {
+  "stdout": "Asha 700\n{Owner:Asha Balance:700}\n",
+  "error": null
+ },
+ "method": {
+  "stdout": "12\n",
+  "error": null
+ },
+ "copy": {
+  "stdout": "100\n",
+  "error": null
+ },
+ "lab": {
+  "stdout": "Godan has 200 pages left\n",
+  "error": null
+ }
+}

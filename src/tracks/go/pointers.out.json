@@ -1,0 +1,18 @@
+{
+ "address": {
+  "stdout": "150\n",
+  "error": null
+ },
+ "func": {
+  "stdout": "80\n",
+  "error": null
+ },
+ "method": {
+  "stdout": "150\n",
+  "error": null
+ },
+ "lab": {
+  "stdout": "visitors: 5\n",
+  "error": null
+ }
+}

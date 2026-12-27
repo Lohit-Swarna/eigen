@@ -1,0 +1,18 @@
+{
+ "model": {
+  "stdout": "{Name:Backpack Price:1299 Stock:2}\n",
+  "error": null
+ },
+ "order": {
+  "stdout": "1299 <nil>\n0 only 1 Backpack left\n",
+  "error": null
+ },
+ "rush": {
+  "stdout": "left: 1\n",
+  "error": null
+ },
+ "lab": {
+  "stdout": "refused: 4 Backpack\nBackpack      1\nNotebook     37\nGel pen     188\ntakings: Rs 1614\n",
+  "error": null
+ }
+}

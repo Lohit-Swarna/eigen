@@ -1,0 +1,6 @@
+{
+ "menu": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tmenu := map[string]int{\"dosa\": 60, \"idli\": 40}\n\tmenu[\"vada\"] = 35\n\tfmt.Println(menu[\"dosa\"], len(menu))\n\tprice, ok := menu[\"pizza\"]\n\tfmt.Println(price, ok)\n}\n",
+ "count": "package main\n\nimport (\n\t\"fmt\"\n\t\"sort\"\n)\n\nfunc main() {\n\tvotes := []string{\"Asha\", \"Ravi\", \"Asha\", \"Meera\", \"Asha\", \"Ravi\"}\n\ttally := map[string]int{}\n\tfor _, v := range votes {\n\t\ttally[v]++\n\t}\n\tnames := []string{}\n\tfor name := range tally {\n\t\tnames = append(names, name)\n\t}\n\tsort.Strings(names)\n\tfor _, n := range names {\n\t\tfmt.Println(n, tally[n])\n\t}\n}\n",
+ "delete": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tcart := map[string]int{\"pen\": 2, \"book\": 1}\n\tdelete(cart, \"pen\")\n\t_, has := cart[\"pen\"]\n\tfmt.Println(cart, has)\n}\n",
+ "lab": "package main\n\nimport (\n\t\"fmt\"\n\t\"strings\"\n)\n\nfunc main() {\n\treview := \"great food great service slow delivery great price\"\n\tcounts := map[string]int{}\n\tfor _, w := range strings.Fields(review) {\n\t\tcounts[w]++\n\t}\n\tfmt.Println(\"great:\", counts[\"great\"], \"slow:\", counts[\"slow\"])\n}\n"
+}

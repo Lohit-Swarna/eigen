@@ -1,0 +1,18 @@
+{
+ "error": {
+  "stdout": "300 <nil>\n300 not enough money\n",
+  "error": null
+ },
+ "check": {
+  "stdout": "age 21\nerror: strconv.Atoi: parsing \"twenty\": invalid syntax\n",
+  "error": null
+ },
+ "wrap": {
+  "stdout": "100 <nil>\n0 reading age \"nine\": strconv.Atoi: parsing \"nine\": invalid syntax\n",
+  "error": null
+ },
+ "lab": {
+  "stdout": "paid 120 left 180\nrefused: need 320 more\nrefused: amount must be positive\n",
+  "error": null
+ }
+}
