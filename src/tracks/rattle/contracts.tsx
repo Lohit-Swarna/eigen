@@ -3,6 +3,7 @@ import { PictureLesson } from '../../components/picture/PictureLesson'
 import { beats, framesPicture } from '../../components/picture/frames'
 import { C } from '../../components/picture/kit'
 import { AT, cap, MAX } from './common'
+import { contractsPlay } from './contracts.play'
 
 const LARGER = `from Prim.Native.Nat use ℕ
 from native.Bool use ltb
@@ -113,6 +114,12 @@ export default function Contracts() {
         },
       ]}
       guesses={{ 0: { at: 1, q: 'A caller asks for at(7) on 5 items and can’t prove it fits. When is that caught?', options: ['When it builds', 'When it runs'], answer: 0 } }}
+      play={{
+        title: 'Be the prover',
+        prompt: 'Pick the check a caller makes. The picture shows every value that could get through, and whether any of them breaks the contract.',
+        count: 3,
+        node: contractsPlay,
+      }}
       examples={[
         { where: 'Safe, fast indexing', code: 'requires { index < length self.now }' },
         { where: 'Growing a vector', code: 'ensures { self.new ≡ self.old ++ [ value ] }' },

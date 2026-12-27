@@ -704,3 +704,4 @@ input[type='range']:hover::-webkit-slider-thumb { background: var(--vermilion); 
 .go-toggle { display: flex; align-items: center; gap: 8px; font-family: var(--sans); font-size: 15px; margin: 6px 0; cursor: pointer; }
 .go-toggle input { width: 16px; height: 16px; accent-color: var(--vermilion); }
 .go-code { font-size: 12.5px; max-height: 420px; overflow: auto; margin-top: 14px; }
+.prover-ops .btn code { font-family: var(--mono); font-size: 13px; background: none; }
