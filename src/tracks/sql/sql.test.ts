@@ -40,3 +40,12 @@ describe('SQL course queries', async () => {
     })
   }
 })
+
+import { whereOf } from '../../components/play/TableLight'
+describe('playground WHERE extraction', () => {
+  it('finds the condition', () => {
+    expect(whereOf("SELECT a FROM t WHERE x = 1 AND y = 'b' ORDER BY a LIMIT 3;")).toBe("x = 1 AND y = 'b'")
+    expect(whereOf('SELECT a FROM t')).toBeNull()
+    expect(whereOf('SELECT a FROM t -- where x\nWHERE fare < 500')).toBe('fare < 500')
+  })
+})

@@ -4,6 +4,7 @@ import { beats, framesPicture } from '../../components/picture/frames'
 import { C } from '../../components/picture/kit'
 import { paint, table, where } from '../../components/picture/table'
 import { SqlLab } from '../../components/sql/SqlLab'
+import { TableLight, type TableChallenge } from '../../components/play/TableLight'
 import { shown } from './data'
 import { TRAINS, TRAINS_ROWS } from './trains'
 
@@ -85,6 +86,30 @@ const practice: PracticeItem[] = [
   },
 ]
 
+const playChallenges: TableChallenge[] = [
+  {
+    goal: 'You’re in Chennai and need to get to Bengaluru. Light up only those trains.',
+    starter: "SELECT name, departs, fare\nFROM trains\nWHERE origin = 'Chennai';",
+    expect: "origin = 'Chennai' AND dest = 'Bengaluru'",
+    hint: "Add a second test with AND: AND dest = 'Bengaluru'",
+    win: 'Both tests had to pass, so four trains made it.',
+  },
+  {
+    goal: 'Money is tight. Light up every train that costs under ₹500, from anywhere to anywhere.',
+    starter: 'SELECT name, origin, dest, fare\nFROM trains\nWHERE ',
+    expect: 'fare < 500',
+    hint: 'WHERE fare < 500',
+    win: 'One test, three cheap trains.',
+  },
+  {
+    goal: 'A night train out of Chennai: leaving at 19:00 or later, and under ₹1000.',
+    starter: 'SELECT name, dest, departs, fare\nFROM trains\nWHERE ',
+    expect: "origin = 'Chennai' AND departs >= '19:00' AND fare < 1000",
+    hint: "Three tests joined with AND. Times compare as text: departs >= '19:00'",
+    win: 'Three tests at once. You’re booking like a pro.',
+  },
+]
+
 export const checks = { setup: TRAINS, queries: Object.values(Q).map((sql) => ({ sql })), practice }
 
 export default function FindingTrains() {
@@ -136,6 +161,12 @@ export default function FindingTrains() {
           insideLabel: 'Run it',
         },
       ]}
+      play={{
+        title: 'Light up the trains',
+        prompt: 'Type a query. Every row your WHERE lets through lights up as you type.',
+        count: playChallenges.length,
+        node: <TableLight id="track/sql/finding-trains" setup={TRAINS} name="trains" columns={['number', 'name', 'origin', 'dest', 'departs', 'minutes', 'fare']} rows={TRAINS_ROWS as (string | number)[][]} challenges={playChallenges} />,
+      }}
       examples={[
         { where: 'Flight search filters', code: "WHERE stops = 0 AND price < 6000" },
         { where: 'Unread emails', code: 'WHERE read = 0' },

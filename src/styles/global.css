@@ -668,3 +668,16 @@ input[type='range']:hover::-webkit-slider-thumb { background: var(--vermilion); 
 @media (max-width: 860px) { .play-grid { grid-template-columns: 1fr; } }
 @media (prefers-reduced-motion: reduce) { .play-pop, .play-win.fresh, .play-win.fresh .play-burst i { animation: none; } }
 .pic-play-title { font-family: var(--serif); font-weight: 300; font-size: clamp(30px, 3.6vw, 44px); letter-spacing: -0.02em; margin: 6px 0 8px; }
+.tl-table { width: 100%; border-collapse: collapse; font-family: var(--mono); font-size: 13px; border-top: 1px solid var(--ink); }
+.tl-table th { text-align: left; font-weight: 500; color: var(--ink-3); padding: 8px 8px; border-bottom: 1px solid var(--ink); font-size: 12px; }
+.tl-table td { padding: 7px 8px; border-bottom: 1px solid var(--rule); white-space: nowrap; }
+.tl-table tr { transition: background .35s, opacity .35s, transform .35s; }
+.tl-table tr.dim { opacity: .38; }
+.tl-table tr.on { background: color-mix(in srgb, var(--ochre) 18%, transparent); }
+.tl-table tr.on.off-target { background: color-mix(in srgb, var(--vermilion) 16%, transparent); }
+.tl-table tr.win { background: color-mix(in srgb, var(--sage) 26%, transparent); }
+.tl-result { margin-top: 20px; }
+.tl-result table { width: 100%; border-collapse: collapse; font-family: var(--mono); font-size: 13px; margin-top: 8px; }
+.tl-result th { text-align: left; color: var(--ink-3); font-weight: 500; border-bottom: 1px solid var(--ink); padding: 6px 8px; }
+.tl-result td { border-bottom: 1px solid var(--rule); padding: 6px 8px; }
+.play-right .play-win { margin-top: 14px; }
