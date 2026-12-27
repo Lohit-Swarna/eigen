@@ -6,7 +6,7 @@ import { Footer } from './Home'
 
 export default function TracksPage() {
   useEffect(() => {
-    document.title = 'Language tracks · Manifold'
+    document.title = 'Language tracks · Eigen'
   }, [])
   const rec = useProgress((s) => s.lessons)
   const open = tracks.filter((t) => t.status === 'open')

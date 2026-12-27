@@ -4,20 +4,26 @@ import { Footer } from './Home'
 
 export default function AboutPage() {
   useEffect(() => {
-    document.title = 'About this edition · Manifold'
+    document.title = 'About Eigen · Eigen'
   }, [])
   return (
     <>
       <div className="frame doc">
         <div className="doc-grid">
-          <span className="label">About this edition</span>
+          <span className="label">About</span>
           <div className="body">
-            <h1>One book, drawn out.</h1>
+            <h1>A school you can see.</h1>
             <p>
-              Manifold is a visual companion to <em>{book.title}</em> by {book.author}. It follows the book’s four parts in order and gives each topic a lesson built around a live figure. It doesn’t replace the book or reproduce it: the writing, the figures and the code are original, made to be read alongside it.
+              Eigen is a visual school for data science, AI, machine learning, deep learning and quantum computing. It takes the best books in the field and the languages people work in, and gives each topic a lesson built around a live figure. It doesn’t replace the books or reproduce them: the writing, the figures and the code are original, made to be read alongside them.
             </p>
 
-            <h2>The four books</h2>
+            <h2>Why Eigen</h2>
+            <p>
+              Apply a matrix to a circle and it stretches into an ellipse. Almost every direction gets turned, except a few: the <em>eigenvectors</em>, which only grow or shrink. Find them and the whole transformation makes sense. The same idea runs through principal components in statistics, the training of neural networks and the states of a quantum computer. That’s the aim of every lesson here: find the direction that makes the idea simple, then draw it.
+            </p>
+
+            <h2>The first book: <em>{book.title}</em></h2>
+            <p>By {book.author}, in four parts, followed in order.</p>
             <table>
               <tbody>
                 {parts.map((p) => (
@@ -40,14 +46,14 @@ export default function AboutPage() {
 
             <h2>The design</h2>
             <p>
-              Manifold is set like a textbook rather than an app: paper and ink, one red for whatever deserves your attention, hairline rules instead of boxes, and figures that are drawn rather than decorated. Reading text is set in Newsreader, interface in IBM Plex Sans, and numbers and code in IBM Plex Mono.
+              Eigen is set like a textbook rather than an app: paper and ink, one red for whatever deserves your attention, hairline rules instead of boxes, and figures that are drawn rather than decorated. Reading text is set in Newsreader, interface in IBM Plex Sans, and numbers and code in IBM Plex Mono.
             </p>
 
             <h2>Status of the contents</h2>
             <p>
               The structure follows the publisher’s description of the {book.edition.split(':')[0]} edition (ISBN {book.isbn}). {book.contentsVerified ? 'It has been checked against the printed table of contents.' : 'It has not yet been checked line by line against the printed table of contents, so topics are listed without chapter numbers until it is.'}
             </p>
-            <p style={{ fontSize: 15, color: 'var(--ink-3)' }}>Manifold is an independent project, not affiliated with the author or publisher.</p>
+            <p style={{ fontSize: 15, color: 'var(--ink-3)' }}>Eigen is an independent project, not affiliated with the authors or publishers of the books it accompanies.</p>
           </div>
         </div>
       </div>

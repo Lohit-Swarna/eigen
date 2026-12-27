@@ -935,7 +935,7 @@
       "type": "str"
      },
      "o3": {
-      "repr": "'Hi from Manifold'",
+      "repr": "'Hi from Eigen'",
       "type": "str"
      }
     },
@@ -991,7 +991,7 @@
       "type": "str"
      },
      "o3": {
-      "repr": "'Hi from Manifold'",
+      "repr": "'Hi from Eigen'",
       "type": "str"
      },
      "o4": {
@@ -1060,7 +1060,7 @@
       "type": "str"
      },
      "o3": {
-      "repr": "'Hi from Manifold'",
+      "repr": "'Hi from Eigen'",
       "type": "str"
      },
      "o4": {
@@ -1130,7 +1130,7 @@
       "type": "str"
      },
      "o3": {
-      "repr": "'Hi from Manifold'",
+      "repr": "'Hi from Eigen'",
       "type": "str"
      },
      "o4": {
@@ -1407,7 +1407,7 @@
       "type": "str"
      }
     },
-    "returns": "'Hi from Manifold'",
+    "returns": "'Hi from Eigen'",
     "stdout": ""
    },
    {
@@ -1439,7 +1439,7 @@
       "type": "function"
      }
     },
-    "stdout": "Hi from Manifold\n"
+    "stdout": "Hi from Eigen\n"
    }
   ]
  },

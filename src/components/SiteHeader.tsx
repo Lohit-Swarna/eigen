@@ -36,10 +36,10 @@ export function SiteHeader() {
   const progress = useReadProgress(inChapter)
   return (
     <header className="site-header">
-      <Link to="/" className="brand" aria-label="Manifold, home">
+      <Link to="/" className="brand" aria-label="Eigen, home">
         <Mark />
-        <span className="word">Manifold</span>
-        <span className="sub">a visual companion to Data Science for Beginners</span>
+        <span className="word">Eigen</span>
+        <span className="sub">a visual school for data, AI and quantum</span>
       </Link>
       <nav className="nav" aria-label="Main">
         <NavLink to="/" end>

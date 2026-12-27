@@ -11,7 +11,7 @@ export function TrackIndex() {
   const rec = useProgress((s) => s.lessons)
   const practice = useProgress((s) => s.practice)
   useEffect(() => {
-    document.title = `${t?.name ?? 'Track'} · Manifold`
+    document.title = `${t?.name ?? 'Track'} · Eigen`
   }, [t?.name])
   if (!t || t.status !== 'open') return <Missing />
   return (

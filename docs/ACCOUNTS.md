@@ -1,6 +1,6 @@
 # Accounts: Google and GitHub sign-in
 
-Manifold is a static site on GitHub Pages, so sign-in and the database live in
+Eigen is a static site on GitHub Pages, so sign-in and the database live in
 [Supabase](https://supabase.com) (free tier): Supabase Auth handles Google and
 GitHub sign-in, and a Postgres database holds each person's profile and
 reading record. **No passwords are stored anywhere**: Google or GitHub confirm
@@ -41,7 +41,7 @@ repo or the site.
    - Copy the Client ID, generate a Client secret, paste both into Supabase's
      GitHub provider and switch it on.
 5. **Google sign-in.** In Google Cloud Console: create a project, OAuth consent
-   screen (External, app name Manifold, your support email), then
+   screen (External, app name Eigen, your support email), then
    Credentials -> Create credentials -> OAuth client ID -> Web application.
    - Authorized JavaScript origins: `https://lohit-swarna.github.io`
    - Authorized redirect URIs: the same Supabase callback URL as above

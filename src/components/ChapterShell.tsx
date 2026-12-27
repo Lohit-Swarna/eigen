@@ -78,7 +78,7 @@ export function ChapterShell(props: ShellProps) {
     next: next ? { to: `/chapter/${next.lesson!.id}`, title: next.lesson!.title } : { to: '/', title: 'Contents', label: 'Back to' },
     source: (
       <>
-        This lesson accompanies the topic <em>{topic?.title}</em> in Book {part?.numeral}, <em>{part?.title}</em>, of {book.author}’s <em>{book.title}</em>. The explanation, figures and code here are Manifold’s own, written to be read alongside the book.
+        This lesson accompanies the topic <em>{topic?.title}</em> in Book {part?.numeral}, <em>{part?.title}</em>, of {book.author}’s <em>{book.title}</em>. The explanation, figures and code here are Eigen’s own, written to be read alongside the book.
       </>
     ),
     groups: allGroups,
@@ -141,7 +141,7 @@ export function LessonShell(props: ShellProps & { head: LessonHead }) {
   }, [props.steps.length])
 
   useEffect(() => {
-    document.title = `${head.title} · Manifold`
+    document.title = `${head.title} · Eigen`
     window.scrollTo(0, 0)
   }, [head.title])
 

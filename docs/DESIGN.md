@@ -1,6 +1,6 @@
-# Manifold design system
+# Eigen design system
 
-Manifold should feel like a well-made textbook from a research lab, not an app template. Every rule below exists to keep it that way.
+Eigen should feel like a well-made textbook from a research lab, not an app template. Every rule below exists to keep it that way.
 
 ## Principles
 
@@ -58,7 +58,7 @@ Figures import the same values from `src/lib/palette.ts`. Series order: vermilio
 
 - One idea per scene. Open with what the figure shows, then name it.
 - Short sentences, plain words, British spelling in lesson prose is fine but be consistent within a lesson.
-- Never quote or paraphrase the book closely, and never attribute an example or claim to the author. Lessons are Manifold's own explanations of the book's topics.
+- Never quote or paraphrase the book closely, and never attribute an example or claim to the author. Lessons are Eigen's own explanations of the book's topics.
 
 ## Don't
 

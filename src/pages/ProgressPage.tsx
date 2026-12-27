@@ -7,7 +7,7 @@ import { Record } from '../components/Record'
 
 export default function ProgressPage() {
   useEffect(() => {
-    document.title = 'Progress · Manifold'
+    document.title = 'Progress · Eigen'
   }, [])
   const live = topics.filter((x) => x.status === 'live')
   const next = topics.find((x) => x.status === 'next') ?? topics.find((x) => x.status === 'planned')
@@ -17,9 +17,9 @@ export default function ProgressPage() {
         <div className="doc-grid">
           <span className="label">Progress</span>
           <div className="body">
-            <h1>Working through the book.</h1>
+            <h1>How the school is growing.</h1>
             <p>
-              Manifold follows <em>{book.title}</em> from the first page to the last, one topic a day. Here is where the edition stands.
+              Eigen’s first book is <em>{book.title}</em>, followed from the first page to the last alongside the language tracks. Here is where everything stands.
             </p>
           </div>
         </div>

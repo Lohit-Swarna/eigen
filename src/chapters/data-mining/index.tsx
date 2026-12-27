@@ -199,7 +199,7 @@ function MapFig() {
     ['Neural networks', 'Inside an artificial neural network, Book III'],
   ]
   return (
-    <svg viewBox="0 0 680 380" role="img" aria-label="Where each data mining technique is covered in Manifold">
+    <svg viewBox="0 0 680 380" role="img" aria-label="Where each data mining technique is covered in Eigen">
       <text x={30} y={30} fontSize={12} fill={ink3} className="mono">
         TECHNIQUE · WHERE TO SEE IT IN MANIFOLD
       </text>
@@ -301,7 +301,7 @@ export default function DataMining() {
     },
     {
       title: 'The rest of the toolkit',
-      caption: 'Where each technique lives in Manifold',
+      caption: 'Where each technique lives in Eigen',
       body: (
         <>
           <p>Classification, regression, clustering and neural networks all count as data mining techniques too, and each has its own lesson. Use this table to find them, and match it against the book’s list of nine.</p>

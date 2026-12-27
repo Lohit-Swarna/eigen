@@ -12,6 +12,16 @@ export interface DevlogEntry {
 export const devlog: DevlogEntry[] = [
   {
     date: '2026-12-27',
+    title: 'Manifold becomes Eigen',
+    lessons: [],
+    notes: [
+      'A new name and mark for a wider school: data science, AI, machine learning, deep learning and quantum computing, with many books and the language tracks.',
+      'The mark is a circle stretched into an ellipse, with its eigenvector in red. Data Science for Beginners is now the first book in the library.',
+      'Saved progress carries over; the web address stays the same for now.',
+    ],
+  },
+  {
+    date: '2026-12-27',
     title: 'Accounts: sign in with Google or GitHub',
     lessons: [],
     notes: [

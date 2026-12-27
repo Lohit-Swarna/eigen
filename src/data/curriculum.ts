@@ -6,7 +6,7 @@
  * which names the four books and the topics each covers, in this order.
  * The printed table of contents has NOT been verified yet (contentsVerified).
  * Until it is, topics are not given book chapter numbers, and every lesson is
- * Manifold's own explanation of a topic the book covers — never the book's text.
+ * Eigen's own explanation of a topic the book covers — never the book's text.
  *
  * This file feeds the home page contents, chapter pages, the progress page and
  * docs/PROGRESS.md. Keep it free of runtime imports so Node can read it.
@@ -260,7 +260,7 @@ export const topics: Topic[] = [
   t('b4-mining', 4, 'Nine data mining techniques', 'live', {
     id: 'data-mining',
     title: 'Data mining techniques',
-    summary: "Association rules, anomalies and sequences drawn, and a map of the other techniques in Manifold.",
+    summary: "Association rules, anomalies and sequences drawn, and a map of the other techniques in Eigen.",
     minutes: 13,
     released: '2026-12-27',
   }),

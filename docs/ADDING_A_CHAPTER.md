@@ -1,6 +1,6 @@
 # Adding the next lesson
 
-Manifold is a visual companion to Andrew Park's *Data Science for Beginners* and follows it **in order**, one topic a day. This checklist is written so a fresh session with no other context can follow it.
+Eigen's first book is Andrew Park's *Data Science for Beginners*, followed **in order**, one topic a day. Other books join the library as their own curricula. This checklist is written so a fresh session with no other context can follow it.
 
 **Repo:** `Lohit-Swarna/manifold-academy` · **Live site:** https://lohit-swarna.github.io/manifold-academy/ · **Branch:** `main` (every push deploys)
 
@@ -17,7 +17,7 @@ ls src/chapters                   # existing lessons: never rebuild these
 
 **Which topic:** the first topic in `src/data/curriculum.ts` (book order) whose `status` is not `'live'`. `docs/PROGRESS.md` shows it under "Next to build". Don't skip ahead and don't invent topics. If `book.contentsVerified` is `false`, treat topic titles as provisional: no chapter numbers, no made-up sub-sections.
 
-**What not to do:** don't use other textbooks or curricula as sources, don't quote the book, and don't attribute examples or claims to the author. Each lesson is Manifold's own explanation of the book's topic. The "In the book" section that ChapterShell adds at the end of every lesson says exactly this.
+**What not to do:** don't mix other books into a book's lessons (each book is followed on its own), don't quote the book, and don't attribute examples or claims to the author. Each lesson is Eigen's own explanation of the book's topic. The "In the book" section that ChapterShell adds at the end of every lesson says exactly this.
 
 ## 1. Plan the lesson (6–8 scenes)
 

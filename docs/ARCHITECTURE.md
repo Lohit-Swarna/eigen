@@ -22,7 +22,7 @@ src/
     ChapterShell.tsx           the chapter engine (hero, scroll narrative, sticky stage, outro)
     Stage.tsx                  shared <Canvas>: paper background, adaptive DPR, no-WebGL fallback
     PlateSurface.tsx           Plate I on the home page: an engraved error surface
-    Mark.tsx                   the Manifold mark
+    Mark.tsx                   the Eigen mark (an eigenvector)
     python/                    TracePlayer + MemoryDiagram (traced Python), PythonLab (Pyodide), Terminal, CodeBlock
     Controls.tsx               Slider, Segmented, ControlBar
     Tex.tsx                    KaTeX wrapper

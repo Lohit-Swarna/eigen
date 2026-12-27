@@ -51,7 +51,7 @@ const syncText: Record<string, string> = {
 
 export default function AccountPage() {
   useEffect(() => {
-    document.title = 'Account · Manifold'
+    document.title = 'Account · Eigen'
   }, [])
   const { ready, user, profile, sync, error, signOut } = useAccount()
   const p = useProgress()
@@ -77,7 +77,7 @@ export default function AccountPage() {
                 <p>Sign in to save your lessons, practice and marks to an account, so they follow you from your laptop to your phone. What you’ve already done in this browser comes with you.</p>
                 <SignInButtons />
                 <p className="fine">
-                  Manifold never sees or stores a password: Google or GitHub confirm who you are. Your account holds your name, email, picture and your reading record, and only you can read it.
+                  Eigen never sees or stores a password: Google or GitHub confirm who you are. Your account holds your name, email, picture and your reading record, and only you can read it.
                 </p>
                 {error && <p className="fine err">{error}</p>}
               </>

@@ -1,6 +1,6 @@
 # Roadmap
 
-Manifold is a visual companion to Andrew Park's *Data Science for Beginners*. The roadmap is the book: four books, worked through in order, one topic a day, until every topic has a lesson. The live status is in [PROGRESS.md](PROGRESS.md) and the structure in [BOOK_CONTENTS.md](BOOK_CONTENTS.md).
+Eigen (formerly Manifold) is a visual school for data science, AI, machine learning, deep learning and quantum computing. Its library holds the best books in the field, each followed in its own order, plus language tracks. The first book is Andrew Park's *Data Science for Beginners*. Every topic of that first book now has a lesson; next come more books (AI, machine learning, deep learning, quantum computing, chosen with the owner) and fuller language tracks. The live status is in [PROGRESS.md](PROGRESS.md) and the structure in [BOOK_CONTENTS.md](BOOK_CONTENTS.md).
 
 ## Phases
 

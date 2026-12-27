@@ -8,7 +8,7 @@ import { useProgress } from '../lib/progress'
 
 export function Home() {
   useEffect(() => {
-    document.title = 'Manifold · A visual companion to Data Science for Beginners'
+    document.title = 'Eigen · A visual school for data science, AI and quantum computing'
   }, [])
   const first = topics.find((x) => x.lesson && x.status === 'live')
   const live = topics.filter((x) => x.status === 'live').length
@@ -24,24 +24,22 @@ export function Home() {
         <section className="masthead" aria-labelledby="mast-h">
           <div>
             <div className="edition">
-              <span className="label">A visual companion to</span>
-              <span style={{ fontSize: 17 }}>
-                <em>{book.title}</em> by {book.author}
-              </span>
+              <span className="label">A visual school for</span>
+              <span style={{ fontSize: 17 }}>data science, AI, machine learning, deep learning and quantum computing</span>
             </div>
             <h1 id="mast-h">
-              Data science, <em>drawn</em> so you can see it work.
+              Hard ideas, <em>drawn</em> so you can see them work.
             </h1>
-            <p className="lede">Manifold turns each topic of the book into a short, illustrated lesson. You read on the left. On the right, a live figure changes as you go, and in the final scene of every lesson the controls are yours.</p>
+            <p className="lede">Eigen turns the field’s best books and its working languages into short, illustrated lessons. You read on the left. On the right, a live figure changes as you go, and in the final scene of every lesson the controls are yours.</p>
             <div className="actions">
               {first?.lesson && (
                 <Link className="btn solid" to={`/chapter/${first.lesson.id}`}>
-                  Begin with Book I <span className="arrow">→</span>
+                  Start the first book <span className="arrow">→</span>
                 </Link>
               )}
-              <a className="btn" href="#contents">
-                Contents
-              </a>
+              <Link className="btn" to="/tracks">
+                Language tracks
+              </Link>
             </div>
           </div>
           <figure className="plate" style={{ margin: 0 }}>
@@ -58,10 +56,10 @@ export function Home() {
 
         <section className="section" id="contents" aria-labelledby="contents-h">
           <div className="section-head">
-            <h2 id="contents-h">Contents</h2>
+            <h2 id="contents-h">The library</h2>
             <div>
               <p>
-                Four books, read in order. {live} of {topics.length} topics have a lesson so far, and a new one is added every day, following the book from the beginning.
+                The first book on the shelf is <em>{book.title}</em> by {book.author}, in four parts read in order. All {live} of its {topics.length} topics have a lesson. More of the best books on AI, machine learning, deep learning and quantum computing will join it.
               </p>
               {!book.contentsVerified && (
                 <p className="note" style={{ marginTop: 16 }}>
@@ -102,7 +100,7 @@ export function Home() {
           <div className="section-head">
             <h2 id="tracks-home-h">Language tracks</h2>
             <p>
-              Separate from the book: short courses in programming languages. Each lesson starts from a real situation and ends with problems checked in the page. <Link to="/tracks">All tracks</Link>
+              Separate from the books: courses in programming languages. Each lesson starts from a real situation and ends with problems checked in the page. <Link to="/tracks">All tracks</Link>
             </p>
           </div>
           <div className="track-grid">
@@ -140,7 +138,7 @@ export function Home() {
             <div>
               <div className="num">03</div>
               <h3>Then the notation</h3>
-              <p>Code and formulas arrive once the picture is clear, followed by exercises and a link back to the matching topic in the book.</p>
+              <p>Code and formulas arrive once the picture is clear, followed by exercises and a link back to the matching topic in its book.</p>
             </div>
           </div>
         </section>
@@ -155,14 +153,14 @@ export function Footer() {
     <footer className="footer">
       <div className="frame inner">
         <div>
-          <strong>Manifold</strong>
-          <br />A visual companion to <em>{book.title}</em> by {book.author}. Independent; not affiliated with the author or publisher.
+          <strong>Eigen</strong>
+          <br />A visual school for data science, AI and quantum computing. Independent; not affiliated with the authors or publishers of the books it accompanies.
         </div>
         <div>
           Set in Newsreader and IBM Plex. Figures drawn live with three.js and SVG. Python runs in the browser with Pyodide.
         </div>
         <div>
-          <Link to="/progress">Progress</Link> · <Link to="/about">About this edition</Link>
+          <Link to="/progress">Progress</Link> · <Link to="/about">About Eigen</Link>
         </div>
       </div>
     </footer>

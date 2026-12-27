@@ -28,7 +28,7 @@ export function TrackShell({ track, lesson, ...props }: Omit<ShellProps, 'id'> &
     next: next ? { to: `/track/${t.id}/${next.id}`, title: next.title } : { to: `/track/${t.id}`, title: `The ${t.name} track`, label: 'Back to' },
     source: (
       <>
-        Manifold’s language tracks are separate from the book. Each lesson starts from a real situation, draws the idea, and ends with problems checked right here in the page. New lessons are added over time.
+        Eigen’s language tracks are separate from the books. Each lesson starts from a real situation, draws the idea, and ends with problems checked right here in the page. New lessons are added over time.
       </>
     ),
     groups: allGroups,

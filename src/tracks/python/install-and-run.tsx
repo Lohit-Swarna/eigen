@@ -146,11 +146,11 @@ export default function InstallAndRun() {
           kind: 'python',
           prompt: (
             <>
-              Write a program that prints exactly two lines: <code>Hello, Manifold</code> and then <code>Ready to learn</code>.
+              Write a program that prints exactly two lines: <code>Hello, Eigen</code> and then <code>Ready to learn</code>.
             </>
           ),
-          starter: `print("Hello, Manifold")\n`,
-          tests: [{ stdout: 'Hello, Manifold\nReady to learn', label: 'prints both lines, in order' }],
+          starter: `print("Hello, Eigen")\n`,
+          tests: [{ stdout: 'Hello, Eigen\nReady to learn', label: 'prints both lines, in order' }],
           hint: <>Each call to print writes one line.</>,
         },
       ]}

@@ -4,5 +4,5 @@
  "scope": "rate = 0.18\n\ndef with_tax(price):\n    tax = price * rate\n    return price + tax\n\ntotal = with_tax(100)\nprint(total)\n",
  "write": "lines = [\"apples,12\\n\", \"pears,7\\n\"]\nwith open(\"stock.csv\", \"w\") as f:\n    f.write(\"fruit,count\\n\")\n    f.writelines(lines)\nprint(\"saved\")\n",
  "read": "with open(\"stock.csv\", \"w\") as f:\n    f.write(\"fruit,count\\napples,12\\npears,7\\n\")\n\nwith open(\"stock.csv\") as f:\n    header = f.readline()\n    rest = f.read()\nrows = rest.split()\nprint(header.strip(), rows)\n",
- "lab": "# A function that writes a file, and one that reads it back.\ndef save(name, text):\n    with open(name, \"w\") as f:\n        f.write(text)\n\ndef load(name):\n    with open(name) as f:\n        return f.read()\n\nsave(\"hello.txt\", \"Hi from Manifold\")\nprint(load(\"hello.txt\"))\n"
+ "lab": "# A function that writes a file, and one that reads it back.\ndef save(name, text):\n    with open(name, \"w\") as f:\n        f.write(text)\n\ndef load(name):\n    with open(name) as f:\n        return f.read()\n\nsave(\"hello.txt\", \"Hi from Eigen\")\nprint(load(\"hello.txt\"))\n"
 }
