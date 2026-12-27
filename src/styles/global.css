@@ -625,3 +625,46 @@ input[type='range']:hover::-webkit-slider-thumb { background: var(--vermilion); 
 .native-out pre { margin: 0; padding: 16px 18px; font-family: var(--mono); font-size: 14px; line-height: 1.65; white-space: pre-wrap; color: #ece7da; }
 .native-cmd { color: #ff7a52; }
 .native-err { color: #ff9b7d; }
+
+/* ---------- playground: type code, watch the picture ---------- */
+.play { border-top: 1px solid var(--ink); padding-top: 18px; }
+.play-head { display: flex; flex-direction: column; gap: 10px; margin-bottom: 18px; }
+.play-chips { display: flex; align-items: center; gap: 8px; }
+.play-chip { width: 34px; height: 34px; border: 1px solid var(--ink); background: transparent; color: var(--ink); font-family: var(--mono); font-size: 14px; cursor: pointer; }
+.play-chip.on { background: var(--ink); color: var(--paper); }
+.play-chip.done { color: var(--ochre); border-color: var(--ochre); }
+.play-chip.done.on { background: var(--ochre); color: var(--paper); }
+.play-count { font-family: var(--mono); font-size: 12px; color: var(--ink-3); margin-left: 8px; }
+.play-goal { font-family: var(--serif); font-size: 24px; line-height: 1.3; margin: 0; max-width: 44rem; }
+.play-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--gutter); align-items: start; }
+.play-editor { display: flex; border: 1px solid var(--ink); background: var(--paper-2); }
+.play-gutter { padding: 12px 0; min-width: 34px; text-align: right; font-family: var(--mono); font-size: 15px; line-height: 1.6; color: var(--ink-3); user-select: none; }
+.play-gutter div { padding-right: 8px; border-left: 3px solid transparent; }
+.play-gutter .now { color: var(--ink); border-left-color: var(--vermilion); background: color-mix(in srgb, var(--vermilion) 14%, transparent); }
+.play-gutter .bad { color: var(--vermilion); }
+.play-editor textarea { flex: 1; border: 0; outline: 0; resize: vertical; padding: 12px 12px; font-family: var(--mono); font-size: 15px; line-height: 1.6; background: transparent; color: var(--ink); white-space: pre; overflow-x: auto; tab-size: 4; }
+.play-editor:focus-within { outline: 2px solid var(--vermilion); outline-offset: -1px; }
+.play-out, .play-err, .play-hint { font-family: var(--mono); font-size: 14px; margin: 12px 0 0; }
+.play-out .label { margin-right: 8px; }
+.play-err { color: var(--vermilion); }
+.play-hint { color: var(--ink-2); border-left: 2px solid var(--ochre); padding-left: 10px; }
+.play-actions { display: flex; gap: 8px; margin-top: 14px; flex-wrap: wrap; }
+.btn.ghost { border-color: var(--rule); }
+.play-right { position: relative; }
+.play-pop { animation: play-pop .45s cubic-bezier(.2,.9,.3,1.3); transform-box: fill-box; transform-origin: center; }
+@keyframes play-pop { from { opacity: 0; transform: scale(.6); } to { opacity: 1; transform: scale(1); } }
+.play-win { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; padding: 12px 16px; background: var(--ink); color: var(--paper); font-family: var(--sans); font-size: 15px; }
+.play-win strong { color: #f0c24a; }
+.play-win .btn { margin-left: auto; border-color: var(--paper); color: var(--paper); }
+.play-win .btn:hover { background: var(--paper); color: var(--ink); }
+.play-win.fresh { animation: play-rise .5s cubic-bezier(.2,.9,.3,1.2); }
+@keyframes play-rise { from { transform: translateY(24px); opacity: 0; } to { transform: none; opacity: 1; } }
+.play-burst { position: relative; width: 0; height: 0; }
+.play-burst i { position: absolute; left: 0; top: 0; width: 7px; height: 7px; border-radius: 50%; background: #f0c24a; opacity: 0; }
+.play-win.fresh .play-burst i { animation: play-burst .9s ease-out forwards; }
+.play-burst i:nth-child(3n) { background: var(--vermilion); }
+.play-burst i:nth-child(3n+1) { background: #8fb38a; }
+@keyframes play-burst { 0% { opacity: 1; transform: rotate(var(--a)) translateX(0); } 100% { opacity: 0; transform: rotate(var(--a)) translateX(70px); } }
+@media (max-width: 860px) { .play-grid { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { .play-pop, .play-win.fresh, .play-win.fresh .play-burst i { animation: none; } }
+.pic-play-title { font-family: var(--serif); font-weight: 300; font-size: clamp(30px, 3.6vw, 44px); letter-spacing: -0.02em; margin: 6px 0 8px; }

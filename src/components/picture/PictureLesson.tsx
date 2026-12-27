@@ -53,6 +53,8 @@ export interface PictureLessonProps {
   scenes: PicScene[]
   examples?: Example[]
   lab?: { node: ReactNode; prompt: string }
+  /** A hands-on playground shown right after the scenes. */
+  play?: { title: string; prompt: string; node: ReactNode; count?: number }
   remember: string[]
   practice?: PracticeItem[]
   /** predictions keyed by scene index (0-based) */
@@ -238,7 +240,7 @@ const LANG: Record<string, Lang> = {
 }
 
 /** A lesson told in pictures: each idea is a daily-life scene, then the code, then practice. */
-export function PictureLesson({ track, lesson, scenes, examples, lab, remember, practice, guesses }: PictureLessonProps) {
+export function PictureLesson({ track, lesson, scenes, examples, lab, play, remember, practice, guesses }: PictureLessonProps) {
   const found = findTrackLesson(track, lesson)
   const id = recordId(track, lesson)
   const seeScene = useProgress((s) => s.seeScene)
@@ -252,7 +254,7 @@ export function PictureLesson({ track, lesson, scenes, examples, lab, remember, 
   const [endSeen, setEndSeen] = useState(false)
   const count = practice?.length ?? 0
   const finish = useCallback(() => award(allGroups()), [award])
-  const { solved, done } = useFinishWhenSolved(id, title, count, endSeen, finish)
+  const { solved, done, total } = useFinishWhenSolved(id, title, count, endSeen, finish, play?.count ?? 0)
 
   useEffect(() => {
     document.title = `${title} · Eigen`
@@ -294,6 +296,15 @@ export function PictureLesson({ track, lesson, scenes, examples, lab, remember, 
       {scenes.map((s, i) => (
         <Scene key={i} s={guesses?.[i] ? { ...s, guess: guesses[i] } : s} n={i + 1} lang={lang} onSeen={() => seeScene(id, i, scenes.length + 1)} onGuess={(ok) => answer(`${id}:g${i}`, ok)} />
       ))}
+
+      {play && (
+        <section className="pic-block pic-play">
+          <h2 className="label">Play with it</h2>
+          <h3 className="pic-play-title">{play.title}</h3>
+          <p className="pic-say">{play.prompt}</p>
+          {play.node}
+        </section>
+      )}
 
       {examples && examples.length > 0 && (
         <section className="pic-block">
@@ -363,7 +374,7 @@ export function PictureLesson({ track, lesson, scenes, examples, lab, remember, 
         {next && !done ? (
           <div className="pager-locked" aria-live="polite">
             <span className="label">Next lesson locked</span>
-            <span className="t">{count > 0 ? `Solve every practice problem to open ${next.title}. ${solved} of ${count} solved.` : `Reach the end to open ${next.title}.`}</span>
+            <span className="t">{total > 0 ? `Solve every ${play?.count ? 'challenge and practice problem' : 'practice problem'} to open ${next.title}. ${solved} of ${total} solved.` : `Reach the end to open ${next.title}.`}</span>
           </div>
         ) : (
           <Link to={next ? `/track/${t.id}/${next.id}` : `/track/${t.id}`}>

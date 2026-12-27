@@ -47,10 +47,11 @@ export function useLessonAccess(id: string): Access {
 }
 
 /** How many of a lesson's practice problems are solved. */
-export function useSolved(id: string, count: number) {
+export function useSolved(id: string, count: number, plays = 0) {
   return useProgress((s) => {
     let n = 0
     for (let i = 0; i < count; i++) if (s.practice[`${id}:p${i}`]) n++
+    for (let i = 0; i < plays; i++) if (s.practice[`${id}:play${i}`]) n++
     return n
   })
 }
@@ -59,8 +60,9 @@ export function useSolved(id: string, count: number) {
  * A lesson is finished only when the reader has reached its end and solved
  * every practice problem. Until then the next lesson stays locked.
  */
-export function useFinishWhenSolved(id: string, title: string, count: number, endSeen: boolean, onFinish?: () => void) {
-  const solved = useSolved(id, count)
+export function useFinishWhenSolved(id: string, title: string, practiceCount: number, endSeen: boolean, onFinish?: () => void, plays = 0) {
+  const count = practiceCount + plays
+  const solved = useSolved(id, practiceCount, plays)
   const complete = useProgress((s) => s.complete)
   const done = useProgress((s) => !!s.lessons[id]?.completed)
   useEffect(() => {
@@ -69,7 +71,7 @@ export function useFinishWhenSolved(id: string, title: string, count: number, en
       onFinish?.()
     }
   }, [done, endSeen, solved, count, id, title, complete, onFinish])
-  return { solved, done }
+  return { solved, done, total: count }
 }
 
 /** Lessons in a track open one at a time: each needs the one before it finished. */

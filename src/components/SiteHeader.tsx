@@ -40,7 +40,7 @@ export function SiteHeader() {
       <Link to="/" className="brand" aria-label="Eigen, home">
         <Mark />
         <span className="word">Eigen</span>
-        <span className="sub">a visual school for data, AI and quantum</span>
+        <span className="sub">learn to code in pictures</span>
       </Link>
       <nav className="nav" aria-label="Main">
         <NavLink to="/" end className={({ isActive }) => (isActive || pathname.startsWith('/track') ? 'active' : undefined)}>

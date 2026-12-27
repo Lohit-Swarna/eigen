@@ -4,6 +4,7 @@ import { pyInside } from '../../components/picture/py'
 import { PythonLab } from '../../components/python/TracePlayer'
 import snapshots from './variables.snapshots.json'
 import snippets from './variables.snippets.json'
+import { variablesPlay } from './variables.play'
 
 const inside = (k: string) => pyInside(snippets, snapshots, k)
 
@@ -197,6 +198,12 @@ export default function Variables() {
           insideLabel: 'Inside Python',
         },
       ]}
+      play={{
+        title: 'Move the tags yourself',
+        prompt: 'Type Python on the left. The crates and tags on the right follow every line you write.',
+        node: variablesPlay,
+        count: 3,
+      }}
       examples={[
         { where: 'A food app’s cart', code: 'items = 3\nitems = items + 1' },
         { where: 'A game’s score', code: 'score = 0\nscore = score + 10' },
