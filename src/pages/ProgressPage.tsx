@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import { book, parts, topics } from '../data/curriculum'
 import { devlog } from '../data/devlog'
 import { Footer } from './Home'
+import { Record } from '../components/Record'
 
 export default function ProgressPage() {
   useEffect(() => {
@@ -38,6 +39,13 @@ export default function ProgressPage() {
           <div>
             <div className="v">{devlog.length}</div>
             <div className="k">entries in the log</div>
+          </div>
+        </div>
+
+        <div className="doc-grid">
+          <span className="label">Your record</span>
+          <div className="body">
+            <Record />
           </div>
         </div>
 

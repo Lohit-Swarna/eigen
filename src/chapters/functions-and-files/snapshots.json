@@ -1,0 +1,2477 @@
+{
+ "def": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "area",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "function area()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "area",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "area()",
+      "names": [
+       {
+        "name": "width",
+        "ref": "o1"
+       },
+       {
+        "name": "height",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "function area()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "4",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "3",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "area",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "area()",
+      "names": [
+       {
+        "name": "width",
+        "ref": "o1"
+       },
+       {
+        "name": "height",
+        "ref": "o2"
+       },
+       {
+        "name": "result",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "function area()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "4",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "3",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "12",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "area",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "area()",
+      "names": [
+       {
+        "name": "width",
+        "ref": "o1"
+       },
+       {
+        "name": "height",
+        "ref": "o2"
+       },
+       {
+        "name": "result",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "func": "area",
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "function area()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "4",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "3",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "12",
+      "type": "int"
+     }
+    },
+    "returns": "12",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "area",
+        "ref": "o0"
+       },
+       {
+        "name": "room",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "function area()",
+      "type": "function"
+     },
+     "o3": {
+      "repr": "12",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "area",
+        "ref": "o0"
+       },
+       {
+        "name": "room",
+        "ref": "o3"
+       }
+      ]
+     },
+     {
+      "name": "area()",
+      "names": [
+       {
+        "name": "width",
+        "ref": "o4"
+       },
+       {
+        "name": "height",
+        "ref": "o5"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "function area()",
+      "type": "function"
+     },
+     "o3": {
+      "repr": "12",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "2",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "5",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "area",
+        "ref": "o0"
+       },
+       {
+        "name": "room",
+        "ref": "o3"
+       }
+      ]
+     },
+     {
+      "name": "area()",
+      "names": [
+       {
+        "name": "width",
+        "ref": "o4"
+       },
+       {
+        "name": "height",
+        "ref": "o5"
+       },
+       {
+        "name": "result",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "function area()",
+      "type": "function"
+     },
+     "o3": {
+      "repr": "12",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "2",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "5",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "10",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "area",
+        "ref": "o0"
+       },
+       {
+        "name": "room",
+        "ref": "o3"
+       }
+      ]
+     },
+     {
+      "name": "area()",
+      "names": [
+       {
+        "name": "width",
+        "ref": "o4"
+       },
+       {
+        "name": "height",
+        "ref": "o5"
+       },
+       {
+        "name": "result",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "func": "area",
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "function area()",
+      "type": "function"
+     },
+     "o3": {
+      "repr": "12",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "2",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "5",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "10",
+      "type": "int"
+     }
+    },
+    "returns": "10",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "area",
+        "ref": "o0"
+       },
+       {
+        "name": "room",
+        "ref": "o3"
+       },
+       {
+        "name": "hall",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 7,
+    "objects": {
+     "o0": {
+      "repr": "function area()",
+      "type": "function"
+     },
+     "o3": {
+      "repr": "12",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "10",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "area",
+        "ref": "o0"
+       },
+       {
+        "name": "room",
+        "ref": "o3"
+       },
+       {
+        "name": "hall",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "function area()",
+      "type": "function"
+     },
+     "o3": {
+      "repr": "12",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "10",
+      "type": "int"
+     }
+    },
+    "stdout": "22\n"
+   }
+  ]
+ },
+ "defaults": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "greet",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "function greet()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "greet",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "greet()",
+      "names": [
+       {
+        "name": "name",
+        "ref": "o1"
+       },
+       {
+        "name": "greeting",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "function greet()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'Hello'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "greet",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "greet()",
+      "names": [
+       {
+        "name": "name",
+        "ref": "o1"
+       },
+       {
+        "name": "greeting",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "func": "greet",
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "function greet()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'Hello'",
+      "type": "str"
+     }
+    },
+    "returns": "'Hello, Asha'",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "greet",
+        "ref": "o0"
+       },
+       {
+        "name": "first",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "function greet()",
+      "type": "function"
+     },
+     "o3": {
+      "repr": "'Hello, Asha'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "greet",
+        "ref": "o0"
+       },
+       {
+        "name": "first",
+        "ref": "o3"
+       }
+      ]
+     },
+     {
+      "name": "greet()",
+      "names": [
+       {
+        "name": "name",
+        "ref": "o4"
+       },
+       {
+        "name": "greeting",
+        "ref": "o5"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "function greet()",
+      "type": "function"
+     },
+     "o3": {
+      "repr": "'Hello, Asha'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "'Hi'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "greet",
+        "ref": "o0"
+       },
+       {
+        "name": "first",
+        "ref": "o3"
+       }
+      ]
+     },
+     {
+      "name": "greet()",
+      "names": [
+       {
+        "name": "name",
+        "ref": "o4"
+       },
+       {
+        "name": "greeting",
+        "ref": "o5"
+       }
+      ]
+     }
+    ],
+    "func": "greet",
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "function greet()",
+      "type": "function"
+     },
+     "o3": {
+      "repr": "'Hello, Asha'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "'Hi'",
+      "type": "str"
+     }
+    },
+    "returns": "'Hi, Ravi'",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "greet",
+        "ref": "o0"
+       },
+       {
+        "name": "first",
+        "ref": "o3"
+       },
+       {
+        "name": "second",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "function greet()",
+      "type": "function"
+     },
+     "o3": {
+      "repr": "'Hello, Asha'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "'Hi, Ravi'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "greet",
+        "ref": "o0"
+       },
+       {
+        "name": "first",
+        "ref": "o3"
+       },
+       {
+        "name": "second",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "function greet()",
+      "type": "function"
+     },
+     "o3": {
+      "repr": "'Hello, Asha'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "'Hi, Ravi'",
+      "type": "str"
+     }
+    },
+    "stdout": "Hello, Asha / Hi, Ravi\n"
+   }
+  ]
+ },
+ "lab": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 2,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "save",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "function save()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "save",
+        "ref": "o0"
+       },
+       {
+        "name": "load",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 10,
+    "objects": {
+     "o0": {
+      "repr": "function save()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function load()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "save",
+        "ref": "o0"
+       },
+       {
+        "name": "load",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "save()",
+      "names": [
+       {
+        "name": "name",
+        "ref": "o2"
+       },
+       {
+        "name": "text",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "function save()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function load()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "'hello.txt'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'Hi from Manifold'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "save",
+        "ref": "o0"
+       },
+       {
+        "name": "load",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "save()",
+      "names": [
+       {
+        "name": "name",
+        "ref": "o2"
+       },
+       {
+        "name": "text",
+        "ref": "o3"
+       },
+       {
+        "name": "f",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "function save()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function load()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "'hello.txt'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'Hi from Manifold'",
+      "type": "str"
+     },
+     "o4": {
+      "fields": [
+       [
+        "mode",
+        "o5"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o5": {
+      "repr": "'w'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "save",
+        "ref": "o0"
+       },
+       {
+        "name": "load",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "save()",
+      "names": [
+       {
+        "name": "name",
+        "ref": "o2"
+       },
+       {
+        "name": "text",
+        "ref": "o3"
+       },
+       {
+        "name": "f",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "function save()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function load()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "'hello.txt'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'Hi from Manifold'",
+      "type": "str"
+     },
+     "o4": {
+      "fields": [
+       [
+        "mode",
+        "o5"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o5": {
+      "repr": "'w'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "save",
+        "ref": "o0"
+       },
+       {
+        "name": "load",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "save()",
+      "names": [
+       {
+        "name": "name",
+        "ref": "o2"
+       },
+       {
+        "name": "text",
+        "ref": "o3"
+       },
+       {
+        "name": "f",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "func": "save",
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "function save()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function load()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "'hello.txt'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'Hi from Manifold'",
+      "type": "str"
+     },
+     "o4": {
+      "fields": [
+       [
+        "mode",
+        "o5"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o5": {
+      "repr": "'w'",
+      "type": "str"
+     }
+    },
+    "returns": "None",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "save",
+        "ref": "o0"
+       },
+       {
+        "name": "load",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 11,
+    "objects": {
+     "o0": {
+      "repr": "function save()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function load()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "save",
+        "ref": "o0"
+       },
+       {
+        "name": "load",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "load()",
+      "names": [
+       {
+        "name": "name",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 7,
+    "objects": {
+     "o0": {
+      "repr": "function save()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function load()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "'hello.txt'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "save",
+        "ref": "o0"
+       },
+       {
+        "name": "load",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "load()",
+      "names": [
+       {
+        "name": "name",
+        "ref": "o2"
+       },
+       {
+        "name": "f",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 8,
+    "objects": {
+     "o0": {
+      "repr": "function save()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function load()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "'hello.txt'",
+      "type": "str"
+     },
+     "o6": {
+      "fields": [
+       [
+        "mode",
+        "o7"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o7": {
+      "repr": "'r'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "save",
+        "ref": "o0"
+       },
+       {
+        "name": "load",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "load()",
+      "names": [
+       {
+        "name": "name",
+        "ref": "o2"
+       },
+       {
+        "name": "f",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 7,
+    "objects": {
+     "o0": {
+      "repr": "function save()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function load()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "'hello.txt'",
+      "type": "str"
+     },
+     "o6": {
+      "fields": [
+       [
+        "mode",
+        "o7"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o7": {
+      "repr": "'r'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "save",
+        "ref": "o0"
+       },
+       {
+        "name": "load",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "load()",
+      "names": [
+       {
+        "name": "name",
+        "ref": "o2"
+       },
+       {
+        "name": "f",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "func": "load",
+    "line": 7,
+    "objects": {
+     "o0": {
+      "repr": "function save()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function load()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "'hello.txt'",
+      "type": "str"
+     },
+     "o6": {
+      "fields": [
+       [
+        "mode",
+        "o7"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o7": {
+      "repr": "'r'",
+      "type": "str"
+     }
+    },
+    "returns": "'Hi from Manifold'",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "save",
+        "ref": "o0"
+       },
+       {
+        "name": "load",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "function save()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function load()",
+      "type": "function"
+     }
+    },
+    "stdout": "Hi from Manifold\n"
+   }
+  ]
+ },
+ "read": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "f",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "fields": [
+       [
+        "mode",
+        "o1"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o1": {
+      "repr": "'w'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "f",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 1,
+    "objects": {
+     "o0": {
+      "fields": [
+       [
+        "mode",
+        "o1"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o1": {
+      "repr": "'w'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "f",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "fields": [
+       [
+        "mode",
+        "o1"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o1": {
+      "repr": "'w'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "f",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o2": {
+      "fields": [
+       [
+        "mode",
+        "o3"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o3": {
+      "repr": "'r'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "f",
+        "ref": "o2"
+       },
+       {
+        "name": "header",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o2": {
+      "fields": [
+       [
+        "mode",
+        "o3"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o3": {
+      "repr": "'r'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'fruit,count\\n'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "f",
+        "ref": "o2"
+       },
+       {
+        "name": "header",
+        "ref": "o4"
+       },
+       {
+        "name": "rest",
+        "ref": "o5"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o2": {
+      "fields": [
+       [
+        "mode",
+        "o3"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o3": {
+      "repr": "'r'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'fruit,count\\n'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "'apples,12\\npears,7\\n'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "f",
+        "ref": "o2"
+       },
+       {
+        "name": "header",
+        "ref": "o4"
+       },
+       {
+        "name": "rest",
+        "ref": "o5"
+       }
+      ]
+     }
+    ],
+    "line": 7,
+    "objects": {
+     "o2": {
+      "fields": [
+       [
+        "mode",
+        "o3"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o3": {
+      "repr": "'r'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'fruit,count\\n'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "'apples,12\\npears,7\\n'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "f",
+        "ref": "o2"
+       },
+       {
+        "name": "header",
+        "ref": "o4"
+       },
+       {
+        "name": "rest",
+        "ref": "o5"
+       },
+       {
+        "name": "rows",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 8,
+    "objects": {
+     "o2": {
+      "fields": [
+       [
+        "mode",
+        "o3"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o3": {
+      "repr": "'r'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'fruit,count\\n'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "'apples,12\\npears,7\\n'",
+      "type": "str"
+     },
+     "o6": {
+      "items": [
+       "o7",
+       "o8"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'apples,12'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'pears,7'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "f",
+        "ref": "o2"
+       },
+       {
+        "name": "header",
+        "ref": "o4"
+       },
+       {
+        "name": "rest",
+        "ref": "o5"
+       },
+       {
+        "name": "rows",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o2": {
+      "fields": [
+       [
+        "mode",
+        "o3"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o3": {
+      "repr": "'r'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'fruit,count\\n'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "'apples,12\\npears,7\\n'",
+      "type": "str"
+     },
+     "o6": {
+      "items": [
+       "o7",
+       "o8"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'apples,12'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'pears,7'",
+      "type": "str"
+     }
+    },
+    "stdout": "fruit,count ['apples,12', 'pears,7']\n"
+   }
+  ]
+ },
+ "scope": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "rate",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "0.18",
+      "type": "float"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "rate",
+        "ref": "o0"
+       },
+       {
+        "name": "with_tax",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 7,
+    "objects": {
+     "o0": {
+      "repr": "0.18",
+      "type": "float"
+     },
+     "o1": {
+      "repr": "function with_tax()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "rate",
+        "ref": "o0"
+       },
+       {
+        "name": "with_tax",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "with_tax()",
+      "names": [
+       {
+        "name": "price",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "0.18",
+      "type": "float"
+     },
+     "o1": {
+      "repr": "function with_tax()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "100",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "rate",
+        "ref": "o0"
+       },
+       {
+        "name": "with_tax",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "with_tax()",
+      "names": [
+       {
+        "name": "price",
+        "ref": "o2"
+       },
+       {
+        "name": "tax",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "0.18",
+      "type": "float"
+     },
+     "o1": {
+      "repr": "function with_tax()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "100",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "18.0",
+      "type": "float"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "rate",
+        "ref": "o0"
+       },
+       {
+        "name": "with_tax",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "with_tax()",
+      "names": [
+       {
+        "name": "price",
+        "ref": "o2"
+       },
+       {
+        "name": "tax",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "func": "with_tax",
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "0.18",
+      "type": "float"
+     },
+     "o1": {
+      "repr": "function with_tax()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "100",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "18.0",
+      "type": "float"
+     }
+    },
+    "returns": "118.0",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "rate",
+        "ref": "o0"
+       },
+       {
+        "name": "with_tax",
+        "ref": "o1"
+       },
+       {
+        "name": "total",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 8,
+    "objects": {
+     "o0": {
+      "repr": "0.18",
+      "type": "float"
+     },
+     "o1": {
+      "repr": "function with_tax()",
+      "type": "function"
+     },
+     "o4": {
+      "repr": "118.0",
+      "type": "float"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "rate",
+        "ref": "o0"
+       },
+       {
+        "name": "with_tax",
+        "ref": "o1"
+       },
+       {
+        "name": "total",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "0.18",
+      "type": "float"
+     },
+     "o1": {
+      "repr": "function with_tax()",
+      "type": "function"
+     },
+     "o4": {
+      "repr": "118.0",
+      "type": "float"
+     }
+    },
+    "stdout": "118.0\n"
+   }
+  ]
+ },
+ "write": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "lines",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "'apples,12\\n'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'pears,7\\n'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "lines",
+        "ref": "o0"
+       },
+       {
+        "name": "f",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "'apples,12\\n'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'pears,7\\n'",
+      "type": "str"
+     },
+     "o3": {
+      "fields": [
+       [
+        "mode",
+        "o4"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o4": {
+      "repr": "'w'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "lines",
+        "ref": "o0"
+       },
+       {
+        "name": "f",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "'apples,12\\n'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'pears,7\\n'",
+      "type": "str"
+     },
+     "o3": {
+      "fields": [
+       [
+        "mode",
+        "o4"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o4": {
+      "repr": "'w'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "lines",
+        "ref": "o0"
+       },
+       {
+        "name": "f",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "'apples,12\\n'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'pears,7\\n'",
+      "type": "str"
+     },
+     "o3": {
+      "fields": [
+       [
+        "mode",
+        "o4"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o4": {
+      "repr": "'w'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "lines",
+        "ref": "o0"
+       },
+       {
+        "name": "f",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "'apples,12\\n'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'pears,7\\n'",
+      "type": "str"
+     },
+     "o3": {
+      "fields": [
+       [
+        "mode",
+        "o4"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o4": {
+      "repr": "'w'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "lines",
+        "ref": "o0"
+       },
+       {
+        "name": "f",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "'apples,12\\n'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'pears,7\\n'",
+      "type": "str"
+     },
+     "o3": {
+      "fields": [
+       [
+        "mode",
+        "o4"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o4": {
+      "repr": "'w'",
+      "type": "str"
+     }
+    },
+    "stdout": "saved\n"
+   }
+  ]
+ }
+}

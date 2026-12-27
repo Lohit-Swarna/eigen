@@ -276,3 +276,71 @@ input[type='range']:hover::-webkit-slider-thumb { background: var(--vermilion); 
 .stage-legend span { display: flex; align-items: center; gap: 8px; }
 .stage-legend .dot { width: 14px; height: 2px; display: inline-block; }
 .plate-canvas .stage-canvas { position: absolute; inset: 0; }
+
+/* ---------- checks ---------- */
+.check { margin: 22px 0 6px; padding: 14px 0 12px; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--rule); font-family: var(--sans); color: var(--ink); }
+.check-head { display: flex; justify-content: space-between; margin-bottom: 6px; }
+.check-q { font-family: var(--serif); font-size: 18px; margin-bottom: 10px; }
+.check-options { list-style: none; margin: 0; padding: 0; }
+.check-option { display: grid; grid-template-columns: 1.8rem 1fr; gap: 6px; width: 100%; text-align: left; background: none; border: 0; border-top: 1px solid var(--rule); padding: 8px 0; font-size: 15px; color: var(--ink); transition: color 0.2s, background 0.2s; }
+.check-option:hover:not(:disabled) { color: var(--vermilion); }
+.check-option .mono { color: var(--ink-3); font-size: 12px; padding-top: 2px; }
+.check-option:disabled { cursor: default; }
+.check-option.right { background: color-mix(in srgb, var(--ink) 6%, transparent); }
+.check-option.right .mono::after { content: ' ✓'; color: var(--ink); }
+.check-option.wrong { color: var(--vermilion); }
+.check-option.wrong .mono::after { content: ' ✕'; color: var(--vermilion); }
+.check-option.dim { color: var(--ink-3); }
+.check-explain { font-size: 14.5px; line-height: 1.55; color: var(--ink-2); padding-top: 10px; animation: rise 0.3s ease-out; }
+.check-explain strong { color: var(--ink); font-weight: 600; }
+
+/* ---------- toast ---------- */
+.toast { position: fixed; left: var(--gutter); bottom: 22px; z-index: 80; display: flex; align-items: baseline; gap: 14px; padding: 12px 14px 12px 16px; background: var(--ink); color: var(--paper); font-family: var(--sans); font-size: 14px; animation: rise 0.35s ease-out; max-width: calc(100vw - 2 * var(--gutter)); }
+.toast .label { color: #f08a6a; }
+.toast button { background: none; border: 0; color: var(--paper); opacity: 0.6; font-size: 16px; padding: 0 0 0 6px; }
+@keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+
+/* ---------- figure transitions ---------- */
+.figure-frame > .scene { position: absolute; inset: 0; display: flex; flex-direction: column; }
+.scene-sweep { position: absolute; left: 0; top: -1px; height: 2px; width: 100%; background: var(--vermilion); transform-origin: left; z-index: 3; animation: sweep 0.9s cubic-bezier(.2,.7,.2,1) forwards; pointer-events: none; }
+@keyframes sweep { 0% { transform: scaleX(0); opacity: 1; } 60% { transform: scaleX(1); opacity: 1; } 100% { transform: scaleX(1); opacity: 0; } }
+.caption-text { display: inline-block; animation: scene-in 0.45s ease-out; }
+.scene-index button.seen { color: var(--ink); }
+.done-stamp { margin-left: 14px; vertical-align: middle; border: 1px solid var(--ink); padding: 2px 6px; font-size: 10.5px; }
+@media (prefers-reduced-motion: reduce) { .scene-sweep, .caption-text, .check-explain, .toast { animation: none; } .scene-sweep { display: none; } }
+@keyframes scene-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+
+/* ---------- contents ledger: reading state ---------- */
+.toc .s.read { color: var(--ink); }
+.toc .s.read::before { content: ''; display: inline-block; width: 7px; height: 7px; background: var(--ink); margin-right: 6px; transform: translateY(-1px); }
+.toc .s.started::before { content: ''; display: inline-block; width: 7px; height: 7px; border: 1px solid var(--ink); background: linear-gradient(90deg, var(--ink) 50%, transparent 50%); margin-right: 6px; transform: translateY(-1px); }
+
+/* ---------- record ---------- */
+.seals { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 18px 12px; margin: 20px 0; }
+.seal { display: flex; gap: 12px; align-items: center; font-family: var(--sans); font-size: 13px; }
+.seal .t { color: var(--ink); font-weight: 500; }
+.seal .d { color: var(--ink-3); font-size: 12px; line-height: 1.35; }
+.register { display: grid; grid-auto-flow: column; grid-template-rows: repeat(7, 11px); grid-auto-columns: 11px; justify-content: start; gap: 3px; margin: 14px 0 6px; overflow-x: auto; }
+.register span { width: 11px; height: 11px; border: 1px solid var(--rule); }
+.register span.on { background: var(--ink); border-color: var(--ink); }
+.register span.today { outline: 1px solid var(--vermilion); outline-offset: 1px; }
+.figures .of { font-size: 0.45em; color: var(--ink-3); margin-left: 2px; }
+.checks { max-width: 44rem; } .checks .check:first-child { margin-top: 0; }
+
+/* ---------- flat figures ---------- */
+.fig2d { flex: 1; display: flex; flex-direction: column; min-height: 0; }
+.fig2d-read { display: flex; flex-wrap: wrap; gap: 4px 18px; padding: 9px 14px; border-bottom: 1px solid var(--rule); font-family: var(--mono); font-size: 12px; color: var(--ink-3); background: var(--paper); }
+.fig2d-read b { color: var(--ink); font-weight: 500; }
+.fig2d-read .signal b { color: var(--vermilion); }
+.fig2d-svg { flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; padding: 14px; }
+.fig2d-svg > svg { width: 100%; height: 100%; display: block; overflow: visible; }
+.fig2d-svg text { font-family: var(--sans); }
+.fig2d-svg .mono { font-family: var(--mono); }
+.fig2d-svg .serif { font-family: var(--serif); }
+.fig2d-svg .anim { transition: all 0.6s cubic-bezier(.2,.7,.2,1); }
+@keyframes draw-in { from { stroke-dashoffset: var(--len, 400); } to { stroke-dashoffset: 0; } }
+.fig2d-svg .draw { stroke-dasharray: var(--len, 400); animation: draw-in 0.9s ease-out both; }
+@keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }
+.fig2d-svg .fade { animation: fade-in 0.6s ease-out both; }
+@media (prefers-reduced-motion: reduce) { .fig2d-svg .draw, .fig2d-svg .fade { animation: none; } .fig2d-svg .anim { transition: none; } }
+.fig2d-svg .halo { paint-order: stroke; stroke: var(--paper-2); stroke-width: 4px; stroke-linejoin: round; }

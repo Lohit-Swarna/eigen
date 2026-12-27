@@ -1,26 +1,42 @@
 import { useEffect, useRef, useState } from 'react'
 import { tracePython } from '../../lib/python/runtime'
-import type { Trace } from '../../lib/python/types'
+import { lessonsByBook } from '../../data/curriculum'
+import { useProgress } from '../../lib/progress'
+import type { Trace, TraceStep } from '../../lib/python/types'
 import { prefersReducedMotion } from '../../lib/quality'
 import { highlight } from './highlight'
-import { MemoryDiagram } from './MemoryDiagram'
+import { MemoryDiagram, rowsOf } from './MemoryDiagram'
 
-/** Names whose binding changed between two steps. */
-function changedNames(trace: Trace, i: number): string[] {
-  if (i <= 0) return []
+/** "frame:name" keys whose binding (or the object they hold) changed since the previous step. */
+function changedNames(trace: Trace, i: number): Set<string> {
+  const out = new Set<string>()
+  if (i <= 0) return out
   const a = trace.steps[i - 1]
   const b = trace.steps[i]
-  return b.names.filter((n) => a.names.find((m) => m.name === n.name)?.ref !== n.ref || JSON.stringify(a.objects[n.ref]) !== JSON.stringify(b.objects[n.ref])).map((n) => n.name)
+  const before = new Map(rowsOf(a).map((r) => [r.frame + ':' + r.name, r.ref]))
+  for (const r of rowsOf(b)) {
+    const k = r.frame + ':' + r.name
+    const old = before.get(k)
+    if (old !== r.ref || JSON.stringify(a.objects[old ?? '']) !== JSON.stringify(b.objects[r.ref])) out.add(k)
+  }
+  return out
+}
+
+function describeStep(s: TraceStep) {
+  if (s.event === 'end') return s.error ? 'Stopped with an error' : 'Finished'
+  if (s.event === 'return') return `${s.func}() returns ${s.returns}`
+  return `Next: line ${s.line}`
 }
 
 /**
- * Code on top, memory below. Steps through a pre-computed (or live) trace,
- * one statement at a time, highlighting the line that just ran.
+ * Code on top, memory below. Steps through a pre-computed (or live) trace
+ * the way a debugger does: the marked line is the one about to run.
  */
 export function TracePlayer({ code, trace, autoplay = true }: { code: string; trace: Trace; autoplay?: boolean }) {
   const last = Math.max(0, trace.steps.length - 1)
-  const [i, setI] = useState(prefersReducedMotion() || !autoplay ? last : 0)
-  const [playing, setPlaying] = useState(autoplay && !prefersReducedMotion())
+  const reduced = prefersReducedMotion()
+  const [i, setI] = useState(reduced || !autoplay ? last : 0)
+  const [playing, setPlaying] = useState(autoplay && !reduced)
   const lines = code.replace(/\n$/, '').split('\n')
 
   useEffect(() => {
@@ -30,7 +46,7 @@ export function TracePlayer({ code, trace, autoplay = true }: { code: string; tr
 
   useEffect(() => {
     if (!playing) return
-    const id = window.setTimeout(() => setI((v) => (v >= last ? 0 : v + 1)), i >= last ? 3200 : 1500)
+    const id = window.setTimeout(() => setI((v) => (v >= last ? 0 : v + 1)), i >= last ? 3200 : 1100)
     return () => window.clearTimeout(id)
   }, [playing, i, last])
 
@@ -41,26 +57,28 @@ export function TracePlayer({ code, trace, autoplay = true }: { code: string; tr
         <p>{trace.error ?? 'Nothing to show yet.'}</p>
       </div>
     )
-  const runLine = step.line
+  const marked = step.event === 'end' ? -1 : step.line
 
   return (
     <div style={{ display: 'flex', flexDirection: 'column', height: '100%', minHeight: 0 }}>
       <div className="code" style={{ margin: 0, borderTop: 0 }}>
-        <pre>
+        <pre style={{ maxHeight: '38vh', overflow: 'auto' }}>
           {lines.map((l, k) => {
             const n = k + 1
-            const isRun = n === runLine
+            const on = n === marked
             return (
               <div
                 key={k}
                 onClick={() => {
-                  const target = trace.steps.reduce((best, s, idx) => (s.line <= n && s.line > 0 ? idx : best), 0)
-                  setPlaying(false)
-                  setI(target)
+                  const target = trace.steps.findIndex((s, idx) => idx > 0 && s.line === n && s.event === 'line')
+                  if (target >= 0) {
+                    setPlaying(false)
+                    setI(target)
+                  }
                 }}
-                style={{ cursor: 'pointer', background: isRun ? 'rgba(200,64,28,0.09)' : undefined, boxShadow: isRun ? 'inset 2px 0 0 #c8401c' : undefined, opacity: n > runLine && runLine > 0 ? 0.45 : 1 }}
+                style={{ cursor: 'pointer', background: on ? 'rgba(200,64,28,0.09)' : undefined, boxShadow: on ? 'inset 2px 0 0 #c8401c' : undefined }}
               >
-                <span className="ln">{n}</span>
+                <span className="ln">{on ? '→' : n}</span>
                 {highlight(l)}
               </div>
             )
@@ -74,7 +92,7 @@ export function TracePlayer({ code, trace, autoplay = true }: { code: string; tr
         )}
         <div className="code-bar">
           <span>
-            {i === 0 ? 'Before any line runs' : `After line ${runLine}`} · step {i} of {last}
+            {describeStep(step)} · step {i + 1} of {last + 1}
           </span>
           <span style={{ display: 'flex', gap: 6 }}>
             <button className="btn small" onClick={() => (setPlaying(false), setI((v) => Math.max(0, v - 1)))} aria-label="Previous step">
@@ -103,6 +121,8 @@ export function PythonLab({ initial }: { initial: string }) {
   const [status, setStatus] = useState<'idle' | 'loading' | 'running' | 'error'>('idle')
   const [msg, setMsg] = useState('')
   const firstRun = useRef(true)
+  const ranPython = useProgress((s) => s.ranPython)
+  const award = useProgress((s) => s.award)
 
   const run = async () => {
     setStatus(firstRun.current ? 'loading' : 'running')
@@ -112,6 +132,8 @@ export function PythonLab({ initial }: { initial: string }) {
       setRan({ code, trace })
       setStatus('idle')
       setMsg(trace.error ?? '')
+      ranPython()
+      award(lessonsByBook())
     } catch (e) {
       setStatus('error')
       setMsg('Python could not start in this browser. ' + String(e).slice(0, 120))

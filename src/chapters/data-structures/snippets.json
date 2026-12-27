@@ -1,0 +1,9 @@
+{
+ "list": "scores = [72, 85, 90]\nscores.append(64)\nscores[0] = 75\nfirst = scores[0]\nlast = scores[-1]\nprint(first, last, len(scores))\n",
+ "slice": "letters = [\"a\", \"b\", \"c\", \"d\", \"e\"]\nmiddle = letters[1:4]\nmiddle[0] = \"B\"\nprint(letters, middle)\n",
+ "tuple": "point = (3, 4)\nx, y = point\ndistance = (x ** 2 + y ** 2) ** 0.5\nprint(distance)\n",
+ "dict": "ages = {\"Asha\": 21, \"Ravi\": 23}\nages[\"Meera\"] = 22\nages[\"Asha\"] = 22\nprint(ages[\"Ravi\"], len(ages))\n",
+ "set": "seen = {3, 1, 4}\nseen.add(1)\nseen.add(5)\nprint(len(seen), 4 in seen)\n",
+ "nested": "asha = {\"name\": \"Asha\", \"score\": 88}\nravi = {\"name\": \"Ravi\", \"score\": 74}\nrows = [asha, ravi]\nrows[1][\"score\"] = 79\nprint(ravi)\n",
+ "lab": "# A tiny gradebook. Change it and press Run.\ngrades = {\"Asha\": [88, 92], \"Ravi\": [74, 81]}\ngrades[\"Meera\"] = [90]\ngrades[\"Ravi\"].append(85)\nbest = max(grades[\"Ravi\"])\nprint(best, len(grades))\n"
+}

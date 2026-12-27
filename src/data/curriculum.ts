@@ -76,16 +76,58 @@ export const topics: Topic[] = [
     minutes: 14,
     released: '2026-12-27',
   }),
-  t('b1-structures', 1, 'Data structures', 'next'),
-  t('b1-functions-files', 1, 'Functions and files'),
-  t('b1-control-flow', 1, 'Conditionals and loops'),
-  t('b1-oop', 1, 'Object-oriented programming'),
-  t('b1-tools', 1, 'Essential tools'),
-  t('b1-exceptions', 1, 'Exception handling'),
-  t('b1-decision-trees', 1, 'Applying Python: decision trees'),
+  t('b1-structures', 1, 'Data structures', 'live', {
+    id: 'data-structures',
+    title: 'Lists, tuples, dictionaries and sets',
+    summary: "Four ways to hold many values, drawn in memory as Python builds and changes them.",
+    minutes: 14,
+    released: '2026-12-27',
+  }),
+  t('b1-functions-files', 1, 'Functions and files', 'live', {
+    id: 'functions-and-files',
+    title: 'Functions, and reading and writing files',
+    summary: "Each call gets its own frame. Then a program writes a file and reads it back.",
+    minutes: 14,
+    released: '2026-12-27',
+  }),
+  t('b1-control-flow', 1, 'Conditionals and loops', 'live', {
+    id: 'conditionals-and-loops',
+    title: 'Choosing and repeating',
+    summary: "if, for and while, traced line by line so you can watch the arrow jump and the totals grow.",
+    minutes: 13,
+    released: '2026-12-27',
+  }),
+  t('b1-oop', 1, 'Object-oriented programming', 'live', {
+    id: 'classes-and-objects',
+    title: 'Classes and objects',
+    summary: "Blueprints, the objects made from them, their fields, methods and inheritance.",
+    minutes: 13,
+    released: '2026-12-27',
+  }),
+  t('b1-tools', 1, 'Essential tools', 'live', {
+    id: 'essential-tools',
+    title: 'The tools around Python',
+    summary: "Virtual environments, pip, notebooks and Python’s own help, plus the standard library.",
+    minutes: 9,
+    released: '2026-12-27',
+  }),
+  t('b1-exceptions', 1, 'Exception handling', 'live', {
+    id: 'exceptions',
+    title: 'When things go wrong: exceptions',
+    summary: "How Python reports a line that can’t run, and how try and except keep a program going.",
+    minutes: 11,
+    released: '2026-12-27',
+  }),
+  t('b1-decision-trees', 1, 'Applying Python: decision trees', 'live', {
+    id: 'decision-trees',
+    title: 'A first model: decision trees',
+    summary: "A tree of yes-or-no questions learns to sort students, and shows what overfitting looks like.",
+    minutes: 15,
+    released: '2026-12-27',
+  }),
 
   // ── Book II · Python for Data Analysis ─────────────────────────────────
-  t('b2-what-is-analysis', 2, 'What data analysis is'),
+  t('b2-what-is-analysis', 2, 'What data analysis is', 'next'),
   t('b2-five-steps', 2, 'The five steps of a data analysis'),
   t('b2-neural-networks', 2, 'Neural networks'),
   t('b2-libraries', 2, 'Seven Python libraries for data analysis'),
@@ -135,3 +177,9 @@ export const liveTopics = () => topics.filter((x) => x.status === 'live' && x.le
 export const readingOrder = () => topics.filter((x) => x.lesson && x.status === 'live')
 /** Position of a topic inside its book, 1-based. */
 export const topicIndex = (topic: Topic) => topics.filter((x) => x.book === topic.book).indexOf(topic) + 1
+/** Lesson ids per book, for completion marks. */
+export const lessonsByBook = (): Record<number, string[]> => {
+  const out: Record<number, string[]> = { 1: [], 2: [], 3: [], 4: [] }
+  for (const x of topics) if (x.lesson && x.status === 'live') out[x.book].push(x.lesson.id)
+  return out
+}

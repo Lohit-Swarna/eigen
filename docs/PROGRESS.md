@@ -6,11 +6,11 @@ Manifold is a visual companion to *Data Science for Beginners* by Andrew Park (4
 
 Contents: **provisional**. Structure taken from the publisher's description of the 4 Books in 1 edition. Topics carry no chapter numbers until the printed table of contents is checked (see docs/BOOK_CONTENTS.md).
 
-**5** of **28** topics have a lesson · **2** log entries
+**12** of **28** topics have a lesson · **3** log entries
 
 ## Next to build
 
-Book I, topic 3: **Data structures** (topic id `b1-structures`)
+Book II, topic 1: **What data analysis is** (topic id `b2-what-is-analysis`)
 
 ## Contents and status
 
@@ -20,19 +20,19 @@ Book I, topic 3: **Data structures** (topic id `b1-structures`)
 | ---: | --- | --- | --- | --- |
 | 1 | Installing Python | done | Getting Python running (`src/chapters/python-setup`) | 2026-12-27 |
 | 2 | Data types and variables | done | Names, values and types (`src/chapters/variables-and-types`) | 2026-12-27 |
-| 3 | Data structures | next |  |  |
-| 4 | Functions and files | to do |  |  |
-| 5 | Conditionals and loops | to do |  |  |
-| 6 | Object-oriented programming | to do |  |  |
-| 7 | Essential tools | to do |  |  |
-| 8 | Exception handling | to do |  |  |
-| 9 | Applying Python: decision trees | to do |  |  |
+| 3 | Data structures | done | Lists, tuples, dictionaries and sets (`src/chapters/data-structures`) | 2026-12-27 |
+| 4 | Functions and files | done | Functions, and reading and writing files (`src/chapters/functions-and-files`) | 2026-12-27 |
+| 5 | Conditionals and loops | done | Choosing and repeating (`src/chapters/conditionals-and-loops`) | 2026-12-27 |
+| 6 | Object-oriented programming | done | Classes and objects (`src/chapters/classes-and-objects`) | 2026-12-27 |
+| 7 | Essential tools | done | The tools around Python (`src/chapters/essential-tools`) | 2026-12-27 |
+| 8 | Exception handling | done | When things go wrong: exceptions (`src/chapters/exceptions`) | 2026-12-27 |
+| 9 | Applying Python: decision trees | done | A first model: decision trees (`src/chapters/decision-trees`) | 2026-12-27 |
 
 ### Book II · Python for Data Analysis
 
 | # | Topic | Status | Lesson | Published |
 | ---: | --- | --- | --- | --- |
-| 1 | What data analysis is | to do |  |  |
+| 1 | What data analysis is | next |  |  |
 | 2 | The five steps of a data analysis | to do |  |  |
 | 3 | Neural networks | to do |  |  |
 | 4 | Seven Python libraries for data analysis | to do |  |  |
@@ -63,6 +63,13 @@ Book I, topic 3: **Data structures** (topic id `b1-structures`)
 | 6 | Nine data mining techniques | to do |  |  |
 
 ## Daily development log
+
+### 2026-12-27 · Book I complete, and a reading record
+Lessons: `data-structures`, `functions-and-files`, `conditionals-and-loops`, `classes-and-objects`, `essential-tools`, `exceptions`, `decision-trees`
+
+- Every topic in Book I now has a lesson. The Python tracer steps line by line and draws each function call’s frame.
+- A reading record kept in the browser: scenes seen, lessons finished, a daily streak, quick checks and eleven marks.
+- Figures mark each scene change with a short rule that sweeps across the frame.
 
 ### 2026-12-27 · Redesign, and a curriculum built on one book
 Lessons: `python-setup`, `variables-and-types`

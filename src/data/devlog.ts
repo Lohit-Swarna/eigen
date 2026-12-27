@@ -12,6 +12,16 @@ export interface DevlogEntry {
 export const devlog: DevlogEntry[] = [
   {
     date: '2026-12-27',
+    title: 'Book I complete, and a reading record',
+    lessons: ['data-structures', 'functions-and-files', 'conditionals-and-loops', 'classes-and-objects', 'essential-tools', 'exceptions', 'decision-trees'],
+    notes: [
+      'Every topic in Book I now has a lesson. The Python tracer steps line by line and draws each function call’s frame.',
+      'A reading record kept in the browser: scenes seen, lessons finished, a daily streak, quick checks and eleven marks.',
+      'Figures mark each scene change with a short rule that sweeps across the frame.',
+    ],
+  },
+  {
+    date: '2026-12-27',
     title: 'Redesign, and a curriculum built on one book',
     lessons: ['python-setup', 'variables-and-types'],
     notes: [

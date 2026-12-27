@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import { PlateSurface } from '../components/PlateSurface'
 import { Stage } from '../components/Stage'
 import { book, parts, topics } from '../data/curriculum'
+import { useProgress } from '../lib/progress'
 
 export function Home() {
   useEffect(() => {
@@ -10,6 +11,12 @@ export function Home() {
   }, [])
   const first = topics.find((x) => x.lesson && x.status === 'live')
   const live = topics.filter((x) => x.status === 'live').length
+  const record = useProgress((s) => s.lessons)
+  const stateOf = (id?: string) => {
+    const r = id ? record[id] : undefined
+    if (!r) return null
+    return r.completed ? 'read' : r.seen.length ? 'started' : null
+  }
   return (
     <>
       <div className="frame">
@@ -77,7 +84,11 @@ export function Home() {
                       <span className="n">{String(i + 1).padStart(2, '0')}</span>
                       <span className="t">{x.lesson && x.status === 'live' ? <Link to={`/chapter/${x.lesson.id}`}>{x.lesson.title}</Link> : x.title}</span>
                       <span className="leader" aria-hidden="true" />
-                      <span className={'s' + (x.status === 'live' ? ' open' : '')}>{x.status === 'live' ? 'Read' : x.status === 'next' ? 'Next' : 'In preparation'}</span>
+                      {(() => {
+                        const st = x.status === 'live' ? stateOf(x.lesson?.id) : null
+                        const text = st === 'read' ? 'Read' : st === 'started' ? 'Started' : x.status === 'live' ? 'Open' : x.status === 'next' ? 'Next' : 'In preparation'
+                        return <span className={'s' + (x.status === 'live' ? ' open' : '') + (st ? ' ' + st : '')}>{text}</span>
+                      })()}
                     </li>
                   ))}
                 </ol>

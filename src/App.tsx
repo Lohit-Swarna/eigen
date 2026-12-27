@@ -2,6 +2,7 @@ import { lazy, Suspense } from 'react'
 import { HashRouter, Navigate, Route, Routes } from 'react-router-dom'
 import { SiteHeader } from './components/SiteHeader'
 import { Home } from './pages/Home'
+import { Toast } from './components/Toast'
 
 const ChapterPage = lazy(() => import('./pages/ChapterPage'))
 const ProgressPage = lazy(() => import('./pages/ProgressPage'))
@@ -27,6 +28,7 @@ export function App() {
           </Routes>
         </Suspense>
       </main>
+      <Toast />
     </HashRouter>
   )
 }

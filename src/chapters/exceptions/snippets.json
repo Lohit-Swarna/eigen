@@ -1,0 +1,7 @@
+{
+ "error": "prices = [\"12\", \"7\", \"n/a\"]\ntotal = 0\nfor p in prices:\n    total = total + int(p)\nprint(total)\n",
+ "try": "prices = [\"12\", \"7\", \"n/a\"]\ntotal = 0\nskipped = 0\nfor p in prices:\n    try:\n        total = total + int(p)\n    except ValueError:\n        skipped = skipped + 1\nprint(total, skipped)\n",
+ "else": "def safe_divide(a, b):\n    try:\n        result = a / b\n    except ZeroDivisionError:\n        return None\n    else:\n        return round(result, 2)\n    finally:\n        print(\"checked\", a, b)\n\nprint(safe_divide(10, 4))\nprint(safe_divide(1, 0))\n",
+ "raise": "def set_age(age):\n    if age < 0:\n        raise ValueError(\"age can't be negative\")\n    return age\n\ntry:\n    set_age(-3)\nexcept ValueError as e:\n    message = str(e)\nprint(message)\n",
+ "lab": "# Read numbers typed by people, skipping what isn't a number.\nraw = [\"4\", \"five\", \"6\", \"\", \"10\"]\nnumbers = []\nfor text in raw:\n    try:\n        numbers.append(int(text))\n    except ValueError:\n        print(\"skipped:\", repr(text))\nprint(sum(numbers))\n"
+}

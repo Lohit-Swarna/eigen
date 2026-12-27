@@ -1,6 +1,16 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { Link } from 'react-router-dom'
-import { book, partOf, readingOrder, topicByLesson, topicIndex } from '../data/curriculum'
+import { book, lessonsByBook, partOf, readingOrder, topicByLesson, topicIndex } from '../data/curriculum'
+import { useProgress } from '../lib/progress'
+import { Check } from './Check'
+
+export interface CheckDef {
+  question: ReactNode
+  options: ReactNode[]
+  /** Index of the right option. */
+  answer: number
+  explain: ReactNode
+}
 
 export interface Step {
   title: string
@@ -21,6 +31,8 @@ export function ChapterShell(props: {
   stage: (active: number) => ReactNode
   takeaways: string[]
   exercises?: ReactNode[]
+  /** Quick multiple-choice checks shown after the summary; counted in the reader's record. */
+  checks?: CheckDef[]
   after?: ReactNode
   hint?: string
 }) {
@@ -29,6 +41,30 @@ export function ChapterShell(props: {
   const part = topic ? partOf(topic.book) : null
   const [active, setActive] = useState(0)
   const refs = useRef<(HTMLElement | null)[]>([])
+  const endRef = useRef<HTMLElement | null>(null)
+  const seeScene = useProgress((s) => s.seeScene)
+  const complete = useProgress((s) => s.complete)
+  const award = useProgress((s) => s.award)
+  const record = useProgress((s) => s.lessons[props.id])
+
+  // Every scene the reader reaches is recorded in this browser.
+  useEffect(() => {
+    seeScene(props.id, active, props.steps.length)
+  }, [props.id, active, props.steps.length, seeScene])
+
+  // Reaching the summary finishes the lesson.
+  useEffect(() => {
+    const el = endRef.current
+    if (!el) return
+    const io = new IntersectionObserver((entries) => {
+      if (entries.some((e) => e.isIntersecting)) {
+        complete(props.id, lesson?.title ?? props.id)
+        award(lessonsByBook())
+      }
+    })
+    io.observe(el)
+    return () => io.disconnect()
+  }, [props.id, lesson?.title, complete, award])
 
   useEffect(() => {
     const io = new IntersectionObserver(
@@ -83,7 +119,7 @@ export function ChapterShell(props: {
 
       <nav className="scene-index" aria-label="Scenes">
         {props.steps.map((s, i) => (
-          <button key={i} aria-label={`Scene ${i + 1}: ${s.title}`} aria-current={i === active ? 'step' : undefined} onClick={() => goTo(i)}>
+          <button key={i} className={record?.seen.includes(i) ? 'seen' : undefined} aria-label={`Scene ${i + 1}: ${s.title}`} aria-current={i === active ? 'step' : undefined} onClick={() => goTo(i)}>
             {String(i + 1).padStart(2, '0')}
           </button>
         ))}
@@ -117,22 +153,40 @@ export function ChapterShell(props: {
               <b>
                 Fig. {figNo}.{active + 1}
               </b>
-              {current?.caption ?? current?.title}
+              <span className="caption-text" key={active}>
+                {current?.caption ?? current?.title}
+              </span>
             </span>
             <span className="label">{props.hint ?? 'Drag to turn'}</span>
           </div>
-          <div className="figure-frame">{props.stage(active)}</div>
+          <div className="figure-frame">
+            <span className="scene-sweep" key={active} aria-hidden="true" />
+            <div className="scene">{props.stage(active)}</div>
+          </div>
         </aside>
       </div>
 
-      <section className="chapter-end" aria-labelledby="summary-h">
-        <h2 id="summary-h">Summary</h2>
+      <section className="chapter-end" aria-labelledby="summary-h" ref={endRef}>
+        <h2 id="summary-h">
+          Summary
+          {record?.completed && <span className="label done-stamp">Read {record.completed}</span>}
+        </h2>
         <ul>
           {props.takeaways.map((t, i) => (
             <li key={i}>{t}</li>
           ))}
         </ul>
       </section>
+      {props.checks && props.checks.length > 0 && (
+        <section className="chapter-end" aria-labelledby="checks-h">
+          <h2 id="checks-h">Check yourself</h2>
+          <div className="checks">
+            {props.checks.map((c, i) => (
+              <Check key={i} id={`${props.id}:${i}`} {...c} />
+            ))}
+          </div>
+        </section>
+      )}
       {props.exercises && (
         <section className="chapter-end" aria-labelledby="ex-h">
           <h2 id="ex-h">Exercises</h2>

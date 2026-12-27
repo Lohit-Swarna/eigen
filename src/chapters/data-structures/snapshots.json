@@ -1,0 +1,2083 @@
+{
+ "dict": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "ages",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "len": 2,
+      "pairs": [
+       [
+        "o1",
+        "o2"
+       ],
+       [
+        "o3",
+        "o4"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o1": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "21",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "23",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "ages",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "len": 3,
+      "pairs": [
+       [
+        "o1",
+        "o2"
+       ],
+       [
+        "o3",
+        "o4"
+       ],
+       [
+        "o5",
+        "o6"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o1": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "21",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "23",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "'Meera'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "22",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "ages",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "len": 3,
+      "pairs": [
+       [
+        "o1",
+        "o6"
+       ],
+       [
+        "o3",
+        "o4"
+       ],
+       [
+        "o5",
+        "o6"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o1": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "23",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "'Meera'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "22",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "ages",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "len": 3,
+      "pairs": [
+       [
+        "o1",
+        "o6"
+       ],
+       [
+        "o3",
+        "o4"
+       ],
+       [
+        "o5",
+        "o6"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o1": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "23",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "'Meera'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "22",
+      "type": "int"
+     }
+    },
+    "stdout": "23 3\n"
+   }
+  ]
+ },
+ "lab": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 2,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "grades",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "len": 2,
+      "pairs": [
+       [
+        "o1",
+        "o2"
+       ],
+       [
+        "o5",
+        "o6"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o1": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "88",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "92",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o6": {
+      "items": [
+       "o7",
+       "o8"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "74",
+      "type": "int"
+     },
+     "o8": {
+      "repr": "81",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "grades",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "len": 3,
+      "pairs": [
+       [
+        "o1",
+        "o2"
+       ],
+       [
+        "o5",
+        "o6"
+       ],
+       [
+        "o9",
+        "o10"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o1": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o10": {
+      "items": [
+       "o11"
+      ],
+      "len": 1,
+      "type": "list"
+     },
+     "o11": {
+      "repr": "90",
+      "type": "int"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "88",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "92",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o6": {
+      "items": [
+       "o7",
+       "o8"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "74",
+      "type": "int"
+     },
+     "o8": {
+      "repr": "81",
+      "type": "int"
+     },
+     "o9": {
+      "repr": "'Meera'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "grades",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "len": 3,
+      "pairs": [
+       [
+        "o1",
+        "o2"
+       ],
+       [
+        "o5",
+        "o6"
+       ],
+       [
+        "o9",
+        "o10"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o1": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o10": {
+      "items": [
+       "o11"
+      ],
+      "len": 1,
+      "type": "list"
+     },
+     "o11": {
+      "repr": "90",
+      "type": "int"
+     },
+     "o12": {
+      "repr": "85",
+      "type": "int"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "88",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "92",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o6": {
+      "items": [
+       "o7",
+       "o8",
+       "o12"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "74",
+      "type": "int"
+     },
+     "o8": {
+      "repr": "81",
+      "type": "int"
+     },
+     "o9": {
+      "repr": "'Meera'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "grades",
+        "ref": "o0"
+       },
+       {
+        "name": "best",
+        "ref": "o12"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "len": 3,
+      "pairs": [
+       [
+        "o1",
+        "o2"
+       ],
+       [
+        "o5",
+        "o6"
+       ],
+       [
+        "o9",
+        "o10"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o1": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o10": {
+      "items": [
+       "o11"
+      ],
+      "len": 1,
+      "type": "list"
+     },
+     "o11": {
+      "repr": "90",
+      "type": "int"
+     },
+     "o12": {
+      "repr": "85",
+      "type": "int"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "88",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "92",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o6": {
+      "items": [
+       "o7",
+       "o8",
+       "o12"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "74",
+      "type": "int"
+     },
+     "o8": {
+      "repr": "81",
+      "type": "int"
+     },
+     "o9": {
+      "repr": "'Meera'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "grades",
+        "ref": "o0"
+       },
+       {
+        "name": "best",
+        "ref": "o12"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "len": 3,
+      "pairs": [
+       [
+        "o1",
+        "o2"
+       ],
+       [
+        "o5",
+        "o6"
+       ],
+       [
+        "o9",
+        "o10"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o1": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o10": {
+      "items": [
+       "o11"
+      ],
+      "len": 1,
+      "type": "list"
+     },
+     "o11": {
+      "repr": "90",
+      "type": "int"
+     },
+     "o12": {
+      "repr": "85",
+      "type": "int"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "88",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "92",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o6": {
+      "items": [
+       "o7",
+       "o8",
+       "o12"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "74",
+      "type": "int"
+     },
+     "o8": {
+      "repr": "81",
+      "type": "int"
+     },
+     "o9": {
+      "repr": "'Meera'",
+      "type": "str"
+     }
+    },
+    "stdout": "85 3\n"
+   }
+  ]
+ },
+ "list": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "scores",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "72",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "85",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "90",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "scores",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3",
+       "o4"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "72",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "85",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "90",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "64",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "scores",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "items": [
+       "o5",
+       "o2",
+       "o3",
+       "o4"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o2": {
+      "repr": "85",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "90",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "64",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "75",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "scores",
+        "ref": "o0"
+       },
+       {
+        "name": "first",
+        "ref": "o5"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "items": [
+       "o5",
+       "o2",
+       "o3",
+       "o4"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o2": {
+      "repr": "85",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "90",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "64",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "75",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "scores",
+        "ref": "o0"
+       },
+       {
+        "name": "first",
+        "ref": "o5"
+       },
+       {
+        "name": "last",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "items": [
+       "o5",
+       "o2",
+       "o3",
+       "o4"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o2": {
+      "repr": "85",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "90",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "64",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "75",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "scores",
+        "ref": "o0"
+       },
+       {
+        "name": "first",
+        "ref": "o5"
+       },
+       {
+        "name": "last",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "items": [
+       "o5",
+       "o2",
+       "o3",
+       "o4"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o2": {
+      "repr": "85",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "90",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "64",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "75",
+      "type": "int"
+     }
+    },
+    "stdout": "75 64 4\n"
+   }
+  ]
+ },
+ "nested": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "asha",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "len": 2,
+      "pairs": [
+       [
+        "o1",
+        "o2"
+       ],
+       [
+        "o3",
+        "o4"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o1": {
+      "repr": "'name'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'score'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "88",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "asha",
+        "ref": "o0"
+       },
+       {
+        "name": "ravi",
+        "ref": "o5"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "len": 2,
+      "pairs": [
+       [
+        "o1",
+        "o2"
+       ],
+       [
+        "o3",
+        "o4"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o1": {
+      "repr": "'name'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'score'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "88",
+      "type": "int"
+     },
+     "o5": {
+      "len": 2,
+      "pairs": [
+       [
+        "o1",
+        "o6"
+       ],
+       [
+        "o3",
+        "o7"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o6": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "74",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "asha",
+        "ref": "o0"
+       },
+       {
+        "name": "ravi",
+        "ref": "o5"
+       },
+       {
+        "name": "rows",
+        "ref": "o8"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "len": 2,
+      "pairs": [
+       [
+        "o1",
+        "o2"
+       ],
+       [
+        "o3",
+        "o4"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o1": {
+      "repr": "'name'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'score'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "88",
+      "type": "int"
+     },
+     "o5": {
+      "len": 2,
+      "pairs": [
+       [
+        "o1",
+        "o6"
+       ],
+       [
+        "o3",
+        "o7"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o6": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "74",
+      "type": "int"
+     },
+     "o8": {
+      "items": [
+       "o0",
+       "o5"
+      ],
+      "len": 2,
+      "type": "list"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "asha",
+        "ref": "o0"
+       },
+       {
+        "name": "ravi",
+        "ref": "o5"
+       },
+       {
+        "name": "rows",
+        "ref": "o8"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "len": 2,
+      "pairs": [
+       [
+        "o1",
+        "o2"
+       ],
+       [
+        "o3",
+        "o4"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o1": {
+      "repr": "'name'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'score'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "88",
+      "type": "int"
+     },
+     "o5": {
+      "len": 2,
+      "pairs": [
+       [
+        "o1",
+        "o6"
+       ],
+       [
+        "o3",
+        "o9"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o6": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o8": {
+      "items": [
+       "o0",
+       "o5"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o9": {
+      "repr": "79",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "asha",
+        "ref": "o0"
+       },
+       {
+        "name": "ravi",
+        "ref": "o5"
+       },
+       {
+        "name": "rows",
+        "ref": "o8"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "len": 2,
+      "pairs": [
+       [
+        "o1",
+        "o2"
+       ],
+       [
+        "o3",
+        "o4"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o1": {
+      "repr": "'name'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'score'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "88",
+      "type": "int"
+     },
+     "o5": {
+      "len": 2,
+      "pairs": [
+       [
+        "o1",
+        "o6"
+       ],
+       [
+        "o3",
+        "o9"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o6": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o8": {
+      "items": [
+       "o0",
+       "o5"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o9": {
+      "repr": "79",
+      "type": "int"
+     }
+    },
+    "stdout": "{'name': 'Ravi', 'score': 79}\n"
+   }
+  ]
+ },
+ "set": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "seen",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3"
+      ],
+      "len": 3,
+      "type": "set"
+     },
+     "o1": {
+      "repr": "1",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "3",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "4",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "seen",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3"
+      ],
+      "len": 3,
+      "type": "set"
+     },
+     "o1": {
+      "repr": "1",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "3",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "4",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "seen",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3",
+       "o4"
+      ],
+      "len": 4,
+      "type": "set"
+     },
+     "o1": {
+      "repr": "1",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "3",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "4",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "5",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "seen",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3",
+       "o4"
+      ],
+      "len": 4,
+      "type": "set"
+     },
+     "o1": {
+      "repr": "1",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "3",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "4",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "5",
+      "type": "int"
+     }
+    },
+    "stdout": "4 True\n"
+   }
+  ]
+ },
+ "slice": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "letters",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3",
+       "o4",
+       "o5"
+      ],
+      "len": 5,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "'a'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'b'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'c'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'d'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "'e'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "letters",
+        "ref": "o0"
+       },
+       {
+        "name": "middle",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3",
+       "o4",
+       "o5"
+      ],
+      "len": 5,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "'a'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'b'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'c'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'d'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "'e'",
+      "type": "str"
+     },
+     "o6": {
+      "items": [
+       "o2",
+       "o3",
+       "o4"
+      ],
+      "len": 3,
+      "type": "list"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "letters",
+        "ref": "o0"
+       },
+       {
+        "name": "middle",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3",
+       "o4",
+       "o5"
+      ],
+      "len": 5,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "'a'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'b'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'c'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'d'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "'e'",
+      "type": "str"
+     },
+     "o6": {
+      "items": [
+       "o7",
+       "o3",
+       "o4"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'B'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "letters",
+        "ref": "o0"
+       },
+       {
+        "name": "middle",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3",
+       "o4",
+       "o5"
+      ],
+      "len": 5,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "'a'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'b'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'c'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'d'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "'e'",
+      "type": "str"
+     },
+     "o6": {
+      "items": [
+       "o7",
+       "o3",
+       "o4"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'B'",
+      "type": "str"
+     }
+    },
+    "stdout": "['a', 'b', 'c', 'd', 'e'] ['B', 'c', 'd']\n"
+   }
+  ]
+ },
+ "tuple": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "point",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o1": {
+      "repr": "3",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "4",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "point",
+        "ref": "o0"
+       },
+       {
+        "name": "x",
+        "ref": "o1"
+       },
+       {
+        "name": "y",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o1": {
+      "repr": "3",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "4",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "point",
+        "ref": "o0"
+       },
+       {
+        "name": "x",
+        "ref": "o1"
+       },
+       {
+        "name": "y",
+        "ref": "o2"
+       },
+       {
+        "name": "distance",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o1": {
+      "repr": "3",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "4",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "5.0",
+      "type": "float"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "point",
+        "ref": "o0"
+       },
+       {
+        "name": "x",
+        "ref": "o1"
+       },
+       {
+        "name": "y",
+        "ref": "o2"
+       },
+       {
+        "name": "distance",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o1": {
+      "repr": "3",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "4",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "5.0",
+      "type": "float"
+     }
+    },
+    "stdout": "5.0\n"
+   }
+  ]
+ }
+}

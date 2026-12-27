@@ -1,0 +1,9 @@
+{
+ "ifelse": "temperature = 31\nif temperature > 30:\n    advice = \"stay inside\"\nelif temperature > 20:\n    advice = \"go for a walk\"\nelse:\n    advice = \"take a jacket\"\nprint(advice)\n",
+ "logic": "age = 19\nhas_ticket = False\ncan_enter = age >= 18 and has_ticket\nshould_ask = age < 18 or not has_ticket\nprint(can_enter, should_ask)\n",
+ "for": "prices = [120, 45, 80]\ntotal = 0\nfor p in prices:\n    total = total + p\nprint(total)\n",
+ "range": "squares = []\nfor n in range(1, 5):\n    squares.append(n * n)\nprint(squares)\n",
+ "while": "balance = 1000\nyears = 0\nwhile balance < 1300:\n    balance = balance * 1.1\n    years = years + 1\nprint(years, round(balance))\n",
+ "break": "readings = [12, 15, -1, 18]\nclean = []\nfor r in readings:\n    if r < 0:\n        break\n    clean.append(r)\nprint(clean)\n",
+ "lab": "# Grade every mark, then count the passes.\nmarks = [91, 58, 74, 40, 66]\npasses = 0\nfor m in marks:\n    if m >= 60:\n        passes = passes + 1\nprint(passes, \"of\", len(marks), \"passed\")\n"
+}

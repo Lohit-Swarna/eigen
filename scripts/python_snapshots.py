@@ -4,7 +4,7 @@ For every src/chapters/*/snippets.json, runs each snippet through the same
 inspector that the browser uses (src/lib/python/inspector.py) and writes
 snapshots.json next to it. With --check, fails if a snapshots file is stale.
 """
-import glob, json, os, sys
+import glob, json, os, sys, tempfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ns = {}
@@ -15,7 +15,16 @@ check = '--check' in sys.argv
 stale = []
 for path in glob.glob(os.path.join(ROOT, 'src/chapters/*/snippets.json')):
     snippets = json.load(open(path))
-    result = {k: json.loads(trace(v)) for k, v in snippets.items()}
+    result = {}
+    for k, v in snippets.items():
+        # Run each program in an empty folder, so lessons that write files start clean.
+        here = os.getcwd()
+        with tempfile.TemporaryDirectory() as tmp:
+            os.chdir(tmp)
+            try:
+                result[k] = json.loads(trace(v))
+            finally:
+                os.chdir(here)
     out = os.path.join(os.path.dirname(path), 'snapshots.json')
     text = json.dumps(result, indent=1, sort_keys=True) + '\n'
     if check:

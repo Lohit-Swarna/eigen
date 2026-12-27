@@ -1,0 +1,2816 @@
+{
+ "class": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Account",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "class Account",
+      "type": "class"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Account",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "__init__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "owner",
+        "ref": "o2"
+       },
+       {
+        "name": "balance",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "class Account",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [],
+      "type": "Account"
+     },
+     "o2": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "500",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Account",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "__init__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "owner",
+        "ref": "o2"
+       },
+       {
+        "name": "balance",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "class Account",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "owner",
+        "o2"
+       ]
+      ],
+      "type": "Account"
+     },
+     "o2": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "500",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Account",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "__init__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "owner",
+        "ref": "o2"
+       },
+       {
+        "name": "balance",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "func": "__init__",
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "class Account",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "owner",
+        "o2"
+       ],
+       [
+        "balance",
+        "o3"
+       ]
+      ],
+      "type": "Account"
+     },
+     "o2": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "500",
+      "type": "int"
+     }
+    },
+    "returns": "None",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Account",
+        "ref": "o0"
+       },
+       {
+        "name": "mine",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 7,
+    "objects": {
+     "o0": {
+      "repr": "class Account",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "owner",
+        "o2"
+       ],
+       [
+        "balance",
+        "o3"
+       ]
+      ],
+      "type": "Account"
+     },
+     "o2": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "500",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Account",
+        "ref": "o0"
+       },
+       {
+        "name": "mine",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "class Account",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "owner",
+        "o2"
+       ],
+       [
+        "balance",
+        "o3"
+       ]
+      ],
+      "type": "Account"
+     },
+     "o2": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "500",
+      "type": "int"
+     }
+    },
+    "stdout": "Asha 500\n"
+   }
+  ]
+ },
+ "inherit": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Shape",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "class Shape",
+      "type": "class"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Shape",
+        "ref": "o0"
+       },
+       {
+        "name": "Square",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 12,
+    "objects": {
+     "o0": {
+      "repr": "class Shape",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "class Square",
+      "type": "class"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Shape",
+        "ref": "o0"
+       },
+       {
+        "name": "Square",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "__init__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o2"
+       },
+       {
+        "name": "side",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 7,
+    "objects": {
+     "o0": {
+      "repr": "class Shape",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "class Square",
+      "type": "class"
+     },
+     "o2": {
+      "fields": [],
+      "type": "Square"
+     },
+     "o3": {
+      "repr": "3",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Shape",
+        "ref": "o0"
+       },
+       {
+        "name": "Square",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "__init__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o2"
+       },
+       {
+        "name": "side",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "func": "__init__",
+    "line": 7,
+    "objects": {
+     "o0": {
+      "repr": "class Shape",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "class Square",
+      "type": "class"
+     },
+     "o2": {
+      "fields": [
+       [
+        "side",
+        "o3"
+       ]
+      ],
+      "type": "Square"
+     },
+     "o3": {
+      "repr": "3",
+      "type": "int"
+     }
+    },
+    "returns": "None",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Shape",
+        "ref": "o0"
+       },
+       {
+        "name": "Square",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "describe()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "class Shape",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "class Square",
+      "type": "class"
+     },
+     "o2": {
+      "fields": [
+       [
+        "side",
+        "o3"
+       ]
+      ],
+      "type": "Square"
+     },
+     "o3": {
+      "repr": "3",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Shape",
+        "ref": "o0"
+       },
+       {
+        "name": "Square",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "describe()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o2"
+       }
+      ]
+     },
+     {
+      "name": "area()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 10,
+    "objects": {
+     "o0": {
+      "repr": "class Shape",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "class Square",
+      "type": "class"
+     },
+     "o2": {
+      "fields": [
+       [
+        "side",
+        "o3"
+       ]
+      ],
+      "type": "Square"
+     },
+     "o3": {
+      "repr": "3",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Shape",
+        "ref": "o0"
+       },
+       {
+        "name": "Square",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "describe()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o2"
+       }
+      ]
+     },
+     {
+      "name": "area()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "func": "area",
+    "line": 10,
+    "objects": {
+     "o0": {
+      "repr": "class Shape",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "class Square",
+      "type": "class"
+     },
+     "o2": {
+      "fields": [
+       [
+        "side",
+        "o3"
+       ]
+      ],
+      "type": "Square"
+     },
+     "o3": {
+      "repr": "3",
+      "type": "int"
+     }
+    },
+    "returns": "9",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Shape",
+        "ref": "o0"
+       },
+       {
+        "name": "Square",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "describe()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "func": "describe",
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "class Shape",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "class Square",
+      "type": "class"
+     },
+     "o2": {
+      "fields": [
+       [
+        "side",
+        "o3"
+       ]
+      ],
+      "type": "Square"
+     },
+     "o3": {
+      "repr": "3",
+      "type": "int"
+     }
+    },
+    "returns": "'a shape with area 9'",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Shape",
+        "ref": "o0"
+       },
+       {
+        "name": "Square",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "class Shape",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "class Square",
+      "type": "class"
+     }
+    },
+    "stdout": "a shape with area 9\n"
+   }
+  ]
+ },
+ "lab": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 2,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Student",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 13,
+    "objects": {
+     "o0": {
+      "repr": "class Student",
+      "type": "class"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Student",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "__init__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "name",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "class Student",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [],
+      "type": "Student"
+     },
+     "o2": {
+      "repr": "'Ravi'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Student",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "__init__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "name",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "class Student",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "name",
+        "o2"
+       ]
+      ],
+      "type": "Student"
+     },
+     "o2": {
+      "repr": "'Ravi'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Student",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "__init__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "name",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "func": "__init__",
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "class Student",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "name",
+        "o2"
+       ],
+       [
+        "marks",
+        "o3"
+       ]
+      ],
+      "type": "Student"
+     },
+     "o2": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o3": {
+      "items": [],
+      "len": 0,
+      "type": "list"
+     }
+    },
+    "returns": "None",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Student",
+        "ref": "o0"
+       },
+       {
+        "name": "s",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 14,
+    "objects": {
+     "o0": {
+      "repr": "class Student",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "name",
+        "o2"
+       ],
+       [
+        "marks",
+        "o3"
+       ]
+      ],
+      "type": "Student"
+     },
+     "o2": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o3": {
+      "items": [],
+      "len": 0,
+      "type": "list"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Student",
+        "ref": "o0"
+       },
+       {
+        "name": "s",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "add()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "mark",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 8,
+    "objects": {
+     "o0": {
+      "repr": "class Student",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "name",
+        "o2"
+       ],
+       [
+        "marks",
+        "o3"
+       ]
+      ],
+      "type": "Student"
+     },
+     "o2": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o3": {
+      "items": [],
+      "len": 0,
+      "type": "list"
+     },
+     "o4": {
+      "repr": "70",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Student",
+        "ref": "o0"
+       },
+       {
+        "name": "s",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "add()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "mark",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "func": "add",
+    "line": 8,
+    "objects": {
+     "o0": {
+      "repr": "class Student",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "name",
+        "o2"
+       ],
+       [
+        "marks",
+        "o3"
+       ]
+      ],
+      "type": "Student"
+     },
+     "o2": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o3": {
+      "items": [
+       "o4"
+      ],
+      "len": 1,
+      "type": "list"
+     },
+     "o4": {
+      "repr": "70",
+      "type": "int"
+     }
+    },
+    "returns": "None",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Student",
+        "ref": "o0"
+       },
+       {
+        "name": "s",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 15,
+    "objects": {
+     "o0": {
+      "repr": "class Student",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "name",
+        "o2"
+       ],
+       [
+        "marks",
+        "o3"
+       ]
+      ],
+      "type": "Student"
+     },
+     "o2": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o3": {
+      "items": [
+       "o4"
+      ],
+      "len": 1,
+      "type": "list"
+     },
+     "o4": {
+      "repr": "70",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Student",
+        "ref": "o0"
+       },
+       {
+        "name": "s",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "add()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "mark",
+        "ref": "o5"
+       }
+      ]
+     }
+    ],
+    "line": 8,
+    "objects": {
+     "o0": {
+      "repr": "class Student",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "name",
+        "o2"
+       ],
+       [
+        "marks",
+        "o3"
+       ]
+      ],
+      "type": "Student"
+     },
+     "o2": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o3": {
+      "items": [
+       "o4"
+      ],
+      "len": 1,
+      "type": "list"
+     },
+     "o4": {
+      "repr": "70",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "84",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Student",
+        "ref": "o0"
+       },
+       {
+        "name": "s",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "add()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "mark",
+        "ref": "o5"
+       }
+      ]
+     }
+    ],
+    "func": "add",
+    "line": 8,
+    "objects": {
+     "o0": {
+      "repr": "class Student",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "name",
+        "o2"
+       ],
+       [
+        "marks",
+        "o3"
+       ]
+      ],
+      "type": "Student"
+     },
+     "o2": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o3": {
+      "items": [
+       "o4",
+       "o5"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o4": {
+      "repr": "70",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "84",
+      "type": "int"
+     }
+    },
+    "returns": "None",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Student",
+        "ref": "o0"
+       },
+       {
+        "name": "s",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 16,
+    "objects": {
+     "o0": {
+      "repr": "class Student",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "name",
+        "o2"
+       ],
+       [
+        "marks",
+        "o3"
+       ]
+      ],
+      "type": "Student"
+     },
+     "o2": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o3": {
+      "items": [
+       "o4",
+       "o5"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o4": {
+      "repr": "70",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "84",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Student",
+        "ref": "o0"
+       },
+       {
+        "name": "s",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "average()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 11,
+    "objects": {
+     "o0": {
+      "repr": "class Student",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "name",
+        "o2"
+       ],
+       [
+        "marks",
+        "o3"
+       ]
+      ],
+      "type": "Student"
+     },
+     "o2": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o3": {
+      "items": [
+       "o4",
+       "o5"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o4": {
+      "repr": "70",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "84",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Student",
+        "ref": "o0"
+       },
+       {
+        "name": "s",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "average()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "func": "average",
+    "line": 11,
+    "objects": {
+     "o0": {
+      "repr": "class Student",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "name",
+        "o2"
+       ],
+       [
+        "marks",
+        "o3"
+       ]
+      ],
+      "type": "Student"
+     },
+     "o2": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o3": {
+      "items": [
+       "o4",
+       "o5"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o4": {
+      "repr": "70",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "84",
+      "type": "int"
+     }
+    },
+    "returns": "77.0",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Student",
+        "ref": "o0"
+       },
+       {
+        "name": "s",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "class Student",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "name",
+        "o2"
+       ],
+       [
+        "marks",
+        "o3"
+       ]
+      ],
+      "type": "Student"
+     },
+     "o2": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o3": {
+      "items": [
+       "o4",
+       "o5"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o4": {
+      "repr": "70",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "84",
+      "type": "int"
+     }
+    },
+    "stdout": "Ravi 77.0\n"
+   }
+  ]
+ },
+ "method": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Account",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 9,
+    "objects": {
+     "o0": {
+      "repr": "class Account",
+      "type": "class"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Account",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "__init__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "owner",
+        "ref": "o2"
+       },
+       {
+        "name": "balance",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "class Account",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [],
+      "type": "Account"
+     },
+     "o2": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "500",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Account",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "__init__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "owner",
+        "ref": "o2"
+       },
+       {
+        "name": "balance",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "class Account",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "owner",
+        "o2"
+       ]
+      ],
+      "type": "Account"
+     },
+     "o2": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "500",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Account",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "__init__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "owner",
+        "ref": "o2"
+       },
+       {
+        "name": "balance",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "func": "__init__",
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "class Account",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "owner",
+        "o2"
+       ],
+       [
+        "balance",
+        "o3"
+       ]
+      ],
+      "type": "Account"
+     },
+     "o2": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "500",
+      "type": "int"
+     }
+    },
+    "returns": "None",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Account",
+        "ref": "o0"
+       },
+       {
+        "name": "mine",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 10,
+    "objects": {
+     "o0": {
+      "repr": "class Account",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "owner",
+        "o2"
+       ],
+       [
+        "balance",
+        "o3"
+       ]
+      ],
+      "type": "Account"
+     },
+     "o2": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "500",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Account",
+        "ref": "o0"
+       },
+       {
+        "name": "mine",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "deposit()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "amount",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 7,
+    "objects": {
+     "o0": {
+      "repr": "class Account",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "owner",
+        "o2"
+       ],
+       [
+        "balance",
+        "o3"
+       ]
+      ],
+      "type": "Account"
+     },
+     "o2": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "500",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "250",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Account",
+        "ref": "o0"
+       },
+       {
+        "name": "mine",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "deposit()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "amount",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "func": "deposit",
+    "line": 7,
+    "objects": {
+     "o0": {
+      "repr": "class Account",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "owner",
+        "o2"
+       ],
+       [
+        "balance",
+        "o5"
+       ]
+      ],
+      "type": "Account"
+     },
+     "o2": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "250",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "750",
+      "type": "int"
+     }
+    },
+    "returns": "None",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Account",
+        "ref": "o0"
+       },
+       {
+        "name": "mine",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 11,
+    "objects": {
+     "o0": {
+      "repr": "class Account",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "owner",
+        "o2"
+       ],
+       [
+        "balance",
+        "o5"
+       ]
+      ],
+      "type": "Account"
+     },
+     "o2": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "750",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Account",
+        "ref": "o0"
+       },
+       {
+        "name": "mine",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "class Account",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "owner",
+        "o2"
+       ],
+       [
+        "balance",
+        "o5"
+       ]
+      ],
+      "type": "Account"
+     },
+     "o2": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "750",
+      "type": "int"
+     }
+    },
+    "stdout": "750\n"
+   }
+  ]
+ },
+ "two": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Point",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "class Point",
+      "type": "class"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Point",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "__init__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "x",
+        "ref": "o2"
+       },
+       {
+        "name": "y",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "class Point",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [],
+      "type": "Point"
+     },
+     "o2": {
+      "repr": "1",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "2",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Point",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "__init__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "x",
+        "ref": "o2"
+       },
+       {
+        "name": "y",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "class Point",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "x",
+        "o2"
+       ]
+      ],
+      "type": "Point"
+     },
+     "o2": {
+      "repr": "1",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "2",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Point",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "__init__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "x",
+        "ref": "o2"
+       },
+       {
+        "name": "y",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "func": "__init__",
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "class Point",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "x",
+        "o2"
+       ],
+       [
+        "y",
+        "o3"
+       ]
+      ],
+      "type": "Point"
+     },
+     "o2": {
+      "repr": "1",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "2",
+      "type": "int"
+     }
+    },
+    "returns": "None",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Point",
+        "ref": "o0"
+       },
+       {
+        "name": "a",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 7,
+    "objects": {
+     "o0": {
+      "repr": "class Point",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "x",
+        "o2"
+       ],
+       [
+        "y",
+        "o3"
+       ]
+      ],
+      "type": "Point"
+     },
+     "o2": {
+      "repr": "1",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "2",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Point",
+        "ref": "o0"
+       },
+       {
+        "name": "a",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "__init__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o4"
+       },
+       {
+        "name": "x",
+        "ref": "o5"
+       },
+       {
+        "name": "y",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "class Point",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "x",
+        "o2"
+       ],
+       [
+        "y",
+        "o3"
+       ]
+      ],
+      "type": "Point"
+     },
+     "o2": {
+      "repr": "1",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "2",
+      "type": "int"
+     },
+     "o4": {
+      "fields": [],
+      "type": "Point"
+     },
+     "o5": {
+      "repr": "4",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "6",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Point",
+        "ref": "o0"
+       },
+       {
+        "name": "a",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "__init__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o4"
+       },
+       {
+        "name": "x",
+        "ref": "o5"
+       },
+       {
+        "name": "y",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "class Point",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "x",
+        "o2"
+       ],
+       [
+        "y",
+        "o3"
+       ]
+      ],
+      "type": "Point"
+     },
+     "o2": {
+      "repr": "1",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "2",
+      "type": "int"
+     },
+     "o4": {
+      "fields": [
+       [
+        "x",
+        "o5"
+       ]
+      ],
+      "type": "Point"
+     },
+     "o5": {
+      "repr": "4",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "6",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Point",
+        "ref": "o0"
+       },
+       {
+        "name": "a",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "__init__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o4"
+       },
+       {
+        "name": "x",
+        "ref": "o5"
+       },
+       {
+        "name": "y",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "func": "__init__",
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "class Point",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "x",
+        "o2"
+       ],
+       [
+        "y",
+        "o3"
+       ]
+      ],
+      "type": "Point"
+     },
+     "o2": {
+      "repr": "1",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "2",
+      "type": "int"
+     },
+     "o4": {
+      "fields": [
+       [
+        "x",
+        "o5"
+       ],
+       [
+        "y",
+        "o6"
+       ]
+      ],
+      "type": "Point"
+     },
+     "o5": {
+      "repr": "4",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "6",
+      "type": "int"
+     }
+    },
+    "returns": "None",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Point",
+        "ref": "o0"
+       },
+       {
+        "name": "a",
+        "ref": "o1"
+       },
+       {
+        "name": "b",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 8,
+    "objects": {
+     "o0": {
+      "repr": "class Point",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "x",
+        "o2"
+       ],
+       [
+        "y",
+        "o3"
+       ]
+      ],
+      "type": "Point"
+     },
+     "o2": {
+      "repr": "1",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "2",
+      "type": "int"
+     },
+     "o4": {
+      "fields": [
+       [
+        "x",
+        "o5"
+       ],
+       [
+        "y",
+        "o6"
+       ]
+      ],
+      "type": "Point"
+     },
+     "o5": {
+      "repr": "4",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "6",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Point",
+        "ref": "o0"
+       },
+       {
+        "name": "a",
+        "ref": "o1"
+       },
+       {
+        "name": "b",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 9,
+    "objects": {
+     "o0": {
+      "repr": "class Point",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "x",
+        "o2"
+       ],
+       [
+        "y",
+        "o3"
+       ]
+      ],
+      "type": "Point"
+     },
+     "o2": {
+      "repr": "1",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "2",
+      "type": "int"
+     },
+     "o4": {
+      "fields": [
+       [
+        "x",
+        "o7"
+       ],
+       [
+        "y",
+        "o6"
+       ]
+      ],
+      "type": "Point"
+     },
+     "o6": {
+      "repr": "6",
+      "type": "int"
+     },
+     "o7": {
+      "repr": "5",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Point",
+        "ref": "o0"
+       },
+       {
+        "name": "a",
+        "ref": "o1"
+       },
+       {
+        "name": "b",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "class Point",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "x",
+        "o2"
+       ],
+       [
+        "y",
+        "o3"
+       ]
+      ],
+      "type": "Point"
+     },
+     "o2": {
+      "repr": "1",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "2",
+      "type": "int"
+     },
+     "o4": {
+      "fields": [
+       [
+        "x",
+        "o7"
+       ],
+       [
+        "y",
+        "o6"
+       ]
+      ],
+      "type": "Point"
+     },
+     "o6": {
+      "repr": "6",
+      "type": "int"
+     },
+     "o7": {
+      "repr": "5",
+      "type": "int"
+     }
+    },
+    "stdout": "1 5\n"
+   }
+  ]
+ }
+}
