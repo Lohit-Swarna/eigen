@@ -12,6 +12,15 @@ export interface DevlogEntry {
 export const devlog: DevlogEntry[] = [
   {
     date: '2026-12-27',
+    title: 'Dark mode',
+    lessons: [],
+    notes: [
+      'A dark theme with a switch in the header; it follows the device until the reader picks, and remembers the pick.',
+      'Figures stay printed on light paper in both modes, like plates in a book.',
+    ],
+  },
+  {
+    date: '2026-12-27',
     title: 'Manifold becomes Eigen',
     lessons: [],
     notes: [

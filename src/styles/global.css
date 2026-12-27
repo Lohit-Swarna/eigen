@@ -25,6 +25,59 @@
   color-scheme: light;
 }
 
+/* ---------- dark mode ----------
+ * Warm near-black paper and soft ink; the signal colour brightens a little.
+ * Figures stay printed on light paper (the plates below), like plates in a
+ * book, because their drawings are made for paper. */
+:root[data-theme='dark'] {
+  --paper: #141310;
+  --paper-2: #1b1a16;
+  --paper-3: #26241f;
+  --ink: #ece7da;
+  --ink-2: #bdb7a8;
+  --ink-3: #8a8477;
+  --rule: #34312a;
+  --vermilion: #e0623c;
+  --indigo: #93a6d9;
+  --ochre: #d6a447;
+  --sage: #93b88d;
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --paper: #141310;
+    --paper-2: #1b1a16;
+    --paper-3: #26241f;
+    --ink: #ece7da;
+    --ink-2: #bdb7a8;
+    --ink-3: #8a8477;
+    --rule: #34312a;
+    --vermilion: #e0623c;
+    --indigo: #93a6d9;
+    --ochre: #d6a447;
+    --sage: #93b88d;
+    color-scheme: dark;
+  }
+}
+/* Plates: every figure keeps the light palette in both modes. */
+.figure-frame, .plate, .fig2d, .stepper, .stepper-fig {
+  --paper: #f2efe7;
+  --paper-2: #faf8f3;
+  --paper-3: #e8e4d8;
+  --ink: #17160f;
+  --ink-2: #4a4740;
+  --ink-3: #86827a;
+  --rule: #d4cfc1;
+  --vermilion: #c8401c;
+  --indigo: #263a6b;
+  --ochre: #a97617;
+  --sage: #557352;
+  color: var(--ink);
+  color-scheme: light;
+}
+.theme-toggle { display: inline-grid; place-items: center; width: 30px; height: 30px; padding: 0; border: 1px solid transparent; background: none; color: var(--ink-2); }
+.theme-toggle:hover { color: var(--vermilion); border-color: var(--rule); }
+
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition: none !important; animation: none !important; } }

@@ -6,7 +6,7 @@ Eigen is a visual school for data science, AI and quantum computing. Its first b
 
 Contents: **provisional**. Structure taken from the publisher's description of the 4 Books in 1 edition. Topics carry no chapter numbers until the printed table of contents is checked (see docs/BOOK_CONTENTS.md).
 
-**28** of **28** topics have a lesson · **10** log entries
+**28** of **28** topics have a lesson · **11** log entries
 
 ## Next to build
 
@@ -86,6 +86,11 @@ Separate from the book. Data: `src/data/tracks.ts`; lessons: `src/tracks/<track>
 | Swift | planned | prepared step-through | — |
 
 ## Daily development log
+
+### 2026-12-27 · Dark mode
+
+- A dark theme with a switch in the header; it follows the device until the reader picks, and remembers the pick.
+- Figures stay printed on light paper in both modes, like plates in a book.
 
 ### 2026-12-27 · Manifold becomes Eigen
 

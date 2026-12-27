@@ -49,7 +49,7 @@ export async function renderGoogleButton(el: HTMLElement, width: number, onToken
     use_fedcm_for_button: true,
     callback: (r: { credential?: string }) => r.credential && onToken(r.credential, raw),
   })
-  id.renderButton(el, { type: 'standard', theme: 'outline', size: 'large', text: 'continue_with', shape: 'rectangular', logo_alignment: 'left', width })
+  id.renderButton(el, { type: 'standard', theme: document.documentElement.dataset.theme === 'dark' || (!document.documentElement.dataset.theme && matchMedia('(prefers-color-scheme: dark)').matches) ? 'filled_black' : 'outline', size: 'large', text: 'continue_with', shape: 'rectangular', logo_alignment: 'left', width })
   return true
 }
 

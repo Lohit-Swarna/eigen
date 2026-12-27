@@ -63,3 +63,7 @@ Figures import the same values from `src/lib/palette.ts`. Series order: vermilio
 ## Don't
 
 Gradients, glows, bloom, neon, star fields, glassmorphism, rounded cards, drop shadows, emoji, stock icons, hover lifts, decorative particles, more than one accent colour, centred hero layouts with a gradient button.
+
+## Dark mode
+
+A warm near-black page with soft ink (`:root[data-theme='dark']` in global.css, or the device setting when the reader hasn't chosen). Figures stay on light paper in both modes: `.figure-frame`, `.plate`, `.fig2d` and `.stepper` reset the palette to the light values, so drawings made with `src/lib/palette.ts` never need a second version. UI outside figures must use the CSS variables, never palette hex values.

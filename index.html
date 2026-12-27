@@ -8,6 +8,13 @@
     <meta name="description" content="Eigen is a visual school for data science, AI, machine learning, deep learning and quantum computing: illustrated lessons with live figures and Python that runs in the browser." />
     <meta property="og:title" content="Eigen · A visual school for data science, AI and quantum computing" />
     <meta property="og:description" content="Illustrated, interactive lessons for every topic of Data Science for Beginners." />
+    <meta name="theme-color" content="#f2efe7" />
+    <script>
+      try {
+        var t = localStorage.getItem('eigen-theme')
+        if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t
+      } catch (e) {}
+    </script>
     <title>Eigen · A visual school for data science, AI and quantum computing</title>
   </head>
   <body>

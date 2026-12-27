@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
 import { Mark } from './Mark'
+import { ThemeToggle } from './ThemeToggle'
 import { accountsEnabled } from '../lib/account/client'
 import { useAccount } from '../lib/account/store'
 
@@ -53,6 +54,7 @@ export function SiteHeader() {
           About
         </NavLink>
         <AccountLink />
+        <ThemeToggle />
       </nav>
       {inChapter && <span className="read-progress" style={{ width: `${progress * 100}%` }} aria-hidden="true" />}
     </header>

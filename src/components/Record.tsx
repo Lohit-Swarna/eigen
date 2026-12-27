@@ -90,7 +90,7 @@ export function Record() {
         ))}
       </div>
       <p style={{ color: 'var(--ink-3)', fontSize: 14 }}>
-        Your record stays in this browser and is never sent anywhere.{' '}
+        Your record is kept in this browser, and saved to your account when you sign in.{' '}
         <button
           className="btn small"
           onClick={() => {
