@@ -169,7 +169,7 @@ export function PythonLab({ initial }: { initial: string }) {
           }
         }} />
         <div className="code-bar">
-          <span>{status === 'loading' ? 'Starting Python in your browser (about 13 MB, only the first time)…' : status === 'running' ? 'Running…' : status === 'error' ? msg : 'Real Python 3, running in this page. Ctrl + Enter to run.'}</span>
+          <span>{status === 'loading' ? 'Starting Python…' : status === 'running' ? 'Running…' : status === 'error' ? msg : 'Real Python 3, running in this page. Ctrl + Enter to run.'}</span>
           <button className="btn small solid" onClick={run} disabled={status === 'loading' || status === 'running'}>
             Run →
           </button>

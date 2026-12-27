@@ -162,7 +162,7 @@ function Code({ item, onAnswer }: { item: Extract<PracticeItem, { kind: 'python'
     <div className="code problem-code">
       <Editor value={code} onChange={setCode} onRun={check} label={`${LANG[item.kind]} answer`} />
       <div className="code-bar">
-        <span>{busy ? (item.kind === 'python' ? 'Checking… (Python loads the first time)' : 'Checking…') : 'Ctrl + Enter to check.'}</span>
+        <span>{busy ? (item.kind === 'python' ? 'Checking…' : 'Checking…') : 'Ctrl + Enter to check.'}</span>
         <span style={{ display: 'flex', gap: 8 }}>
           {item.hint && (
             <button className="btn small" onClick={() => setHint(true)}>

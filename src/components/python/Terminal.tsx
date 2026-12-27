@@ -20,7 +20,7 @@ export function Terminal({ title, lines }: { title: string; lines: TermLine[] })
     return () => window.clearTimeout(id)
   }, [shown, lines])
   return (
-    <div style={{ height: '100%', display: 'flex', flexDirection: 'column', fontFamily: 'var(--mono)', fontSize: 15 }}>
+    <div className="term" style={{ height: '100%', display: 'flex', flexDirection: 'column', fontFamily: 'var(--mono)', fontSize: 15 }}>
       <div className="code-bar" style={{ borderTop: 0, borderBottom: '1px solid var(--rule)' }}>
         <span>{title}</span>
       </div>

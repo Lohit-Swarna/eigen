@@ -501,7 +501,7 @@ input[type='range']:hover::-webkit-slider-thumb { background: var(--vermilion); 
 .pic-head .lede { font-size: 21px; color: var(--ink-2); max-width: 40rem; margin: 0; }
 .pic-scene { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--gutter); padding: 56px 0; border-bottom: 1px solid var(--rule); align-items: start; }
 .pic-stage { position: sticky; top: calc(var(--header-h) + 20px); }
-.pic-stage, .pic-lab-frame {
+.pic-canvas {
   --paper: #f2efe7; --paper-2: #faf8f3; --paper-3: #e8e4d8; --ink: #17160f; --ink-2: #4a4740; --ink-3: #86827a; --rule: #d4cfc1; --vermilion: #c8401c; --indigo: #263a6b; --ochre: #a97617; --sage: #557352;
   color: var(--ink); color-scheme: light;
 }
@@ -509,7 +509,6 @@ input[type='range']:hover::-webkit-slider-thumb { background: var(--vermilion); 
 .pic-svg { display: block; width: 100%; height: auto; }
 .kit-move { transition: transform .7s cubic-bezier(.2,.7,.2,1), opacity .45s; transform-box: view-box; }
 .pic-note { display: flex; gap: 12px; align-items: baseline; padding: 10px 2px 0; font-family: var(--sans); font-size: 15px; color: var(--ink); min-height: 2.6em; }
-.pic-stage .pic-note { color: var(--ink); }
 .pic-count { font-family: var(--mono); font-size: 12px; color: var(--ink-3); }
 .pic-tabs { display: flex; gap: 0; margin-bottom: 8px; font-family: var(--sans); font-size: 13px; }
 .pic-tabs button { background: none; border: 0; border-bottom: 1px solid transparent; padding: 4px 12px 6px 0; margin-right: 12px; color: var(--ink-3); }
@@ -608,3 +607,9 @@ input[type='range']:hover::-webkit-slider-thumb { background: var(--vermilion); 
 .w3-bubble { background: #faf8f3; border: 1px solid #17160f; padding: 4px 10px; font-family: var(--mono); font-size: 14px; }
 .w3-label.gone { opacity: 0; } .w3-label { transition: opacity .4s; }
 .w3-value.on-dark { color: #faf8f3; }
+
+/* Terminals go dark in dark mode, with light text */
+:root[data-theme='dark'] .term { --paper: #0f0e0b; --paper-2: #0f0e0b; --ink: #ece7da; --ink-2: #cfc9ba; --ink-3: #9a9384; --rule: #34312a; --vermilion: #ff7a52; background: #0f0e0b; color: #ece7da; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) .term { --paper: #0f0e0b; --paper-2: #0f0e0b; --ink: #ece7da; --ink-2: #cfc9ba; --ink-3: #9a9384; --rule: #34312a; --vermilion: #ff7a52; background: #0f0e0b; color: #ece7da; }
+}
