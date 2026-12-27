@@ -8,6 +8,14 @@ Contents: **provisional**. Structure taken from the publisher's description of t
 
 **28** of **28** topics have a lesson · **7** log entries
 
+## Next to build
+
+Every book topic has a lesson. Daily work now alternates (see docs/ADDING_A_CHAPTER.md, “When every topic has a lesson”):
+
+1. **A new track lesson.** The track with fewest lessons is **Python** (2). Next track to open: **TypeScript**.
+2. **Deepen a book lesson.** Add checks, exercises or a clearer figure to the oldest lesson that lacks a Check yourself section.
+3. **Chapter numbers.** As soon as photos of the printed contents arrive, follow docs/BOOK_CONTENTS.md to verify topics and add chapter numbers.
+
 ## Contents and status
 
 ### Book I · Python for Beginners
@@ -57,6 +65,25 @@ Contents: **provisional**. Structure taken from the publisher's description of t
 | 4 | Seven key algorithms and models | done | Key algorithms, side by side (`src/chapters/key-algorithms`) | 2026-12-27 |
 | 5 | Data aggregation and databases | done | Aggregation and databases (`src/chapters/aggregation-and-databases`) | 2026-12-27 |
 | 6 | Nine data mining techniques | done | Data mining techniques (`src/chapters/data-mining`) | 2026-12-27 |
+
+## Language tracks
+
+Separate from the book. Data: `src/data/tracks.ts`; lessons: `src/tracks/<track>/<lesson>.tsx`. How to add one: docs/ADDING_A_CHAPTER.md, “Adding a track lesson”.
+
+| Track | Status | Code | Lessons |
+| --- | --- | --- | --- |
+| Python | open | runs in the page | Cleaning names from a sign-up form (`text-cleaning`)<br>Counting votes with dictionaries (`counting-with-dicts`) |
+| SQL | open | runs in the page | Reading a railway timetable (`finding-trains`)<br>Orders, customers and joins (`joining-orders`) |
+| JavaScript | open | runs in the page | A shopping cart that adds itself up (`cart-totals`)<br>Waiting without freezing (`waiting-for-food`) |
+| Rust | open | prepared step-through | Ownership: one book, one borrower (`ownership`)<br>Maybe there’s a booking: Option and Result (`maybe-and-errors`) |
+| Go | open | prepared step-through | Two clerks, one queue: goroutines and channels (`ticket-counter`)<br>A payment that can fail: structs and errors (`payments`) |
+| TypeScript | planned | runs in the page | — |
+| Java | planned | prepared step-through | — |
+| C | planned | prepared step-through | — |
+| C++ | planned | prepared step-through | — |
+| R | planned | prepared step-through | — |
+| Kotlin | planned | prepared step-through | — |
+| Swift | planned | prepared step-through | — |
 
 ## Daily development log
 

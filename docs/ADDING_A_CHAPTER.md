@@ -90,3 +90,39 @@ Confirm the "Build and deploy to GitHub Pages" run succeeded (`gh api "repos/Loh
 ## When the printed contents arrive
 
 Update `src/data/curriculum.ts` to match the printed table of contents exactly (rename or split topics, add chapter numbers to titles if useful), set `book.contentsVerified = true`, update `docs/BOOK_CONTENTS.md`, keep existing lesson ids, then run `npm run progress`.
+
+## Quick checks and practice (every lesson)
+
+- Book lessons end with **Check yourself**: pass `checks={[{ question, options, answer, explain }]}` to `ChapterShell`. Two or three per lesson. They are recorded in the reader's browser and count toward marks.
+- Track lessons end with **Practice**: pass `practice={[…]}` (see `src/components/Practice.tsx`). Kinds:
+  - `choose`: predict the output or pick the right statement (works for every language).
+  - `lines`: click the line with the bug.
+  - `python` / `js`: the reader writes code; each test is an expression evaluated after their program (`{ expr, expect }`) or the printed output (`{ stdout }`). Python runs in Pyodide, JavaScript in a sandboxed worker.
+  - `sql`: the reader's query is compared with a reference query on the same setup (`ordered: true` when row order matters).
+- **Verify every graded answer before shipping**: run a correct solution against the tests (Python: exec `CHECKER` from `src/lib/python/runtime.ts` with `python3`; SQL and JS: `node` with `sql.js` and an `AsyncFunction`, as the runners do), and check that a wrong one fails.
+
+## When every topic has a lesson
+
+All 28 book topics are live, so `docs/PROGRESS.md` no longer names a book topic. Each day, do **one** of these, in this order of preference:
+
+1. **A new track lesson** for the track with the fewest lessons (PROGRESS.md names it), or open the next planned track. See “Adding a track lesson” below.
+2. **Deepen a book lesson**: the oldest lesson without a `checks` section gets 2–3 checks; or a figure that's unclear gets fixed. Don't rebuild a finished lesson.
+3. **Chapter numbers**: when photos of the printed contents arrive, do “When the printed contents arrive” above first, before anything else.
+
+## Adding a track lesson
+
+Language tracks are separate from the book: never attribute them to it. Data lives in `src/data/tracks.ts`; each lesson is one file, `src/tracks/<track>/<lesson-id>.tsx`, discovered automatically and routed at `#/track/<track>/<lesson-id>`.
+
+**The format (keep it; it's what makes the tracks different from tutorial sites):**
+1. Open on a **real situation**, set in everyday life: a railway counter, a delivery app, a class election, a wallet payment. The `world` field says it in one line.
+2. **Draw the language's idea** before the syntax: memory boxes (`MemoryBoxes`), lanes, flowing items. One vermilion highlight for what changed.
+3. **Run it**:
+   - Python: snippets in `src/tracks/python/<lesson>.snippets.json` → `python3 scripts/python_snapshots.py` → `traced(...)` + `PythonLab`.
+   - SQL: `SqlLab` with a setup script (`autorun` for figures).
+   - JavaScript: `JsLab` (sandboxed worker, top-level `await` works).
+   - Compiled languages (Rust, Go, and planned Java, C, C++, Kotlin, Swift): `StepThrough` with prepared steps `{ line, note, out, error? }` and a `draw(i)` figure. Every step must match what the real compiler or program does: if you can't run the language here, keep programs small enough to check by reading, and say “one possible run” wherever output order isn't fixed.
+4. **Practice**: 3–4 problems, mixing predict, find-the-line and (where runnable) write-the-code. Verify answers as above.
+
+Wrap the lesson in `TrackShell track="<id>" lesson="<lesson-id>"`, add `{ id, title, world, summary, minutes, released }` to that track's `lessons` in `src/data/tracks.ts`, add a devlog entry (lesson ids as `track/<track>/<lesson-id>`), then `npm run progress`, test, build, ship as above.
+
+To open a planned track: set its `status: 'open'`, write a `runNote`, add its first two lessons, add its glyph to `GLYPH` in `src/components/Record.tsx`, and add its keywords to `highlightAs` in `src/components/python/highlight.tsx`.

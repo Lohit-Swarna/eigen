@@ -19,3 +19,9 @@ Manifold is a visual companion to Andrew Park's *Data Science for Beginners*. Th
 - Predict-then-run questions inside lessons, and exercise checking for the Python exercises.
 - Local reading progress on the contents page.
 - A print stylesheet so any lesson can be printed as a handout.
+
+## Status, 27 Dec 2026
+
+- **The book:** every one of the 28 topics has a lesson. Next for the book: chapter numbers once the printed contents are checked, then more checks and exercises per lesson.
+- **Language tracks:** Python, SQL, JavaScript, Rust and Go are open with two lessons each. Planned next: TypeScript, Java, C, C++, R, Kotlin, Swift. Aim for 6–8 lessons per open track before opening many new ones.
+- **Reading record:** progress, streaks, quick checks, practice problems and marks, all kept in the reader's browser.

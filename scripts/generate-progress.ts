@@ -5,6 +5,7 @@
 import { writeFileSync } from 'node:fs'
 import { book, parts, topics, type Topic } from '../src/data/curriculum.ts'
 import { devlog } from '../src/data/devlog.ts'
+import { tracks } from '../src/data/tracks.ts'
 
 const live = topics.filter((x) => x.status === 'live')
 const nextTopic = topics.find((x) => x.status === 'next') ?? topics.find((x) => x.status === 'planned')
@@ -26,12 +27,21 @@ lines.push(
 lines.push('')
 lines.push(`**${live.length}** of **${topics.length}** topics have a lesson · **${devlog.length}** log entries`)
 lines.push('')
+const openTracks = tracks.filter((t) => t.status === 'open')
+const thinnest = [...openTracks].sort((a, b) => a.lessons.length - b.lessons.length)[0]
+const nextPlanned = tracks.find((t) => t.status === 'planned')
+lines.push('## Next to build')
+lines.push('')
 if (nextTopic) {
-  lines.push('## Next to build')
-  lines.push('')
   lines.push(`Book ${numeral(nextTopic)}, topic ${indexIn(nextTopic)}: **${nextTopic.title}** (topic id \`${nextTopic.id}\`)`)
+} else {
+  lines.push('Every book topic has a lesson. Daily work now alternates (see docs/ADDING_A_CHAPTER.md, “When every topic has a lesson”):')
   lines.push('')
+  lines.push(`1. **A new track lesson.** The track with fewest lessons is **${thinnest?.name}** (${thinnest?.lessons.length}). Next track to open: **${nextPlanned?.name ?? 'none planned'}**.`)
+  lines.push('2. **Deepen a book lesson.** Add checks, exercises or a clearer figure to the oldest lesson that lacks a Check yourself section.')
+  lines.push('3. **Chapter numbers.** As soon as photos of the printed contents arrive, follow docs/BOOK_CONTENTS.md to verify topics and add chapter numbers.')
 }
+lines.push('')
 lines.push('## Contents and status')
 lines.push('')
 for (const p of parts) {
@@ -48,6 +58,14 @@ for (const p of parts) {
     })
   lines.push('')
 }
+lines.push('## Language tracks')
+lines.push('')
+lines.push('Separate from the book. Data: `src/data/tracks.ts`; lessons: `src/tracks/<track>/<lesson>.tsx`. How to add one: docs/ADDING_A_CHAPTER.md, “Adding a track lesson”.')
+lines.push('')
+lines.push('| Track | Status | Code | Lessons |')
+lines.push('| --- | --- | --- | --- |')
+for (const t of tracks) lines.push(`| ${t.name} | ${t.status} | ${t.run === 'live' ? 'runs in the page' : 'prepared step-through'} | ${t.lessons.map((l) => `${l.title} (\`${l.id}\`)`).join('<br>') || '—'} |`)
+lines.push('')
 lines.push('## Daily development log')
 lines.push('')
 for (const d of devlog) {
@@ -58,4 +76,4 @@ for (const d of devlog) {
   lines.push('')
 }
 writeFileSync(new URL('../docs/PROGRESS.md', import.meta.url), lines.join('\n'))
-console.log(`docs/PROGRESS.md updated: ${live.length}/${topics.length} topics have lessons. Next: ${nextTopic?.title ?? 'none'}.`)
+console.log(`docs/PROGRESS.md updated: ${live.length}/${topics.length} topics have lessons; ${openTracks.reduce((n, t) => n + t.lessons.length, 0)} track lessons in ${openTracks.length} tracks. Next: ${nextTopic?.title ?? 'a track lesson for ' + thinnest?.name}.`)

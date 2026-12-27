@@ -59,6 +59,15 @@ Conventions every chapter follows:
 4. **Accessible.** The `<Stage label>` describes the scene; all controls are native inputs with labels; the narrative text carries the full explanation; reduced-motion users get instant camera moves.
 5. **Performance.** Respect `useQuality().mode === 'lite'` (fewer segments). `<Stage>` also degrades automatically on slow frames.
 
+## Tracks, practice and the reader's record
+
+- `LessonShell` (in `src/components/ChapterShell.tsx`) is the reading engine. `ChapterShell` fills its heading and pager from the book curriculum; `TrackShell` (`src/components/TrackShell.tsx`) from `src/data/tracks.ts`.
+- Track lessons: `src/tracks/<track>/<lesson>.tsx`, discovered by `src/tracks/registry.ts`; pages in `src/pages/TracksPage.tsx` and `src/pages/TrackPage.tsx`.
+- Code that runs in the page: Python via Pyodide (`src/lib/python/runtime.ts`: `tracePython` for traced labs, `checkPython` for graded practice); SQL via sql.js (`src/lib/sql/engine.ts`, the wasm file is bundled by Vite); JavaScript in a sandboxed Web Worker with a 3-second limit (`src/lib/js/run.ts`).
+- Languages the browser can't run use `StepThrough` (`src/components/StepThrough.tsx`): prepared steps drawn beside the code.
+- `src/components/Practice.tsx` grades problems; `src/components/Check.tsx` is the multiple-choice check for book lessons.
+- `src/lib/progress.ts` is the reader's record (zustand `persist`, localStorage `manifold-record`, version 2). Marks are computed by `award(allGroups())`, where `src/data/groups.ts` lists lesson ids per book and per track. Nothing leaves the browser.
+
 ## Rendering and performance
 
 - `Stage` sets DPR `[1, 2]` or `[1, 1.25]` (lite), adds `PerformanceMonitor` + `AdaptiveDpr`, and paints the paper background. There is no post-processing.
