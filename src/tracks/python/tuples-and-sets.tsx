@@ -1,77 +1,138 @@
-import { Aside } from '../../components/ChapterShell'
-import { PyLesson } from '../../components/PyLesson'
+import { PictureLesson } from '../../components/picture/PictureLesson'
+import { beats, framesPicture } from '../../components/picture/frames'
+import { C, T } from '../../components/picture/kit'
+import { pyInside } from '../../components/picture/py'
+import { PythonLab } from '../../components/python/TracePlayer'
 import snapshots from './tuples-and-sets.snapshots.json'
 import snippets from './tuples-and-sets.snippets.json'
 
+const inside = (k: string) => pyInside(snippets, snapshots, k)
+
+const pin = framesPicture(
+  beats(
+    { p: { k: 'crate', x: 200, y: 80, value: '(12.97, 77.59)', kind: 'a map pin: fixed pair', w: 240, h: 70, size: 20, fill: C.redSoft } },
+    { lat: { k: 'crate', x: 120, y: 230, value: '12.97', kind: 'lat', w: 140, h: 60, size: 20 }, lon: { k: 'crate', x: 380, y: 230, value: '77.59', kind: 'lon', w: 140, h: 60, size: 20 } },
+    { lock: { k: 'text', x: 320, y: 360, text: 'a tuple can’t be changed: perfect for coordinates', size: 14, c: C.red } },
+  ),
+  'A map pin holds a fixed pair of numbers, unpacked into latitude and longitude',
+)
+
+const weather = framesPicture(
+  beats(
+    { t: { k: 'crate', x: 40, y: 80, value: '[31, 28, 35, 30]', kind: 'temperatures', w: 230, h: 60, size: 17 } },
+    { f: { k: 'crate', x: 330, y: 80, value: 'min_max', kind: 'function', w: 150, h: 60, size: 17, fill: C.ochreSoft } },
+    { r: { k: 'crate', x: 330, y: 220, value: '(28, 35)', kind: 'one tuple back', w: 150, h: 60, size: 18, fill: C.sageSoft } },
+    { lo: { k: 'tag', x: 260, y: 320, text: 'low' }, hi: { k: 'tag', x: 420, y: 320, text: 'high', c: C.blue } },
+  ),
+  'A function hands back two answers at once in a tuple',
+)
+
+const guest = (n: string, x: number, y: number) => ({ k: 'token' as const, x, y, r: 30, label: n, size: 12, fill: C.paper })
+const book = framesPicture(
+  beats(
+    { asha: guest('asha', 200, 200), ravi: guest('ravi', 280, 200) },
+    { meera: guest('meera', 360, 200) },
+    { dup: { k: 'token', x: 560, y: 80, r: 30, label: 'asha', size: 12, fill: C.redSoft }, no: { k: 'text', x: 560, y: 140, text: 'already in', size: 13, c: C.red } },
+    { dup: null, no: null, out: { k: 'bubble', x: 280, y: 320, text: '3 True' } },
+  ),
+  'A guest list where each name can appear only once',
+  <>
+    <circle cx={280} cy={200} r={130} fill={C.blueSoft} stroke={C.ink} strokeWidth={1.3} />
+    <T x={280} y={60} size={13} c={C.ink3} mono>
+      visitors (a set)
+    </T>
+  </>,
+)
+
+const club = framesPicture(
+  beats(
+    { asha: guest('asha', 170, 200), dev: guest('dev', 210, 260), ravi: guest('ravi', 320, 200), meera: guest('meera', 450, 200) },
+    { ravi: { fill: C.redSoft }, b: { k: 'text', x: 320, y: 350, text: 'maths & art: in both → {ravi}', mono: true, size: 15, c: C.red } },
+    { ravi: { fill: C.paper }, asha: { fill: C.sageSoft }, dev: { fill: C.sageSoft }, meera: { fill: C.sageSoft }, b: { text: 'maths | art: in either → all four', c: C.sage } },
+    { meera: { fill: C.paper }, b: { text: 'maths - art: maths only → asha, dev', c: C.blue }, asha: { fill: C.blueSoft }, dev: { fill: C.blueSoft } },
+  ),
+  'Two clubs drawn as overlapping circles: who is in both, either, or only one',
+  <>
+    <circle cx={230} cy={210} r={120} fill="none" stroke={C.ink} strokeWidth={1.3} />
+    <circle cx={410} cy={210} r={120} fill="none" stroke={C.ink} strokeWidth={1.3} />
+    <T x={170} y={80} size={14} c={C.ink3} mono>
+      maths club
+    </T>
+    <T x={470} y={80} size={14} c={C.ink3} mono>
+      art club
+    </T>
+  </>,
+)
+
 export default function TuplesAndSets() {
   return (
-    <PyLesson
+    <PictureLesson
+      track="python"
       lesson="tuples-and-sets"
-      snippets={snippets}
-      snapshots={snapshots}
       scenes={[
         {
-          key: 'tuple',
-          title: 'A tuple is a fixed record',
-          caption: 'A map location: latitude and longitude',
-          body: (
-            <>
-              <p>
-                A maps app stores a location as two numbers that always go together. A <strong>tuple</strong>, written in round brackets, holds such a record. Unlike a list, it can’t be changed once made, which is exactly right for a fixed point on Earth.
-              </p>
-              <p>
-                <code>lat, lon = point</code> unpacks it into two names.
-              </p>
-            </>
-          ),
+          title: 'A fixed pair',
+          say: 'A tuple is a small group of values that never changes, like a map pin.',
+          code: snippets.tuple,
+          beats: [
+            { line: 1, note: 'A map pin: latitude and longitude.' },
+            { line: 2, note: 'Unpack it into two names.' },
+            { line: 3, note: 'Tuples can’t be changed, so the pin stays put.' },
+          ],
+          picture: pin,
+          inside: inside('tuple'),
+          insideLabel: 'Inside Python',
         },
         {
-          key: 'return',
-          title: 'Returning two answers',
-          caption: 'A function hands back a tuple',
-          body: (
-            <>
-              <p>
-                <code>return min(values), max(values)</code> returns a tuple of two values, and the caller unpacks them. It’s how Python functions return more than one thing.
-              </p>
-            </>
-          ),
+          title: 'Two answers back',
+          say: 'A function can return several values at once as a tuple.',
+          code: snippets.return,
+          beats: [
+            { line: 4, note: 'A week’s temperatures.' },
+            { line: 2, note: 'min_max works out both ends.' },
+            { line: 2, note: 'It returns one tuple: (28, 35).' },
+            { line: 4, note: 'Unpacked into low and high.' },
+          ],
+          picture: weather,
+          inside: inside('return'),
+          insideLabel: 'Inside Python',
         },
         {
-          key: 'set',
-          title: 'A set keeps one of each',
-          caption: 'Adding asha again changes nothing',
-          body: (
-            <>
-              <p>
-                A website counts its visitors. A <strong>set</strong>, written in curly brackets, holds each value at most once, so adding a returning visitor changes nothing. Sets also answer <code>"ravi" in visitors</code> very quickly, even with millions of items.
-              </p>
-              <Aside>
-                Sets have no order and no positions. An empty set is written <code>set()</code>; <code>{'{}'}</code> is an empty dictionary.
-              </Aside>
-            </>
-          ),
+          title: 'One of each',
+          say: 'A set keeps each value once, like a guest list.',
+          code: snippets.set,
+          beats: [
+            { line: 1, note: 'Two visitors so far.' },
+            { line: 2, note: 'Meera joins.' },
+            { line: 3, note: 'Asha again? Already on the list.' },
+            { line: 4, note: 'Still 3, and checking who’s in is instant.' },
+          ],
+          picture: book,
+          inside: inside('set'),
+          insideLabel: 'Inside Python',
         },
         {
-          key: 'ops',
-          title: 'Comparing groups',
-          caption: '& both, | either, − only one',
-          body: (
-            <>
-              <p>
-                Two clubs, two sets of members. <code>&amp;</code> gives those in both, <code>|</code> those in either, <code>-</code> those in the first but not the second. These are the Venn diagrams from school maths, in one character each.
-              </p>
-            </>
-          ),
+          title: 'Compare two groups',
+          say: '& is in both, | is in either, - is in one but not the other.',
+          code: snippets.ops,
+          beats: [
+            { line: 2, note: 'The maths club and the art club.' },
+            { line: 3, note: 'In both: Ravi.' },
+            { line: 4, note: 'In either: everyone.' },
+            { line: 5, note: 'Maths only: Asha and Dev.' },
+          ],
+          picture: club,
+          inside: inside('ops'),
+          insideLabel: 'Inside Python',
         },
       ]}
-      lab={{ caption: 'Who came on both days?', body: <p>The lab turns two attendance lists into sets and finds who came both days. Find who came only on Tuesday.</p> }}
-      takeaways={[
-        'A tuple is an ordered record that can’t change; unpack it with a, b = t.',
-        'Functions return several values as a tuple.',
-        'A set holds each value once, with no order, and checks membership fast.',
-        'Set operations: & (both), | (either), − (in the first only).',
+      examples={[
+        { where: 'Unique visitors to a website', code: 'unique = set(visitor_ids)' },
+        { where: 'Mutual friends', code: 'mutual = my_friends & your_friends' },
+        { where: 'An RGB colour', code: 'orange = (255, 140, 0)' },
       ]}
+      lab={{ prompt: 'Who came on both days? Change the lists and run it.', node: <PythonLab initial={snippets.lab} /> }}
+      remember={['Tuples are fixed groups: (a, b).', 'Sets keep one of each and check membership fast.', '& both, | either, - only the first.']}
       practice={[
         {
           kind: 'choose',

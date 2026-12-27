@@ -1,76 +1,139 @@
-import { Aside, Try } from '../../components/ChapterShell'
-import { PyLesson } from '../../components/PyLesson'
+import type React from 'react'
+import { PictureLesson } from '../../components/picture/PictureLesson'
+import { beats, framesPicture } from '../../components/picture/frames'
+import { C, T } from '../../components/picture/kit'
+import { pyInside } from '../../components/picture/py'
+import { PythonLab } from '../../components/python/TracePlayer'
 import snapshots from './files.snapshots.json'
 import snippets from './files.snippets.json'
 
+const inside = (k: string) => pyInside(snippets, snapshots, k)
+const page = (extra: React.ReactNode = null) => (
+  <>
+    <rect x={180} y={50} width={280} height={300} fill={C.paper} stroke={C.ink} strokeWidth={1.3} />
+    <T x={320} y={40} size={13} c={C.ink3} mono>
+      notes.txt
+    </T>
+    {extra}
+  </>
+)
+const ln = (y: number, text: string) => ({ k: 'text' as const, x: 210, y, text, mono: true, size: 17, anchor: 'start' as const })
+
+const notebook = framesPicture(
+  beats(
+    { mode: { k: 'tag', x: 24, y: 80, text: '"w" fresh page' } },
+    { l1: ln(110, 'Buy milk') },
+    { l2: ln(150, 'Pay rent') },
+    { mode: { text: '"a" add on', c: C.blue } },
+    { l3: ln(190, 'Call home') },
+    { saved: { k: 'bubble', x: 320, y: 300, text: 'saved' } },
+  ),
+  'A notebook page: w starts fresh, a adds to the end',
+  page(),
+)
+
+const reading = framesPicture(
+  beats(
+    { l1: ln(110, 'Buy milk'), l2: ln(150, 'Pay rent'), l3: ln(190, 'Call home') },
+    { l1: { x: 40, y: 300, size: 14 } },
+    { l2: { x: 230, y: 300, size: 14 } },
+    { l3: { x: 420, y: 300, size: 14 }, br: { k: 'text', x: 320, y: 360, text: "['Buy milk', 'Pay rent', 'Call home']", mono: true, size: 14, c: C.blue } },
+  ),
+  'Lines lifted off the page one by one into a list',
+  page(),
+)
+
+const cell = (x: number, y: number, v: string, fill: string = C.paper) => ({ k: 'crate' as const, x, y, value: v, w: 130, h: 44, size: 16, fill })
+const sheet = framesPicture(
+  beats(
+    { h1: cell(160, 80, 'item', C.paper3), h2: cell(300, 80, 'qty', C.paper3) },
+    { a1: cell(160, 134, 'tea'), a2: cell(300, 134, '12'), b1: cell(160, 188, 'coffee'), b2: cell(300, 188, '18') },
+    { file: { k: 'text', x: 300, y: 270, text: 'item,qty\\ntea,12\\ncoffee,18', mono: true, size: 14, c: C.ink3 } },
+    { a2: { fill: C.sageSoft }, b2: { fill: C.sageSoft }, tot: { k: 'bubble', x: 500, y: 160, text: '30' } },
+  ),
+  'A small sales sheet saved as a CSV file and added up',
+)
+
+const prefs = framesPicture(
+  beats(
+    { app: { k: 'crate', x: 40, y: 120, value: 'dark, 14', kind: 'app settings', w: 160, h: 70, size: 18, fill: C.blueSoft } },
+    { arr: { k: 'arrow', x1: 210, y1: 155, x2: 290, y2: 155 }, f: { k: 'crate', x: 300, y: 110, value: '{"theme": "dark", "font": 14}', kind: 'settings.json', w: 300, h: 90, size: 13, fill: C.paper } },
+    { back: { k: 'crate', x: 300, y: 260, value: 'dark  True', kind: 'loaded back, same', w: 300, h: 60, size: 17, fill: C.sageSoft } },
+  ),
+  'App settings saved to a JSON file and loaded back exactly the same',
+)
+
 export default function Files() {
   return (
-    <PyLesson
+    <PictureLesson
+      track="python"
       lesson="files"
-      snippets={snippets}
-      snapshots={snapshots}
       scenes={[
         {
-          key: 'write',
-          title: 'Writing, and adding to, a file',
-          caption: '"w" starts afresh; "a" appends',
-          body: (
-            <>
-              <p>
-                A notes app must remember your list after you close it, so it saves a file. <code>open(name, "w")</code> opens for writing, replacing anything already there; <code>"a"</code> appends to the end. <code>with</code> closes the file for you when the block ends.
-              </p>
-              <Aside>
-                <code>write</code> adds no line breaks of its own, so each line ends with <code>\n</code>.
-              </Aside>
-            </>
-          ),
+          title: 'Write on a page',
+          say: 'open with "w" starts a fresh page; "a" adds to the end. with closes it for you.',
+          code: snippets.write,
+          beats: [
+            { line: 1, note: '"w": a fresh, empty page.' },
+            { line: 2, note: 'Write a line.' },
+            { line: 3, note: 'And another.' },
+            { line: 4, note: '"a": open again, keep what’s there.' },
+            { line: 5, note: 'Added to the end.' },
+            { line: 6, note: 'Closed and saved.' },
+          ],
+          picture: notebook,
+          inside: inside('write'),
+          insideLabel: 'Inside Python',
         },
         {
-          key: 'read',
-          title: 'Reading it back',
-          caption: 'Loop over a file line by line',
-          body: (
-            <>
-              <p>
-                Opened without a mode, a file is for reading. Looping over it gives one line at a time, each still ending in <code>\n</code>, which <code>strip()</code> removes. This works even for files far too big to fit in memory.
-              </p>
-            </>
-          ),
+          title: 'Read it back',
+          say: 'Looping over a file gives one line at a time.',
+          code: snippets.read,
+          beats: [
+            { line: 2, note: 'Three lines on the page.' },
+            { line: 4, note: 'Take a line, strip the line break.' },
+            { line: 4, note: 'Next.' },
+            { line: 5, note: 'A list of tasks.' },
+          ],
+          picture: reading,
+          inside: inside('read'),
+          insideLabel: 'Inside Python',
         },
         {
-          key: 'csv',
-          title: 'Tables in CSV',
-          caption: 'csv.writer out, csv.DictReader in',
-          body: (
-            <>
-              <p>
-                Spreadsheets export <strong>CSV</strong>: one row per line, commas between fields. The <code>csv</code> module writes and reads it correctly, quotes and all. <code>DictReader</code> gives each row as a dictionary keyed by the header.
-              </p>
-              <p>Note the values come back as text, so the quantities need <code>int()</code>.</p>
-            </>
-          ),
+          title: 'Spreadsheets as text',
+          say: 'A CSV is a table written as lines with commas. csv reads and writes it.',
+          code: snippets.csv,
+          beats: [
+            { line: 5, note: 'A header row.' },
+            { line: 6, note: 'Two rows of data.' },
+            { line: 6, note: 'On disk it’s just text with commas.' },
+            { line: 9, note: 'Read each row back and add the qty: 30.' },
+          ],
+          picture: sheet,
+          inside: inside('csv'),
+          insideLabel: 'Inside Python',
         },
         {
-          key: 'json',
-          title: 'Settings in JSON',
-          caption: 'A dictionary saved and loaded unchanged',
-          body: (
-            <>
-              <p>
-                <strong>JSON</strong> stores dictionaries and lists as text, numbers and all. <code>json.dump</code> saves; <code>json.load</code> loads, and what comes back equals what went in. Apps use it for settings, and web APIs use it to send data.
-              </p>
-              <Try>The labs keep files in a private folder inside this page. They vanish when you leave.</Try>
-            </>
-          ),
+          title: 'Save settings',
+          say: 'json saves dictionaries and lists as text, and loads them back the same.',
+          code: snippets.json,
+          beats: [
+            { line: 3, note: 'An app’s settings.' },
+            { line: 5, note: 'json.dump writes them to a file.' },
+            { line: 8, note: 'json.load brings back an identical dict.' },
+          ],
+          picture: prefs,
+          inside: inside('json'),
+          insideLabel: 'Inside Python',
         },
       ]}
-      lab={{ caption: 'A tiny diary', body: <p>Each run appends a line to the diary and reads it all back. Press Run a few times and watch it grow.</p> }}
-      takeaways={[
-        'open(name, "w") writes afresh, "a" appends, and no mode reads; with closes the file.',
-        'Looping over a file gives one line at a time; strip() removes the line break.',
-        'The csv module reads and writes tables; values come back as text.',
-        'json.dump and json.load save and load dictionaries and lists.',
+      examples={[
+        { where: 'A game’s high score', code: 'json.dump({"best": 4200}, f)' },
+        { where: 'A bank statement export', code: 'csv.DictReader(open("statement.csv"))' },
+        { where: 'A log file', code: 'open("app.log", "a").write(msg + "\\n")' },
       ]}
+      lab={{ prompt: 'A tiny diary: add today’s line, then read everything back.', node: <PythonLab initial={snippets.lab} /> }}
+      remember={['with open(name, "w" / "a" / "r") as f:', 'Loop over f for lines; strip the line breaks.', 'csv for tables, json for dicts and lists.']}
       practice={[
         {
           kind: 'choose',

@@ -1,65 +1,97 @@
-import { Aside } from '../../components/ChapterShell'
-import { PyLesson } from '../../components/PyLesson'
+import { PictureLesson } from '../../components/picture/PictureLesson'
+import { beats, framesPicture } from '../../components/picture/frames'
+import { C } from '../../components/picture/kit'
+import { pyInside } from '../../components/picture/py'
+import { PythonLab } from '../../components/python/TracePlayer'
 import snapshots from './type-hints-and-dataclasses.snapshots.json'
 import snippets from './type-hints-and-dataclasses.snippets.json'
 
+const inside = (k: string) => pyInside(snippets, snapshots, k)
+
+const labels = framesPicture(
+  beats(
+    { p: { k: 'crate', x: 40, y: 120, value: '[240.0, 160.0]', kind: 'list[float]', w: 200, h: 60, size: 16 }, t: { k: 'crate', x: 40, y: 230, value: '0.25', kind: 'float', w: 200, h: 60, size: 18 } },
+    { f: { k: 'crate', x: 300, y: 160, value: 'total', kind: 'returns -> float', w: 140, h: 80, size: 20, fill: C.ochreSoft } },
+    { b: { k: 'crate', x: 480, y: 170, value: '500.0', kind: 'bill: float', w: 130, h: 60, size: 20, fill: C.sageSoft } },
+    { n: { k: 'text', x: 320, y: 360, text: 'labels for people and editors; Python doesn’t enforce them', size: 14, c: C.ink3 } },
+  ),
+  'Every value is labelled with what kind it should be',
+)
+
+const slip = framesPicture(
+  beats(
+    { form: { k: 'crate', x: 180, y: 50, value: 'Order', kind: 'item: str · qty: int · price: float', w: 280, h: 70, size: 22, fill: C.paper3 } },
+    { o: { k: 'crate', x: 180, y: 180, value: 'Order(item=\'dosa\', qty=2, price=60.0)', kind: 'printed for free', w: 280, h: 60, size: 12, fill: C.blueSoft } },
+    { a: { k: 'bubble', x: 320, y: 320, text: 'amount: 120.0' } },
+  ),
+  'An order slip template fills in a neat order with no setup code',
+)
+
+const pins = framesPicture(
+  beats(
+    { a: { k: 'crate', x: 80, y: 120, value: '12.97, 77.59', kind: 'a', w: 200, h: 70, size: 18 } },
+    { b: { k: 'crate', x: 360, y: 120, value: '12.97, 77.59', kind: 'b', w: 200, h: 70, size: 18 } },
+    { eq: { k: 'text', x: 320, y: 160, text: '==', mono: true, size: 22, c: C.sage }, r: { k: 'bubble', x: 320, y: 280, text: 'True: same values, same point' } },
+    { lock: { k: 'tag', x: 320, y: 70, text: 'frozen: can’t be changed' } },
+  ),
+  'Two map pins with the same coordinates count as equal',
+)
+
 export default function TypeHintsAndDataclasses() {
   return (
-    <PyLesson
+    <PictureLesson
+      track="python"
       lesson="type-hints-and-dataclasses"
-      snippets={snippets}
-      snapshots={snapshots}
       scenes={[
         {
-          key: 'hints',
-          title: 'Saying what types you expect',
-          caption: 'Hints document; Python doesn’t enforce them',
-          body: (
-            <>
-              <p>
-                On a team, the next person to read your function needs to know what goes in and what comes out. <strong>Type hints</strong> say it: <code>prices: list[float]</code>, <code>tip: float = 0.0</code>, and <code>-&gt; float</code> for the result.
-              </p>
-              <p>
-                Python itself ignores them when running. Editors and checkers such as <strong>mypy</strong> read them and warn you before the code runs, for example when you pass text where a number is expected.
-              </p>
-            </>
-          ),
+          title: 'Label the boxes',
+          say: 'Type hints say what kind of value goes where. They’re notes, not rules.',
+          code: snippets.hints,
+          beats: [
+            { line: 1, note: 'Prices are a list of floats; tip is a float.' },
+            { line: 1, note: 'It promises to return a float.' },
+            { line: 4, note: 'bill is a float: 500.0.' },
+            { line: 5, note: 'Editors use the labels to catch mistakes early.' },
+          ],
+          picture: labels,
+          inside: inside('hints'),
+          insideLabel: 'Inside Python',
         },
         {
-          key: 'dataclass',
-          title: 'Dataclasses: records without the boilerplate',
-          caption: 'Fields listed once; __init__ and printing written for you',
-          body: (
-            <>
-              <p>
-                A food app passes orders around everywhere. <code>@dataclass</code> turns a list of typed fields into a full class: Python writes <code>__init__</code>, a readable printout and <code>==</code> for you. You add only the methods that matter, like <code>amount()</code>.
-              </p>
-            </>
-          ),
+          title: 'A ready-made form',
+          say: '@dataclass writes __init__ and a neat print for you from the labelled fields.',
+          code: snippets.dataclass,
+          beats: [
+            { line: 4, note: 'List the fields with their types.' },
+            { line: 12, note: 'Make an order. No __init__ written.' },
+            { line: 13, note: 'Prints itself neatly, and methods still work.' },
+          ],
+          picture: slip,
+          inside: inside('dataclass'),
+          insideLabel: 'Inside Python',
         },
         {
-          key: 'compare',
-          title: 'Equal by value, and frozen',
-          caption: 'Two points with the same values are equal',
-          body: (
-            <>
-              <p>
-                Dataclasses compare by their fields, so two separately made points with the same coordinates are <code>==</code>. <code>frozen=True</code> forbids changes after creation, which suits values that should never change, like a location.
-              </p>
-              <Aside>
-                For a list as a default, write <code>field(default_factory=list)</code>, as the lab does, so each object gets its own list rather than sharing one.
-              </Aside>
-            </>
-          ),
+          title: 'Same values, same thing',
+          say: 'Dataclasses compare by value. frozen=True makes them unchangeable.',
+          code: snippets.compare,
+          beats: [
+            { line: 8, note: 'One pin.' },
+            { line: 9, note: 'Another with the same numbers.' },
+            { line: 10, note: 'Equal.' },
+            { line: 3, note: 'Frozen, so a pin can’t move by accident.' },
+          ],
+          picture: pins,
+          inside: inside('compare'),
+          insideLabel: 'Inside Python',
         },
       ]}
-      lab={{ caption: 'A typed cart', body: <p>The lab’s Cart is a dataclass with typed fields and methods. Add a method that returns the most expensive item.</p> }}
-      takeaways={[
-        'Type hints (x: int, -> str) document what a function expects and returns; tools check them, Python doesn’t.',
-        '@dataclass writes __init__, a readable repr and == from a list of fields.',
-        'Dataclasses compare by value; frozen=True makes them unchangeable.',
-        'Use field(default_factory=list) for list or dict defaults.',
+      examples={[
+        { where: 'A contact card', code: '@dataclass\nclass Contact:\n    name: str\n    phone: str' },
+        { where: 'An API response', code: 'def fetch(id: int) -> dict: ...' },
+        { where: 'Optional values', code: 'note: str | None = None' },
       ]}
+      lab={{ prompt: 'A typed order book. Add an order.', node: <PythonLab initial={snippets.lab} /> }}
+      remember={['name: type labels a value; -> type labels a return.', '@dataclass builds __init__, print and == for you.', 'frozen=True means it can’t change.']}
       practice={[
         {
           kind: 'choose',

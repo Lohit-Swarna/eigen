@@ -1,117 +1,102 @@
-import { Aside, Try } from '../../components/ChapterShell'
-import { PyLesson } from '../../components/PyLesson'
-import { Terminal } from '../../components/python/Terminal'
+import { PictureLesson } from '../../components/picture/PictureLesson'
+import { beats, framesPicture } from '../../components/picture/frames'
+import { C } from '../../components/picture/kit'
+import { pyInside } from '../../components/picture/py'
+import { PythonLab } from '../../components/python/TracePlayer'
 import snapshots from './modules-and-packages.snapshots.json'
 import snippets from './modules-and-packages.snippets.json'
 
+const inside = (k: string) => pyInside(snippets, snapshots, k)
+const drawer = (x: number, name: string, fill: string = C.paper) => ({ k: 'crate' as const, x, y: 60, value: name, kind: 'module', w: 160, h: 70, size: 20, fill })
+
+const toolbox = framesPicture(
+  beats(
+    { m: drawer(60, 'math'), s: drawer(240, 'statistics'), j: drawer(420, 'json') },
+    { m: { fill: C.blueSoft }, pi: { k: 'crate', x: 60, y: 200, value: 'math.pi', w: 160, h: 50, size: 16, fill: C.blueSoft } },
+    { a: { k: 'bubble', x: 140, y: 320, text: 'area 153.9' } },
+    { s: { fill: C.ochreSoft }, med: { k: 'crate', x: 240, y: 200, value: 'statistics.median', w: 180, h: 50, size: 14, fill: C.ochreSoft } },
+    { b: { k: 'bubble', x: 330, y: 320, text: 'median 80.0' } },
+  ),
+  'Drawers of ready-made tools: open the one you need',
+)
+
+const pick = framesPicture(
+  beats(
+    { r: drawer(60, 'random'), d: drawer(400, 'datetime') },
+    { c: { k: 'crate', x: 60, y: 200, value: 'choice', kind: 'just this tool', w: 160, h: 50, size: 18, fill: C.sageSoft }, dd: { k: 'crate', x: 400, y: 200, value: 'date', kind: 'just this tool', w: 160, h: 50, size: 18, fill: C.sageSoft } },
+    { w: { k: 'bubble', x: 140, y: 320, text: 'Asha' } },
+    { e: { k: 'bubble', x: 480, y: 320, text: '15 Mar 2027' } },
+  ),
+  'Take just one tool out of a drawer with from … import',
+)
+
+const nick = framesPicture(
+  beats(
+    { j: drawer(60, 'json') },
+    { nn: { k: 'tag', x: 140, y: 170, text: 'as js' } },
+    { o: { k: 'crate', x: 300, y: 60, value: '{"item": "dosa", "qty": 2}', kind: 'js.dumps → text', w: 300, h: 70, size: 14, fill: C.paper } },
+    { q: { k: 'crate', x: 380, y: 220, value: '2', kind: 'js.loads → back to a dict', w: 140, h: 60, size: 22, fill: C.sageSoft } },
+  ),
+  'A module can be given a short nickname when imported',
+)
+
 export default function ModulesAndPackages() {
   return (
-    <PyLesson
+    <PictureLesson
+      track="python"
       lesson="modules-and-packages"
-      snippets={snippets}
-      snapshots={snapshots}
       scenes={[
         {
-          key: 'import',
-          title: 'Borrowing code: import',
-          caption: 'import adds one name per module',
-          body: (
-            <>
-              <p>
-                You don’t write a square root or a median yourself. Python ships with a <strong>standard library</strong> of modules, and <code>import math</code> brings one in under the name <code>math</code>. Its tools are reached with a dot: <code>math.pi</code>, <code>statistics.median</code>.
-              </p>
-            </>
-          ),
+          title: 'A toolbox of drawers',
+          say: 'A module is a drawer of ready-made tools. import opens it.',
+          code: snippets.import,
+          beats: [
+            { line: 1, note: 'Open the math and statistics drawers.' },
+            { line: 5, note: 'Use math.pi for a circle’s area.' },
+            { line: 7, note: 'Rounded: 153.9.' },
+            { line: 6, note: 'A list of marks.' },
+            { line: 7, note: 'statistics.median: 80.0.' },
+          ],
+          picture: toolbox,
+          inside: inside('import'),
+          insideLabel: 'Inside Python',
         },
         {
-          key: 'from',
-          title: 'from … import, and dates',
-          caption: 'Pull in just the names you need',
-          body: (
-            <>
-              <p>
-                <code>from random import choice</code> brings in one name directly, so you write <code>choice(…)</code> instead of <code>random.choice(…)</code>. <code>datetime</code> handles dates; <code>strftime</code> formats them.
-              </p>
-            </>
-          ),
+          title: 'Take one tool out',
+          say: 'from module import name brings just that tool in, without the module prefix.',
+          code: snippets.from,
+          beats: [
+            { line: 1, note: 'Two drawers.' },
+            { line: 2, note: 'Take out choice and date only.' },
+            { line: 5, note: 'Pick a winner at random.' },
+            { line: 7, note: 'Format the exam date.' },
+          ],
+          picture: pick,
+          inside: inside('from'),
+          insideLabel: 'Inside Python',
         },
         {
-          key: 'alias',
-          title: 'Short names with as',
-          caption: 'import json as js',
-          body: (
-            <>
-              <p>
-                <code>as</code> gives a module a shorter name. Some are near-universal: <code>import numpy as np</code>, <code>import pandas as pd</code>. Here, the <code>json</code> module turns a dictionary into text and back, the format web APIs use.
-              </p>
-            </>
-          ),
-        },
-        {
-          title: 'Installing more with pip',
-          caption: 'A project folder with its own environment',
-          figure: (
-            <Terminal
-              title="A new project"
-              lines={[
-                { kind: 'cmd', text: 'mkdir weather-app && cd weather-app' },
-                { kind: 'cmd', text: 'python3 -m venv .venv' },
-                { kind: 'cmd', text: 'source .venv/bin/activate' },
-                { kind: 'note', text: 'Windows: .venv\\Scripts\\activate' },
-                { kind: 'cmd', text: 'pip install requests', prompt: '(.venv) $' },
-                { kind: 'out', text: 'Successfully installed requests-2.x …' },
-                { kind: 'cmd', text: 'pip freeze > requirements.txt', prompt: '(.venv) $' },
-              ]}
-            />
-          ),
-          body: (
-            <>
-              <p>
-                Beyond the standard library are hundreds of thousands of <strong>packages</strong> on the Python Package Index. <code>pip install</code> fetches one. Give each project its own <strong>virtual environment</strong> (<code>venv</code>), so one project’s packages never clash with another’s.
-              </p>
-              <p>
-                <code>requirements.txt</code> lists exactly what you installed, so anyone can rebuild it with <code>pip install -r requirements.txt</code>.
-              </p>
-              <Aside>Install packages by their exact names. Look-alike names on the package index are a known trick for spreading malware.</Aside>
-            </>
-          ),
-        },
-        {
-          title: 'Your own modules',
-          caption: 'Any .py file can be imported',
-          figure: (
-            <Terminal
-              title="Two files in one folder"
-              lines={[
-                { kind: 'note', text: 'prices.py' },
-                { kind: 'out', text: 'def gst(price):' },
-                { kind: 'out', text: '    return round(price * 1.18, 2)' },
-                { kind: 'note', text: 'app.py' },
-                { kind: 'out', text: 'from prices import gst' },
-                { kind: 'out', text: 'print(gst(500))' },
-                { kind: 'cmd', text: 'python3 app.py' },
-                { kind: 'out', text: '590.0' },
-              ]}
-            />
-          ),
-          body: (
-            <>
-              <p>
-                Every <code>.py</code> file is a module. Put related functions in <code>prices.py</code>, and any file in the same folder can <code>from prices import gst</code>. A folder of modules with an <code>__init__.py</code> is a <strong>package</strong>.
-              </p>
-              <Try>The lab can only use the standard library, so explore it: try the string, math and statistics modules.</Try>
-            </>
-          ),
+          title: 'A nickname',
+          say: 'import x as y gives a long name a short one.',
+          code: snippets.alias,
+          beats: [
+            { line: 1, note: 'json, nicknamed js.' },
+            { line: 1, note: 'Same module, shorter name.' },
+            { line: 4, note: 'Turn a dict into text.' },
+            { line: 5, note: 'And back again.' },
+          ],
+          picture: nick,
+          inside: inside('alias'),
+          insideLabel: 'Inside Python',
         },
       ]}
-      lab={{ caption: 'Exploring the standard library', body: <p>Print <code>dir(math)</code> to see everything the math module offers, then try two of them.</p> }}
-      takeaways={[
-        'import module adds one name; reach its tools with a dot.',
-        'from module import name brings in a name directly; as gives a shorter alias.',
-        'The standard library covers maths, statistics, randomness, dates, JSON, CSV and much more.',
-        'pip installs packages from the Python Package Index; use one venv per project and record requirements.txt.',
-        'Any .py file is a module you can import; a folder of them is a package.',
+      examples={[
+        { where: 'Data analysis', code: 'import pandas as pd' },
+        { where: 'Random OTPs', code: 'from random import randint\nrandint(1000, 9999)' },
+        { where: 'Your own helper file', code: 'from billing import gst' },
       ]}
+      lab={{ prompt: 'The standard library has a lot. Explore it.', node: <PythonLab initial={snippets.lab} /> }}
+      remember={['import module, then module.tool.', 'from module import tool brings one tool in.', 'import long_name as short.']}
       practice={[
         {
           kind: 'choose',

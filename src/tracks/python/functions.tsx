@@ -1,74 +1,126 @@
-import { Aside, Try } from '../../components/ChapterShell'
-import { PyLesson } from '../../components/PyLesson'
+import { PictureLesson } from '../../components/picture/PictureLesson'
+import { beats, framesPicture } from '../../components/picture/frames'
+import { C } from '../../components/picture/kit'
+import { pyInside } from '../../components/picture/py'
+import { PythonLab } from '../../components/python/TracePlayer'
 import snapshots from './functions.snapshots.json'
 import snippets from './functions.snippets.json'
 
+const inside = (k: string) => pyInside(snippets, snapshots, k)
+const machine = { k: 'crate' as const, x: 240, y: 130, value: 'gst', kind: 'machine: + 18%', w: 160, h: 90, size: 26, fill: C.ochreSoft }
+
+const juicer = framesPicture(
+  beats(
+    { m: machine },
+    { a: { k: 'crate', x: 40, y: 150, value: '500', kind: 'price in', w: 110, h: 54, size: 20 } },
+    { a: { x: 265, y: 150, w: 110 } },
+    { a: { x: 490, y: 150, value: '590.0', kind: 'shirt', fill: C.sageSoft } },
+    { b: { k: 'crate', x: 40, y: 260, value: '1200', kind: 'price in', w: 110, h: 54, size: 20 } },
+    { b: { x: 490, y: 260, value: '1416.0', kind: 'shoes', fill: C.sageSoft } },
+  ),
+  'A machine that adds 18 percent to any price you feed in',
+)
+
+const doorbell = framesPicture(
+  beats(
+    { m: { k: 'crate', x: 220, y: 100, value: 'greet', kind: 'prints, returns nothing', w: 200, h: 80, size: 24, fill: C.blueSoft } },
+    { say: { k: 'bubble', x: 320, y: 60, text: 'Hello, Asha' } },
+    { r: { k: 'crate', x: 245, y: 250, value: 'None', kind: 'result', w: 150, h: 60, size: 22, fill: C.redSoft } },
+  ),
+  'A function that prints but hands nothing back gives None',
+)
+
+const kitchen = framesPicture(
+  beats(
+    { bill: { k: 'crate', x: 40, y: 60, value: 'bill', kind: 'items, tip 10%', w: 560, h: 280, size: 18, fill: C.paper } },
+    { sub: { k: 'crate', x: 80, y: 130, value: 'subtotal', kind: 'helper', w: 180, h: 80, size: 20, fill: C.blueSoft } },
+    { s: { k: 'crate', x: 320, y: 140, value: '400', kind: 'base', w: 110, h: 60, size: 20 } },
+    { t: { k: 'crate', x: 320, y: 240, value: '440.0', kind: 'with tip', w: 110, h: 60, size: 20, fill: C.sageSoft } },
+  ),
+  'One function calls a smaller helper function inside it',
+)
+
+const gate = framesPicture(
+  beats(
+    { a: { k: 'crate', x: 60, y: 80, value: 'age < 5', w: 140, h: 50, size: 16 }, b: { k: 'crate', x: 250, y: 80, value: 'age ≥ 60', w: 140, h: 50, size: 16 }, c: { k: 'crate', x: 440, y: 80, value: 'everyone else', w: 160, h: 50, size: 16 } },
+    { k1: { k: 'token', x: 130, y: 210, r: 26, label: '3', fill: C.ochreSoft }, a: { fill: C.sageSoft }, o1: { k: 'text', x: 130, y: 280, text: '₹0, stop', mono: true, size: 15, c: C.sage } },
+    { k2: { k: 'token', x: 320, y: 210, r: 26, label: '65', fill: C.ochreSoft }, b: { fill: C.sageSoft }, o2: { k: 'text', x: 320, y: 280, text: '₹50, stop', mono: true, size: 15, c: C.sage } },
+    { k3: { k: 'token', x: 520, y: 210, r: 26, label: '30', fill: C.ochreSoft }, c: { fill: C.sageSoft }, o3: { k: 'text', x: 520, y: 280, text: '₹100', mono: true, size: 15, c: C.sage } },
+  ),
+  'Ticket gates: return leaves the function at the first gate that matches',
+)
+
 export default function Functions() {
   return (
-    <PyLesson
+    <PictureLesson
+      track="python"
       lesson="functions"
-      snippets={snippets}
-      snapshots={snapshots}
       scenes={[
         {
-          key: 'define',
-          title: 'Name a calculation once',
-          caption: 'Each call gets its own frame',
-          body: (
-            <>
-              <p>
-                A billing app adds 18% GST to hundreds of prices. Instead of repeating the sum, write it once as a <strong>function</strong>: <code>def gst(price):</code> names it and its input; <code>return</code> hands the answer back.
-              </p>
-              <p>Each call opens a fresh frame in the figure, with its own <code>price</code> and <code>tax</code>, and closes it when it returns.</p>
-              <Try>Step to line 2 during the second call and compare with the first.</Try>
-            </>
-          ),
+          title: 'A machine you name',
+          say: 'A function is a machine: price goes in, return sends the answer out.',
+          code: snippets.define,
+          beats: [
+            { line: 1, note: 'def builds the machine. Nothing runs yet.' },
+            { line: 5, note: 'Feed in 500.' },
+            { line: 2, note: 'Inside, add 18% tax.' },
+            { line: 3, note: 'return hands back 590.0.' },
+            { line: 6, note: 'Same machine, new price.' },
+            { line: 7, note: 'Write it once, use it many times.' },
+          ],
+          picture: juicer,
+          inside: inside('define'),
+          insideLabel: 'Inside Python',
         },
         {
-          key: 'none',
-          title: 'Printing is not returning',
-          caption: 'A function with no return gives None',
-          body: (
-            <>
-              <p>
-                <code>greet</code> prints a greeting but returns nothing, so <code>result</code> is <code>None</code>, Python’s value for “nothing here”. Printing shows something to a person; returning hands a value to the rest of the program.
-              </p>
-              <Aside>If you need to use an answer later, return it. Print only for the person reading.</Aside>
-            </>
-          ),
+          title: 'No return, no answer',
+          say: 'Printing is not returning. Without return, a function gives back None.',
+          code: snippets.none,
+          beats: [
+            { line: 1, note: 'greet only prints.' },
+            { line: 4, note: 'It says hello on screen…' },
+            { line: 5, note: '…but hands back None.' },
+          ],
+          picture: doorbell,
+          inside: inside('none'),
+          insideLabel: 'Inside Python',
         },
         {
-          key: 'calls',
-          title: 'Functions calling functions',
-          caption: 'bill() calls subtotal(): frames stack up',
-          body: (
-            <>
-              <p>
-                Small functions combine into bigger ones. <code>bill</code> calls <code>subtotal</code>; while it runs, both frames are open, stacked. When <code>subtotal</code> returns, its frame disappears and <code>bill</code> carries on.
-              </p>
-            </>
-          ),
+          title: 'Functions call functions',
+          say: 'Big jobs are built from small helpers.',
+          code: snippets.calls,
+          beats: [
+            { line: 4, note: 'bill takes the items and a tip.' },
+            { line: 5, note: 'It asks subtotal for help.' },
+            { line: 2, note: 'subtotal returns 400.' },
+            { line: 6, note: 'Add 10%: 440.0.' },
+          ],
+          picture: kitchen,
+          inside: inside('calls'),
+          insideLabel: 'Inside Python',
         },
         {
-          key: 'early',
-          title: 'Returning early',
-          caption: 'return ends the function at once',
-          body: (
-            <>
-              <p>
-                <code>return</code> ends the function immediately. Handling special cases first, children free and seniors half price, then returning the normal fare at the end keeps the logic flat and readable.
-              </p>
-            </>
-          ),
+          title: 'Leave early',
+          say: 'return exits right away, so the first matching rule wins.',
+          code: snippets.early,
+          beats: [
+            { line: 1, note: 'Three ticket rules, checked in order.' },
+            { line: 3, note: 'Age 3: free, and the function stops.' },
+            { line: 5, note: 'Age 65: ₹50, stop.' },
+            { line: 6, note: 'Age 30 passes both checks: ₹100.' },
+          ],
+          picture: gate,
+          inside: inside('early'),
+          insideLabel: 'Inside Python',
         },
       ]}
-      lab={{ caption: 'A loan EMI function', body: <p>The lab defines <code>emi()</code>, the monthly payment on a loan. Try a ₹5 lakh loan at 9% over 60 months.</p> }}
-      takeaways={[
-        'def names a block of code and its parameters; calling it runs the block in a fresh frame.',
-        'return hands a value back and ends the function; without it, the function returns None.',
-        'Printing shows something to a person; returning passes a value to the program.',
-        'Functions can call other functions; handle special cases first and return early.',
+      examples={[
+        { where: 'Converting temperatures', code: 'def to_f(c):\n    return c * 9 / 5 + 32' },
+        { where: 'Checking a password length', code: 'def strong(pw):\n    return len(pw) >= 8' },
+        { where: 'Delivery charge', code: 'def delivery(total):\n    return 0 if total > 499 else 40' },
       ]}
+      lab={{ prompt: 'Write your own function, then call it.', node: <PythonLab initial={snippets.lab} /> }}
+      remember={['def name(inputs): builds a machine.', 'return sends the answer out; without it you get None.', 'return also stops the function right there.']}
       practice={[
         {
           kind: 'choose',

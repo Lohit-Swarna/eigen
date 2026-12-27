@@ -1,76 +1,104 @@
-import { Aside, Try } from '../../components/ChapterShell'
-import { PyLesson } from '../../components/PyLesson'
+import { PictureLesson } from '../../components/picture/PictureLesson'
+import { beats, framesPicture } from '../../components/picture/frames'
+import { Belt, C, T } from '../../components/picture/kit'
+import { pyInside } from '../../components/picture/py'
+import { PythonLab } from '../../components/python/TracePlayer'
 import snapshots from './comprehensions.snapshots.json'
 import snippets from './comprehensions.snippets.json'
 
+const inside = (k: string) => pyInside(snippets, snapshots, k)
+const prices = [120, 45, 80, 310]
+const gst = [142, 53, 94, 366]
+const tag = (_i: number, v: number, x: number, fill: string = C.paper) => ({ k: 'crate' as const, x, y: 150, value: `₹${v}`, w: 70, h: 50, size: 16, fill })
+
+const stamp = framesPicture(
+  beats(
+    Object.fromEntries(prices.map((p, i) => [`p${i}`, tag(i, p, 20 + i * 80)])),
+    ...prices.map((_, i) => ({ [`p${i}`]: { x: 400 + i * 58, y: 150, value: `₹${gst[i]}`, fill: C.sageSoft, w: 54, size: 13 } })),
+  ),
+  'Price tags ride through a stamping machine that adds GST to each',
+  <>
+    <Belt x={10} y={205} w={620} />
+    <rect x={330} y={80} width={60} height={70} fill={C.ink2} />
+    <T x={360} y={70} size={13} c={C.ink3} mono>
+      × 1.18
+    </T>
+  </>,
+)
+
+const sieve = framesPicture(
+  beats(
+    Object.fromEntries(prices.map((p, i) => [`p${i}`, tag(i, p, 60 + i * 130)])),
+    { p0: { y: 60, fill: C.redSoft }, p3: { y: 60, fill: C.redSoft }, p1: { y: 260, fill: C.sageSoft }, p2: { y: 260, fill: C.sageSoft }, l: { k: 'text', x: 320, y: 340, text: 'cheap: only prices under 100 fall through', size: 14, c: C.sage } },
+  ),
+  'A sieve lets only the cheap prices through',
+  <line x1={20} y1={225} x2={620} y2={225} stroke={C.ink} strokeWidth={1.4} strokeDasharray="10 8" />,
+)
+
+const names = ['asha', 'ravi', 'meera']
+const cards = framesPicture(
+  beats(
+    Object.fromEntries(names.map((n, i) => [n, { k: 'crate' as const, x: 60 + i * 180, y: 80, value: n, w: 140, h: 50, size: 17 }])),
+    Object.fromEntries(names.map((n, i) => [`L${n}`, { k: 'crate' as const, x: 60 + i * 180, y: 170, value: `${n}: ${n.length}`, w: 140, h: 50, size: 15, fill: C.ochreSoft }])),
+    { ini: { k: 'crate', x: 200, y: 270, value: '{A, M, R}', kind: 'initials, a set', w: 240, h: 50, size: 17, fill: C.blueSoft } },
+  ),
+  'Name cards become a dictionary of lengths and a set of initials',
+)
+
 export default function Comprehensions() {
   return (
-    <PyLesson
+    <PictureLesson
+      track="python"
       lesson="comprehensions"
-      snippets={snippets}
-      snapshots={snapshots}
       scenes={[
         {
-          key: 'list',
-          title: 'A loop in one line',
-          caption: 'Every price, with GST',
-          body: (
-            <>
-              <p>
-                A shop wants every price with 18% GST added. The loop-and-append pattern takes four lines; a <strong>list comprehension</strong> says it in one: <code>[round(p * 1.18) for p in prices]</code>, read as “round of p times 1.18, for each p in prices”.
-              </p>
-            </>
-          ),
+          title: 'One rule for every item',
+          say: 'A list comprehension builds a new list by applying one rule to each item.',
+          code: snippets.list,
+          beats: [
+            { line: 1, note: 'Four price tags.' },
+            { line: 2, note: 'Each passes the stamp: ×1.18, rounded.' },
+            { line: 2, note: 'Next.' },
+            { line: 2, note: 'Next.' },
+            { line: 3, note: 'A new list with GST added.' },
+          ],
+          picture: stamp,
+          inside: inside('list'),
+          insideLabel: 'Inside Python',
         },
         {
-          key: 'filter',
-          title: 'Filtering, and choosing',
-          caption: 'if at the end filters; if-else at the front chooses',
-          body: (
-            <>
-              <p>
-                An <code>if</code> at the end keeps only some items: <code>[p for p in prices if p &lt; 100]</code>.
-              </p>
-              <p>
-                An <code>if … else</code> at the front picks between two values for every item: <code>["cheap" if p &lt; 100 else "dear" for p in prices]</code>. Same words, different place, different job.
-              </p>
-            </>
-          ),
+          title: 'Keep only some',
+          say: 'Add an if at the end to keep only the items that pass.',
+          code: snippets.filter,
+          beats: [
+            { line: 1, note: 'The same four prices.' },
+            { line: 2, note: 'Only those under 100 fall through the sieve.' },
+          ],
+          picture: sieve,
+          inside: inside('filter'),
+          insideLabel: 'Inside Python',
         },
         {
-          key: 'dict',
-          title: 'Dictionary and set comprehensions',
-          caption: 'Curly brackets build dicts and sets',
-          body: (
-            <>
-              <p>
-                With curly brackets and a colon, a comprehension builds a dictionary: <code>{'{n: len(n) for n in names}'}</code>. Without the colon, a set.
-              </p>
-            </>
-          ),
-        },
-        {
-          key: 'nested',
-          title: 'Two loops in one',
-          caption: 'Building a grid, then flattening it',
-          body: (
-            <>
-              <p>
-                Comprehensions can nest. The flattening one reads left to right like two loops: for each row, for each x in that row, keep x.
-              </p>
-              <Aside>When a comprehension needs more than two loops or a long condition, write the plain loop instead. Clear beats clever.</Aside>
-              <Try>Step through the grid: the outer comprehension builds one row per pass.</Try>
-            </>
-          ),
+          title: 'Dicts and sets too',
+          say: 'Curly brackets build a dictionary or a set the same way.',
+          code: snippets.dict,
+          beats: [
+            { line: 1, note: 'Three names.' },
+            { line: 2, note: 'Each name with its length: a dictionary.' },
+            { line: 3, note: 'First letters, each once: a set.' },
+          ],
+          picture: cards,
+          inside: inside('dict'),
+          insideLabel: 'Inside Python',
         },
       ]}
-      lab={{ caption: 'Marks to grades', body: <p>The lab finds who passed and gives everyone a grade, one line each. Add a list of the names with an A.</p> }}
-      takeaways={[
-        '[expr for x in items] builds a list by transforming each item.',
-        'An if at the end filters; an if-else at the front chooses a value per item.',
-        '{k: v for …} builds a dictionary; {x for …} builds a set.',
-        'Prefer a plain loop when a comprehension stops being easy to read.',
+      examples={[
+        { where: 'Prices in dollars', code: 'usd = [p / 83 for p in prices]' },
+        { where: 'Unread messages only', code: 'unread = [m for m in inbox if not m.read]' },
+        { where: 'Usernames in lower case', code: 'users = {u.lower() for u in signups}' },
       ]}
+      lab={{ prompt: 'Turn marks into grades, one line each.', node: <PythonLab initial={snippets.lab} /> }}
+      remember={['[rule for x in items] builds a list.', 'Add if … at the end to filter.', '{k: v for …} builds a dict; {x for …} a set.']}
       practice={[
         {
           kind: 'choose',

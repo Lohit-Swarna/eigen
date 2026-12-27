@@ -1,87 +1,102 @@
-import { Aside, Try } from '../../components/ChapterShell'
-import { PyLesson } from '../../components/PyLesson'
-import { CodeBlock } from '../../components/python/highlight'
+import { PictureLesson } from '../../components/picture/PictureLesson'
+import { beats, framesPicture } from '../../components/picture/frames'
+import { C } from '../../components/picture/kit'
+import { pyInside } from '../../components/picture/py'
+import { PythonLab } from '../../components/python/TracePlayer'
 import snapshots from './final-project.snapshots.json'
 import snippets from './final-project.snippets.json'
 
+const inside = (k: string) => pyInside(snippets, snapshots, k)
+const receipt = (i: number, day: string, cat: string, amt: number, fill: string = C.paper) => ({ k: 'crate' as const, x: 40 + i * 150, y: 70, value: `₹${amt}`, kind: `${day} · ${cat}`, w: 130, h: 70, size: 20, fill })
+
+const wallet = framesPicture(
+  beats(
+    { form: { k: 'crate', x: 180, y: 250, value: 'Expense', kind: 'day · category · amount', w: 280, h: 60, size: 20, fill: C.paper3 } },
+    { a: receipt(0, 'Mon', 'food', 240, C.ochreSoft) },
+    { b: receipt(1, 'Mon', 'travel', 60, C.blueSoft) },
+    { c: receipt(2, 'Tue', 'food', 180, C.ochreSoft), n: { k: 'bubble', x: 540, y: 170, text: '3 expenses' } },
+  ),
+  'A week of receipts, each turned into a neat Expense record',
+)
+
+const jars = framesPicture(
+  beats(
+    { a: receipt(0, 'Mon', 'food', 240), b: receipt(1, 'Mon', 'travel', 60), c: receipt(2, 'Tue', 'food', 180), d: { k: 'crate', x: 490, y: 70, value: '₹450', kind: 'Tue · books', w: 130, h: 70, size: 20, fill: C.paper } },
+    { a: { x: 60, y: 250, fill: C.ochreSoft }, food: { k: 'crate', x: 60, y: 250, value: '240', kind: 'food', w: 130, h: 80, size: 22, fill: C.ochreSoft } },
+    { b: { x: 250, y: 250, fill: C.blueSoft }, travel: { k: 'crate', x: 250, y: 250, value: '60', kind: 'travel', w: 130, h: 80, size: 22, fill: C.blueSoft } },
+    { c: null, food: { value: '420' } },
+    { d: { x: 440, y: 250, fill: C.redSoft }, books: { k: 'crate', x: 440, y: 250, value: '450', kind: 'books', w: 130, h: 80, size: 22, fill: C.redSoft } },
+    { top: { k: 'tag', x: 505, y: 225, text: 'biggest' } },
+  ),
+  'Receipts sorted into category jars, and the biggest jar found',
+)
+
+const disk = framesPicture(
+  beats(
+    { a: receipt(0, 'Mon', 'food', 240), b: receipt(1, 'Tue', 'books', 450) },
+    { f: { k: 'crate', x: 360, y: 60, value: 'Mon,food,240 ⏎ Tue,books,450', kind: 'expenses.csv', w: 260, h: 90, size: 12, fill: C.paper } },
+    { back: { k: 'crate', x: 160, y: 240, value: "('Mon', 'food', 240.0) …", kind: 'read back next week', w: 320, h: 60, size: 15, fill: C.sageSoft } },
+  ),
+  'The week is saved to a file and read back later',
+)
+
 export default function FinalProject() {
   return (
-    <PyLesson
+    <PictureLesson
+      track="python"
       lesson="final-project"
-      snippets={snippets}
-      snapshots={snapshots}
       scenes={[
         {
-          key: 'model',
-          title: 'The plan: an expense tracker',
-          caption: 'One dataclass for one expense',
-          body: (
-            <>
-              <p>
-                You’re a student with a monthly allowance, and it keeps running out by the 20th. The project: a small expense tracker that records spending, shows where the money goes, warns when you pass your budget, and saves everything to a file.
-              </p>
-              <p>
-                Start with the data. One expense is a day, a category and an amount, so it’s a <strong>dataclass</strong> (from the type hints lesson).
-              </p>
-            </>
-          ),
+          title: 'Receipts into records',
+          say: 'A dataclass turns each receipt into a tidy record.',
+          code: snippets.model,
+          beats: [
+            { line: 4, note: 'Every expense has a day, a category and an amount.' },
+            { line: 9, note: 'Monday’s lunch.' },
+            { line: 9, note: 'Monday’s bus.' },
+            { line: 10, note: 'Tuesday’s food. Three records.' },
+          ],
+          picture: wallet,
+          inside: inside('model'),
+          insideLabel: 'Inside Python',
         },
         {
-          key: 'summary',
-          title: 'Where does the money go?',
-          caption: 'Totals per category, and the biggest',
-          body: (
-            <>
-              <p>
-                Totals per category are the counting pattern from the dictionaries lesson: <code>get(cat, 0) + amount</code>. <code>max(…, key=by_cat.get)</code> finds the biggest category, here books.
-              </p>
-            </>
-          ),
+          title: 'Sort into jars',
+          say: 'A dictionary adds up each category; max finds the biggest.',
+          code: snippets.summary,
+          beats: [
+            { line: 1, note: 'Four receipts.' },
+            { line: 4, note: 'Food: 240.' },
+            { line: 4, note: 'Travel: 60.' },
+            { line: 4, note: 'Food again: 420.' },
+            { line: 4, note: 'Books: 450.' },
+            { line: 5, note: 'Books is the biggest.' },
+          ],
+          picture: jars,
+          inside: inside('summary'),
+          insideLabel: 'Inside Python',
         },
         {
-          key: 'save',
-          title: 'Remembering between runs',
-          caption: 'Write to CSV, read it back',
-          body: (
-            <>
-              <p>
-                The tracker must survive being closed, so it saves to a CSV file (from the files lesson). Reading it back, amounts arrive as text and are converted with <code>float()</code>.
-              </p>
-              <Aside>CSV also opens in Excel or Google Sheets, so you can make charts of your spending there.</Aside>
-            </>
-          ),
-        },
-        {
-          title: 'Putting it together',
-          caption: 'A Tracker class: add, total, by_category, save',
-          figure: (
-            <div style={{ overflow: 'auto', height: '100%' }}>
-              <CodeBlock code={snippets.lab} />
-            </div>
-          ),
-          body: (
-            <>
-              <p>The last scene is the whole program. Notice which lesson each part comes from:</p>
-              <ul>
-                <li>a dataclass for one expense, a class for the tracker</li>
-                <li>
-                  <code>raise ValueError</code> refusing a negative amount (errors)
-                </li>
-                <li>a generator expression to total the amounts (generators)</li>
-                <li>the counting dictionary (dictionaries) and the CSV file (files)</li>
-              </ul>
-              <Try>Then do the practice problems below: each builds one piece, tested like real code.</Try>
-            </>
-          ),
+          title: 'Keep it for next week',
+          say: 'Save to a CSV so the data survives after the program ends.',
+          code: snippets.save,
+          beats: [
+            { line: 3, note: 'The week’s receipts.' },
+            { line: 5, note: 'Written to a file.' },
+            { line: 7, note: 'Read back, amounts as numbers again.' },
+          ],
+          picture: disk,
+          inside: inside('save'),
+          insideLabel: 'Inside Python',
         },
       ]}
-      lab={{ title: 'The whole tracker', caption: 'Run it, then make it yours', body: <p>Add your own week of spending and set your budget. Then extend it: a method that returns the most expensive day, or one that warns when any category passes 40% of the budget.</p> }}
-      takeaways={[
-        'Start a project from the data: one dataclass per kind of record.',
-        'Build small functions and methods that each do one job, then combine them.',
-        'Refuse bad input early with clear errors; save to a file so the data survives.',
-        'Every piece came from an earlier lesson: that’s what the track has been building towards.',
+      examples={[
+        { where: 'A shared flat’s bills', code: 't.add("Sat", "groceries", 820)' },
+        { where: 'A monthly report', code: 'print(t.by_category())' },
+        { where: 'Open the file in Excel', code: 't.save("december.csv")' },
       ]}
+      lab={{ prompt: 'The whole expense tracker. Add your own week and a budget check.', node: <PythonLab initial={snippets.lab} /> }}
+      remember={['Model the data first (a dataclass).', 'Summarise with a dict; save with csv.', 'Every lesson so far fits in one small program.']}
       practice={[
         {
           kind: 'python',

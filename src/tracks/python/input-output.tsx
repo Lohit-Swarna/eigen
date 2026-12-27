@@ -1,102 +1,104 @@
-import { Aside, Try } from '../../components/ChapterShell'
-import { PyLesson } from '../../components/PyLesson'
-import { Terminal } from '../../components/python/Terminal'
+import { PictureLesson } from '../../components/picture/PictureLesson'
+import { beats, framesPicture } from '../../components/picture/frames'
+import { C } from '../../components/picture/kit'
+import { pyInside } from '../../components/picture/py'
+import { PythonLab } from '../../components/python/TracePlayer'
 import snapshots from './input-output.snapshots.json'
 import snippets from './input-output.snippets.json'
 
+const inside = (k: string) => pyInside(snippets, snapshots, k)
+const line = (y: number, text: string, c: string = C.ink) => ({ k: 'text' as const, x: 90, y, text, mono: true, size: 17, c, anchor: 'start' as const })
+
+const screen = framesPicture(
+  beats(
+    { l1: line(110, 'tea coffee juice') },
+    { l2: line(150, 'tea | coffee') },
+    { l3: line(190, 'loading...') },
+    { l3: { text: 'loading...done' }, note: { k: 'text', x: 320, y: 300, text: 'end="..." kept the next print on the same line', size: 14, c: C.red } },
+  ),
+  'A screen shows what each print writes',
+  <>
+    <rect x={60} y={60} width={520} height={190} fill={C.ink} />
+    <rect x={60} y={60} width={520} height={190} fill="none" stroke={C.ink} />
+  </>,
+)
+
+const receipt = framesPicture(
+  beats(
+    { r: { k: 'rect', x: 140, y: 40, w: 360, h: 300, fill: C.paper }, h: { k: 'text', x: 320, y: 80, text: 'RECEIPT', mono: true, size: 15, c: C.ink3 } },
+    { a: { k: 'text', x: 165, y: 140, text: 'Notebook  |   1249.50|', mono: true, size: 17, c: C.ink, anchor: 'start' } },
+    { pad1: { k: 'text', x: 225, y: 175, text: '← 10 wide, left', size: 12, c: C.blue }, pad2: { k: 'text', x: 405, y: 175, text: '10 wide, right →', size: 12, c: C.blue } },
+    { b: { k: 'text', x: 165, y: 240, text: '1,249.50 12.5%', mono: true, size: 17, c: C.ink, anchor: 'start' }, n: { k: 'text', x: 320, y: 290, text: 'commas for thousands, % for shares', size: 13, c: C.red } },
+  ),
+  'A receipt with neatly lined-up columns',
+)
+
+const form = framesPicture(
+  beats(
+    { box: { k: 'crate', x: 60, y: 110, value: '"21"', kind: 'what was typed: text', w: 160, h: 70, size: 24, fill: C.blueSoft } },
+    { arrow: { k: 'arrow', x1: 230, y1: 145, x2: 290, y2: 145 }, num: { k: 'crate', x: 300, y: 110, value: '21', kind: 'int(…): a number', w: 120, h: 70, size: 24, fill: C.sageSoft } },
+    { plus: { k: 'crate', x: 460, y: 110, value: '22', kind: '+ 1', w: 120, h: 70, size: 24, fill: C.sageSoft } },
+    { out: { k: 'bubble', x: 320, y: 300, text: 'Next year you will be 22.' } },
+  ),
+  'An age typed into a form arrives as text and must be turned into a number',
+)
+
 export default function InputOutput() {
   return (
-    <PyLesson
+    <PictureLesson
+      track="python"
       lesson="input-output"
-      snippets={snippets}
-      snapshots={snapshots}
       scenes={[
         {
-          key: 'print',
-          title: 'print, with options',
-          caption: 'sep between values, end after them',
-          body: (
-            <>
-              <p>
-                A canteen’s billing screen is just text, printed neatly. <code>print</code> puts a space between values and a new line at the end. <code>sep=</code> changes the separator; <code>end=</code> changes what comes after.
-              </p>
-            </>
-          ),
+          title: 'print writes a line',
+          say: 'print shows values with spaces between and a new line after. sep and end change those.',
+          code: snippets.print,
+          beats: [
+            { line: 1, note: 'Spaces between, new line after.' },
+            { line: 2, note: 'sep changes what goes between.' },
+            { line: 3, note: 'end="..." changes what goes after: no new line.' },
+            { line: 4, note: 'So "done" lands on the same line.' },
+          ],
+          picture: screen,
+          inside: inside('print'),
+          insideLabel: 'Inside Python',
         },
         {
-          key: 'format',
-          title: 'f-strings that line things up',
-          caption: 'Width, alignment, decimals, commas and percentages',
-          body: (
-            <>
-              <p>Inside an f-string, a colon after the value sets its format:</p>
-              <ul>
-                <li>
-                  <code>{'{item:<10}'}</code>: at least 10 characters, aligned left (<code>&gt;</code> for right)
-                </li>
-                <li>
-                  <code>{'{price:>10.2f}'}</code>: right-aligned, two decimal places
-                </li>
-                <li>
-                  <code>{'{price:,.2f}'}</code>: with thousands separators
-                </li>
-                <li>
-                  <code>{'{share:.1%}'}</code>: as a percentage with one decimal
-                </li>
-              </ul>
-              <p>This is how receipts and reports line up their columns.</p>
-            </>
-          ),
+          title: 'Line up a receipt',
+          say: 'Inside an f-string, :<10 and :>10 set a width; .2f sets two decimals.',
+          code: snippets.format,
+          beats: [
+            { line: 1, note: 'An item and its price.' },
+            { line: 4, note: 'Name padded left, price padded right.' },
+            { line: 4, note: 'Columns line up on every row.' },
+            { line: 5, note: 'Commas for thousands; % turns 0.125 into 12.5%.' },
+          ],
+          picture: receipt,
+          inside: inside('format'),
+          insideLabel: 'Inside Python',
         },
         {
-          title: 'Asking the user with input()',
-          caption: 'input() always returns text',
-          figure: (
-            <Terminal
-              title="age.py, run in a terminal"
-              lines={[
-                { kind: 'out', text: 'typed = input("How old are you? ")' },
-                { kind: 'out', text: 'age = int(typed)' },
-                { kind: 'out', text: 'print(f"Next year you will be {age + 1}.")' },
-                { kind: 'cmd', text: 'python3 age.py' },
-                { kind: 'out', text: 'How old are you? 21' },
-                { kind: 'out', text: 'Next year you will be 22.' },
-              ]}
-            />
-          ),
-          body: (
-            <>
-              <p>
-                In a terminal program, <code>input("question")</code> shows the question, waits for the user to type and press Enter, and returns what they typed, <em>always as text</em>.
-              </p>
-              <p>
-                So <code>input()</code> is almost always followed by a conversion: <code>int()</code> for a whole number, <code>float()</code> for a decimal.
-              </p>
-              <Aside>The page’s labs don’t use input(), because there’s no terminal to type into. The next scene traces the same steps with the typed text written in.</Aside>
-            </>
-          ),
-        },
-        {
-          key: 'convert',
-          title: 'From typed text to a number',
-          caption: 'The same program, traced',
-          body: (
-            <>
-              <p>
-                Here the typed answer is written in as <code>"21"</code>, a string. <code>int()</code> makes it the number 21, which can be added to. Forget the conversion and <code>"21" + 1</code> raises a TypeError.
-              </p>
-              <Try>Step through and compare the types of typed and age in the figure.</Try>
-            </>
-          ),
+          title: 'Typed text is text',
+          say: 'input() always gives text. Turn it into a number before doing maths.',
+          code: snippets.convert,
+          beats: [
+            { line: 1, note: 'Someone typed 21: it arrives as the text "21".' },
+            { line: 2, note: 'int() turns it into the number 21.' },
+            { line: 3, note: 'Now maths works.' },
+            { line: 4, note: 'Put it back into a sentence.' },
+          ],
+          picture: form,
+          inside: inside('convert'),
+          insideLabel: 'Inside Python',
         },
       ]}
-      lab={{ caption: 'A receipt with aligned columns', body: <p>The lab prints a small receipt with aligned columns. Add an item, then change the widths and see how the layout responds.</p> }}
-      takeaways={[
-        'print separates values with sep (a space by default) and ends with end (a new line by default).',
-        'f-string formats: width and alignment (<, >), decimals (.2f), thousands (,), percentages (%).',
-        'input() shows a question and returns the typed text as a string.',
-        'Convert input with int() or float() before doing arithmetic.',
+      examples={[
+        { where: 'A progress message', code: 'print(f"Uploaded {done}/{total}")' },
+        { where: 'A price tag', code: 'f"Rs {price:,.2f}"' },
+        { where: 'Asking for a PIN code', code: 'pin = int(input("PIN: "))' },
       ]}
+      lab={{ prompt: 'A tiny receipt. Add an item and run it.', node: <PythonLab initial={snippets.lab} /> }}
+      remember={['print(a, b, sep=…, end=…) writes a line.', 'f"{x:>10.2f}" sets width and decimals.', 'input() gives text; int() or float() turn it into a number.']}
       practice={[
         {
           kind: 'choose',

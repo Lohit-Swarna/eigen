@@ -1,76 +1,121 @@
-import { Aside, Try } from '../../components/ChapterShell'
-import { PyLesson } from '../../components/PyLesson'
+import { PictureLesson } from '../../components/picture/PictureLesson'
+import { beats, framesPicture } from '../../components/picture/frames'
+import { C } from '../../components/picture/kit'
+import { pyInside } from '../../components/picture/py'
+import { PythonLab } from '../../components/python/TracePlayer'
 import snapshots from './decorators-and-context-managers.snapshots.json'
 import snippets from './decorators-and-context-managers.snippets.json'
 
+const inside = (k: string) => pyInside(snippets, snapshots, k)
+
+const hand = framesPicture(
+  beats(
+    { f: { k: 'crate', x: 60, y: 120, value: 'shout', kind: 'a function', w: 140, h: 70, size: 22, fill: C.ochreSoft }, ap: { k: 'crate', x: 340, y: 100, value: 'apply', kind: 'takes a function', w: 220, h: 110, size: 22, fill: C.paper } },
+    { f: { x: 380, y: 130, w: 140 } },
+    { v: { k: 'crate', x: 60, y: 260, value: '"sale"', w: 120, h: 54, size: 18 } },
+    { v: { x: 400, y: 260, value: '"SALE!"', fill: C.sageSoft, w: 120 } },
+  ),
+  'A function is passed into another function like any other value',
+)
+
+const gift = framesPicture(
+  beats(
+    { f: { k: 'crate', x: 240, y: 150, value: 'add_gst', kind: 'the original', w: 160, h: 70, size: 20, fill: C.ochreSoft } },
+    { w: { k: 'rect', x: 180, y: 90, w: 280, h: 190, dash: '7 5' }, wl: { k: 'text', x: 320, y: 80, text: '@logged wraps it', mono: true, size: 15, c: C.blue } },
+    { i: { k: 'crate', x: 40, y: 160, value: '500', w: 90, h: 50, size: 18 } },
+    { i: null, o: { k: 'crate', x: 510, y: 160, value: '590.0', w: 100, h: 50, size: 18, fill: C.sageSoft }, log: { k: 'text', x: 320, y: 330, text: 'add_gst(500,) -> 590.0', mono: true, size: 16, c: C.blue } },
+  ),
+  'A wrapper goes around a function and adds logging without changing it',
+)
+
+const door = framesPicture(
+  beats(
+    { f: { k: 'crate', x: 220, y: 120, value: 'order.txt', kind: 'open', w: 200, h: 80, size: 20, fill: C.sageSoft } },
+    { w: { k: 'text', x: 320, y: 240, text: 'write "2 dosa"', mono: true, size: 16 } },
+    { f: { fill: C.paper3, kind: 'closed for you' }, c: { k: 'bubble', x: 320, y: 320, text: 'True' } },
+  ),
+  'with opens a file and closes it automatically when the block ends',
+)
+
+const sec = framesPicture(
+  beats(
+    { t: { k: 'text', x: 320, y: 90, text: '== Bill ==', mono: true, size: 20 } },
+    { b: { k: 'text', x: 320, y: 170, text: 'dosa 60', mono: true, size: 20, c: C.blue } },
+    { e: { k: 'text', x: 320, y: 250, text: '== end ==', mono: true, size: 20 } },
+    { n: { k: 'text', x: 320, y: 330, text: 'before yield → your block → after yield', size: 14, c: C.ink3 } },
+  ),
+  'A homemade with-block prints a header before and a footer after',
+)
+
 export default function DecoratorsAndContextManagers() {
   return (
-    <PyLesson
+    <PictureLesson
+      track="python"
       lesson="decorators-and-context-managers"
-      snippets={snippets}
-      snapshots={snapshots}
       scenes={[
         {
-          key: 'funcs',
-          title: 'Functions are values too',
-          caption: 'apply receives shout as an argument',
-          body: (
-            <>
-              <p>
-                In Python a function is an object like any other: you can pass it to another function, return it, or store it. <code>apply(shout, "sale")</code> hands the function itself over, and <code>apply</code> calls it.
-              </p>
-            </>
-          ),
+          title: 'Hand over a function',
+          say: 'Functions are values: you can pass one to another function.',
+          code: snippets.funcs,
+          beats: [
+            { line: 4, note: 'apply takes any function f.' },
+            { line: 7, note: 'Hand it shout.' },
+            { line: 7, note: 'And a word.' },
+            { line: 8, note: 'apply calls shout on it.' },
+          ],
+          picture: hand,
+          inside: inside('funcs'),
+          insideLabel: 'Inside Python',
         },
         {
-          key: 'decorator',
-          title: 'Decorators wrap a function',
-          caption: '@logged reports every call',
-          body: (
-            <>
-              <p>
-                A payments team wants every calculation logged, without editing each function. A <strong>decorator</strong> is a function that takes a function and returns a wrapped one. <code>@logged</code> above <code>add_gst</code> means <code>add_gst = logged(add_gst)</code>.
-              </p>
-              <p>
-                The wrapper runs the original, prints a line, and returns the result unchanged. Web frameworks use the same trick: <code>@app.route("/")</code>.
-              </p>
-              <Try>Step into the call and watch wrapper() call add_gst() inside it.</Try>
-            </>
-          ),
+          title: 'Gift-wrap a function',
+          say: 'A decorator wraps a function to add something before or after it runs.',
+          code: snippets.decorator,
+          beats: [
+            { line: 9, note: 'A plain GST function.' },
+            { line: 8, note: '@logged wraps it.' },
+            { line: 12, note: 'Call it with 500.' },
+            { line: 4, note: 'The wrapper runs it and logs the result.' },
+          ],
+          picture: gift,
+          inside: inside('decorator'),
+          insideLabel: 'Inside Python',
         },
         {
-          key: 'context',
-          title: 'with: set up, then always clean up',
-          caption: 'The file is closed after the block',
-          body: (
-            <>
-              <p>
-                <code>with</code> uses a <strong>context manager</strong>: something that sets up at the start of the block and tidies up at the end, even if the block raises an error. For files, the tidy-up is closing, so <code>f.closed</code> is True afterwards.
-              </p>
-            </>
-          ),
+          title: 'A door that shuts itself',
+          say: 'with sets something up and always cleans up after.',
+          code: snippets.context,
+          beats: [
+            { line: 1, note: 'Open the file.' },
+            { line: 2, note: 'Write.' },
+            { line: 3, note: 'The block ended, so it’s closed.' },
+          ],
+          picture: door,
+          inside: inside('context'),
+          insideLabel: 'Inside Python',
         },
         {
-          key: 'own',
-          title: 'Writing your own',
-          caption: 'Code before yield runs at the start, after it at the end',
-          body: (
-            <>
-              <p>
-                <code>@contextmanager</code> turns a generator into a context manager: code before <code>yield</code> runs when the block begins, code after it when the block ends. Handy for timers, headings, or temporary settings.
-              </p>
-              <Aside>Decorators and context managers are about structure, not new abilities. Reach for them when the same before-and-after code keeps repeating.</Aside>
-            </>
-          ),
+          title: 'Make your own',
+          say: 'With @contextmanager, code before yield runs first and code after runs last.',
+          code: snippets.own,
+          beats: [
+            { line: 5, note: 'Before yield: the header.' },
+            { line: 10, note: 'Your block runs.' },
+            { line: 7, note: 'After yield: the footer.' },
+            { line: 9, note: 'Setup, your code, cleanup.' },
+          ],
+          picture: sec,
+          inside: inside('own'),
+          insideLabel: 'Inside Python',
         },
       ]}
-      lab={{ caption: 'Counting calls', body: <p>The lab’s decorator counts how often a function is called. Make it also remember the last argument.</p> }}
-      takeaways={[
-        'Functions are objects: they can be passed, returned and stored.',
-        'A decorator takes a function and returns a wrapped one; @d above def f means f = d(f).',
-        'with runs a context manager’s set-up and guaranteed clean-up around a block.',
-        '@contextmanager builds one from a generator: before yield is set-up, after is clean-up.',
+      examples={[
+        { where: 'Timing slow code', code: '@timed\ndef load(): ...' },
+        { where: 'Web routes', code: '@app.get("/menu")\ndef menu(): ...' },
+        { where: 'A database transaction', code: 'with db.transaction():\n    ...' },
       ]}
+      lab={{ prompt: 'Count how many times a function is called.', node: <PythonLab initial={snippets.lab} /> }}
+      remember={['Functions can be passed around like values.', '@decorator wraps a function with extra steps.', 'with sets up, then always cleans up.']}
       practice={[
         {
           kind: 'choose',

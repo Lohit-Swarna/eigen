@@ -1,76 +1,130 @@
-import { Aside, Try } from '../../components/ChapterShell'
-import { PyLesson } from '../../components/PyLesson'
+import { PictureLesson } from '../../components/picture/PictureLesson'
+import { beats, framesPicture } from '../../components/picture/frames'
+import { C } from '../../components/picture/kit'
+import { pyInside } from '../../components/picture/py'
+import { PythonLab } from '../../components/python/TracePlayer'
 import snapshots from './iterators-and-generators.snapshots.json'
 import snippets from './iterators-and-generators.snippets.json'
 
+const inside = (k: string) => pyInside(snippets, snapshots, k)
+
+const queue = framesPicture(
+  beats(
+    { a: { k: 'token', x: 300, y: 180, r: 32, label: 'Asha', size: 12, fill: C.paper }, r: { k: 'token', x: 380, y: 180, r: 32, label: 'Ravi', size: 12, fill: C.paper }, desk: { k: 'crate', x: 60, y: 150, value: 'next', kind: 'counter', w: 120, h: 60, size: 20, fill: C.ochreSoft } },
+    { hand: { k: 'tag', x: 300, y: 110, text: 'it: up next' } },
+    { a: { x: 120, y: 290, fill: C.sageSoft }, hand: { x: 380 } },
+    { r: { x: 220, y: 290, fill: C.sageSoft }, hand: { text: 'queue empty', x: 460 } },
+  ),
+  'People leave a queue one at a time each time next() is called',
+)
+
+const tokenM = framesPicture(
+  beats(
+    { m: { k: 'crate', x: 220, y: 70, value: 'tokens(7)', kind: 'paused, makes one at a time', w: 200, h: 80, size: 22, fill: C.blueSoft } },
+    { t1: { k: 'crate', x: 120, y: 240, value: 'A007', w: 110, h: 54, size: 20, fill: C.paper } },
+    { t2: { k: 'crate', x: 265, y: 240, value: 'A008', w: 110, h: 54, size: 20, fill: C.paper } },
+    { t3: { k: 'crate', x: 410, y: 240, value: 'A009', w: 110, h: 54, size: 20, fill: C.paper } },
+    { n: { k: 'text', x: 320, y: 350, text: 'it never runs out, and never makes more than asked', size: 14, c: C.blue } },
+  ),
+  'A token machine at a bank prints the next number only when asked',
+)
+
+const ords = [120, 950, 300, 1200]
+const sieve = framesPicture(
+  beats(
+    Object.fromEntries(ords.map((o, i) => [`o${i}`, { k: 'crate' as const, x: 40 + i * 100, y: 60, value: `₹${o}`, w: 86, h: 50, size: 16 }])),
+    { o0: { fill: C.paper3 } },
+    { o1: { x: 470, y: 250, fill: C.sageSoft } },
+    { o2: { fill: C.paper3 } },
+    { o3: { x: 560 - 4, y: 310, fill: C.sageSoft }, out: { k: 'text', x: 240, y: 300, text: '[950, 1200]', mono: true, size: 18, c: C.sage } },
+  ),
+  'Orders checked one by one; only the big ones are handed out',
+)
+
+const pump = framesPicture(
+  beats(
+    { g: { k: 'crate', x: 60, y: 140, value: 'n * n', kind: 'makes 1, 4, 9, 16, 25 as needed', w: 180, h: 80, size: 22, fill: C.ochreSoft }, s: { k: 'crate', x: 420, y: 140, value: '0', kind: 'sum', w: 140, h: 80, size: 26, fill: C.paper } },
+    { s: { value: '1' } },
+    { s: { value: '5' } },
+    { s: { value: '14' } },
+    { s: { value: '55', fill: C.sageSoft }, n: { k: 'text', x: 320, y: 320, text: 'no list was ever built: each number used, then dropped', size: 14 } },
+  ),
+  'Squares flow straight into a running sum without being stored',
+)
+
 export default function IteratorsAndGenerators() {
   return (
-    <PyLesson
+    <PictureLesson
+      track="python"
       lesson="iterators-and-generators"
-      snippets={snippets}
-      snapshots={snapshots}
       scenes={[
         {
-          key: 'iter',
-          title: 'What a for loop really does',
-          caption: 'iter() makes a cursor; next() moves it on',
-          body: (
-            <>
-              <p>
-                A bank’s token display calls one customer at a time. Under every <code>for</code> loop is the same idea: <code>iter(queue)</code> makes an <strong>iterator</strong>, a cursor over the items, and <code>next()</code> hands over the next one. When there are none left, the loop stops.
-              </p>
-            </>
-          ),
+          title: 'Next, please',
+          say: 'An iterator remembers its place and hands over one item per next().',
+          code: snippets.iter,
+          beats: [
+            { line: 1, note: 'A queue at a counter.' },
+            { line: 2, note: 'iter() starts keeping your place.' },
+            { line: 3, note: 'next: Asha.' },
+            { line: 4, note: 'next: Ravi.' },
+          ],
+          picture: queue,
+          inside: inside('iter'),
+          insideLabel: 'Inside Python',
         },
         {
-          key: 'gen',
-          title: 'A generator makes values on demand',
-          caption: 'yield hands out a token and pauses',
-          body: (
-            <>
-              <p>
-                A function with <code>yield</code> is a <strong>generator</strong>. Calling it doesn’t run it; it gives you a machine. Each <code>next()</code> runs it until the next <code>yield</code>, hands that value out, and pauses right there, remembering <code>n</code>.
-              </p>
-              <p>This one never ends, and that’s fine: it only makes a token when someone asks.</p>
-              <Try>Step through and watch the frame of tokens() appear and pause three times.</Try>
-            </>
-          ),
+          title: 'A token machine',
+          say: 'yield hands out one value and pauses until you ask again.',
+          code: snippets.gen,
+          beats: [
+            { line: 7, note: 'Make the machine. Nothing printed yet.' },
+            { line: 4, note: 'next: A007, then pause.' },
+            { line: 4, note: 'Wake, add 1: A008.' },
+            { line: 4, note: 'A009.' },
+            { line: 3, note: 'while True is fine: it only runs when asked.' },
+          ],
+          picture: tokenM,
+          inside: inside('gen'),
+          insideLabel: 'Inside Python',
         },
         {
-          key: 'lazy',
-          title: 'Filtering without building a list',
-          caption: 'Values flow out one at a time',
-          body: (
-            <>
-              <p>
-                <code>big_orders</code> yields matching orders one by one. Nothing is stored in between, so the same code works on a list of four orders or a file of forty million.
-              </p>
-              <Aside>
-                A generator can be used once. After <code>list(found)</code> has taken everything, it is empty.
-              </Aside>
-            </>
-          ),
+          title: 'Pass on the ones that fit',
+          say: 'A generator can check items one by one and yield only the matches.',
+          code: snippets.lazy,
+          beats: [
+            { line: 6, note: 'Four orders, limit ₹500.' },
+            { line: 3, note: '120: too small.' },
+            { line: 4, note: '950: yield it.' },
+            { line: 3, note: '300: too small.' },
+            { line: 7, note: '1200: yield it. Done.' },
+          ],
+          picture: sieve,
+          inside: inside('lazy'),
+          insideLabel: 'Inside Python',
         },
         {
-          key: 'expr',
-          title: 'Generator expressions',
-          caption: 'Round brackets instead of square ones',
-          body: (
-            <>
-              <p>
-                <code>(n * n for n in range(1, 6))</code> looks like a list comprehension in round brackets. It makes values only as <code>sum</code> asks for them, so no list of squares is ever built.
-              </p>
-            </>
-          ),
+          title: 'Round brackets, no list',
+          say: 'A generator expression is a comprehension in ( ): values flow, nothing is stored.',
+          code: snippets.expr,
+          beats: [
+            { line: 1, note: 'Squares, made on demand.' },
+            { line: 2, note: 'sum pulls 1.' },
+            { line: 2, note: '+4.' },
+            { line: 2, note: '+9.' },
+            { line: 3, note: '+16 +25 = 55.' },
+          ],
+          picture: pump,
+          inside: inside('expr'),
+          insideLabel: 'Inside Python',
         },
       ]}
-      lab={{ caption: 'Finding errors in a log', body: <p>The lab yields only the error lines of a log. Make it also yield the line number of each error.</p> }}
-      takeaways={[
-        'A for loop uses an iterator: iter() makes one, next() takes the next item.',
-        'A function with yield is a generator: it hands out values one at a time and pauses between them.',
-        'Generators keep nothing in memory between values, so they work on huge or endless data.',
-        '(x for x in …) is a generator expression; a generator can be used up only once.',
+      examples={[
+        { where: 'Reading a huge log file', code: 'for line in open("app.log"): ...' },
+        { where: 'Order numbers', code: 'ids = count(1001)\nnext(ids)' },
+        { where: 'Adding up a big file', code: 'sum(int(l) for l in f)' },
       ]}
+      lab={{ prompt: 'A generator that reads a long log one line at a time.', node: <PythonLab initial={snippets.lab} /> }}
+      remember={['next(it) takes the next item.', 'yield hands out one value and pauses.', '( … for … ) makes values without storing them.']}
       practice={[
         {
           kind: 'choose',

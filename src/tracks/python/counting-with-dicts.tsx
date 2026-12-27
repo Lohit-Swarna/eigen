@@ -1,90 +1,110 @@
-import { Aside, Try } from '../../components/ChapterShell'
-import { TrackShell } from '../../components/TrackShell'
-import { traced } from '../../components/python/traced'
+import { PictureLesson } from '../../components/picture/PictureLesson'
+import { beats, framesPicture } from '../../components/picture/frames'
+import { C, T } from '../../components/picture/kit'
+import { pyInside } from '../../components/picture/py'
+import { PythonLab } from '../../components/python/TracePlayer'
 import snapshots from './counting-with-dicts.snapshots.json'
 import snippets from './counting-with-dicts.snippets.json'
 
+const inside = (k: string) => pyInside(snippets, snapshots, k)
+const votes = ['Asha', 'Ravi', 'Asha', 'Meera', 'Asha', 'Ravi']
+const slip = (i: number) => ({ k: 'crate' as const, x: 20 + i * 64, y: 40, value: votes[i].slice(0, 2), w: 54, h: 40, size: 14, fill: C.paper })
+const locker = (name: string, x: number, n: number) => ({ k: 'crate' as const, x, y: 200, value: String(n), kind: name, w: 120, h: 90, size: 30, fill: C.ochreSoft })
+const lx: Record<string, number> = { Asha: 90, Ravi: 260, Meera: 430 }
+const tallyFrames = (() => {
+  const counts: Record<string, number> = {}
+  const patches: Record<string, unknown>[] = []
+  votes.forEach((v, i) => {
+    counts[v] = (counts[v] ?? 0) + 1
+    patches.push({ [`s${i}`]: { x: lx[v] + 33, y: 230 }, [`L${v}`]: locker(v, lx[v], counts[v]) })
+    patches.push({ [`s${i}`]: null })
+  })
+  return beats(Object.fromEntries(votes.map((_, i) => [`s${i}`, slip(i)])), ...(patches as Parameters<typeof beats>[1][]))
+})()
+const tally = framesPicture(tallyFrames, 'Ballot slips drop into labelled lockers that count them', (
+  <T x={320} y={340} size={13} c={C.ink3} mono>
+    a dictionary: a label → a value
+  </T>
+))
+
+const podium = framesPicture(
+  beats(
+    { a: { k: 'crate', x: 60, y: 120, value: '3', kind: 'Asha', w: 110, h: 80, size: 26 }, r: { k: 'crate', x: 260, y: 120, value: '2', kind: 'Ravi', w: 110, h: 80, size: 26 }, m: { k: 'crate', x: 460, y: 120, value: '1', kind: 'Meera', w: 110, h: 80, size: 26 } },
+    { a: { y: 60, fill: C.ochreSoft }, r: { y: 140 }, m: { y: 200 }, rank: { k: 'text', x: 320, y: 340, text: 'sorted by votes: Asha, Ravi, Meera', mono: true, size: 15 } },
+    { share: { k: 'bubble', x: 115, y: 30, text: '50% of the vote' } },
+  ),
+  'Candidates rise onto a podium by their number of votes',
+)
+
+const rooms = framesPicture(
+  beats(
+    { ra: { k: 'rect', x: 40, y: 60, w: 260, h: 260, fill: C.blueSoft }, rat: { k: 'text', x: 170, y: 90, text: 'room 10A', mono: true, size: 15 }, rb: { k: 'rect', x: 340, y: 60, w: 260, h: 260, fill: C.sageSoft }, rbt: { k: 'text', x: 470, y: 90, text: 'room 10B', mono: true, size: 15 } },
+    { a1: { k: 'crate', x: 70, y: 120, value: 'Asha: 1', w: 200, h: 50, size: 16 } },
+    { d1: { k: 'crate', x: 370, y: 120, value: 'Dev: 1', w: 200, h: 50, size: 16 } },
+    { r1: { k: 'crate', x: 70, y: 190, value: 'Ravi: 1', w: 200, h: 50, size: 16 } },
+    { a1: { value: 'Asha: 2', fill: C.ochreSoft } },
+  ),
+  'A tally inside each classroom: a dictionary of dictionaries',
+)
+
 export default function CountingWithDicts() {
-  const { steps, stage } = traced(
-    snippets,
-    snapshots,
-    [
-      {
-        key: 'count',
-        title: 'Counting ballots by hand',
-        caption: 'One pass, one dictionary, a running count',
-        body: (
-          <>
-            <p>A school class elects its monitor on paper slips. The teacher reads each slip aloud and adds a stroke beside the name. A dictionary does exactly that: names as keys, counts as values.</p>
-            <p>
-              <code>tally.get(v, 0)</code> asks for the current count, or 0 if the name hasn’t appeared yet. Add one and store it back. Watch the counts climb in the figure.
-            </p>
-            <Try>Click line 4 to step one ballot at a time.</Try>
-          </>
-        ),
-      },
-      {
-        key: 'counter',
-        title: 'The library version',
-        caption: 'Counter does the counting in one call',
-        body: (
-          <>
-            <p>
-              Counting is so common that the standard library has a tool for it. <code>Counter</code> is a dictionary that counts whatever you give it, and <code>most_common(2)</code> returns the top two as (name, count) pairs.
-            </p>
-            <Aside>Writing the loop once by hand, as in the last scene, is what makes the library version make sense.</Aside>
-          </>
-        ),
-      },
-      {
-        key: 'rank',
-        title: 'Ranking and shares',
-        caption: 'Sort keys by their values',
-        body: (
-          <>
-            <p>
-              To announce the result, rank the names. <code>sorted(tally, key=tally.get, reverse=True)</code> sorts the keys, but compares them by their counts, largest first.
-            </p>
-            <p>
-              <code>tally.values()</code> gives just the counts, so their sum is the number of ballots, and the winner’s share is a simple percentage.
-            </p>
-          </>
-        ),
-      },
-      {
-        key: 'nested',
-        title: 'A tally per classroom',
-        caption: 'A dictionary of dictionaries',
-        body: (
-          <>
-            <p>
-              With two classrooms voting, keep one tally per room: a dictionary whose values are dictionaries. <code>setdefault(room, {'{}'})</code> returns the room’s tally, creating an empty one the first time.
-            </p>
-            <p>The figure shows the outer dictionary pointing at one inner tally per room.</p>
-          </>
-        ),
-      },
-    ],
-    {
-      title: 'Your turn',
-      caption: 'The three most common words in a review',
-      body: <p>The lab counts the words in a restaurant review. Paste in a longer review of your own and find its most common words. Then make it ignore small words such as “the” and “a”.</p>,
-    },
-  )
   return (
-    <TrackShell
+    <PictureLesson
       track="python"
       lesson="counting-with-dicts"
-      steps={steps}
-      stage={stage}
-      hint="Click a line to step"
-      takeaways={[
-        'A dictionary maps keys to values; counting uses names as keys and counts as values.',
-        'd.get(key, 0) reads a value with a fallback, which makes counting a single line.',
-        'collections.Counter counts for you and finds the most common items.',
-        'sorted(d, key=d.get, reverse=True) ranks keys by their values.',
-        'Dictionaries can hold dictionaries, one inner tally per group.',
+      scenes={[
+        {
+          title: 'Labelled lockers',
+          say: 'A dictionary stores values under labels. Counting is: find the locker, add one.',
+          code: snippets.count,
+          beats: [
+            { line: 1, note: 'Six ballot slips.' },
+            ...votes.flatMap((v) => [
+              { line: 4, note: `${v}: get the count (0 if new) and add 1.` },
+              { line: 3, note: 'Next slip.' },
+            ]),
+            { line: 5, note: 'Asha 3, Ravi 2, Meera 1.' },
+          ].slice(0, tallyFrames.length),
+          picture: tally,
+          inside: inside('count'),
+          insideLabel: 'Inside Python',
+        },
+        {
+          title: 'Rank the winners',
+          say: 'sorted with key=tally.get orders names by their counts.',
+          code: snippets.rank,
+          beats: [
+            { line: 1, note: 'The final tally.' },
+            { line: 2, note: 'Sort the names by their votes, highest first.' },
+            { line: 4, note: 'The winner’s share of all votes.' },
+          ],
+          picture: podium,
+          inside: inside('rank'),
+          insideLabel: 'Inside Python',
+        },
+        {
+          title: 'A tally per room',
+          say: 'A dictionary can hold other dictionaries: one tally for each classroom.',
+          code: snippets.nested,
+          beats: [
+            { line: 2, note: 'One box per room.' },
+            { line: 5, note: '10A: a vote for Asha.' },
+            { line: 5, note: '10B: a vote for Dev.' },
+            { line: 5, note: '10A: a vote for Ravi.' },
+            { line: 5, note: '10A: Asha again.' },
+          ],
+          picture: rooms,
+          inside: inside('nested'),
+          insideLabel: 'Inside Python',
+        },
       ]}
+      examples={[
+        { where: 'A phone’s contacts', code: 'contacts = {"Mom": "98450 12345"}' },
+        { where: 'Word counts in a review', code: 'Counter(review.split()).most_common(3)' },
+        { where: 'Prices on a menu', code: 'menu = {"dosa": 60, "idli": 40}\nmenu["dosa"]' },
+      ]}
+      lab={{ prompt: 'Count the words in a review and show the top three.', node: <PythonLab initial={snippets.lab} /> }}
+      remember={['A dict stores value under a label: d[label].', 'd.get(k, 0) + 1 counts things.', 'Counter does the counting for you.']}
       practice={[
         {
           kind: 'choose',
