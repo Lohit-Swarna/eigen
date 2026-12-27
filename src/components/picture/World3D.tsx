@@ -103,6 +103,21 @@ function Thing({ o, shown }: { o: Obj; shown: boolean }) {
         <Line points={[[0, 0.02, 0], [w, 0.02, 0], [w, 0.02, d], [0, 0.02, d], [0, 0.02, 0]]} color={C.ink} lineWidth={1.2} dashed={!!o.dash} dashSize={0.15} gapSize={0.1} />
       )
     }
+    case 'cell': {
+      const w = o.w / S
+      const d = o.h / S
+      const h = o.head ? 0.22 : 0.12
+      return (
+        <group position={[w / 2, h / 2, d / 2]}>
+          <mesh castShadow receiveShadow>
+            <boxGeometry args={[w * 0.96, h, d * 0.9]} />
+            <meshStandardMaterial color={o.fill ?? C.paper} roughness={0.9} />
+            <Edges color={o.head ? C.ink : C.ink3} />
+          </mesh>
+          <group position={[0, h / 2 + 0.01, 0]}>{label(o.value, 'w3-cell', shown)}</group>
+        </group>
+      )
+    }
     default:
       return null
   }

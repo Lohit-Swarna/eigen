@@ -46,11 +46,11 @@ export function table(id: string, cols: string[], rows: ReactNode[][], o: { x?: 
   const allRows = rows.map((_, i) => i)
   const key = (i: number, j: number) => `${id}r${i}c${j}`
   const head = (j: number) => `${id}h${j}`
-  const cell = (x: number, y: number, j: number, value: ReactNode, fill: string): Obj => ({ k: 'crate', x, y, value, w: ws[j] - 4, h: h - 4, size, fill })
+  const cell = (x: number, y: number, j: number, value: ReactNode, fill: string, head = false): Obj => ({ k: 'cell', x, y, value, w: ws[j], h, size, fill, head })
 
   const frame: Frame = {}
   const xs = left(all)
-  cols.forEach((c, j) => (frame[head(j)] = cell(xs[j], y0, j, c, C.paper3)))
+  cols.forEach((c, j) => (frame[head(j)] = cell(xs[j], y0, j, c, C.paper3, true)))
   rows.forEach((r, i) => r.forEach((v, j) => (frame[key(i, j)] = cell(xs[j], y0 + (i + 1) * h, j, v, C.paper))))
 
   /** A patch that moves the whole table to the given view. */

@@ -613,3 +613,4 @@ input[type='range']:hover::-webkit-slider-thumb { background: var(--vermilion); 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme='light']) .term { --paper: #0f0e0b; --paper-2: #0f0e0b; --ink: #ece7da; --ink-2: #cfc9ba; --ink-3: #9a9384; --rule: #34312a; --vermilion: #ff7a52; background: #0f0e0b; color: #ece7da; }
 }
+.w3-cell { font-family: var(--mono); font-size: 11px; }

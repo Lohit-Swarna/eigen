@@ -1,214 +1,161 @@
-import { useEffect, useState } from 'react'
-import { Aside, Try, type Step } from '../../components/ChapterShell'
-import { Figure2D, Read } from '../../components/Figure2D'
-import { TrackShell } from '../../components/TrackShell'
+import type { PracticeItem } from '../../components/Practice'
+import { PictureLesson } from '../../components/picture/PictureLesson'
+import { beats, framesPicture, type Frame } from '../../components/picture/frames'
+import { C } from '../../components/picture/kit'
+import { table } from '../../components/picture/table'
 import { SqlLab } from '../../components/sql/SqlLab'
-import { indigo, ink, ink2, ink3, paper3, rule, vermilion } from '../../lib/palette'
-import { prefersReducedMotion } from '../../lib/quality'
-import { DELIVERY } from './delivery'
+import { shown } from './data'
+import { CUSTOMERS_ROWS, DELIVERY, ORDERS_ROWS } from './delivery'
 
-const CUST = [
-  [1, 'Asha'],
-  [2, 'Ravi'],
-  [3, 'Meera'],
-  [4, 'Dev'],
-  [5, 'Sara'],
-] as const
-const ORD = [
-  [101, 1, 240],
-  [102, 2, 410],
-  [103, 1, 380],
-  [104, 3, 520],
-  [105, 2, 190],
-  [106, 1, 610],
-  [107, 4, 450],
-  [108, 2, 400],
-] as const
-
-function JoinFig({ left }: { left: boolean }) {
-  const reduced = prefersReducedMotion()
-  const [k, setK] = useState(reduced ? ORD.length : 0)
-  useEffect(() => {
-    if (reduced) return
-    const id = window.setTimeout(() => setK((v) => (v >= ORD.length + 3 ? 0 : v + 1)), k >= ORD.length ? 1400 : 550)
-    return () => window.clearTimeout(id)
-  }, [k, reduced])
-  const oy = (i: number) => 60 + i * 34
-  const cy = (id: number) => 80 + (id - 1) * 48
-  return (
-    <svg viewBox="0 0 660 380" role="img" aria-label="Orders matched to customers by customer id">
-      <text x={40} y={36} fontSize={12} fill={ink3} className="mono">
-        ORDERS · id, customer_id, amount
-      </text>
-      <text x={440} y={36} fontSize={12} fill={ink3} className="mono">
-        CUSTOMERS · id, name
-      </text>
-      {ORD.map(([id, c, amt], i) => (
-        <g key={id}>
-          <rect x={40} y={oy(i)} width={200} height={28} fill={i < k ? '#faf8f3' : paper3} stroke={i < k ? indigo : rule} />
-          <text x={50} y={oy(i) + 19} fontSize={13} fill={ink} className="mono">
-            {id}
-          </text>
-          <text x={130} y={oy(i) + 19} fontSize={13} fill={i < k ? indigo : ink} className="mono" fontWeight={i < k ? 600 : 400}>
-            {c}
-          </text>
-          <text x={230} y={oy(i) + 19} textAnchor="end" fontSize={13} fill={ink2} className="mono">
-            {amt}
-          </text>
-          {i < k && <path d={`M240 ${oy(i) + 14} C 340 ${oy(i) + 14}, 340 ${cy(c) + 14}, 440 ${cy(c) + 14}`} fill="none" stroke={indigo} strokeOpacity={0.6} className="draw" style={{ ['--len' as string]: 260 }} />}
-        </g>
-      ))}
-      {CUST.map(([id, n]) => {
-        const has = ORD.some((o) => o[1] === id)
-        const shown = k >= ORD.length
-        return (
-          <g key={id}>
-            <rect x={440} y={cy(id)} width={180} height={28} fill="#faf8f3" stroke={!has && shown ? (left ? vermilion : rule) : ink} strokeDasharray={!has && shown && !left ? '3 3' : undefined} />
-            <text x={450} y={cy(id) + 19} fontSize={13} fill={ink} className="mono">
-              {id}
-            </text>
-            <text x={490} y={cy(id) + 19} fontSize={13} fill={!has && shown && !left ? ink3 : ink}>
-              {n}
-            </text>
-            {!has && shown && (
-              <text x={628} y={cy(id) + 19} fontSize={11} fill={left ? vermilion : ink3} className="fade">
-                {left ? 'kept, amount NULL' : 'no orders: left out'}
-              </text>
-            )}
-          </g>
-        )
-      })}
-    </svg>
-  )
+const Q = {
+  join: `SELECT o.id, c.name, o.amount\nFROM orders AS o\nJOIN customers AS c\n  ON o.customer_id = c.id;`,
+  left: `SELECT c.name, o.id\nFROM customers AS c\nLEFT JOIN orders AS o\n  ON o.customer_id = c.id\nWHERE o.id IS NULL;`,
+  sum: `SELECT c.name, SUM(o.amount) AS spent\nFROM orders AS o\nJOIN customers AS c ON o.customer_id = c.id\nGROUP BY c.name\nORDER BY spent DESC;`,
+  lab: `-- A food delivery app: customers, restaurants, orders.\nSELECT o.id, c.name, r.name AS restaurant, o.amount\nFROM orders o\nJOIN customers c ON o.customer_id = c.id\nJOIN restaurants r ON o.restaurant_id = r.id;`,
 }
+const O = ORDERS_ROWS
+const CU = CUSTOMERS_ROWS
+const H = 36
+const ot = table('o', ['id', 'cust', 'rest', 'amount', 'day'], shown(O), { x: 30, y: 40, w: [60, 60, 0, 80, 0], h: H })
+const ct = table('c', ['id', 'name', 'area'], shown(CU), { x: 430, y: 40, w: [50, 90, 0], h: H })
+const cap = (text: string, c: string = C.ink3) => ({ cap: { k: 'text' as const, x: 320, y: 392, text, size: 14, c } })
+const ocols = [0, 1, 3]
+const ccols = [0, 1]
+const ci = (id: number) => CU.findIndex((c) => c[0] === id)
+const tints = [C.sageSoft, C.blueSoft, C.ochreSoft, C.redSoft, C.paper3]
+const custFill = Object.fromEntries(CU.map((_, i) => [i, tints[i]]))
+const ordFill = Object.fromEntries(O.map((o, i) => [i, tints[ci(o[1] as number)]]))
+// a copy of each customer's name, starting on the customer row and travelling to its order
+const copies = (atOrder: boolean): Frame =>
+  Object.fromEntries(
+    O.map((o, i) => {
+      const k = ci(o[1] as number)
+      return [`n${i}`, { k: 'cell' as const, x: atOrder ? 250 : 480, y: (atOrder ? ot.rowY(i) : ct.rowY(k)), w: 90, h: H, value: String(CU[k][1]), fill: tints[k], size: 13 }]
+    }),
+  )
 
-const Q = [
-  ``,
-  `SELECT o.id, c.name, o.amount\nFROM orders AS o\nJOIN customers AS c ON o.customer_id = c.id;`,
-  `SELECT c.name, o.id AS order_id, o.amount\nFROM customers AS c\nLEFT JOIN orders AS o ON o.customer_id = c.id\nORDER BY c.name;`,
-  `SELECT r.name AS restaurant,\n       COUNT(*) AS orders,\n       SUM(o.amount) AS takings\nFROM orders AS o\nJOIN restaurants AS r ON o.restaurant_id = r.id\nGROUP BY r.name\nORDER BY takings DESC;`,
-  `-- Which area spends the most?\nSELECT c.area, SUM(o.amount) AS spent\nFROM orders AS o\nJOIN customers AS c ON o.customer_id = c.id\nGROUP BY c.area\nORDER BY spent DESC;`,
+const join = framesPicture(
+  beats(
+    { ...ot.at({ cols: ocols }), ...ct.at({ cols: ccols }), ...cap('orders hold a customer number, not a name') },
+    { ...ot.view({ cols: ocols, fill: ordFill }), ...ct.view({ cols: ccols, fill: custFill }), ...cap('ON o.customer_id = c.id: match the numbers') },
+    { ...copies(false), ...cap('each order looks up its customer…') },
+    { ...copies(true), head: { k: 'cell', x: 250, y: 40, w: 90, h: H, value: 'name', fill: C.paper3, head: true }, ...cap('…and the name joins the order’s row', C.ink2) },
+  ),
+  'Each order finds its customer by number and picks up their name',
+)
+
+const sara = ci(5)
+const left = framesPicture(
+  beats(
+    { ...ct.at({ cols: ccols, dx: -300 }), ...ot.at({ cols: ocols, dx: 330 }), ...cap('start from customers this time') },
+    { ...ct.view({ cols: ccols, dx: -300, fill: custFill }), ...ot.view({ cols: ocols, dx: 330, fill: ordFill }), ...cap('LEFT JOIN keeps every customer, matched or not') },
+    { ...ct.view({ cols: ccols, dx: -300, fill: { ...custFill, [sara]: C.redSoft } }), ...ot.view({ cols: ocols, dx: 330, fill: ordFill }), nul: { k: 'cell', x: 280, y: ct.rowY(sara), w: 70, h: H, value: 'NULL', fill: C.redSoft }, ...cap('Sara has no orders: her order columns are NULL') },
+    { ...ct.view({ cols: ccols, dx: -300, rows: [sara], fill: { [sara]: C.redSoft } }), ...ot.view({ cols: ocols, dx: 330, rows: [] }), nul: { y: ct.rowY(0) }, ...cap('WHERE o.id IS NULL: customers who never ordered', C.red) },
+  ),
+  'Every customer is kept, and the one with no orders stands out',
+)
+
+const spent = CU.map((c) => O.filter((o) => o[1] === c[0]).reduce((a, o) => a + (o[3] as number), 0))
+const order = CU.map((_, i) => i).filter((i) => spent[i] > 0).sort((a, b) => spent[b] - spent[a])
+const sumPic = framesPicture(
+  beats(
+    { ...ot.at({ cols: ocols, fill: ordFill }), ...copies(true), ...cap('orders with names joined on') },
+    Object.fromEntries(CU.map((c, k) => [`t${k}`, spent[k] > 0 ? { k: 'crate' as const, x: 400, y: 50 + order.indexOf(k) * 80, value: '₹' + spent[k], kind: String(c[1]), w: 140, h: 56, size: 20, fill: tints[k] } : null])),
+    { ...cap('grouped by name and added up: Asha spent the most', C.ink2) },
+  ),
+  'Spending per customer after joining names on',
+)
+
+const practice: PracticeItem[] = [
+  {
+    kind: 'sql',
+    prompt: 'List each order id with the name of its restaurant.',
+    setup: DELIVERY,
+    starter: `SELECT o.id, r.name\nFROM orders AS o\n`,
+    expected: `SELECT o.id, r.name FROM orders AS o JOIN restaurants AS r ON o.restaurant_id = r.id;`,
+    hint: <>JOIN restaurants AS r ON o.restaurant_id = r.id</>,
+  },
+  {
+    kind: 'sql',
+    prompt: 'Find the names of customers who have never placed an order.',
+    setup: DELIVERY,
+    starter: `SELECT c.name\nFROM customers c\n`,
+    expected: `SELECT c.name FROM customers c LEFT JOIN orders o ON o.customer_id = c.id WHERE o.id IS NULL;`,
+  },
+  {
+    kind: 'sql',
+    prompt: 'Show each customer’s name and total spent, biggest spender first.',
+    setup: DELIVERY,
+    starter: `SELECT c.name, SUM(o.amount)\nFROM orders o\n`,
+    expected: `SELECT c.name, SUM(o.amount) FROM orders o JOIN customers c ON o.customer_id = c.id GROUP BY c.name ORDER BY SUM(o.amount) DESC;`,
+    ordered: true,
+  },
 ]
 
+export const checks = { setup: DELIVERY, queries: Object.values(Q).map((sql) => ({ sql })), practice }
+
 export default function JoiningOrders() {
-  const steps: Step[] = [
-    {
-      title: 'Why the data is split',
-      caption: 'Each order points to its customer by id',
-      body: (
-        <>
-          <p>
-            A food delivery app stores customers in one table and orders in another. Each order carries only the customer’s <code>id</code>, not their name and address, so a change of address is made once, not on every past order.
-          </p>
-          <p>
-            Reading an order means following that id to the customer. In SQL, that’s a <strong>join</strong>. Watch each order find its customer by matching ids.
-          </p>
-        </>
-      ),
-    },
-    {
-      title: 'JOIN: matching rows',
-      caption: 'Orders with names attached',
-      body: (
-        <>
-          <p>
-            <code>JOIN customers AS c ON o.customer_id = c.id</code> pairs each order with the customer whose id matches. The short names <code>o</code> and <code>c</code> save typing and make clear which table a column comes from.
-          </p>
-          <Try>Add c.area to the SELECT list and run it.</Try>
-        </>
-      ),
-    },
-    {
-      title: 'LEFT JOIN: keeping everyone',
-      caption: 'Customers with no orders stay, with NULLs',
-      body: (
-        <>
-          <p>
-            A plain join drops customers who never ordered, like Sara. A <code>LEFT JOIN</code> keeps every row of the left table and fills the missing side with <code>NULL</code>, which means “no value”.
-          </p>
-          <p>That’s how the app finds customers who signed up but never ordered, to send them a welcome offer.</p>
-        </>
-      ),
-    },
-    {
-      title: 'Join, then group',
-      caption: 'Orders and takings per restaurant',
-      body: (
-        <>
-          <p>
-            Joins and grouping combine naturally: join orders to restaurants to get names, then <code>GROUP BY</code> the name and add up each restaurant’s takings.
-          </p>
-          <Aside>The join happens first, then the grouping, then the sorting: the same order you’d do it by hand.</Aside>
-        </>
-      ),
-    },
-    {
-      title: 'Your turn',
-      caption: 'Spending by area',
-      body: <p>The lab finds which area spends the most. Change it to find each customer’s biggest single order, or the most popular restaurant in Adyar.</p>,
-    },
-  ]
-  const stage = (active: number) =>
-    active === 0 ? (
-      <Figure2D read={<Read k="join key" v="orders.customer_id = customers.id" />}>
-        <JoinFig left={false} />
-      </Figure2D>
-    ) : active === 2 ? (
-      <div style={{ display: 'grid', gridTemplateRows: '1fr 1fr', height: '100%' }}>
-        <Figure2D read={<Read k="LEFT JOIN" v="every customer kept" tone="signal" />}>
-          <JoinFig left />
-        </Figure2D>
-        <SqlLab setup={DELIVERY} initial={Q[2]} autorun />
-      </div>
-    ) : (
-      <SqlLab key={active} setup={DELIVERY} initial={Q[active]} autorun={active < 4} />
-    )
+  const run = (q: string) => <SqlLab setup={DELIVERY} initial={q} autorun />
   return (
-    <TrackShell
+    <PictureLesson
       track="sql"
       lesson="joining-orders"
-      steps={steps}
-      stage={stage}
-      hint="Edit a query and run it"
-      takeaways={[
-        'Databases split data into tables linked by ids, so each fact is stored once.',
-        'JOIN … ON pairs rows whose keys match; rows with no match are dropped.',
-        'LEFT JOIN keeps every row of the left table and fills missing values with NULL.',
-        'Joins run before GROUP BY, so you can group by columns from either table.',
+      scenes={[
+        {
+          title: 'Look up the name',
+          say: 'JOIN matches rows from two tables wherever the ON test holds.',
+          code: Q.join,
+          beats: [
+            { line: 2, note: 'Orders keep a customer number.' },
+            { line: 4, note: 'Match each number to a customer.' },
+            { line: 3, note: 'Each order finds its customer…' },
+            { line: 1, note: '…and the name joins its row.' },
+          ],
+          picture: join,
+          inside: run(Q.join),
+          insideLabel: 'Run it',
+        },
+        {
+          title: 'Keep everyone',
+          say: 'LEFT JOIN keeps every row on the left, with NULLs where nothing matched.',
+          code: Q.left,
+          beats: [
+            { line: 2, note: 'Start from customers.' },
+            { line: 3, note: 'Match orders where they exist.' },
+            { line: 4, note: 'Sara has none: NULL.' },
+            { line: 5, note: 'Keep only the unmatched.' },
+          ],
+          picture: left,
+          inside: run(Q.left),
+          insideLabel: 'Run it',
+        },
+        {
+          title: 'Who spends most?',
+          say: 'Join first, then group and sum like any table.',
+          code: Q.sum,
+          beats: [
+            { line: 3, note: 'Names joined on.' },
+            { line: 4, note: 'One pile per name, summed.' },
+            { line: 5, note: 'Biggest first.' },
+          ],
+          picture: sumPic,
+          inside: run(Q.sum),
+          insideLabel: 'Run it',
+        },
       ]}
-      practice={[
-        {
-          kind: 'sql',
-          prompt: 'List each order’s id with the name of the restaurant it came from.',
-          setup: DELIVERY,
-          starter: `SELECT o.id, r.name\nFROM orders AS o\n`,
-          expected: `SELECT o.id, r.name FROM orders AS o JOIN restaurants AS r ON o.restaurant_id = r.id;`,
-          hint: <><code>JOIN restaurants AS r ON o.restaurant_id = r.id</code></>,
-        },
-        {
-          kind: 'sql',
-          prompt: 'Find the names of customers who have never placed an order.',
-          setup: DELIVERY,
-          starter: `SELECT c.name\nFROM customers AS c\nLEFT JOIN orders AS o ON o.customer_id = c.id\n`,
-          expected: `SELECT c.name FROM customers c LEFT JOIN orders o ON o.customer_id = c.id WHERE o.id IS NULL;`,
-          hint: <>After a LEFT JOIN, customers with no orders have <code>o.id IS NULL</code>. (Use IS NULL, not = NULL.)</>,
-        },
-        {
-          kind: 'sql',
-          prompt: 'Show each customer’s name and their total spend, biggest spender first. Leave out customers with no orders.',
-          setup: DELIVERY,
-          starter: `SELECT c.name, SUM(o.amount) AS total\nFROM orders AS o\n`,
-          expected: `SELECT c.name, SUM(o.amount) FROM orders o JOIN customers c ON o.customer_id = c.id GROUP BY c.name ORDER BY SUM(o.amount) DESC;`,
-          ordered: true,
-        },
-        {
-          kind: 'choose',
-          prompt: 'The orders table has 8 rows and every order has a matching customer. How many rows does a plain JOIN of orders to customers return?',
-          options: ['5, one per customer', '8, one per order', '40, every pair'],
-          answer: 1,
-          explain: 'Each order matches exactly one customer, so there is one row per order.',
-        },
+      guesses={{
+        0: { at: 1, q: 'Order 104 has customer number 3. Whose name does it pick up?', options: ['Meera', 'Asha', 'Ravi'], answer: 0 },
+        1: { at: 1, q: 'Sara never ordered. With LEFT JOIN, is she in the result?', options: ['Yes, with NULLs', 'No'], answer: 0 },
+        2: { at: 0, q: 'Who spent the most in total?', options: ['Asha', 'Ravi', 'Dev'], answer: 0 },
+      }}
+      examples={[
+        { where: 'An order page with the shop’s name', code: 'JOIN shops s ON o.shop_id = s.id' },
+        { where: 'Students who skipped every class', code: 'LEFT JOIN attendance … WHERE a.id IS NULL' },
+        { where: 'Revenue per seller', code: 'JOIN … GROUP BY seller' },
       ]}
+      lab={{ prompt: 'A food delivery app: customers, restaurants, orders. Join all three.', node: <SqlLab setup={DELIVERY} initial={Q.lab} /> }}
+      remember={['JOIN b ON a.x = b.y matches rows across tables.', 'LEFT JOIN keeps every left row; missing matches are NULL.', 'After a join, filter, group and sort as usual.']}
+      practice={practice}
     />
   )
 }

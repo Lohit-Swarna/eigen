@@ -60,3 +60,15 @@ export const PRODUCTS_ROWS: V[][] = [
   ['Laptop sleeve', 'bags', 899, 12],
 ]
 export const PRODUCTS = sqlTable('products', ['item TEXT', 'category TEXT', 'price INTEGER', 'stock INTEGER'], PRODUCTS_ROWS)
+
+export const SALES_ROWS: V[][] = [
+  ['Mon', 'dosa', 'south', 2, 60],
+  ['Mon', 'tea', 'drinks', 3, 15],
+  ['Mon', 'biryani', 'north', 1, 140],
+  ['Tue', 'dosa', 'south', 4, 60],
+  ['Tue', 'coffee', 'drinks', 2, 25],
+  ['Tue', 'idli', 'south', 3, 40],
+  ['Wed', 'tea', 'drinks', 5, 15],
+  ['Wed', 'biryani', 'north', 2, 140],
+]
+export const SALES = sqlTable('sales', ['day TEXT', 'item TEXT', 'counter TEXT', 'qty INTEGER', 'price INTEGER'], SALES_ROWS)

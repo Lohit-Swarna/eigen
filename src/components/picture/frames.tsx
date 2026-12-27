@@ -14,6 +14,8 @@ export type Obj =
   | { k: 'arrow'; x1: number; y1: number; x2: number; y2: number; c?: string; bend?: number; dash?: string }
   | { k: 'rect'; x: number; y: number; w: number; h: number; fill?: string; stroke?: string; dash?: string }
   | { k: 'art'; x?: number; y?: number; node: ReactNode }
+  /** a table cell: a plain box with centred text */
+  | { k: 'cell'; x: number; y: number; w: number; h: number; value: ReactNode; fill?: string; size?: number; head?: boolean }
 
 export type Frame = Record<string, Obj>
 type Patch = Record<string, Partial<Obj> | Obj | null>
@@ -59,6 +61,15 @@ function draw(o: Obj, base: { x: number; y: number }): ReactNode {
       return <rect x={x} y={y} width={o.w} height={o.h} fill={o.fill ?? 'none'} stroke={o.stroke ?? C.ink} strokeWidth={1.3} strokeDasharray={o.dash} />
     case 'art':
       return <g transform={`translate(${x} ${y})`}>{o.node}</g>
+    case 'cell':
+      return (
+        <g>
+          <rect x={x} y={y} width={o.w} height={o.h} fill={o.fill ?? C.paper} stroke={o.head ? C.ink : C.rule} strokeWidth={o.head ? 1.2 : 1} />
+          <T x={x + o.w / 2} y={y + o.h / 2 + (o.size ?? 14) * 0.36} size={o.size ?? 14} c={o.head ? C.ink2 : C.ink} mono>
+            {o.value}
+          </T>
+        </g>
+      )
   }
 }
 

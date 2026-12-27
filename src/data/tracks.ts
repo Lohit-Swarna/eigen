@@ -76,8 +76,15 @@ export const tracks: Track[] = [
     runNote: 'A real SQLite database runs in the page.',
     status: 'open',
     lessons: [
-      { id: 'finding-trains', title: 'Reading a railway timetable', world: 'An enquiry counter answering “which train?” all day', summary: 'SELECT, WHERE, ORDER BY, LIKE and BETWEEN on a real timetable database in the page.', minutes: 12, released: '2026-12-27' },
-      { id: 'joining-orders', title: 'Orders, customers and joins', world: 'A food delivery app’s orders and customers', summary: 'Watch orders find their customers by id, then JOIN, LEFT JOIN and group across tables.', minutes: 13, released: '2026-12-27' },
+      { part: 'Part 1 · Asking questions', id: 'tables-and-rows', title: 'Tables, rows and columns', world: 'A class register', summary: 'What a table is, SELECT and FROM, picking columns, and renaming them with AS.', minutes: 8, released: '2026-12-27' },
+      { part: 'Part 1 · Asking questions', id: 'finding-trains', title: 'Filtering rows with WHERE', world: 'A railway enquiry counter answering “which train?”', summary: 'WHERE, AND, OR and comparisons on a real timetable.', minutes: 10, released: '2026-12-27' },
+      { part: 'Part 1 · Asking questions', id: 'sorting-and-limits', title: 'Sorting and the top few', world: 'A cricket leaderboard', summary: 'ORDER BY, DESC, LIMIT and DISTINCT.', minutes: 9, released: '2026-12-27' },
+      { part: 'Part 1 · Asking questions', id: 'patterns-and-ranges', title: 'Patterns, lists and ranges', world: 'Your phone’s contacts and a shop’s price slider', summary: 'LIKE with %, IN for lists, and BETWEEN for ranges.', minutes: 9, released: '2026-12-27' },
+      { part: 'Part 1 · Asking questions', id: 'missing-values', title: 'Missing values: NULL', world: 'A sign-up sheet full of blanks', summary: 'IS NULL, the = NULL trap, and COALESCE for fallbacks.', minutes: 9, released: '2026-12-27' },
+      { part: 'Part 1 · Asking questions', id: 'calculated-columns', title: 'Calculated columns', world: 'A stationery shop adding GST and stock labels', summary: 'Arithmetic in SELECT, AS, ROUND, and CASE WHEN rules.', minutes: 10, released: '2026-12-27' },
+      { part: 'Part 2 · Summaries', id: 'counting-and-totals', title: 'Counting and totals', world: 'A college canteen’s takings', summary: 'COUNT, SUM, AVG, MIN and MAX, and WHERE before them.', minutes: 9, released: '2026-12-27' },
+      { part: 'Part 2 · Summaries', id: 'grouping', title: 'Groups with GROUP BY', world: 'Which canteen counter earns the most', summary: 'GROUP BY piles, a summary per pile, and HAVING to filter piles.', minutes: 11, released: '2026-12-27' },
+      { part: 'Part 3 · Many tables', id: 'joining-orders', title: 'Joining tables', world: 'A food delivery app’s orders and customers', summary: 'JOIN … ON, LEFT JOIN for the unmatched, and grouping after a join.', minutes: 12, released: '2026-12-27' },
     ],
   },
   {
