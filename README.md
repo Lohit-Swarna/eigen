@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/brand/eigen-social.png" alt="Eigen: a visual school for data science, AI and quantum" width="720"></p>
+
 # Eigen
 
 **A visual school for data science, AI, machine learning, deep learning and quantum computing.**
