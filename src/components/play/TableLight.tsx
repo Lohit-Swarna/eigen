@@ -22,7 +22,7 @@ export function whereOf(q: string): string | null {
  * Type a query; the table lights up the rows your WHERE lets through,
  * as you type. Solve each challenge by lighting exactly the right rows.
  */
-export function TableLight({ id, setup, name, columns, rows, challenges }: { id: string; setup: string; name: string; columns: string[]; rows: (string | number)[][]; challenges: TableChallenge[] }) {
+export function TableLight({ id, setup, name, columns, rows, challenges }: { id: string; setup: string; name: string; columns: string[]; rows: (string | number | null)[][]; challenges: TableChallenge[] }) {
   const solvedMap = useProgress((s) => s.practice)
   const solve = useProgress((s) => s.solve)
   const key = (i: number) => `${id}:play${i}`
@@ -157,7 +157,9 @@ export function TableLight({ id, setup, name, columns, rows, challenges }: { id:
                 return (
                   <tr key={i} className={on ? (ok ? 'on win' : wrong ? 'on off-target' : 'on') : 'dim'} style={{ transitionDelay: `${i * 18}ms` }}>
                     {r.map((v, j) => (
-                      <td key={j}>{String(v)}</td>
+                      <td key={j} className={v === null ? 'null' : undefined}>
+                        {v === null ? 'NULL' : String(v)}
+                      </td>
                     ))}
                   </tr>
                 )

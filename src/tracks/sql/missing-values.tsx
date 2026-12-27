@@ -5,6 +5,7 @@ import { C } from '../../components/picture/kit'
 import { paint, table, where } from '../../components/picture/table'
 import { SqlLab } from '../../components/sql/SqlLab'
 import { SIGNUPS, SIGNUPS_ROWS, shown } from './data'
+import { TableLight, type TableChallenge } from '../../components/play/TableLight'
 
 const Q = {
   isnull: `SELECT name\nFROM signups\nWHERE email IS NULL;`,
@@ -75,6 +76,30 @@ const practice: PracticeItem[] = [
   },
 ]
 
+const playChallenges: TableChallenge[] = [
+  {
+    goal: 'Who signed up without leaving an email?',
+    starter: 'SELECT name\nFROM signups\nWHERE email = NULL;',
+    expect: 'email IS NULL',
+    hint: 'Nothing is ever equal to NULL, not even NULL. Use IS NULL.',
+    win: 'IS NULL finds the gaps that = NULL never can.',
+  },
+  {
+    goal: 'Who can we send a text to? Light up everyone who left a phone number.',
+    starter: 'SELECT name, phone\nFROM signups\nWHERE ',
+    expect: 'phone IS NOT NULL',
+    hint: 'phone IS NOT NULL',
+    win: 'Three people we can text.',
+  },
+  {
+    goal: 'Who can’t we reach at all: no email and no phone?',
+    starter: 'SELECT name\nFROM signups\nWHERE ',
+    expect: 'email IS NULL AND phone IS NULL',
+    hint: 'Two gaps at once: email IS NULL AND phone IS NULL',
+    win: 'Only Dev. Someone should catch Dev at the door.',
+  },
+]
+
 export const checks = { setup: SIGNUPS, queries: Object.values(Q).map((sql) => ({ sql })), practice }
 
 export default function MissingValues() {
@@ -129,6 +154,12 @@ export default function MissingValues() {
         0: { at: 0, q: 'Who has no email?', options: ['Ravi and Dev', 'Meera and Kabir', 'Nobody'], answer: 0 },
         1: { at: 0, q: 'WHERE email = NULL returns…', options: ['Ravi and Dev', 'No rows'], answer: 1 },
         2: { at: 2, q: 'Dev has no phone and no email. What does COALESCE give?', options: ['no contact', 'NULL', 'An error'], answer: 0 },
+      }}
+      play={{
+        title: 'Find the gaps',
+        prompt: 'Type a test. The sign-ups it matches light up, and the gaps show in red.',
+        count: playChallenges.length,
+        node: <TableLight id="track/sql/missing-values" setup={SIGNUPS} name="signups" columns={['name', 'email', 'phone', 'city']} rows={SIGNUPS_ROWS} challenges={playChallenges} />,
       }}
       examples={[
         { where: 'Profiles without a photo', code: 'WHERE photo_url IS NULL' },

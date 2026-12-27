@@ -5,6 +5,7 @@ import { C } from '../../components/picture/kit'
 import { paint, table, where } from '../../components/picture/table'
 import { SqlLab } from '../../components/sql/SqlLab'
 import { CONTACTS, CONTACTS_ROWS, PRODUCTS, PRODUCTS_ROWS, shown } from './data'
+import { TableLight, type TableChallenge } from '../../components/play/TableLight'
 
 const DB = CONTACTS + PRODUCTS
 const Q = {
@@ -81,6 +82,30 @@ const practice: PracticeItem[] = [
   },
 ]
 
+const playChallenges: TableChallenge[] = [
+  {
+    goal: 'Find every number in the 98410 series: phones that start with 98410.',
+    starter: 'SELECT name, phone\nFROM contacts\nWHERE ',
+    expect: "phone LIKE '98410%'",
+    hint: "% stands for “anything after this”: phone LIKE '98410%'",
+    win: 'Amma and the plumber. % matched the rest of each number.',
+  },
+  {
+    goal: 'You remember a friend’s name started with “Ar”, but not the rest.',
+    starter: 'SELECT name, phone\nFROM contacts\nWHERE ',
+    expect: "name LIKE 'Ar%'",
+    hint: "name LIKE 'Ar%'",
+    win: 'Two people start with Ar. Now you can pick the right one.',
+  },
+  {
+    goal: 'Light up everyone in Chennai or Pune, using one short test.',
+    starter: 'SELECT name, city\nFROM contacts\nWHERE ',
+    expect: "city IN ('Chennai', 'Pune')",
+    hint: "IN takes a list: city IN ('Chennai', 'Pune')",
+    win: 'IN is a tidy way to write several ORs.',
+  },
+]
+
 export const checks = { setup: DB, queries: Object.values(Q).map((sql) => ({ sql })), practice }
 
 export default function PatternsAndRanges() {
@@ -134,6 +159,12 @@ export default function PatternsAndRanges() {
         0: { at: 0, q: "Which names match LIKE 'A%'?", options: ['Amma, Arun Kumar, Asha Rao, Arjun (gym)', 'Only Asha Rao', 'Every name with an a in it'], answer: 0 },
         1: { at: 0, q: "city IN ('Chennai', 'Pune') keeps a contact from…", options: ['Either city', 'Both cities at once'], answer: 0 },
         2: { at: 0, q: 'Is a ₹499 lunch box inside BETWEEN 100 AND 500?', options: ['Yes', 'No'], answer: 0 },
+      }}
+      play={{
+        title: 'Search your phone’s contacts',
+        prompt: 'Type a test. Every contact it matches lights up as you type.',
+        count: playChallenges.length,
+        node: <TableLight id="track/sql/patterns-and-ranges" setup={CONTACTS} name="contacts" columns={['name', 'phone', 'city']} rows={CONTACTS_ROWS} challenges={playChallenges} />,
       }}
       examples={[
         { where: 'Emails from one company', code: "WHERE email LIKE '%@infosys.com'" },

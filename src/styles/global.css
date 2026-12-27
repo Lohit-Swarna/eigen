@@ -681,3 +681,4 @@ input[type='range']:hover::-webkit-slider-thumb { background: var(--vermilion); 
 .tl-result th { text-align: left; color: var(--ink-3); font-weight: 500; border-bottom: 1px solid var(--ink); padding: 6px 8px; }
 .tl-result td { border-bottom: 1px solid var(--rule); padding: 6px 8px; }
 .play-right .play-win { margin-top: 14px; }
+.tl-table td.null { color: var(--vermilion); font-style: italic; }
