@@ -695,3 +695,7 @@ input[type='range']:hover::-webkit-slider-thumb { background: var(--vermilion); 
 .own-code { border: 1px solid var(--ink); padding: 10px 0; }
 .own-code .pic-line { padding: 0 12px; }
 .own-code .own-bad { background: color-mix(in srgb, var(--vermilion) 16%, transparent); box-shadow: inset 3px 0 0 var(--vermilion); }
+.play-left, .play-right { min-width: 0; }
+.play-editor textarea { min-width: 0; width: 100%; }
+.tl-result, .play-right:has(.tl-table) { overflow-x: auto; }
+@media (max-width: 860px) { .play-goal { font-size: 20px; } .own-ops .btn { font-size: 12px; } }
