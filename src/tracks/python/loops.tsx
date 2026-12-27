@@ -5,6 +5,7 @@ import { pyInside } from '../../components/picture/py'
 import { PythonLab } from '../../components/python/TracePlayer'
 import snapshots from './loops.snapshots.json'
 import snippets from './loops.snippets.json'
+import { loopsPlay } from './loops.play'
 
 const inside = (k: string) => pyInside(snippets, snapshots, k)
 const order = (n: number, x: number) => ({
@@ -395,6 +396,12 @@ export default function Loops() {
           insideLabel: 'Inside Python',
         },
       ]}
+      play={{
+        title: 'Make it go round',
+        prompt: 'Real Python runs as you type. The ×3 beside a line shows how many times it ran.',
+        count: 3,
+        node: loopsPlay,
+      }}
       examples={[
         {
           where: 'Sending a message to every friend',

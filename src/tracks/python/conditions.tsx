@@ -5,6 +5,7 @@ import { pyInside } from '../../components/picture/py'
 import { PythonLab } from '../../components/python/TracePlayer'
 import snapshots from './conditions.snapshots.json'
 import snippets from './conditions.snippets.json'
+import { conditionsPlay } from './conditions.play'
 
 const inside = (k: string) => pyInside(snippets, snapshots, k)
 const lamp = (x: number, y: number, text: string, on: boolean | null) => ({
@@ -340,6 +341,12 @@ export default function Conditions() {
           insideLabel: 'Inside Python',
         },
       ]}
+      play={{
+        title: 'Open the gates',
+        prompt: 'Real Python runs as you type. When a branch doesn’t run, its line numbers get crossed out.',
+        count: 3,
+        node: conditionsPlay,
+      }}
       examples={[
         {
           where: 'Free delivery over ₹499',
