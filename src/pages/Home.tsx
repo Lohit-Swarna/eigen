@@ -154,7 +154,7 @@ export function Footer() {
       <div className="frame inner">
         <div>
           <strong>Eigen</strong>
-          <br />A visual school for data science, AI and quantum computing. Independent; not affiliated with the authors or publishers of the books it accompanies.
+          <br />Learn programming languages by watching them work.
         </div>
         <div>
           Set in Newsreader and IBM Plex. Figures drawn live with three.js and SVG. Python runs in the browser with Pyodide.

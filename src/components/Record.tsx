@@ -1,4 +1,6 @@
 import { topics } from '../data/curriculum'
+import { SHOW_BOOKS } from '../data/site'
+import { recordId, tracks } from '../data/tracks'
 import { MARKS, streakOf, today, useProgress } from '../lib/progress'
 import { Seal } from './Seal'
 
@@ -42,8 +44,11 @@ function register(days: string[]) {
 /** The reader's own record, kept in this browser. */
 export function Record() {
   const s = useProgress()
-  const live = topics.filter((x) => x.status === 'live' && x.lesson)
-  const finished = live.filter((x) => s.lessons[x.lesson!.id]?.completed).length
+  const ids = SHOW_BOOKS
+    ? topics.filter((x) => x.status === 'live' && x.lesson).map((x) => x.lesson!.id)
+    : tracks.filter((t) => t.status === 'open').flatMap((t) => t.lessons.map((l) => recordId(t.id, l.id)))
+  const live = ids
+  const finished = ids.filter((id) => s.lessons[id]?.completed).length
   const correct = Object.values(s.checks).filter(Boolean).length
   const solved = Object.values(s.practice ?? {}).filter(Boolean).length
   const { current, longest } = streakOf(s.days)

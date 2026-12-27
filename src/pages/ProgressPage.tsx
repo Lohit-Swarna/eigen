@@ -4,6 +4,9 @@ import { book, parts, topics } from '../data/curriculum'
 import { devlog } from '../data/devlog'
 import { Footer } from './Home'
 import { Record } from '../components/Record'
+import { SHOW_BOOKS } from '../data/site'
+import { recordId, tracks } from '../data/tracks'
+import { useProgress } from '../lib/progress'
 
 export default function ProgressPage() {
   useEffect(() => {
@@ -17,12 +20,11 @@ export default function ProgressPage() {
         <div className="doc-grid">
           <span className="label">Progress</span>
           <div className="body">
-            <h1>How the school is growing.</h1>
-            <p>
-              Eigen’s first book is <em>{book.title}</em>, followed from the first page to the last alongside the language tracks. Here is where everything stands.
-            </p>
+            <h1>{SHOW_BOOKS ? 'How the school is growing.' : 'Your progress.'}</h1>
+            <p>{SHOW_BOOKS ? <>Eigen’s first book is <em>{book.title}</em>, followed from the first page to the last alongside the language tracks.</> : 'Every lesson you finish, problem you solve and day you show up.'}</p>
           </div>
         </div>
+        {SHOW_BOOKS && (
         <div className="figures">
           <div>
             <div className="v">{live.length}</div>
@@ -42,6 +44,7 @@ export default function ProgressPage() {
           </div>
         </div>
 
+        )}
         <div className="doc-grid">
           <span className="label">Your record</span>
           <div className="body">
@@ -49,6 +52,8 @@ export default function ProgressPage() {
           </div>
         </div>
 
+        {SHOW_BOOKS && (
+          <>
         <div className="doc-grid">
           <span className="label">By book</span>
           <div className="body">
@@ -118,10 +123,13 @@ export default function ProgressPage() {
           </div>
         </div>
 
+          </>
+        )}
+        {!SHOW_BOOKS && <ByLanguage />}
         <div className="doc-grid" style={{ marginTop: 48 }}>
           <span className="label">Log</span>
           <div className="body">
-            {devlog.map((d, i) => (
+            {devlog.filter((d) => SHOW_BOOKS || !/book|chapter/i.test(d.title + d.lessons.join(' '))).map((d, i) => (
               <div className="log-entry" key={i}>
                 <span className="mono" style={{ color: 'var(--ink-3)' }}>
                   {d.date}
@@ -141,5 +149,47 @@ export default function ProgressPage() {
       </div>
       <Footer />
     </>
+  )
+}
+
+function ByLanguage() {
+  const rec = useProgress((s) => s.lessons)
+  return (
+    <div className="doc-grid">
+      <span className="label">By language</span>
+      <div className="body">
+        <table>
+          <thead>
+            <tr>
+              <th>Language</th>
+              <th>Finished</th>
+              <th style={{ width: '40%' }}>Progress</th>
+            </tr>
+          </thead>
+          <tbody>
+            {tracks
+              .filter((t) => t.status === 'open')
+              .map((t) => {
+                const done = t.lessons.filter((l) => rec[recordId(t.id, l.id)]?.completed).length
+                return (
+                  <tr key={t.id}>
+                    <td>
+                      <Link to={`/track/${t.id}`}>{t.name}</Link>
+                    </td>
+                    <td className="mono">
+                      {done} / {t.lessons.length}
+                    </td>
+                    <td>
+                      <div className="meter">
+                        <span style={{ width: `${t.lessons.length ? (done / t.lessons.length) * 100 : 0}%` }} />
+                      </div>
+                    </td>
+                  </tr>
+                )
+              })}
+          </tbody>
+        </table>
+      </div>
+    </div>
   )
 }

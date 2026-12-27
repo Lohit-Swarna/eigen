@@ -12,3 +12,5 @@ Eigen (formerly Manifold) is a visual school for data science, AI, machine learn
 - `src/archive/` holds lessons outside the book's topics; they are not routed. Leave them alone.
 
 - **Accounts (optional):** Google/GitHub sign-in via Supabase, switched on by the `SUPABASE_URL` and `SUPABASE_ANON_KEY` repository variables. Schema in `supabase/migrations/`, code in `src/lib/account/`, setup in `docs/ACCOUNTS.md`. Never commit a service-role key or any secret; never store passwords.
+
+- **Books hidden (2026-12-27):** the owner asked to take the books off the site for now. `SHOW_BOOKS` in `src/data/site.ts` is `false`: `/` is the languages page, `/chapter/*` redirects home, book marks and tables are hidden. Book code stays in `src/chapters` untouched.

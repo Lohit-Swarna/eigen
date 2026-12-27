@@ -6,7 +6,7 @@ import { Footer } from './Home'
 
 export default function TracksPage() {
   useEffect(() => {
-    document.title = 'Language tracks · Eigen'
+    document.title = 'Eigen · Learn to code by watching it work'
   }, [])
   const rec = useProgress((s) => s.lessons)
   const open = tracks.filter((t) => t.status === 'open')
@@ -16,14 +16,14 @@ export default function TracksPage() {
       <div className="frame">
         <section className="masthead tracks-mast" aria-labelledby="tracks-h">
           <div>
-            <span className="label">Language tracks</span>
+            <span className="label">Eigen</span>
             <h1 id="tracks-h">
               Learn a language by <em>watching it work</em>.
             </h1>
           </div>
           <div className="tracks-lede">
-            <p>Each lesson starts from a real situation (a ticket counter, a payments ledger, a delivery app), draws what the language does with it, and ends with problems checked right here in the page.</p>
-            <p className="label">Separate from the book. New lessons are added over time.</p>
+            <p>Every idea is a picture from daily life you can play with, then the code that does it, then a problem to solve right here.</p>
+            <p className="label">Free to start. Sign in to keep going.</p>
           </div>
         </section>
         <section className="section">

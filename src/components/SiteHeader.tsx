@@ -43,11 +43,8 @@ export function SiteHeader() {
         <span className="sub">a visual school for data, AI and quantum</span>
       </Link>
       <nav className="nav" aria-label="Main">
-        <NavLink to="/" end>
-          Contents
-        </NavLink>
-        <NavLink to="/tracks" className={({ isActive }) => (isActive || pathname.startsWith('/track/') ? 'active' : undefined)}>
-          Tracks
+        <NavLink to="/" end className={({ isActive }) => (isActive || pathname.startsWith('/track') ? 'active' : undefined)}>
+          Languages
         </NavLink>
         <NavLink to="/progress">Progress</NavLink>
         <NavLink to="/about" className="hide-sm">

@@ -21,8 +21,8 @@ export function TrackIndex() {
         <section className="chapter-head">
           <div>
             <div className="running">
-              <Link className="label" to="/tracks">
-                Language tracks
+              <Link className="label" to="/">
+                All languages
               </Link>
             </div>
             <h1>{t.name}</h1>
@@ -73,7 +73,7 @@ function Missing() {
         <span className="label">Not here yet</span>
         <div className="body">
           <h1>This track isn’t open yet.</h1>
-          <Link className="btn solid" to="/tracks">
+          <Link className="btn solid" to="/">
             See the open tracks
           </Link>
         </div>

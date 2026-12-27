@@ -1,6 +1,7 @@
 import { create } from 'zustand'
 import { persist } from 'zustand/middleware'
 import { tracks } from '../data/tracks'
+import { SHOW_BOOKS } from '../data/site'
 
 /**
  * The reader's record, kept in this browser (localStorage). When the reader
@@ -18,7 +19,7 @@ export interface MarkDef {
   detail: string
 }
 
-export const MARKS: MarkDef[] = [
+const ALL_MARKS: MarkDef[] = [
   { id: 'first-lesson', title: 'First lesson', detail: 'Read a lesson to the end.' },
   { id: 'first-run', title: 'First program', detail: 'Ran code in the browser.' },
   { id: 'practice-1', title: 'First solve', detail: 'Solved a practice problem.' },
@@ -37,6 +38,9 @@ export const MARKS: MarkDef[] = [
     .filter((t) => t.status === 'open')
     .map((t) => ({ id: `track-${t.id}`, title: `${t.name} track`, detail: `Finished every ${t.name} lesson so far.` })),
 ]
+
+/** Book marks are hidden while the books are off the site. */
+export const MARKS = SHOW_BOOKS ? ALL_MARKS : ALL_MARKS.filter((m) => !m.id.startsWith('book-') && m.id !== 'whole-book')
 
 export const today = () => {
   const d = new Date()

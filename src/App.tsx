@@ -2,6 +2,7 @@ import { lazy, Suspense } from 'react'
 import { HashRouter, Navigate, Route, Routes } from 'react-router-dom'
 import { SiteHeader } from './components/SiteHeader'
 import { Home } from './pages/Home'
+import { SHOW_BOOKS } from './data/site'
 import { Toast } from './components/Toast'
 
 const ChapterPage = lazy(() => import('./pages/ChapterPage'))
@@ -23,9 +24,9 @@ export function App() {
       <main id="main">
         <Suspense fallback={<div className="loading">Loading</div>}>
           <Routes>
-            <Route path="/" element={<Home />} />
-            <Route path="/chapter/:id" element={<ChapterPage />} />
-            <Route path="/tracks" element={<TracksPage />} />
+            <Route path="/" element={SHOW_BOOKS ? <Home /> : <TracksPage />} />
+            <Route path="/chapter/:id" element={SHOW_BOOKS ? <ChapterPage /> : <Navigate to="/" replace />} />
+            <Route path="/tracks" element={SHOW_BOOKS ? <TracksPage /> : <Navigate to="/" replace />} />
             <Route path="/track/:track" element={<TrackIndex />} />
             <Route path="/track/:track/:lesson" element={<TrackLessonPage />} />
             <Route path="/progress" element={<ProgressPage />} />
