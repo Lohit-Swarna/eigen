@@ -2,7 +2,7 @@
 
 Eigen's first book is Andrew Park's *Data Science for Beginners*, followed **in order**, one topic a day. Other books join the library as their own curricula. This checklist is written so a fresh session with no other context can follow it.
 
-**Repo:** `Lohit-Swarna/manifold-academy` · **Live site:** https://lohit-swarna.github.io/manifold-academy/ · **Branch:** `main` (every push deploys)
+**Repo:** `Lohit-Swarna/eigen` · **Live site:** https://lohit-swarna.github.io/eigen/ · **Branch:** `main` (every push deploys)
 
 ## 0. Orient (2 minutes)
 
@@ -72,7 +72,7 @@ python3 scripts/python_snapshots.py    # only if you added or changed snippets.j
 ```bash
 npm test         # maths engines and models
 npm run build    # type-check, snapshot freshness check, production build
-npm run dev      # open http://localhost:5173/manifold-academy/#/chapter/<lesson-id>
+npm run dev      # open http://localhost:5173/eigen/#/chapter/<lesson-id>
 ```
 
 Scroll through every scene, try the lab, and open the home page and one older lesson to make sure nothing else broke.
@@ -85,7 +85,7 @@ git commit -m "Lesson: <book numeral> · <topic title>"
 git push origin main
 ```
 
-Confirm the "Build and deploy to GitHub Pages" run succeeded (`gh api "repos/Lohit-Swarna/manifold-academy/actions/runs?per_page=1"`) and the lesson URL loads.
+Confirm the "Build and deploy to GitHub Pages" run succeeded (`gh api "repos/Lohit-Swarna/eigen/actions/runs?per_page=1"`) and the lesson URL loads.
 
 ## When the printed contents arrive
 

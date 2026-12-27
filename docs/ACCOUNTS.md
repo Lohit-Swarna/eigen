@@ -30,8 +30,8 @@ repo or the site.
 2. **Create the tables.** SQL Editor -> New query -> paste
    `supabase/migrations/0001_accounts.sql` -> Run.
 3. **Set the site address.** Authentication -> URL Configuration:
-   - Site URL: `https://lohit-swarna.github.io/manifold-academy/`
-   - Redirect URLs: add `https://lohit-swarna.github.io/manifold-academy/**`
+   - Site URL: `https://lohit-swarna.github.io/eigen/`
+   - Redirect URLs: add `https://lohit-swarna.github.io/eigen/**`
      and, for local work, `http://localhost:5173/**`
 4. **GitHub sign-in.** On GitHub: Settings -> Developer settings -> OAuth Apps
    -> New OAuth App.

@@ -3,7 +3,7 @@ import react from '@vitejs/plugin-react'
 
 // GitHub Pages serves project sites from /<repo-name>/.
 // BASE_PATH can override this (for a custom domain, set BASE_PATH=/).
-const base = process.env.BASE_PATH ?? '/manifold-academy/'
+const base = process.env.BASE_PATH ?? '/eigen/'
 
 export default defineConfig({
   base,
