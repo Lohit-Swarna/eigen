@@ -6,6 +6,7 @@ import { C } from '../../components/picture/kit'
 import { cap, shows } from './common'
 import out from './ownership.out.json'
 import S from './ownership.snippets.json'
+import { ownershipPlay } from './ownership.play'
 
 const inside = shows(out)
 const book = (x: number, fill: string = C.ochreSoft, v = 'Wings of Fire') => ({ k: 'crate' as const, x, y: 160, value: v, kind: 'one copy, on the heap', w: 180, h: 80, size: 16, fill })
@@ -112,6 +113,12 @@ export default function Ownership() {
       guesses={{
         0: { at: 1, q: 'After let b = a, can you still print a?', options: ['No, it moved', 'Yes'], answer: 0 },
         1: { at: 1, q: 'After count_letters(&book), who has the book?', options: ['Still book', 'count_letters'], answer: 0 },
+      }}
+      play={{
+        title: 'Run the library desk',
+        prompt: 'Add steps to the program. The picture shows who has the book, and the verdict is what the Rust compiler says about it.',
+        count: 4,
+        node: ownershipPlay,
       }}
       examples={[
         { where: 'Reading without taking', code: 'fn show(order: &Order) { … }' },

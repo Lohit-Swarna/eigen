@@ -690,3 +690,8 @@ input[type='range']:hover::-webkit-slider-thumb { background: var(--vermilion); 
 .play-legend .x { color: var(--ochre); font-weight: 600; }
 .play-legend .skip { text-decoration: line-through; opacity: .6; }
 .play-hint.muted { border-left-color: var(--rule); color: var(--ink-3); }
+.own-ops { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+.own-ops .btn:disabled { opacity: .35; cursor: default; }
+.own-code { border: 1px solid var(--ink); padding: 10px 0; }
+.own-code .pic-line { padding: 0 12px; }
+.own-code .own-bad { background: color-mix(in srgb, var(--vermilion) 16%, transparent); box-shadow: inset 3px 0 0 var(--vermilion); }
