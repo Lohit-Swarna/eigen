@@ -4,6 +4,7 @@ import { recordId, trackById } from '../data/tracks'
 import { useProgress } from '../lib/progress'
 import { trackComponents } from '../tracks/registry'
 import { Footer } from './Home'
+import { JourneyMap } from '../components/JourneyMap'
 import { LessonGate } from '../components/LessonGate'
 import { lessonUnlocked } from '../lib/access'
 
@@ -37,6 +38,9 @@ export function TrackIndex() {
               <dd>{t.runNote}</dd>
             </dl>
           </div>
+        </section>
+        <section className="section">
+          <JourneyMap track={t} />
         </section>
         <section className="section">
           <ol className="toc track-toc">
