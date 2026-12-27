@@ -1,0 +1,5 @@
+{
+ "hello": "fn main() {\n    println!(\"Hello, Eigen!\");\n    let seats = 40;\n    println!(\"{} seats on the bus\", seats);\n}\n",
+ "format": "fn main() {\n    println!(\"{} x {} = {}\", 7, 24, 7 * 24);\n    println!(\"[{:>8}] [{:<8}]\", \"right\", \"left\");\n    println!(\"Rs {:.2}\", 249.5);\n    println!(\"{:?}\", (\"chai\", 30));\n}\n",
+ "lab": "// Your first Rust program. Change it, then run it in the playground.\nfn main() {\n    let name = \"Asha\";\n    let city = \"Chennai\";\n    println!(\"Hello, {}!\", name);\n    println!(\"Greetings from {}\", city);\n    println!(\"{} years since 2005\", 2026 - 2005);\n}\n"
+}

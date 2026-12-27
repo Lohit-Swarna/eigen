@@ -1,189 +1,126 @@
-import { Aside, Try, type Step } from '../../components/ChapterShell'
-import { MemoryBoxes, type HeapBox, type Slot } from '../../components/MemoryBoxes'
-import { StepThrough, type PreparedStep } from '../../components/StepThrough'
-import { TrackShell } from '../../components/TrackShell'
+import type { PracticeItem } from '../../components/Practice'
+import { NativeLab } from '../../components/native/NativeRun'
+import { PictureLesson } from '../../components/picture/PictureLesson'
+import { beats, framesPicture } from '../../components/picture/frames'
+import { C } from '../../components/picture/kit'
+import { cap, shows } from './common'
+import out from './ownership.out.json'
+import S from './ownership.snippets.json'
 
-type S = PreparedStep & { stack: Slot[]; heap: HeapBox[]; frames?: { name: string; from: number }[] }
+const inside = shows(out)
+const book = (x: number, fill: string = C.ochreSoft, v = 'Wings of Fire') => ({ k: 'crate' as const, x, y: 160, value: v, kind: 'one copy, on the heap', w: 180, h: 80, size: 16, fill })
+const person = (x: number, n: string, fill: string = C.paper) => ({ k: 'token' as const, x, y: 90, r: 30, label: n, size: 14, fill })
 
-const MOVE = `fn main() {
-    let book = String::from("Malgudi Days");
-    let reader = book;
-    println!("{}", reader);
-}`
-const MOVE_S: S[] = [
-  { line: 2, note: 'book owns a string on the heap', out: '', stack: [{ name: 'book', to: 'h1', note: 'owner' }], heap: [{ id: 'h1', text: '"Malgudi Days"' }] },
-  { line: 3, note: 'Ownership moves to reader; book can no longer be used', out: '', stack: [{ name: 'book', moved: true, note: 'moved out' }, { name: 'reader', to: 'h1', note: 'owner' }], heap: [{ id: 'h1', text: '"Malgudi Days"' }] },
-  { line: 4, note: 'reader prints the book', out: 'Malgudi Days', stack: [{ name: 'book', moved: true, note: 'moved out' }, { name: 'reader', to: 'h1', note: 'owner' }], heap: [{ id: 'h1', text: '"Malgudi Days"' }] },
-  { line: 5, note: 'reader goes out of scope; the string is freed', out: 'Malgudi Days', stack: [], heap: [] },
-]
+const move = framesPicture(
+  beats(
+    { bk: book(80), a: person(170, 'a', C.sageSoft), ...cap('a owns the only copy of the book') },
+    { b: person(470, 'b', C.sageSoft), bk: { x: 380 }, a: { fill: C.paper3 }, ...cap('let b = a: the book moves to b; a holds nothing now') },
+    { e: { k: 'bubble', x: 170, y: 250, text: 'E0382: borrow of moved value: a' }, a: { fill: C.redSoft }, ...cap('using a afterwards is caught at compile time', C.red) },
+  ),
+  'A book handed from one owner to another; the first can no longer use it',
+)
 
-const ERR = `fn main() {
-    let book = String::from("Malgudi Days");
-    let reader = book;
-    println!("{}", book);
-}`
-const ERR_S: S[] = [
-  { line: 2, note: 'book owns the string', stack: [{ name: 'book', to: 'h1', note: 'owner' }], heap: [{ id: 'h1', text: '"Malgudi Days"' }] },
-  { line: 3, note: 'Ownership moves to reader', stack: [{ name: 'book', moved: true, note: 'moved out' }, { name: 'reader', to: 'h1', note: 'owner' }], heap: [{ id: 'h1', text: '"Malgudi Days"' }] },
+const borrow = framesPicture(
+  beats(
+    { bk: book(80), o: person(170, 'book', C.sageSoft), ...cap('book owns the copy') },
+    { f: person(470, '&book', C.blueSoft), l: { k: 'arrow', x1: 440, y1: 100, x2: 265, y2: 175, c: C.blue, dash: '6 5' }, ...cap('&book lends it: count_letters can read it') },
+    { l: null, f: null, ok: { k: 'bubble', x: 170, y: 290, text: 'still mine: 13 letters' }, ...cap('the loan ends and the owner still has it', C.sage) },
+  ),
+  'Lending a book to be read and getting it back',
+)
+
+const mut = framesPicture(
+  beats(
+    { bk: book(80), o: person(170, 'card', C.sageSoft), ...cap('a library card') },
+    { f: person(470, '&mut', C.ochreSoft), l: { k: 'arrow', x1: 440, y1: 100, x2: 265, y2: 175, c: C.ochre }, ...cap('&mut lends it for writing: only one writer at a time') },
+    { bk: { value: '… [returned]', fill: C.sageSoft }, l: null, f: null, ...cap('the change is made; the owner gets it back changed', C.sage) },
+  ),
+  'Lending something to be changed, one writer at a time',
+)
+
+const practice: PracticeItem[] = [
   {
-    line: 4,
-    error: true,
-    note: 'error[E0382]: borrow of moved value: `book`. It never runs.',
-    out: 'the program does not compile',
-    stack: [{ name: 'book', moved: true, note: 'used after the move' }, { name: 'reader', to: 'h1', note: 'owner' }],
-    heap: [{ id: 'h1', text: '"Malgudi Days"' }],
+    kind: 'lines',
+    prompt: 'Which line does the compiler refuse?',
+    code: S.move,
+    lang: 'rust',
+    answer: 4,
+    explain: 'The String moved to b on line 3, so a can’t be used on line 4.',
+  },
+  {
+    kind: 'choose',
+    prompt: 'You want a function to read a String without taking it. What should it take?',
+    options: ['title: String', 'title: &String (or &str)', 'title: &mut String'],
+    answer: 1,
+    explain: 'A & borrow lets it read; the caller keeps ownership.',
+  },
+  {
+    kind: 'choose',
+    prompt: 'Why can’t two &mut borrows of the same value exist at once?',
+    options: ['To stop two writers changing it at the same time', 'Rust forgot to support it'],
+    answer: 0,
+    explain: 'One writer, or many readers: that rule makes whole kinds of bugs impossible.',
   },
 ]
-
-const BORROW = `fn letters(b: &String) -> usize {
-    b.len()
-}
-
-fn main() {
-    let book = String::from("Malgudi Days");
-    let n = letters(&book);
-    println!("{} has {} characters", book, n);
-}`
-const BORROW_S: S[] = [
-  { line: 6, note: 'book owns the string', out: '', stack: [{ name: 'book', to: 'h1', note: 'owner' }], heap: [{ id: 'h1', text: '"Malgudi Days"' }], frames: [{ name: 'main', from: 0 }] },
-  {
-    line: 2,
-    note: '&book lends it: b may read, book keeps ownership',
-    out: '',
-    stack: [{ name: 'book', to: 'h1', note: 'owner' }, { name: 'b', to: 'book', borrow: 'shared', note: 'shared borrow' }],
-    heap: [{ id: 'h1', text: '"Malgudi Days"' }],
-    frames: [
-      { name: 'main', from: 0 },
-      { name: 'letters', from: 1 },
-    ],
-  },
-  { line: 7, note: 'The loan ends when letters returns 12', out: '', stack: [{ name: 'book', to: 'h1', note: 'owner' }, { name: 'n', value: '12' }], heap: [{ id: 'h1', text: '"Malgudi Days"' }], frames: [{ name: 'main', from: 0 }] },
-  { line: 8, note: 'book is still usable', out: 'Malgudi Days has 12 characters', stack: [{ name: 'book', to: 'h1', note: 'owner' }, { name: 'n', value: '12' }], heap: [{ id: 'h1', text: '"Malgudi Days"' }], frames: [{ name: 'main', from: 0 }] },
-]
-
-const MUT = `fn main() {
-    let mut shelf = vec![String::from("Malgudi Days")];
-    let r = &mut shelf;
-    r.push(String::from("Godan"));
-    println!("{} books", shelf.len());
-}`
-const MUT_S: S[] = [
-  { line: 2, note: 'shelf owns a vector of one book', out: '', stack: [{ name: 'shelf', to: 'v', note: 'owner, mutable' }], heap: [{ id: 'v', text: '["Malgudi Days"]' }] },
-  { line: 3, note: 'A mutable borrow: only r may touch shelf for now', out: '', stack: [{ name: 'shelf', to: 'v', note: 'owner, lent out' }, { name: 'r', to: 'shelf', borrow: 'mut', note: 'exclusive borrow' }], heap: [{ id: 'v', text: '["Malgudi Days"]' }] },
-  { line: 4, note: 'Through r, a second book is added', out: '', stack: [{ name: 'shelf', to: 'v', note: 'owner, lent out' }, { name: 'r', to: 'shelf', borrow: 'mut', note: 'exclusive borrow' }], heap: [{ id: 'v', text: '["Malgudi Days", "Godan"]' }] },
-  { line: 5, note: 'r is no longer used, so shelf is free again', out: '2 books', stack: [{ name: 'shelf', to: 'v', note: 'owner' }], heap: [{ id: 'v', text: '["Malgudi Days", "Godan"]' }] },
-]
-
-const fig = (steps: S[]) => (i: number) => <MemoryBoxes stack={steps[i].stack} heap={steps[i].heap} frames={steps[i].frames} />
 
 export default function Ownership() {
-  const steps: Step[] = [
-    {
-      title: 'One owner per book',
-      caption: 'Ownership moves from book to reader',
-      body: (
-        <>
-          <p>
-            A library has one rule that keeps its books safe: each book is with exactly one person at a time. Rust applies the same rule to memory. Every value has one <strong>owner</strong>, and when the owner goes away, the value is freed. No garbage collector, no forgotten frees.
-          </p>
-          <p>
-            <code>let reader = book;</code> doesn’t copy the string. It hands it over, a <strong>move</strong>. Afterwards <code>book</code> still exists as a name, but it no longer owns anything.
-          </p>
-        </>
-      ),
-    },
-    {
-      title: 'The compiler checks the rule',
-      caption: 'Using book after the move: rejected',
-      body: (
-        <>
-          <p>
-            Try to read <code>book</code> after the move and the program never runs. The compiler stops it with error E0382, <em>borrow of moved value</em>. In C, a similar mistake compiles and may crash much later.
-          </p>
-          <Aside>This is the bargain Rust offers: fight the compiler a little up front, and whole families of memory bugs can’t happen at run time.</Aside>
-        </>
-      ),
-    },
-    {
-      title: 'Lending with &',
-      caption: 'A shared borrow: read, but don’t keep',
-      body: (
-        <>
-          <p>
-            Most of the time you want to lend, not give away. <code>&amp;book</code> is a <strong>borrow</strong>: the function may read the string, and ownership stays with <code>book</code>. When the function returns, the loan ends.
-          </p>
-          <p>Any number of shared borrows can exist at once, like several people reading the reference copy in the reading room.</p>
-        </>
-      ),
-    },
-    {
-      title: 'Lending to change: &mut',
-      caption: 'One mutable borrow at a time',
-      body: (
-        <>
-          <p>
-            <code>&amp;mut</code> lends something so it can be changed. The rule: while a mutable borrow is alive, nobody else may use the value at all. That one rule stops two parts of a program changing the same data at once.
-          </p>
-          <Try>Click line 4 and line 5 to see the loan end the moment r is no longer used.</Try>
-        </>
-      ),
-    },
-  ]
-  const stage = (active: number) => {
-    if (active === 0) return <StepThrough key="a" code={MOVE} steps={MOVE_S} lang="Rust" hl="rust" draw={fig(MOVE_S)} />
-    if (active === 1) return <StepThrough key="b" code={ERR} steps={ERR_S} lang="The compiler" hl="rust" draw={fig(ERR_S)} />
-    if (active === 2) return <StepThrough key="c" code={BORROW} steps={BORROW_S} lang="Rust" hl="rust" draw={fig(BORROW_S)} />
-    return <StepThrough key="d" code={MUT} steps={MUT_S} lang="Rust" hl="rust" draw={fig(MUT_S)} />
-  }
   return (
-    <TrackShell
+    <PictureLesson
       track="rust"
       lesson="ownership"
-      steps={steps}
-      stage={stage}
-      hint="Step through the run"
-      takeaways={[
-        'Every value has exactly one owner; when the owner goes out of scope, the value is freed.',
-        'Assigning a String to another name moves it; the old name can’t be used afterwards.',
-        'The compiler enforces these rules, so the mistakes never reach run time.',
-        '&value lends for reading; many shared borrows may exist at once.',
-        '&mut value lends for changing; while it’s alive, nothing else may use the value.',
-      ]}
-      practice={[
+      scenes={[
         {
-          kind: 'choose',
-          prompt: 'Does this compile?',
-          code: `let a = String::from("tea");\nlet b = a;\nprintln!("{}", a);`,
-          lang: 'rust',
-          options: ['Yes, it prints tea', 'No: a was moved into b', 'Yes, but it prints nothing'],
-          answer: 1,
-          explain: 'let b = a moves the String; a can’t be used afterwards. b = a.clone() would make a real copy.',
+          title: 'One owner',
+          say: 'Each value has exactly one owner. let b = a moves it; a can’t use it after.',
+          code: S.move,
+          beats: [
+            { line: 2, note: 'a owns the book.' },
+            { line: 3, note: 'It moves to b.' },
+            { line: 4, note: 'a is empty-handed: refused.' },
+          ],
+          picture: move,
+          inside: inside('move'),
+          insideLabel: 'The compiler says',
         },
         {
-          kind: 'lines',
-          prompt: 'The compiler rejects this. On which line is the rule broken?',
-          code: `fn main() {\n    let mut cart = vec![1, 2];\n    let first = &cart[0];\n    cart.push(3);\n    println!("{}", first);\n}`,
-          lang: 'rust',
-          answer: 4,
-          explain: 'first is a shared borrow still in use on line 5, so cart can’t be changed on line 4: push needs a mutable borrow.',
+          title: 'Lend to read',
+          say: '&value lends it out to read. The owner keeps it.',
+          code: S.borrow,
+          beats: [
+            { line: 6, note: 'The owner.' },
+            { line: 7, note: 'Lend it with &.' },
+            { line: 8, note: 'Still the owner’s.' },
+          ],
+          picture: borrow,
+          inside: inside('borrow'),
+          insideLabel: 'Output',
         },
         {
-          kind: 'choose',
-          prompt: 'Which signature lets a function read a String without taking ownership of it?',
-          options: [<code>fn show(s: String)</code>, <code>fn show(s: &amp;String)</code>, <code>fn show(s: &amp;mut String)</code>],
-          answer: 1,
-          explain: 'A shared reference lends for reading. Taking String would move it in; &mut is for changing it.',
-        },
-        {
-          kind: 'choose',
-          prompt: 'Integers are small and copied, not moved. What does this print?',
-          code: `let x = 5;\nlet y = x;\nprintln!("{} {}", x, y);`,
-          lang: 'rust',
-          options: ['5 5', 'A compile error: x was moved', '5 0'],
-          answer: 0,
-          explain: 'Simple types such as integers implement Copy, so y gets its own 5 and x stays usable.',
+          title: 'Lend to change',
+          say: '&mut lends it out to change. Only one at a time.',
+          code: S.mutborrow,
+          beats: [
+            { line: 6, note: 'A card.' },
+            { line: 7, note: 'Lent with &mut.' },
+            { line: 8, note: 'Changed and back.' },
+          ],
+          picture: mut,
+          inside: inside('mutborrow'),
+          insideLabel: 'Output',
         },
       ]}
+      guesses={{
+        0: { at: 1, q: 'After let b = a, can you still print a?', options: ['No, it moved', 'Yes'], answer: 0 },
+        1: { at: 1, q: 'After count_letters(&book), who has the book?', options: ['Still book', 'count_letters'], answer: 0 },
+      }}
+      examples={[
+        { where: 'Reading without taking', code: 'fn show(order: &Order) { … }' },
+        { where: 'Changing in place', code: 'fn add_item(cart: &mut Cart, item: Item) { … }' },
+        { where: 'An explicit copy', code: 'let backup = settings.clone();' },
+      ]}
+      lab={{ prompt: 'A library with one copy of each book. Lend, borrow and copy it.', node: <NativeLab code={S.lab} out={out.lab} lang="rust" /> }}
+      remember={['One owner. let b = a moves it.', '&x lends to read; many readers are fine.', '&mut x lends to change; one at a time.']}
+      practice={practice}
     />
   )
 }

@@ -1,0 +1,18 @@
+{
+ "enum": {
+  "stdout": "Cash\nCard(4242)\nUpi(\"asha@okbank\")\n",
+  "error": null
+ },
+ "match": {
+  "stdout": "card ending 4242\nUPI to ravi@ybl\n",
+  "error": null
+ },
+ "missing": {
+  "stdout": "",
+  "error": "error[E0004]: non-exhaustive patterns: `Light::Amber` not covered\n  --> /tmp/tmp2zhgo4h7/main.rs:8:11\n   |\n 8 |     match l {\n   |           ^ pattern `Light::Amber` not covered\n   |\nnote: `Light` defined here\n  --> /tmp/tmp2zhgo4h7/main.rs:1:6\n   |\n 1 | enum Light {\n   |      ^^^^^\n 2 |     Red,\n 3 |     Amber,\n   |     ----- not covered"
+ },
+ "lab": {
+  "stdout": "stop\nget ready\ngo\n",
+  "error": null
+ }
+}

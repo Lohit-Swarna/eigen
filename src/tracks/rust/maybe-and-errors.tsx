@@ -1,184 +1,125 @@
-import { Aside, Try, type Step } from '../../components/ChapterShell'
-import { StepThrough, type PreparedStep } from '../../components/StepThrough'
-import { TrackShell } from '../../components/TrackShell'
-import { indigo, ink, ink2, ink3, paper3, rule, sage, vermilion } from '../../lib/palette'
+import type { PracticeItem } from '../../components/Practice'
+import { NativeLab } from '../../components/native/NativeRun'
+import { PictureLesson } from '../../components/picture/PictureLesson'
+import { beats, framesPicture } from '../../components/picture/frames'
+import { C } from '../../components/picture/kit'
+import { cap, shows } from './common'
+import out from './maybe-and-errors.out.json'
+import S from './maybe-and-errors.snippets.json'
 
-type S = PreparedStep & { value: string; type: string; arms: string[]; taken: number }
+const inside = shows(out)
+const seat = (i: number, v: string, fill: string = C.paper) => ({ [`s${i}`]: { k: 'crate' as const, x: 60 + i * 120, y: 90, value: v, kind: String(i), w: 100, h: 60, size: 18, fill } })
+const boxOf = (x: number, v: string, kind: string, fill: string) => ({ k: 'crate' as const, x, y: 240, value: v, kind, w: 200, h: 70, size: 18, fill })
 
-function MatchFig({ s }: { s: S }) {
-  return (
-    <svg viewBox="0 0 660 250" role="img" aria-label={`A ${s.type} value checked against each arm of a match`}>
-      <text x={30} y={34} fontSize={12} fill={ink3} className="mono">
-        VALUE · {s.type}
-      </text>
-      <rect x={30} y={46} width={190} height={44} fill={s.value.startsWith('None') || s.value.startsWith('Err') ? '#f6e6df' : '#faf8f3'} stroke={s.value.startsWith('None') || s.value.startsWith('Err') ? vermilion : indigo} className="anim" />
-      <text x={42} y={74} fontSize={15} fill={ink} className="mono">
-        {s.value || '…'}
-      </text>
-      <text x={300} y={34} fontSize={12} fill={ink3} className="mono">
-        MATCH ARMS · every case must be handled
-      </text>
-      {s.arms.map((a, i) => (
-        <g key={a}>
-          <rect x={300} y={46 + i * 52} width={330} height={40} fill={i === s.taken ? paper3 : '#faf8f3'} stroke={i === s.taken ? ink : rule} strokeWidth={i === s.taken ? 1.6 : 1} className="anim" />
-          <text x={312} y={71 + i * 52} fontSize={13} fill={i === s.taken ? ink : ink2} className="mono">
-            {a}
-          </text>
-          {i === s.taken && <path d={`M220 68 C 260 68, 260 ${66 + i * 52}, 298 ${66 + i * 52}`} fill="none" stroke={sage} strokeWidth={1.6} className="draw" style={{ ['--len' as string]: 140 }} />}
-        </g>
-      ))}
-    </svg>
-  )
-}
+const option = framesPicture(
+  beats(
+    { ...seat(0, 'A1'), ...seat(1, 'A2'), ...seat(2, 'B4'), ...cap('booked seats') },
+    { ...seat(2, 'B4', C.sageSoft), a: boxOf(80, 'Some(2)', 'found: a box with a value', C.sageSoft), ...cap('looking for B4: Some(2)') },
+    { b: boxOf(360, 'None', 'not found: an empty box', C.paper3), ...cap('looking for C7: None. There is no null in Rust', C.ink2) },
+  ),
+  'A search that hands back either a filled box or an empty one',
+)
 
-const OPT = `fn find_seat(name: &str) -> Option<u32> {
-    match name {
-        "Asha" => Some(12),
-        "Ravi" => Some(7),
-        _ => None,
-    }
-}
+const result = framesPicture(
+  beats(
+    { a: { k: 'crate', x: 60, y: 80, value: '"21"', kind: 'typed', w: 120, h: 60, size: 20 }, b: { k: 'crate', x: 60, y: 220, value: '"twenty"', kind: 'typed', w: 120, h: 60, size: 18 }, ...cap('two ages typed into a form') },
+    { ok: boxOf(260, 'Ok(21)', 'it worked, with the value', C.sageSoft), okL: { k: 'arrow', x1: 185, y1: 110, x2: 255, y2: 250 }, ...cap('parse returns Ok with the number…') },
+    { err: { ...boxOf(260, 'Err(invalid digit)', 'it failed, with why', C.redSoft), y: 100 }, ...cap('…or Err with the reason. You have to look inside to use it', C.ink2) },
+  ),
+  'Parsing gives back Ok with a number or Err with a reason',
+)
 
-fn main() {
-    match find_seat("Meera") {
-        Some(n) => println!("Seat {}", n),
-        None => println!("No booking found"),
-    }
-}`
-const ARMS1 = ['"Asha" => Some(12)', '"Ravi" => Some(7)', '_ => None']
-const ARMS2 = ['Some(n) => println!("Seat {}", n)', 'None => println!("No booking found")']
-const OPT_S: S[] = [
-  { line: 10, note: 'Look up Meera’s seat', out: '', value: '"Meera"', type: '&str', arms: ARMS1, taken: -1 },
-  { line: 5, note: 'No name matches, so the catch-all arm gives None', out: '', value: '"Meera"', type: '&str', arms: ARMS1, taken: 2 },
-  { line: 10, note: 'The answer is an Option: here, None', out: '', value: 'None', type: 'Option<u32>', arms: ARMS2, taken: -1 },
-  { line: 12, note: 'main must handle None, and does', out: 'No booking found', value: 'None', type: 'Option<u32>', arms: ARMS2, taken: 1 },
-]
+const q = framesPicture(
+  beats(
+    { a: { k: 'crate', x: 40, y: 140, value: '"nine"', kind: 'age_text', w: 130, h: 70, size: 18 }, ...cap('parse might fail') },
+    { qm: { k: 'crate', x: 240, y: 140, value: '?', kind: 'on Err: return it now', w: 120, h: 70, size: 32, fill: C.ochreSoft }, ...cap('? passes an error straight back to the caller') },
+    { e: { k: 'crate', x: 430, y: 140, value: 'Err("not a number")', kind: 'returned early', w: 190, h: 70, size: 14, fill: C.redSoft }, ...cap('so the happy path reads top to bottom', C.ink2) },
+  ),
+  'The question mark returning an error early',
+)
 
-const RES = `fn main() {
-    let typed = "42a";
-    match typed.parse::<u32>() {
-        Ok(age) => println!("Age {}", age),
-        Err(e) => println!("Please enter a number: {}", e),
-    }
-}`
-const ARMS3 = ['Ok(age) => println!("Age {}", age)', 'Err(e) => println!("Please enter …", e)']
-const RES_S: S[] = [
-  { line: 2, note: 'Someone typed 42a in the age box', out: '', value: '"42a"', type: '&str', arms: ARMS3, taken: -1 },
-  { line: 3, note: 'parse returns a Result: Ok with a number, or Err with a reason', out: '', value: 'Err(ParseIntError)', type: 'Result<u32, ParseIntError>', arms: ARMS3, taken: -1 },
-  { line: 5, note: 'The Err arm runs', out: 'Please enter a number: invalid digit found in string', value: 'Err(ParseIntError)', type: 'Result<u32, ParseIntError>', arms: ARMS3, taken: 1 },
-]
-
-const Q = `use std::num::ParseIntError;
-
-fn total(a: &str, b: &str) -> Result<u32, ParseIntError> {
-    let x = a.parse::<u32>()?;
-    let y = b.parse::<u32>()?;
-    Ok(x + y)
-}
-
-fn main() {
-    println!("{:?}", total("20", "35"));
-    println!("{:?}", total("20", "lots"));
-}`
-const ARMS4 = ['Ok(value) => keep going with value', 'Err(e) => return Err(e) at once']
-const Q_S: S[] = [
-  { line: 10, note: 'Both texts are numbers', out: '', value: '"20", "35"', type: '&str', arms: ARMS4, taken: -1 },
-  { line: 4, note: '? unwraps Ok(20) and carries on', out: '', value: 'Ok(20)', type: 'Result<u32, _>', arms: ARMS4, taken: 0 },
-  { line: 6, note: 'Both parsed: the function returns Ok(55)', out: 'Ok(55)', value: 'Ok(55)', type: 'Result<u32, _>', arms: ARMS4, taken: 0 },
-  { line: 5, note: 'Second call: "lots" fails, and ? returns the Err straight away', out: 'Ok(55)\nErr(ParseIntError { kind: InvalidDigit })', value: 'Err(…)', type: 'Result<u32, _>', arms: ARMS4, taken: 1 },
+const practice: PracticeItem[] = [
+  {
+    kind: 'choose',
+    prompt: 'What does "42".parse::<u32>() give?',
+    options: ['42', 'Ok(42)', 'Some(42)'],
+    answer: 1,
+    explain: 'Parsing can fail, so it returns a Result: Ok(42) when it works.',
+  },
+  {
+    kind: 'choose',
+    prompt: 'A function returns Option<User>. The user isn’t found. What comes back?',
+    options: ['null', 'None', 'An error'],
+    answer: 1,
+    explain: 'Rust has no null; None says “nothing here” and you must check for it.',
+  },
+  {
+    kind: 'choose',
+    prompt: 'Where can you use the ? operator?',
+    options: ['Anywhere', 'In a function that itself returns Result (or Option)'],
+    answer: 1,
+    explain: '? returns the error to the caller, so the function must return the same kind of thing.',
+  },
 ]
 
 export default function MaybeAndErrors() {
-  const steps: Step[] = [
-    {
-      title: 'A booking that might not exist',
-      caption: 'Option: Some(seat) or None',
-      body: (
-        <>
-          <p>
-            A cinema app looks up a seat by name. Sometimes there’s no booking. Many languages return a special “null” for that, and programs crash when someone forgets to check. Rust has no null. A function that might have no answer returns an <code>Option</code>: either <code>Some(value)</code> or <code>None</code>.
-          </p>
-          <p>
-            To get the seat out, you must <code>match</code> on both cases. Leave out the <code>None</code> arm and the program won’t compile.
-          </p>
-        </>
-      ),
-    },
-    {
-      title: 'An operation that might fail',
-      caption: 'Result: Ok(value) or Err(reason)',
-      body: (
-        <>
-          <p>
-            Turning typed text into a number can fail. <code>parse</code> returns a <code>Result</code>: <code>Ok</code> with the number, or <code>Err</code> carrying the reason. The same rule applies: you handle both.
-          </p>
-          <Aside>Errors in Rust are ordinary values you return and inspect, not exceptions that fly up the program unseen.</Aside>
-        </>
-      ),
-    },
-    {
-      title: 'Passing errors up with ?',
-      caption: 'The ? operator: unwrap, or return the error',
-      body: (
-        <>
-          <p>
-            Matching every Result gets long. Inside a function that itself returns a Result, <code>?</code> does the common thing: if the value is <code>Ok</code>, unwrap it and carry on; if it’s <code>Err</code>, return that error from the function at once.
-          </p>
-          <Try>Step to the second call and watch the function stop at line 5.</Try>
-        </>
-      ),
-    },
-  ]
-  const stage = (active: number) => {
-    const [code, ss, lang] = active === 0 ? [OPT, OPT_S, 'Rust'] : active === 1 ? [RES, RES_S, 'Rust'] : [Q, Q_S, 'Rust']
-    return <StepThrough key={active} code={code} steps={ss} lang={lang} hl="rust" draw={(i) => <MatchFig s={ss[i]} />} />
-  }
   return (
-    <TrackShell
+    <PictureLesson
       track="rust"
       lesson="maybe-and-errors"
-      steps={steps}
-      stage={stage}
-      hint="Step through the run"
-      takeaways={[
-        'Rust has no null: a value that may be missing is an Option, Some(value) or None.',
-        'An operation that may fail returns a Result, Ok(value) or Err(reason).',
-        'match must cover every case, so forgetting the missing or failed case won’t compile.',
-        'Inside a function returning Result, ? unwraps Ok or returns the Err immediately.',
+      scenes={[
+        {
+          title: 'Maybe there’s a value',
+          say: 'Option is Some(value) or None. There’s no null to forget about.',
+          code: S.option,
+          beats: [
+            { line: 6, note: 'Booked seats.' },
+            { line: 7, note: 'B4: Some(2).' },
+            { line: 11, note: 'C7: None.' },
+          ],
+          picture: option,
+          inside: inside('option'),
+          insideLabel: 'Output',
+        },
+        {
+          title: 'It worked, or here’s why not',
+          say: 'Result is Ok(value) or Err(reason). match handles both.',
+          code: S.result,
+          beats: [
+            { line: 2, note: 'Two inputs.' },
+            { line: 4, note: '"21" is Ok.' },
+            { line: 5, note: '"twenty" is an Err.' },
+          ],
+          picture: result,
+          inside: inside('result'),
+          insideLabel: 'Output',
+        },
+        {
+          title: 'Pass it up with ?',
+          say: '? unwraps an Ok, or returns the Err to the caller straight away.',
+          code: S.question,
+          beats: [
+            { line: 8, note: '"nine".' },
+            { line: 2, note: 'parse fails; ? returns now.' },
+            { line: 8, note: 'The caller gets the Err.' },
+          ],
+          picture: q,
+          inside: inside('question'),
+          insideLabel: 'Output',
+        },
       ]}
-      practice={[
-        {
-          kind: 'choose',
-          prompt: 'What does find_seat("Ravi") return?',
-          options: [<code>7</code>, <code>Some(7)</code>, <code>Ok(7)</code>],
-          answer: 1,
-          explain: 'find_seat returns an Option<u32>, so a found seat comes wrapped in Some.',
-        },
-        {
-          kind: 'lines',
-          prompt: 'The compiler rejects this match. Which line shows the problem? (Hint: what’s missing?)',
-          code: `fn main() {\n    let seat: Option<u32> = None;\n    match seat {\n        Some(n) => println!("Seat {}", n),\n    }\n}`,
-          lang: 'rust',
-          answer: 3,
-          explain: 'The match on line 3 doesn’t cover None. Rust requires every case to be handled (error E0004).',
-        },
-        {
-          kind: 'choose',
-          prompt: 'In a function returning Result, what does x? do when x is Err(e)?',
-          options: ['Crashes the program', 'Returns Err(e) from the function immediately', 'Replaces it with 0 and continues'],
-          answer: 1,
-          explain: '? passes the error up to the caller, who decides what to do with it.',
-        },
-        {
-          kind: 'choose',
-          prompt: 'What does this print?',
-          code: `let n: Result<u32, _> = "7".parse::<u32>();\nprintln!("{:?}", n);`,
-          lang: 'rust',
-          options: ['7', 'Ok(7)', 'Some(7)'],
-          answer: 1,
-          explain: 'parse returns a Result, and {:?} prints it with its Ok wrapper.',
-        },
+      guesses={{
+        0: { at: 1, q: 'And searching for C7?', options: ['None', 'Some(3)', 'A crash'], answer: 0 },
+        1: { at: 1, q: '"twenty".parse::<u32>() gives…', options: ['Err(…)', 'Ok(20)'], answer: 0 },
+      }}
+      examples={[
+        { where: 'Looking up a user', code: 'fn find(id: u32) -> Option<User>' },
+        { where: 'Reading a file', code: 'let text = std::fs::read_to_string("notes.txt")?;' },
+        { where: 'A default for missing', code: 'let city = user.city.unwrap_or("unknown");' },
       ]}
+      lab={{ prompt: 'A cinema booking. Try a seat that’s taken and an age that isn’t a number.', node: <NativeLab code={S.lab} out={out.lab} lang="rust" /> }}
+      remember={['Option: Some(x) or None.', 'Result: Ok(x) or Err(why).', '? returns the error early.']}
+      practice={practice}
     />
   )
 }

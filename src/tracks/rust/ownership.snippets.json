@@ -1,0 +1,6 @@
+{
+ "move": "fn main() {\n    let a = String::from(\"Wings of Fire\");\n    let b = a;\n    println!(\"{}\", a);\n}\n",
+ "borrow": "fn count_letters(title: &String) -> usize {\n    title.len()\n}\n\nfn main() {\n    let book = String::from(\"Wings of Fire\");\n    let n = count_letters(&book);\n    println!(\"{} has {} letters\", book, n);\n}\n",
+ "mutborrow": "fn stamp(card: &mut String) {\n    card.push_str(\" [returned]\");\n}\n\nfn main() {\n    let mut card = String::from(\"Wings of Fire\");\n    stamp(&mut card);\n    println!(\"{}\", card);\n}\n",
+ "lab": "// A library with one copy of each book. Lend, borrow and copy it.\nfn read(title: &String) {\n    println!(\"Reading {}\", title);\n}\n\nfn main() {\n    let book = String::from(\"Malgudi Days\");\n    read(&book);\n    let copy = book.clone();\n    let friend = book; // moved\n    println!(\"{} / {}\", copy, friend);\n}\n"
+}

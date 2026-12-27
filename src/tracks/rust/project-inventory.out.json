@@ -1,0 +1,18 @@
+{
+ "model": {
+  "stdout": "Item { name: \"Gel pen\", category: Stationery, price: 15, stock: 200 }\n",
+  "error": null
+ },
+ "sell": {
+  "stdout": "Ok(1299)\nErr(\"only 1 backpacks left\")\n",
+  "error": null
+ },
+ "report": {
+  "stdout": "bags         Rs  1299\nkitchen      Rs   349\nstationery   Rs   330\n",
+  "error": null
+ },
+ "lab": {
+  "stdout": "Gel pen    200\nNotebook   37\n",
+  "error": null
+ }
+}

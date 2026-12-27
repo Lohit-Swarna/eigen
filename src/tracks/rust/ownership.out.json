@@ -1,0 +1,18 @@
+{
+ "move": {
+  "stdout": "",
+  "error": "error[E0382]: borrow of moved value: `a`\n --> src/main.rs:4:20\n  |\n2 |     let a = String::from(\"Wings of Fire\");\n  |         - move occurs because `a` has type `String`, which does not implement the `Copy` trait\n3 |     let b = a;\n  |             - value moved here\n4 |     println!(\"{}\", a);\n  |                    ^ value borrowed here after move\n  |\nhelp: consider cloning the value if the performance cost is acceptable\n  |\n3 |     let b = a.clone();\n  |              ++++++++"
+ },
+ "borrow": {
+  "stdout": "Wings of Fire has 13 letters\n",
+  "error": null
+ },
+ "mutborrow": {
+  "stdout": "Wings of Fire [returned]\n",
+  "error": null
+ },
+ "lab": {
+  "stdout": "Reading Malgudi Days\nMalgudi Days / Malgudi Days\n",
+  "error": null
+ }
+}

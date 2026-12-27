@@ -1,0 +1,6 @@
+{
+ "define": "fn with_gst(price: f64) -> f64 {\n    price * 1.18\n}\n\nfn main() {\n    println!(\"{}\", with_gst(500.0));\n    println!(\"{}\", with_gst(1200.0));\n}\n",
+ "semicolon": "fn double(n: i32) -> i32 {\n    n * 2;\n}\n\nfn main() {\n    println!(\"{}\", double(21));\n}\n",
+ "tuple": "fn min_max(temps: &[i32]) -> (i32, i32) {\n    let lo = *temps.iter().min().unwrap();\n    let hi = *temps.iter().max().unwrap();\n    (lo, hi)\n}\n\nfn main() {\n    let (low, high) = min_max(&[31, 28, 35, 30]);\n    println!(\"low {} high {}\", low, high);\n}\n",
+ "lab": "// Write your own function, then call it.\nfn delivery_fee(total: u32) -> u32 {\n    if total >= 500 { 0 } else { 40 }\n}\n\nfn main() {\n    println!(\"{} {}\", delivery_fee(640), delivery_fee(180));\n}\n"
+}

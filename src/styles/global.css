@@ -618,3 +618,10 @@ input[type='range']:hover::-webkit-slider-thumb { background: var(--vermilion); 
 /* A page and its script */
 .page-frame { display: flex; flex-direction: column; gap: 6px; padding: 10px 12px; min-height: 260px; }
 .page-frame iframe { flex: 1; width: 100%; min-height: 240px; border: 1px solid var(--rule); background: #faf8f3; }
+
+/* Output of a compiled program */
+.native-out { background: #0f0e0b; color: #ece7da; min-height: 160px; display: flex; flex-direction: column; }
+.native-out .code-bar { background: #1b1a16; color: #bdb7a8; border-color: #34312a; }
+.native-out pre { margin: 0; padding: 16px 18px; font-family: var(--mono); font-size: 14px; line-height: 1.65; white-space: pre-wrap; color: #ece7da; }
+.native-cmd { color: #ff7a52; }
+.native-err { color: #ff9b7d; }

@@ -1,0 +1,6 @@
+{
+ "ifexpr": "fn main() {\n    let total = 640;\n    let fee = if total >= 500 { 0 } else { 40 };\n    println!(\"Delivery: Rs {}\", fee);\n}\n",
+ "for": "fn main() {\n    for table in 1..=3 {\n        println!(\"Table {} ready\", table);\n    }\n    for n in (0..10).step_by(3) {\n        print!(\"{} \", n);\n    }\n    println!();\n}\n",
+ "loop": "fn main() {\n    let mut rice = 10;\n    let mut days = 0;\n    let used_up = loop {\n        rice -= 4;\n        days += 1;\n        if rice <= 0 {\n            break days;\n        }\n    };\n    println!(\"{} days\", used_up);\n}\n",
+ "lab": "// A multiplication table. Change n and run it.\nfn main() {\n    let n = 7;\n    for i in 1..=10 {\n        println!(\"{} x {} = {}\", n, i, n * i);\n    }\n}\n"
+}

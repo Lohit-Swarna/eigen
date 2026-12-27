@@ -1,0 +1,6 @@
+{
+ "ints": "fn main() {\n    let marks: u8 = 255;\n    println!(\"{:?}\", marks.checked_add(1));\n    println!(\"{}\", marks.saturating_add(1));\n    let big: i64 = 9_000_000_000;\n    println!(\"{}\", big);\n}\n",
+ "divide": "fn main() {\n    println!(\"{}\", 7 / 2);\n    println!(\"{}\", 7 % 2);\n    println!(\"{}\", 7.0 / 2.0);\n    println!(\"{}\", 7 as f64 / 2.0);\n}\n",
+ "mix": "fn main() {\n    let qty: i32 = 3;\n    let price: f64 = 49.5;\n    let total = qty * price;\n    println!(\"{}\", total);\n}\n",
+ "lab": "// A canteen bill. Fix the types so it compiles, then try other numbers.\nfn main() {\n    let plates: i32 = 3;\n    let price: f64 = 49.5;\n    let total = plates as f64 * price;\n    println!(\"Total: Rs {:.2}\", total);\n    let pin: (f64, f64) = (12.97, 77.59);\n    let (lat, lon) = pin;\n    println!(\"{} {}\", lat, lon);\n}\n"
+}

@@ -1,0 +1,18 @@
+{
+ "vec": {
+  "stdout": "Kesariya | [\"Ilahi\", \"Kun Faya Kun\"] | 2\n",
+  "error": null
+ },
+ "count": {
+  "stdout": "[(\"Asha\", 3), (\"Ravi\", 2), (\"Meera\", 1)]\n",
+  "error": null
+ },
+ "get": {
+  "stdout": "Some(60) None\n",
+  "error": null
+ },
+ "lab": {
+  "stdout": "great: 3\n",
+  "error": null
+ }
+}

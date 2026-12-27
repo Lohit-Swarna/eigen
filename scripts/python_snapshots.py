@@ -13,7 +13,7 @@ trace = ns['_manifold_trace']
 
 check = '--check' in sys.argv
 stale = []
-paths = glob.glob(os.path.join(ROOT, 'src/chapters/*/snippets.json')) + glob.glob(os.path.join(ROOT, 'src/tracks/*/*.snippets.json'))
+paths = glob.glob(os.path.join(ROOT, 'src/chapters/*/snippets.json')) + [p for p in glob.glob(os.path.join(ROOT, 'src/tracks/*/*.snippets.json')) if '/rust/' not in p and '/go/' not in p]
 for path in sorted(paths):
     snippets = json.load(open(path))
     result = {}

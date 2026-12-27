@@ -1,0 +1,6 @@
+{
+ "two": "fn main() {\n    let fixed: &str = \"Chennai\";\n    let mut owned: String = String::from(\"Chen\");\n    owned.push_str(\"nai\");\n    println!(\"{} {} {}\", fixed, owned, fixed == owned);\n}\n",
+ "slice": "fn main() {\n    let phone = String::from(\"+919876543210\");\n    let code = &phone[0..3];\n    let local = &phone[3..];\n    println!(\"{} {}\", code, local);\n}\n",
+ "first": "fn first_word(s: &str) -> &str {\n    s.split(' ').next().unwrap_or(\"\")\n}\n\nfn main() {\n    let name = String::from(\"Asha Rao\");\n    println!(\"{}\", first_word(&name));\n    println!(\"{}\", first_word(\"Ravi\"));\n}\n",
+ "lab": "// Clean a sign-up name. Try other inputs.\nfn main() {\n    let raw = \"  asha RAO \";\n    let clean = raw.trim().to_lowercase();\n    let words: Vec<&str> = clean.split(' ').collect();\n    println!(\"{:?} -> {} words\", clean, words.len());\n}\n"
+}

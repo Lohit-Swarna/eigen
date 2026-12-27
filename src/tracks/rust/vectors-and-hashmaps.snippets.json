@@ -1,0 +1,6 @@
+{
+ "vec": "fn main() {\n    let mut queue = vec![\"Kesariya\", \"Ilahi\"];\n    queue.push(\"Kun Faya Kun\");\n    let now = queue.remove(0);\n    println!(\"{} | {:?} | {}\", now, queue, queue.len());\n}\n",
+ "count": "use std::collections::HashMap;\n\nfn main() {\n    let votes = [\"Asha\", \"Ravi\", \"Asha\", \"Meera\", \"Asha\", \"Ravi\"];\n    let mut tally: HashMap<&str, u32> = HashMap::new();\n    for v in votes {\n        *tally.entry(v).or_insert(0) += 1;\n    }\n    let mut ranked: Vec<_> = tally.into_iter().collect();\n    ranked.sort_by(|a, b| b.1.cmp(&a.1));\n    println!(\"{:?}\", ranked);\n}\n",
+ "get": "use std::collections::HashMap;\n\nfn main() {\n    let mut menu = HashMap::new();\n    menu.insert(\"dosa\", 60);\n    menu.insert(\"idli\", 40);\n    println!(\"{:?} {:?}\", menu.get(\"dosa\"), menu.get(\"pizza\"));\n}\n",
+ "lab": "// Count the words in a review.\nuse std::collections::HashMap;\n\nfn main() {\n    let review = \"great food great service slow delivery great price\";\n    let mut counts: HashMap<&str, u32> = HashMap::new();\n    for w in review.split(' ') {\n        *counts.entry(w).or_insert(0) += 1;\n    }\n    println!(\"great: {}\", counts[\"great\"]);\n}\n"
+}

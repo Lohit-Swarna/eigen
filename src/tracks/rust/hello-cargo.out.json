@@ -1,0 +1,14 @@
+{
+ "hello": {
+  "stdout": "Hello, Eigen!\n40 seats on the bus\n",
+  "error": null
+ },
+ "format": {
+  "stdout": "7 x 24 = 168\n[   right] [left    ]\nRs 249.50\n(\"chai\", 30)\n",
+  "error": null
+ },
+ "lab": {
+  "stdout": "Hello, Asha!\nGreetings from Chennai\n21 years since 2005\n",
+  "error": null
+ }
+}

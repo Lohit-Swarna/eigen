@@ -1,0 +1,18 @@
+{
+ "chain": {
+  "stdout": "1110\n",
+  "error": null
+ },
+ "closure": {
+  "stdout": "118.0 295.0\n",
+  "error": null
+ },
+ "collect": {
+  "stdout": "[\"ASHA\", \"RAVI\", \"MEERA\"] [\"meera\"]\n",
+  "error": null
+ },
+ "lab": {
+  "stdout": "['A', 'B', 'C', 'A', 'C']\n",
+  "error": null
+ }
+}

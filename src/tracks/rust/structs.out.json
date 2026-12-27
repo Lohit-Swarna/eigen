@@ -1,0 +1,14 @@
+{
+ "define": {
+  "stdout": "Asha has 500\nAccount { owner: \"Asha\", balance: 500 }\n",
+  "error": null
+ },
+ "methods": {
+  "stdout": "Ravi 700 false\n",
+  "error": null
+ },
+ "lab": {
+  "stdout": "Godan true false\n",
+  "error": null
+ }
+}

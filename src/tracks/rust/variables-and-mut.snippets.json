@@ -1,0 +1,6 @@
+{
+ "fixed": "fn main() {\n    let seats = 40;\n    seats = seats - 3;\n    println!(\"{}\", seats);\n}\n",
+ "mutable": "fn main() {\n    let mut seats = 40;\n    seats = seats - 3;\n    seats -= 2;\n    println!(\"{}\", seats);\n}\n",
+ "shadow": "fn main() {\n    let qty = \"5\";\n    let qty: i32 = qty.parse().unwrap();\n    let qty = qty * 2;\n    println!(\"{}\", qty);\n}\n",
+ "lab": "// A bus conductor's counter. Make it count people getting on and off.\nfn main() {\n    let mut seats = 40;\n    seats -= 3; // three board\n    seats += 1; // one gets off\n    println!(\"{} seats left\", seats);\n}\n"
+}

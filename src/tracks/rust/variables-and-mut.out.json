@@ -1,0 +1,18 @@
+{
+ "fixed": {
+  "stdout": "",
+  "error": "error[E0384]: cannot assign twice to immutable variable `seats`\n --> /tmp/tmp_f9mv0pd/main.rs:3:5\n  |\n2 |     let seats = 40;\n  |         ----- first assignment to `seats`\n3 |     seats = seats - 3;\n  |     ^^^^^^^^^^^^^^^^^ cannot assign twice to immutable variable\n  |\nhelp: consider making this binding mutable\n  |\n2 |     let mut seats = 40;\n  |         +++"
+ },
+ "mutable": {
+  "stdout": "35\n",
+  "error": null
+ },
+ "shadow": {
+  "stdout": "10\n",
+  "error": null
+ },
+ "lab": {
+  "stdout": "38 seats left\n",
+  "error": null
+ }
+}

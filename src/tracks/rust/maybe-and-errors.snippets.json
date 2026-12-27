@@ -1,0 +1,6 @@
+{
+ "option": "fn find_seat(booked: &[&str], seat: &str) -> Option<usize> {\n    booked.iter().position(|s| *s == seat)\n}\n\nfn main() {\n    let booked = [\"A1\", \"A2\", \"B4\"];\n    match find_seat(&booked, \"B4\") {\n        Some(i) => println!(\"B4 is booking {}\", i),\n        None => println!(\"B4 is free\"),\n    }\n    println!(\"{:?}\", find_seat(&booked, \"C7\"));\n}\n",
+ "result": "fn main() {\n    for typed in [\"21\", \"twenty\"] {\n        match typed.parse::<u32>() {\n            Ok(age) => println!(\"age {}\", age),\n            Err(e) => println!(\"{:?}: {}\", typed, e),\n        }\n    }\n}\n",
+ "question": "fn ticket_price(age_text: &str) -> Result<u32, String> {\n    let age: u32 = age_text.parse().map_err(|_| format!(\"not a number: {}\", age_text))?;\n    Ok(if age < 12 { 100 } else { 200 })\n}\n\nfn main() {\n    println!(\"{:?}\", ticket_price(\"9\"));\n    println!(\"{:?}\", ticket_price(\"nine\"));\n}\n",
+ "lab": "// A cinema booking. Try a seat that's taken and an age that isn't a number.\nfn main() {\n    let booked = vec![\"A1\", \"A2\"];\n    let want = \"A3\";\n    if booked.contains(&want) {\n        println!(\"{} is taken\", want);\n    } else {\n        println!(\"{} is yours\", want);\n    }\n    let age: Result<u32, _> = \"17\".parse();\n    println!(\"{:?}\", age);\n}\n"
+}

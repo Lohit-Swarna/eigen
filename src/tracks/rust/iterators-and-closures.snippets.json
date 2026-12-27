@@ -1,0 +1,6 @@
+{
+ "chain": "fn main() {\n    let prices = [120, 45, 1299, 80, 310];\n    let total: i32 = prices.iter().filter(|&&p| p < 500).map(|p| p * 2).sum();\n    println!(\"{}\", total);\n}\n",
+ "closure": "fn main() {\n    let gst = 0.18;\n    let with_tax = |p: f64| p * (1.0 + gst);\n    println!(\"{:.1} {:.1}\", with_tax(100.0), with_tax(250.0));\n}\n",
+ "collect": "fn main() {\n    let names = vec![\"asha\", \"ravi\", \"meera\"];\n    let caps: Vec<String> = names.iter().map(|n| n.to_uppercase()).collect();\n    let long: Vec<&&str> = names.iter().filter(|n| n.len() > 4).collect();\n    println!(\"{:?} {:?}\", caps, long);\n}\n",
+ "lab": "// Marks to grades in one chain.\nfn main() {\n    let marks = [91, 72, 58, 84, 40];\n    let grades: Vec<char> = marks\n        .iter()\n        .map(|&m| if m >= 75 { 'A' } else if m >= 60 { 'B' } else { 'C' })\n        .collect();\n    println!(\"{:?}\", grades);\n}\n"
+}

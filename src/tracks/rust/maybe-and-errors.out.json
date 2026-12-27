@@ -1,0 +1,18 @@
+{
+ "option": {
+  "stdout": "B4 is booking 2\nNone\n",
+  "error": null
+ },
+ "result": {
+  "stdout": "age 21\n\"twenty\": invalid digit found in string\n",
+  "error": null
+ },
+ "question": {
+  "stdout": "Ok(100)\nErr(\"not a number: nine\")\n",
+  "error": null
+ },
+ "lab": {
+  "stdout": "A3 is yours\nOk(17)\n",
+  "error": null
+ }
+}

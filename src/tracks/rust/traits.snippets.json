@@ -1,0 +1,6 @@
+{
+ "trait": "trait Shape {\n    fn area(&self) -> f64;\n}\n\nstruct Circle { r: f64 }\nstruct Rect { w: f64, h: f64 }\n\nimpl Shape for Circle {\n    fn area(&self) -> f64 { 3.14159 * self.r * self.r }\n}\nimpl Shape for Rect {\n    fn area(&self) -> f64 { self.w * self.h }\n}\n\nfn main() {\n    let shapes: Vec<Box<dyn Shape>> = vec![Box::new(Circle { r: 1.0 }), Box::new(Rect { w: 3.0, h: 4.0 })];\n    for s in &shapes {\n        println!(\"{:.2}\", s.area());\n    }\n}\n",
+ "derive": "#[derive(Debug, Clone, PartialEq)]\nstruct Point {\n    lat: f64,\n    lon: f64,\n}\n\nfn main() {\n    let a = Point { lat: 12.97, lon: 77.59 };\n    let b = a.clone();\n    println!(\"{:?} {}\", b, a == b);\n}\n",
+ "display": "use std::fmt;\n\nstruct Money(u32);\n\nimpl fmt::Display for Money {\n    fn fmt(&self, f: &mut fmt::Formatter) -> fmt::Result {\n        write!(f, \"Rs {}.{:02}\", self.0 / 100, self.0 % 100)\n    }\n}\n\nfn main() {\n    let price = Money(24950);\n    println!(\"{}\", price);\n}\n",
+ "lab": "// Shapes that know their own area. Add a Triangle.\ntrait Shape { fn area(&self) -> f64; }\nstruct Square { side: f64 }\nimpl Shape for Square { fn area(&self) -> f64 { self.side * self.side } }\n\nfn main() {\n    let s = Square { side: 5.0 };\n    println!(\"{}\", s.area());\n}\n"
+}
