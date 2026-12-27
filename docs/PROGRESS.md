@@ -6,11 +6,11 @@ Manifold is a visual companion to *Data Science for Beginners* by Andrew Park (4
 
 Contents: **provisional**. Structure taken from the publisher's description of the 4 Books in 1 edition. Topics carry no chapter numbers until the printed table of contents is checked (see docs/BOOK_CONTENTS.md).
 
-**12** of **28** topics have a lesson · **3** log entries
+**18** of **28** topics have a lesson · **4** log entries
 
 ## Next to build
 
-Book II, topic 1: **What data analysis is** (topic id `b2-what-is-analysis`)
+Book III, topic 1: **Machine learning: concepts and applications** (topic id `b3-what-is-ml`)
 
 ## Contents and status
 
@@ -32,18 +32,18 @@ Book II, topic 1: **What data analysis is** (topic id `b2-what-is-analysis`)
 
 | # | Topic | Status | Lesson | Published |
 | ---: | --- | --- | --- | --- |
-| 1 | What data analysis is | next |  |  |
-| 2 | The five steps of a data analysis | to do |  |  |
-| 3 | Neural networks | to do |  |  |
-| 4 | Seven Python libraries for data analysis | to do |  |  |
-| 5 | Data visualisation with Matplotlib | to do |  |  |
-| 6 | Data analysis in real industries | to do |  |  |
+| 1 | What data analysis is | done | From records to an answer (`src/chapters/what-is-data-analysis`) | 2026-12-27 |
+| 2 | The five steps of a data analysis | done | The steps of an analysis (`src/chapters/analysis-steps`) | 2026-12-27 |
+| 3 | Neural networks | done | A single neuron learns a line (`src/chapters/perceptron`) | 2026-12-27 |
+| 4 | Seven Python libraries for data analysis | done | The data analysis toolkit (`src/chapters/data-analysis-libraries`) | 2026-12-27 |
+| 5 | Data visualisation with Matplotlib | done | Charts with Matplotlib (`src/chapters/matplotlib-charts`) | 2026-12-27 |
+| 6 | Data analysis in real industries | done | Analysis at work: four industries (`src/chapters/analysis-in-industry`) | 2026-12-27 |
 
 ### Book III · Python Machine Learning
 
 | # | Topic | Status | Lesson | Published |
 | ---: | --- | --- | --- | --- |
-| 1 | Machine learning: concepts and applications | to do |  |  |
+| 1 | Machine learning: concepts and applications | next |  |  |
 | 2 | Machine learning, deep learning and AI compared | to do |  |  |
 | 3 | Training models | done | How a model learns: descending the loss (`src/chapters/gradient-descent`) | 2026-12-27 |
 | 4 | Regression and linear regression | done | Linear regression, seen as a shadow (`src/chapters/least-squares`) | 2026-12-27 |
@@ -63,6 +63,12 @@ Book II, topic 1: **What data analysis is** (topic id `b2-what-is-analysis`)
 | 6 | Nine data mining techniques | to do |  |  |
 
 ## Daily development log
+
+### 2026-12-27 · Book II complete
+Lessons: `what-is-data-analysis`, `analysis-steps`, `perceptron`, `data-analysis-libraries`, `matplotlib-charts`, `analysis-in-industry`
+
+- Every topic in Book II now has a lesson. Records move, group and stack into charts; a single neuron learns a line; Matplotlib’s chart types side by side.
+- Where the book gives its own list (its five steps, its seven libraries, its industries), lessons say so and draw a common version without claiming it is the book’s.
 
 ### 2026-12-27 · Book I complete, and a reading record
 Lessons: `data-structures`, `functions-and-files`, `conditionals-and-loops`, `classes-and-objects`, `essential-tools`, `exceptions`, `decision-trees`

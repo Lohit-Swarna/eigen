@@ -127,15 +127,51 @@ export const topics: Topic[] = [
   }),
 
   // ── Book II · Python for Data Analysis ─────────────────────────────────
-  t('b2-what-is-analysis', 2, 'What data analysis is', 'next'),
-  t('b2-five-steps', 2, 'The five steps of a data analysis'),
-  t('b2-neural-networks', 2, 'Neural networks'),
-  t('b2-libraries', 2, 'Seven Python libraries for data analysis'),
-  t('b2-matplotlib', 2, 'Data visualisation with Matplotlib'),
-  t('b2-applications', 2, 'Data analysis in real industries'),
+  t('b2-what-is-analysis', 2, 'What data analysis is', 'live', {
+    id: 'what-is-data-analysis',
+    title: 'From records to an answer',
+    summary: "Fourteen days of café sales move, group and stack themselves into a chart that answers one question.",
+    minutes: 10,
+    released: '2026-12-27',
+  }),
+  t('b2-five-steps', 2, 'The five steps of a data analysis', 'live', {
+    id: 'analysis-steps',
+    title: 'The steps of an analysis',
+    summary: "Ask, collect, clean, analyse, share: one small survey taken through every step.",
+    minutes: 12,
+    released: '2026-12-27',
+  }),
+  t('b2-neural-networks', 2, 'Neural networks', 'live', {
+    id: 'perceptron',
+    title: 'A single neuron learns a line',
+    summary: "Watch one artificial neuron correct its mistakes until a line separates two groups, and see where it fails.",
+    minutes: 13,
+    released: '2026-12-27',
+  }),
+  t('b2-libraries', 2, 'Seven Python libraries for data analysis', 'live', {
+    id: 'data-analysis-libraries',
+    title: 'The data analysis toolkit',
+    summary: "What NumPy, pandas, SciPy and scikit-learn are each for, drawn and shown in code.",
+    minutes: 11,
+    released: '2026-12-27',
+  }),
+  t('b2-matplotlib', 2, 'Data visualisation with Matplotlib', 'live', {
+    id: 'matplotlib-charts',
+    title: 'Charts with Matplotlib',
+    summary: "The parts of a chart, and when to use lines, bars, scatter plots and histograms.",
+    minutes: 12,
+    released: '2026-12-27',
+  }),
+  t('b2-applications', 2, 'Data analysis in real industries', 'live', {
+    id: 'analysis-in-industry',
+    title: 'Analysis at work: four industries',
+    summary: "Retail, healthcare, banking and transport: one question, method and decision from each.",
+    minutes: 10,
+    released: '2026-12-27',
+  }),
 
   // ── Book III · Python Machine Learning ─────────────────────────────────
-  t('b3-what-is-ml', 3, 'Machine learning: concepts and applications'),
+  t('b3-what-is-ml', 3, 'Machine learning: concepts and applications', 'next'),
   t('b3-ml-dl-ai', 3, 'Machine learning, deep learning and AI compared'),
   t('b3-training', 3, 'Training models', 'live', {
     id: 'gradient-descent',

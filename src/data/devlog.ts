@@ -12,6 +12,15 @@ export interface DevlogEntry {
 export const devlog: DevlogEntry[] = [
   {
     date: '2026-12-27',
+    title: 'Book II complete',
+    lessons: ['what-is-data-analysis', 'analysis-steps', 'perceptron', 'data-analysis-libraries', 'matplotlib-charts', 'analysis-in-industry'],
+    notes: [
+      'Every topic in Book II now has a lesson. Records move, group and stack into charts; a single neuron learns a line; Matplotlib’s chart types side by side.',
+      'Where the book gives its own list (its five steps, its seven libraries, its industries), lessons say so and draw a common version without claiming it is the book’s.',
+    ],
+  },
+  {
+    date: '2026-12-27',
     title: 'Book I complete, and a reading record',
     lessons: ['data-structures', 'functions-and-files', 'conditionals-and-loops', 'classes-and-objects', 'essential-tools', 'exceptions', 'decision-trees'],
     notes: [

@@ -344,3 +344,5 @@ input[type='range']:hover::-webkit-slider-thumb { background: var(--vermilion); 
 .fig2d-svg .fade { animation: fade-in 0.6s ease-out both; }
 @media (prefers-reduced-motion: reduce) { .fig2d-svg .draw, .fig2d-svg .fade { animation: none; } .fig2d-svg .anim { transition: none; } }
 .fig2d-svg .halo { paint-order: stroke; stroke: var(--paper-2); stroke-width: 4px; stroke-linejoin: round; }
+@keyframes grow-y { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+@media (prefers-reduced-motion: reduce) { .fig2d-svg rect { animation: none !important; } }
