@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { accountsEnabled } from '../lib/account/client'
-import { renderGoogleButton } from '../lib/account/google'
+import { googleRedirect, renderGoogleButton } from '../lib/account/google'
+import { returnAddress } from '../lib/account/client'
 import { useAccount, type Provider } from '../lib/account/store'
 import { useProgress } from '../lib/progress'
 import { Footer } from './Home'
@@ -48,7 +49,7 @@ function SignInButtons() {
     <div className="signin-buttons">
       <div ref={slot} className="google-slot" hidden={googleButton === 'failed'} />
       {googleButton === 'failed' && (
-        <button className="btn signin" onClick={go('google')}>
+        <button className="btn signin" onClick={() => void googleRedirect(window.location.hash || '#/account', returnAddress())}>
           <GoogleGlyph /> Continue with Google
         </button>
       )}

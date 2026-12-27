@@ -52,3 +52,38 @@ export async function renderGoogleButton(el: HTMLElement, width: number, onToken
   id.renderButton(el, { type: 'standard', theme: 'outline', size: 'large', text: 'continue_with', shape: 'rectangular', logo_alignment: 'left', width })
   return true
 }
+
+/**
+ * When Google's button can't load (blocked script, strict privacy settings),
+ * send the reader to Google directly. Google returns an ID token to this
+ * site's own address, so its screen still names the site, not Supabase.
+ */
+export async function googleRedirect(returnTo: string, home: string) {
+  const raw = crypto.randomUUID() + crypto.randomUUID()
+  const state = crypto.randomUUID()
+  sessionStorage.setItem('eigen-google', JSON.stringify({ raw, state, back: returnTo }))
+  const p = new URLSearchParams({
+    client_id: googleClientId,
+    redirect_uri: home,
+    response_type: 'id_token',
+    scope: 'openid email profile',
+    nonce: await sha256Hex(raw),
+    state,
+    prompt: 'select_account',
+  })
+  window.location.assign('https://accounts.google.com/o/oauth2/v2/auth?' + p.toString())
+}
+
+/** Reads Google's reply from the address, if there is one, and cleans it up. */
+export function takeGoogleReply(): { token: string; nonce: string; back: string } | null {
+  const h = window.location.hash
+  if (!h.includes('id_token=') && !h.includes('error=')) return null
+  const saved = sessionStorage.getItem('eigen-google')
+  sessionStorage.removeItem('eigen-google')
+  const p = new URLSearchParams(h.slice(1))
+  const s = saved ? (JSON.parse(saved) as { raw: string; state: string; back: string }) : null
+  window.history.replaceState(null, '', window.location.pathname + window.location.search + (s?.back ?? '#/account'))
+  const token = p.get('id_token')
+  if (!s || !token || p.get('state') !== s.state) return null
+  return { token, nonce: s.raw, back: s.back }
+}

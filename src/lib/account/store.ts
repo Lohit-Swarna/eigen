@@ -2,6 +2,7 @@ import type { Session, User } from '@supabase/supabase-js'
 import { create } from 'zustand'
 import { useProgress } from '../progress'
 import { accountsEnabled, returnAddress, supabase } from './client'
+import { takeGoogleReply } from './google'
 import { emptyRecord, mergeRecords, pick, type SyncedRecord } from './merge'
 
 export type Provider = 'google' | 'github'
@@ -110,6 +111,10 @@ function onSession(session: Session | null) {
 /** Call once at start-up. */
 export function initAccount() {
   if (!supabase) return
+  // Coming back from Google's own sign-in page (the fallback when Google's
+  // button can't load): finish signing in with the token it returned.
+  const reply = takeGoogleReply()
+  if (reply) void useAccount.getState().signInWithGoogleToken(reply.token, reply.nonce)
   // After Google or GitHub sends the reader back, drop ?code= from the address
   // and return to the page they signed in from.
   // Supabase exchanges ?code= and cleans the address itself, so go by the
