@@ -4,6 +4,7 @@ import { beats, framesPicture } from '../../components/picture/frames'
 import { C } from '../../components/picture/kit'
 import { JsLab } from '../../components/js/JsLab'
 import { cap, runIt } from './common'
+import { functionsPlay } from './functions.play'
 
 const S = {
   define: `function withGst(price) {\n  return price * 1.18\n}\nconsole.log(withGst(500))\nconsole.log(withGst(1200))`,
@@ -136,6 +137,12 @@ export default function Functions() {
         0: { at: 3, q: 'What does withGst(1200) return?', options: ['1416', '1200', '216'], answer: 0 },
         1: { at: 2, q: 'greet() with no name gives…', options: ['Hi, friend', 'Hi, undefined'], answer: 0 },
         2: { at: 1, q: 'After map, how many prices are there?', options: ['3', '1'], answer: 0 },
+      }}
+      play={{
+        title: "Build little machines",
+        prompt: "Your JavaScript runs as you type. Functions show up as named machines.",
+        count: 3,
+        node: functionsPlay,
       }}
       examples={[
         { where: 'Formatting money', code: 'const rupees = (n) => `₹${n.toLocaleString("en-IN")}`' },

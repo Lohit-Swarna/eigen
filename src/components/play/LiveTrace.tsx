@@ -21,17 +21,20 @@ const FILL: Record<string, string> = { int: C.blueSoft, float: C.ochreSoft, str:
 const TAGC = [C.red, C.blue, C.sage, C.ochre, C.ink2]
 const cut = (s: string, n: number) => (s.length > n ? s.slice(0, n - 1) + '…' : s)
 
+/** How wide each box of a list should be, so its items fit. */
+export const cellW = (o: PyObject, objects: Record<string, PyObject>) => Math.min(110, Math.max(54, 14 + Math.max(0, ...(o.items ?? []).slice(0, 8).map((r) => (objects[r]?.repr ?? '').length)) * 8.6))
+
 function Obj({ o, objects, x, y }: { o: PyObject; objects: Record<string, PyObject>; x: number; y: number }) {
   if (o.type === 'list' || o.type === 'tuple') {
     const items = o.items ?? []
-    const w = 54
+    const w = cellW(o, objects)
     return (
       <g>
         {items.slice(0, 8).map((ref, i) => (
           <g key={i} className="play-pop">
             <rect x={x + i * w} y={y} width={w} height={54} fill={C.paper} stroke={C.ink} strokeWidth={1.3} />
             <T x={x + i * w + w / 2} y={y + 34} size={14} mono>
-              {cut(objects[ref]?.repr ?? '?', 6)}
+              {cut(objects[ref]?.repr ?? '?', 12)}
             </T>
             <T x={x + i * w + w / 2} y={y + 72} size={11} c={C.ink3} mono>
               {i}
@@ -44,7 +47,7 @@ function Obj({ o, objects, x, y }: { o: PyObject; objects: Record<string, PyObje
           </T>
         )}
         <T x={x + Math.max(1, Math.min(8, items.length)) * w + 10} y={y + 32} size={11} c={C.ink3} mono anchor="start">
-          {`${o.type} · ${o.len ?? items.length}`}
+          {`${o.label ?? o.type} · ${o.len ?? items.length}`}
         </T>
       </g>
     )
@@ -73,10 +76,10 @@ function Obj({ o, objects, x, y }: { o: PyObject; objects: Record<string, PyObje
     return <Crate x={x} y={y} value={`${cut(name, 12)}()`} kind="a function" w={170} h={64} size={16} fill={C.ochreSoft} />
   }
   const text = o.repr ?? o.type
-  return <Crate x={x} y={y} value={cut(text, 12)} kind={o.type} w={150} h={64} size={text.length > 7 ? 16 : 24} fill={FILL[o.type] ?? C.paper} />
+  return <Crate x={x} y={y} value={cut(text, 12)} kind={o.label ?? o.type} w={150} h={64} size={text.length > 7 ? 16 : 24} fill={FILL[o.type] ?? C.paper} />
 }
 
-function Memory({ step, order, scene }: { step?: TraceStep; order: string[]; scene?: ReactNode }) {
+export function Memory({ step, order, scene }: { step?: TraceStep; order: string[]; scene?: ReactNode }) {
   const g = step?.frames.find((f) => f.name === 'Global')
   const names = (g?.names ?? []).filter((n) => !n.name.startsWith('_'))
   const refs: string[] = []
@@ -88,7 +91,7 @@ function Memory({ step, order, scene }: { step?: TraceStep; order: string[]; sce
   const sizeOf = (r: string) => {
     const o = step?.objects[r]
     if (!o) return { w: 150, h: 64 }
-    if (o.type === 'list' || o.type === 'tuple') return { w: Math.max(1, Math.min(8, o.items?.length ?? 0)) * 54 + 70, h: 80 }
+    if (o.type === 'list' || o.type === 'tuple') return { w: Math.max(1, Math.min(8, o.items?.length ?? 0)) * cellW(o, step!.objects) + 70, h: 80 }
     if (o.type === 'dict') return { w: 210, h: Math.max(1, Math.min(5, o.pairs?.length ?? 0)) * 30 }
     return { w: o.type === 'function' ? 170 : 150, h: 64 }
   }

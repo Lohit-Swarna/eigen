@@ -7,12 +7,14 @@ export interface JsResult {
   stdout: string
   error: string | null
   tests: { ok: boolean; got: string }[]
+  /** Named values after the run, when asked for with `snap`. */
+  snap?: { names: { name: string; ref: string }[]; objects: Record<string, import('../python/types').PyObject> }
 }
 
 const WORKER = `
 const show = (v) => { try { return typeof v === 'string' ? v : JSON.stringify(v) ?? String(v) } catch { return String(v) } }
 self.onmessage = async (e) => {
-  const { code, tests } = e.data
+  const { code, tests, snap } = e.data
   const lines = []
   const console = { log: (...a) => lines.push(a.map(show).join(' ')), error: (...a) => lines.push(a.map(show).join(' ')) }
   const out = { stdout: '', error: null, tests: [] }
@@ -31,6 +33,26 @@ self.onmessage = async (e) => {
   const t0 = Date.now()
   while (pending > 0 && Date.now() - t0 < 2500) await new Promise((r) => self.setTimeout(r, 15))
   out.stdout = lines.join('\\n')
+  if (snap && scope) {
+    // A picture of memory: every named value, with shared objects kept shared.
+    const ids = new Map(); const objects = {}; let n = 0
+    const ref = (v) => {
+      if (v !== null && (typeof v === 'object' || typeof v === 'function')) { if (ids.has(v)) return ids.get(v) }
+      const k = 'o' + n++
+      if (v !== null && (typeof v === 'object' || typeof v === 'function')) ids.set(v, k)
+      if (Array.isArray(v)) { objects[k] = { type: 'list', label: 'array', len: v.length, items: [] }; objects[k].items = v.slice(0, 8).map(ref) }
+      else if (typeof v === 'function') objects[k] = { type: 'function', repr: 'function ' + (v.name || 'f'), label: 'function' }
+      else if (v !== null && typeof v === 'object') { objects[k] = { type: 'dict', label: 'object', pairs: [] }; objects[k].pairs = Object.entries(v).slice(0, 5).map(([a, b]) => [ref(a), ref(b)]) }
+      else if (typeof v === 'string') objects[k] = { type: 'str', label: 'string', repr: JSON.stringify(v) }
+      else if (typeof v === 'number') objects[k] = { type: Number.isInteger(v) ? 'int' : 'float', label: 'number', repr: String(v) }
+      else if (typeof v === 'boolean') objects[k] = { type: 'bool', label: 'boolean', repr: String(v) }
+      else objects[k] = { type: 'NoneType', label: String(v), repr: String(v) }
+      return k
+    }
+    const names = []
+    for (const name of snap) { try { const v = await scope(name); names.push({ name, ref: ref(v) }) } catch {} }
+    out.snap = { names, objects }
+  }
   if (!out.error) for (const t of tests) {
     try {
       if ('stdout' in t) { out.tests.push({ ok: out.stdout.trim() === t.stdout.trim(), got: out.stdout.trim().slice(0, 160) }); continue }
@@ -44,7 +66,7 @@ self.onmessage = async (e) => {
 `
 
 let url: string | null = null
-export function runJs(code: string, tests: ({ expr: string; expect: string } | { stdout: string })[] = [], ms = 3000): Promise<JsResult> {
+export function runJs(code: string, tests: ({ expr: string; expect: string } | { stdout: string })[] = [], ms = 3000, snap?: string[]): Promise<JsResult> {
   url ??= URL.createObjectURL(new Blob([WORKER], { type: 'text/javascript' }))
   const w = new Worker(url)
   return new Promise((resolve) => {
@@ -62,6 +84,6 @@ export function runJs(code: string, tests: ({ expr: string; expect: string } | {
       w.terminate()
       resolve({ stdout: '', error: e.message, tests: [] })
     }
-    w.postMessage({ code, tests })
+    w.postMessage({ code, tests, snap })
   })
 }

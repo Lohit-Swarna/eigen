@@ -4,6 +4,7 @@ import { beats, framesPicture } from '../../components/picture/frames'
 import { C } from '../../components/picture/kit'
 import { JsLab } from '../../components/js/JsLab'
 import { cap, runIt } from './common'
+import { arraysPlay } from './arrays.play'
 
 const S = {
   index: `const playlist = ["Kesariya", "Ilahi", "Tum Hi Ho"]\nconsole.log(playlist[0])\nconsole.log(playlist[playlist.length - 1])\nconsole.log(playlist.length)`,
@@ -133,6 +134,12 @@ export default function Arrays() {
         0: { at: 1, q: 'playlist[playlist.length - 1] is…', options: ['Tum Hi Ho', 'Kesariya', 'undefined'], answer: 0 },
         1: { at: 1, q: 'queue.shift() takes…', options: ['Asha, from the front', 'Meera, from the back'], answer: 0 },
         2: { at: 2, q: 'seats.slice(1, 3) gives…', options: ['["A2", "B4"]', '["A2", "B4", "C7"]'], answer: 0 },
+      }}
+      play={{
+        title: "Run a playlist",
+        prompt: "Your JavaScript runs as you type. The array is drawn as a row of numbered boxes.",
+        count: 3,
+        node: arraysPlay,
       }}
       examples={[
         { where: 'A shopping cart', code: 'cart.push(item)' },

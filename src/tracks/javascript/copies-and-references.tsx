@@ -4,6 +4,7 @@ import { beats, framesPicture } from '../../components/picture/frames'
 import { C } from '../../components/picture/kit'
 import { JsLab } from '../../components/js/JsLab'
 import { cap, runIt } from './common'
+import { copiesAndReferencesPlay } from './copies-and-references.play'
 
 const S = {
   shared: `const a = ["milk"]\nconst b = a\nb.push("bread")\nconsole.log(a)`,
@@ -130,6 +131,12 @@ export default function CopiesAndReferences() {
         0: { at: 2, q: 'What does console.log(a) show?', options: ['["milk", "bread"]', '["milk"]'], answer: 0 },
         1: { at: 2, q: 'And a?', options: ['["milk"]', '["milk", "eggs"]'], answer: 0 },
         2: { at: 1, q: 'Does settings.theme change too?', options: ['No, it stays light', 'Yes, it becomes dark'], answer: 0 },
+      }}
+      play={{
+        title: "One cart or two?",
+        prompt: "Your JavaScript runs as you type. Two names on one box means they share it.",
+        count: 3,
+        node: copiesAndReferencesPlay,
       }}
       examples={[
         { where: 'Updating app state in React', code: 'setUser({ ...user, name })' },

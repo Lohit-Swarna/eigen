@@ -6,6 +6,8 @@ export interface PyObject {
   /** attributes of an instance of a user-defined class: [name, ref] */
   fields?: [string, string][]
   len?: number
+  /** The kind's name to show, when it isn't Python's (e.g. "array" in JavaScript). */
+  label?: string
 }
 
 export interface Frame {

@@ -4,6 +4,7 @@ import { beats, framesPicture } from '../../components/picture/frames'
 import { C } from '../../components/picture/kit'
 import { JsLab } from '../../components/js/JsLab'
 import { cap, runIt } from './common'
+import { objectsPlay } from './objects.play'
 
 const S = {
   card: `const contact = { name: "Asha", phone: "98410 22113", city: "Chennai" }\nconsole.log(contact.name)\ncontact.city = "Pune"\ncontact.email = "asha@mail.com"\nconsole.log(contact)`,
@@ -125,6 +126,12 @@ export default function Objects() {
       guesses={{
         0: { at: 2, q: 'contact.email = "…" when there is no email drawer…', options: ['Adds the drawer', 'Is an error'], answer: 0 },
         1: { at: 2, q: 'order.items[1] is…', options: ['"coffee"', '"dosa"'], answer: 0 },
+      }}
+      play={{
+        title: "Fill in a profile",
+        prompt: "Your JavaScript runs as you type. An object is drawn as key → value rows.",
+        count: 3,
+        node: objectsPlay,
       }}
       examples={[
         { where: 'A logged-in user', code: 'const user = { id: 7, name: "Asha", plan: "pro" }' },
