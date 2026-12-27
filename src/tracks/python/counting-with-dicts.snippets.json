@@ -1,0 +1,7 @@
+{
+ "count": "votes = [\"Asha\", \"Ravi\", \"Asha\", \"Meera\", \"Asha\", \"Ravi\"]\ntally = {}\nfor v in votes:\n    tally[v] = tally.get(v, 0) + 1\nprint(tally)\n",
+ "counter": "from collections import Counter\n\nvotes = [\"Asha\", \"Ravi\", \"Asha\", \"Meera\", \"Asha\", \"Ravi\"]\ntally = Counter(votes)\ntop = tally.most_common(2)\nprint(top)\n",
+ "rank": "tally = {\"Asha\": 3, \"Ravi\": 2, \"Meera\": 1}\nranked = sorted(tally, key=tally.get, reverse=True)\ntotal = sum(tally.values())\nshare = round(100 * tally[ranked[0]] / total)\nprint(ranked, share)\n",
+ "nested": "ballots = [(\"10A\", \"Asha\"), (\"10B\", \"Dev\"), (\"10A\", \"Ravi\"), (\"10A\", \"Asha\")]\nby_class = {}\nfor room, name in ballots:\n    room_tally = by_class.setdefault(room, {})\n    room_tally[name] = room_tally.get(name, 0) + 1\nprint(by_class)\n",
+ "lab": "# Count words in a review and show the three most common.\nreview = \"good food good service slow delivery good price\"\ncounts = {}\nfor word in review.split():\n    counts[word] = counts.get(word, 0) + 1\ntop = sorted(counts, key=counts.get, reverse=True)[:3]\nprint(top)\n"
+}

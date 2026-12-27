@@ -8,6 +8,9 @@ const ChapterPage = lazy(() => import('./pages/ChapterPage'))
 const ProgressPage = lazy(() => import('./pages/ProgressPage'))
 const AboutPage = lazy(() => import('./pages/AboutPage'))
 const NotFound = lazy(() => import('./pages/NotFound'))
+const TracksPage = lazy(() => import('./pages/TracksPage'))
+const TrackIndex = lazy(() => import('./pages/TrackPage').then((m) => ({ default: m.TrackIndex })))
+const TrackLessonPage = lazy(() => import('./pages/TrackPage').then((m) => ({ default: m.TrackLessonPage })))
 
 export function App() {
   return (
@@ -21,6 +24,9 @@ export function App() {
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/chapter/:id" element={<ChapterPage />} />
+            <Route path="/tracks" element={<TracksPage />} />
+            <Route path="/track/:track" element={<TrackIndex />} />
+            <Route path="/track/:track/:lesson" element={<TrackLessonPage />} />
             <Route path="/progress" element={<ProgressPage />} />
             <Route path="/about" element={<AboutPage />} />
             <Route path="/roadmap" element={<Navigate to="/about" replace />} />

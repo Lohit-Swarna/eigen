@@ -12,6 +12,16 @@ export interface DevlogEntry {
 export const devlog: DevlogEntry[] = [
   {
     date: '2026-12-27',
+    title: 'Language tracks: Python, SQL, JavaScript, Rust and Go',
+    lessons: ['track/python/text-cleaning', 'track/python/counting-with-dicts', 'track/sql/finding-trains', 'track/sql/joining-orders', 'track/javascript/cart-totals', 'track/javascript/waiting-for-food', 'track/rust/ownership', 'track/rust/maybe-and-errors', 'track/go/ticket-counter', 'track/go/payments'],
+    notes: [
+      'A second kind of course, separate from the book: each lesson opens on a real situation, draws the idea, and ends with practice problems checked in the page.',
+      'Python, SQL and JavaScript run for real in the browser and practice answers are tested; Rust and Go are stepped through from prepared runs, with prediction and find-the-line problems.',
+      'Practice problems and finished tracks count toward the reading record and its marks.',
+    ],
+  },
+  {
+    date: '2026-12-27',
     title: 'Book IV complete: every topic in the book has a lesson',
     lessons: ['data-science-in-business', 'why-python', 'records-and-classes', 'key-algorithms', 'aggregation-and-databases', 'data-mining'],
     notes: [

@@ -1,0 +1,2212 @@
+{
+ "fstring": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "first",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "'Asha'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "first",
+        "ref": "o0"
+       },
+       {
+        "name": "seat",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o1": {
+      "repr": "42",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "first",
+        "ref": "o0"
+       },
+       {
+        "name": "seat",
+        "ref": "o1"
+       },
+       {
+        "name": "fee",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o1": {
+      "repr": "42",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "350.0",
+      "type": "float"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "first",
+        "ref": "o0"
+       },
+       {
+        "name": "seat",
+        "ref": "o1"
+       },
+       {
+        "name": "fee",
+        "ref": "o2"
+       },
+       {
+        "name": "msg",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o1": {
+      "repr": "42",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "350.0",
+      "type": "float"
+     },
+     "o3": {
+      "repr": "'Hi Asha, seat 42, fee Rs 350...",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "first",
+        "ref": "o0"
+       },
+       {
+        "name": "seat",
+        "ref": "o1"
+       },
+       {
+        "name": "fee",
+        "ref": "o2"
+       },
+       {
+        "name": "msg",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o1": {
+      "repr": "42",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "350.0",
+      "type": "float"
+     },
+     "o3": {
+      "repr": "'Hi Asha, seat 42, fee Rs 350...",
+      "type": "str"
+     }
+    },
+    "stdout": "Hi Asha, seat 42, fee Rs 350.00\n"
+   }
+  ]
+ },
+ "lab": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 2,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "rows",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "'  asha RAO , asha@college.edu '",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'ravi kumar,RAVI@College.edu'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "' meera  s ,meera@college.edu'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "rows",
+        "ref": "o0"
+       },
+       {
+        "name": "clean",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "'  asha RAO , asha@college.edu '",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'ravi kumar,RAVI@College.edu'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "' meera  s ,meera@college.edu'",
+      "type": "str"
+     },
+     "o4": {
+      "items": [],
+      "len": 0,
+      "type": "list"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "rows",
+        "ref": "o0"
+       },
+       {
+        "name": "clean",
+        "ref": "o4"
+       },
+       {
+        "name": "row",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "'  asha RAO , asha@college.edu '",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'ravi kumar,RAVI@College.edu'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "' meera  s ,meera@college.edu'",
+      "type": "str"
+     },
+     "o4": {
+      "items": [],
+      "len": 0,
+      "type": "list"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "rows",
+        "ref": "o0"
+       },
+       {
+        "name": "clean",
+        "ref": "o4"
+       },
+       {
+        "name": "row",
+        "ref": "o1"
+       },
+       {
+        "name": "name",
+        "ref": "o5"
+       },
+       {
+        "name": "email",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "'  asha RAO , asha@college.edu '",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'ravi kumar,RAVI@College.edu'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "' meera  s ,meera@college.edu'",
+      "type": "str"
+     },
+     "o4": {
+      "items": [],
+      "len": 0,
+      "type": "list"
+     },
+     "o5": {
+      "repr": "'  asha RAO '",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "' asha@college.edu '",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "rows",
+        "ref": "o0"
+       },
+       {
+        "name": "clean",
+        "ref": "o4"
+       },
+       {
+        "name": "row",
+        "ref": "o1"
+       },
+       {
+        "name": "name",
+        "ref": "o7"
+       },
+       {
+        "name": "email",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 7,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "'  asha RAO , asha@college.edu '",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'ravi kumar,RAVI@College.edu'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "' meera  s ,meera@college.edu'",
+      "type": "str"
+     },
+     "o4": {
+      "items": [],
+      "len": 0,
+      "type": "list"
+     },
+     "o6": {
+      "repr": "' asha@college.edu '",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "'Asha Rao'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "rows",
+        "ref": "o0"
+       },
+       {
+        "name": "clean",
+        "ref": "o4"
+       },
+       {
+        "name": "row",
+        "ref": "o1"
+       },
+       {
+        "name": "name",
+        "ref": "o7"
+       },
+       {
+        "name": "email",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "'  asha RAO , asha@college.edu '",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'ravi kumar,RAVI@College.edu'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "' meera  s ,meera@college.edu'",
+      "type": "str"
+     },
+     "o4": {
+      "items": [
+       "o8"
+      ],
+      "len": 1,
+      "type": "list"
+     },
+     "o6": {
+      "repr": "' asha@college.edu '",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "'Asha Rao'",
+      "type": "str"
+     },
+     "o8": {
+      "items": [
+       "o7",
+       "o9"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o9": {
+      "repr": "'asha@college.edu'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "rows",
+        "ref": "o0"
+       },
+       {
+        "name": "clean",
+        "ref": "o4"
+       },
+       {
+        "name": "row",
+        "ref": "o2"
+       },
+       {
+        "name": "name",
+        "ref": "o7"
+       },
+       {
+        "name": "email",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "'  asha RAO , asha@college.edu '",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'ravi kumar,RAVI@College.edu'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "' meera  s ,meera@college.edu'",
+      "type": "str"
+     },
+     "o4": {
+      "items": [
+       "o8"
+      ],
+      "len": 1,
+      "type": "list"
+     },
+     "o6": {
+      "repr": "' asha@college.edu '",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "'Asha Rao'",
+      "type": "str"
+     },
+     "o8": {
+      "items": [
+       "o7",
+       "o9"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o9": {
+      "repr": "'asha@college.edu'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "rows",
+        "ref": "o0"
+       },
+       {
+        "name": "clean",
+        "ref": "o4"
+       },
+       {
+        "name": "row",
+        "ref": "o2"
+       },
+       {
+        "name": "name",
+        "ref": "o10"
+       },
+       {
+        "name": "email",
+        "ref": "o11"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "'  asha RAO , asha@college.edu '",
+      "type": "str"
+     },
+     "o10": {
+      "repr": "'ravi kumar'",
+      "type": "str"
+     },
+     "o11": {
+      "repr": "'RAVI@College.edu'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'ravi kumar,RAVI@College.edu'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "' meera  s ,meera@college.edu'",
+      "type": "str"
+     },
+     "o4": {
+      "items": [
+       "o8"
+      ],
+      "len": 1,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'Asha Rao'",
+      "type": "str"
+     },
+     "o8": {
+      "items": [
+       "o7",
+       "o9"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o9": {
+      "repr": "'asha@college.edu'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "rows",
+        "ref": "o0"
+       },
+       {
+        "name": "clean",
+        "ref": "o4"
+       },
+       {
+        "name": "row",
+        "ref": "o2"
+       },
+       {
+        "name": "name",
+        "ref": "o12"
+       },
+       {
+        "name": "email",
+        "ref": "o11"
+       }
+      ]
+     }
+    ],
+    "line": 7,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "'  asha RAO , asha@college.edu '",
+      "type": "str"
+     },
+     "o11": {
+      "repr": "'RAVI@College.edu'",
+      "type": "str"
+     },
+     "o12": {
+      "repr": "'Ravi Kumar'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'ravi kumar,RAVI@College.edu'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "' meera  s ,meera@college.edu'",
+      "type": "str"
+     },
+     "o4": {
+      "items": [
+       "o8"
+      ],
+      "len": 1,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'Asha Rao'",
+      "type": "str"
+     },
+     "o8": {
+      "items": [
+       "o7",
+       "o9"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o9": {
+      "repr": "'asha@college.edu'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "rows",
+        "ref": "o0"
+       },
+       {
+        "name": "clean",
+        "ref": "o4"
+       },
+       {
+        "name": "row",
+        "ref": "o2"
+       },
+       {
+        "name": "name",
+        "ref": "o12"
+       },
+       {
+        "name": "email",
+        "ref": "o11"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "'  asha RAO , asha@college.edu '",
+      "type": "str"
+     },
+     "o11": {
+      "repr": "'RAVI@College.edu'",
+      "type": "str"
+     },
+     "o12": {
+      "repr": "'Ravi Kumar'",
+      "type": "str"
+     },
+     "o13": {
+      "items": [
+       "o12",
+       "o14"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o14": {
+      "repr": "'ravi@college.edu'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'ravi kumar,RAVI@College.edu'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "' meera  s ,meera@college.edu'",
+      "type": "str"
+     },
+     "o4": {
+      "items": [
+       "o8",
+       "o13"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'Asha Rao'",
+      "type": "str"
+     },
+     "o8": {
+      "items": [
+       "o7",
+       "o9"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o9": {
+      "repr": "'asha@college.edu'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "rows",
+        "ref": "o0"
+       },
+       {
+        "name": "clean",
+        "ref": "o4"
+       },
+       {
+        "name": "row",
+        "ref": "o3"
+       },
+       {
+        "name": "name",
+        "ref": "o12"
+       },
+       {
+        "name": "email",
+        "ref": "o11"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "'  asha RAO , asha@college.edu '",
+      "type": "str"
+     },
+     "o11": {
+      "repr": "'RAVI@College.edu'",
+      "type": "str"
+     },
+     "o12": {
+      "repr": "'Ravi Kumar'",
+      "type": "str"
+     },
+     "o13": {
+      "items": [
+       "o12",
+       "o14"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o14": {
+      "repr": "'ravi@college.edu'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'ravi kumar,RAVI@College.edu'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "' meera  s ,meera@college.edu'",
+      "type": "str"
+     },
+     "o4": {
+      "items": [
+       "o8",
+       "o13"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'Asha Rao'",
+      "type": "str"
+     },
+     "o8": {
+      "items": [
+       "o7",
+       "o9"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o9": {
+      "repr": "'asha@college.edu'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "rows",
+        "ref": "o0"
+       },
+       {
+        "name": "clean",
+        "ref": "o4"
+       },
+       {
+        "name": "row",
+        "ref": "o3"
+       },
+       {
+        "name": "name",
+        "ref": "o15"
+       },
+       {
+        "name": "email",
+        "ref": "o16"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "'  asha RAO , asha@college.edu '",
+      "type": "str"
+     },
+     "o12": {
+      "repr": "'Ravi Kumar'",
+      "type": "str"
+     },
+     "o13": {
+      "items": [
+       "o12",
+       "o14"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o14": {
+      "repr": "'ravi@college.edu'",
+      "type": "str"
+     },
+     "o15": {
+      "repr": "' meera  s '",
+      "type": "str"
+     },
+     "o16": {
+      "repr": "'meera@college.edu'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'ravi kumar,RAVI@College.edu'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "' meera  s ,meera@college.edu'",
+      "type": "str"
+     },
+     "o4": {
+      "items": [
+       "o8",
+       "o13"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'Asha Rao'",
+      "type": "str"
+     },
+     "o8": {
+      "items": [
+       "o7",
+       "o9"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o9": {
+      "repr": "'asha@college.edu'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "rows",
+        "ref": "o0"
+       },
+       {
+        "name": "clean",
+        "ref": "o4"
+       },
+       {
+        "name": "row",
+        "ref": "o3"
+       },
+       {
+        "name": "name",
+        "ref": "o17"
+       },
+       {
+        "name": "email",
+        "ref": "o16"
+       }
+      ]
+     }
+    ],
+    "line": 7,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "'  asha RAO , asha@college.edu '",
+      "type": "str"
+     },
+     "o12": {
+      "repr": "'Ravi Kumar'",
+      "type": "str"
+     },
+     "o13": {
+      "items": [
+       "o12",
+       "o14"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o14": {
+      "repr": "'ravi@college.edu'",
+      "type": "str"
+     },
+     "o16": {
+      "repr": "'meera@college.edu'",
+      "type": "str"
+     },
+     "o17": {
+      "repr": "'Meera S'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'ravi kumar,RAVI@College.edu'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "' meera  s ,meera@college.edu'",
+      "type": "str"
+     },
+     "o4": {
+      "items": [
+       "o8",
+       "o13"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'Asha Rao'",
+      "type": "str"
+     },
+     "o8": {
+      "items": [
+       "o7",
+       "o9"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o9": {
+      "repr": "'asha@college.edu'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "rows",
+        "ref": "o0"
+       },
+       {
+        "name": "clean",
+        "ref": "o4"
+       },
+       {
+        "name": "row",
+        "ref": "o3"
+       },
+       {
+        "name": "name",
+        "ref": "o17"
+       },
+       {
+        "name": "email",
+        "ref": "o16"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "'  asha RAO , asha@college.edu '",
+      "type": "str"
+     },
+     "o12": {
+      "repr": "'Ravi Kumar'",
+      "type": "str"
+     },
+     "o13": {
+      "items": [
+       "o12",
+       "o14"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o14": {
+      "repr": "'ravi@college.edu'",
+      "type": "str"
+     },
+     "o16": {
+      "repr": "'meera@college.edu'",
+      "type": "str"
+     },
+     "o17": {
+      "repr": "'Meera S'",
+      "type": "str"
+     },
+     "o18": {
+      "items": [
+       "o17",
+       "o19"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o19": {
+      "repr": "'meera@college.edu'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'ravi kumar,RAVI@College.edu'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "' meera  s ,meera@college.edu'",
+      "type": "str"
+     },
+     "o4": {
+      "items": [
+       "o8",
+       "o13",
+       "o18"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'Asha Rao'",
+      "type": "str"
+     },
+     "o8": {
+      "items": [
+       "o7",
+       "o9"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o9": {
+      "repr": "'asha@college.edu'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "rows",
+        "ref": "o0"
+       },
+       {
+        "name": "clean",
+        "ref": "o4"
+       },
+       {
+        "name": "row",
+        "ref": "o3"
+       },
+       {
+        "name": "name",
+        "ref": "o17"
+       },
+       {
+        "name": "email",
+        "ref": "o16"
+       }
+      ]
+     }
+    ],
+    "line": 8,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "'  asha RAO , asha@college.edu '",
+      "type": "str"
+     },
+     "o12": {
+      "repr": "'Ravi Kumar'",
+      "type": "str"
+     },
+     "o13": {
+      "items": [
+       "o12",
+       "o14"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o14": {
+      "repr": "'ravi@college.edu'",
+      "type": "str"
+     },
+     "o16": {
+      "repr": "'meera@college.edu'",
+      "type": "str"
+     },
+     "o17": {
+      "repr": "'Meera S'",
+      "type": "str"
+     },
+     "o18": {
+      "items": [
+       "o17",
+       "o19"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o19": {
+      "repr": "'meera@college.edu'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'ravi kumar,RAVI@College.edu'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "' meera  s ,meera@college.edu'",
+      "type": "str"
+     },
+     "o4": {
+      "items": [
+       "o8",
+       "o13",
+       "o18"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'Asha Rao'",
+      "type": "str"
+     },
+     "o8": {
+      "items": [
+       "o7",
+       "o9"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o9": {
+      "repr": "'asha@college.edu'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "rows",
+        "ref": "o0"
+       },
+       {
+        "name": "clean",
+        "ref": "o4"
+       },
+       {
+        "name": "row",
+        "ref": "o3"
+       },
+       {
+        "name": "name",
+        "ref": "o17"
+       },
+       {
+        "name": "email",
+        "ref": "o16"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "'  asha RAO , asha@college.edu '",
+      "type": "str"
+     },
+     "o12": {
+      "repr": "'Ravi Kumar'",
+      "type": "str"
+     },
+     "o13": {
+      "items": [
+       "o12",
+       "o14"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o14": {
+      "repr": "'ravi@college.edu'",
+      "type": "str"
+     },
+     "o16": {
+      "repr": "'meera@college.edu'",
+      "type": "str"
+     },
+     "o17": {
+      "repr": "'Meera S'",
+      "type": "str"
+     },
+     "o18": {
+      "items": [
+       "o17",
+       "o19"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o19": {
+      "repr": "'meera@college.edu'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'ravi kumar,RAVI@College.edu'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "' meera  s ,meera@college.edu'",
+      "type": "str"
+     },
+     "o4": {
+      "items": [
+       "o8",
+       "o13",
+       "o18"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'Asha Rao'",
+      "type": "str"
+     },
+     "o8": {
+      "items": [
+       "o7",
+       "o9"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o9": {
+      "repr": "'asha@college.edu'",
+      "type": "str"
+     }
+    },
+    "stdout": "[('Asha Rao', 'asha@college.edu'), ('Ravi Kumar', 'ravi@college.edu'), ('Meera S', 'meera@college.edu')]\n"
+   }
+  ]
+ },
+ "phone": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "phone",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "'+91 98765 43210'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "phone",
+        "ref": "o0"
+       },
+       {
+        "name": "digits",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "'+91 98765 43210'",
+      "type": "str"
+     },
+     "o1": {
+      "repr": "'+919876543210'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "phone",
+        "ref": "o0"
+       },
+       {
+        "name": "digits",
+        "ref": "o1"
+       },
+       {
+        "name": "local",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "'+91 98765 43210'",
+      "type": "str"
+     },
+     "o1": {
+      "repr": "'+919876543210'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'9876543210'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "phone",
+        "ref": "o0"
+       },
+       {
+        "name": "digits",
+        "ref": "o1"
+       },
+       {
+        "name": "local",
+        "ref": "o2"
+       },
+       {
+        "name": "code",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "'+91 98765 43210'",
+      "type": "str"
+     },
+     "o1": {
+      "repr": "'+919876543210'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'9876543210'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'+91'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "phone",
+        "ref": "o0"
+       },
+       {
+        "name": "digits",
+        "ref": "o1"
+       },
+       {
+        "name": "local",
+        "ref": "o2"
+       },
+       {
+        "name": "code",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "'+91 98765 43210'",
+      "type": "str"
+     },
+     "o1": {
+      "repr": "'+919876543210'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'9876543210'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'+91'",
+      "type": "str"
+     }
+    },
+    "stdout": "+91 9876543210\n"
+   }
+  ]
+ },
+ "split": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "row",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "'Asha Rao,asha.rao@college.ed...",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "row",
+        "ref": "o0"
+       },
+       {
+        "name": "name",
+        "ref": "o1"
+       },
+       {
+        "name": "email",
+        "ref": "o2"
+       },
+       {
+        "name": "dept",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "'Asha Rao,asha.rao@college.ed...",
+      "type": "str"
+     },
+     "o1": {
+      "repr": "'Asha Rao'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'asha.rao@college.edu'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'CSE'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "row",
+        "ref": "o0"
+       },
+       {
+        "name": "name",
+        "ref": "o1"
+       },
+       {
+        "name": "email",
+        "ref": "o2"
+       },
+       {
+        "name": "dept",
+        "ref": "o3"
+       },
+       {
+        "name": "user",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "'Asha Rao,asha.rao@college.ed...",
+      "type": "str"
+     },
+     "o1": {
+      "repr": "'Asha Rao'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'asha.rao@college.edu'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'CSE'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'asha.rao'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "row",
+        "ref": "o0"
+       },
+       {
+        "name": "name",
+        "ref": "o1"
+       },
+       {
+        "name": "email",
+        "ref": "o2"
+       },
+       {
+        "name": "dept",
+        "ref": "o3"
+       },
+       {
+        "name": "user",
+        "ref": "o4"
+       },
+       {
+        "name": "first",
+        "ref": "o5"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "'Asha Rao,asha.rao@college.ed...",
+      "type": "str"
+     },
+     "o1": {
+      "repr": "'Asha Rao'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'asha.rao@college.edu'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'CSE'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'asha.rao'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "'Asha'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "row",
+        "ref": "o0"
+       },
+       {
+        "name": "name",
+        "ref": "o1"
+       },
+       {
+        "name": "email",
+        "ref": "o2"
+       },
+       {
+        "name": "dept",
+        "ref": "o3"
+       },
+       {
+        "name": "user",
+        "ref": "o4"
+       },
+       {
+        "name": "first",
+        "ref": "o5"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "'Asha Rao,asha.rao@college.ed...",
+      "type": "str"
+     },
+     "o1": {
+      "repr": "'Asha Rao'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'asha.rao@college.edu'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'CSE'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'asha.rao'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "'Asha'",
+      "type": "str"
+     }
+    },
+    "stdout": "Asha asha.rao CSE\n"
+   }
+  ]
+ },
+ "strip": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "raw",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "'  asha RAO \\n'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "raw",
+        "ref": "o0"
+       },
+       {
+        "name": "name",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "'  asha RAO \\n'",
+      "type": "str"
+     },
+     "o1": {
+      "repr": "'asha RAO'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "raw",
+        "ref": "o0"
+       },
+       {
+        "name": "name",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "'  asha RAO \\n'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'Asha Rao'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "raw",
+        "ref": "o0"
+       },
+       {
+        "name": "name",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "'  asha RAO \\n'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'Asha Rao'",
+      "type": "str"
+     }
+    },
+    "stdout": "'Asha Rao'\n"
+   }
+  ]
+ }
+}

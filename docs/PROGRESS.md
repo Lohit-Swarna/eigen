@@ -6,7 +6,7 @@ Manifold is a visual companion to *Data Science for Beginners* by Andrew Park (4
 
 Contents: **provisional**. Structure taken from the publisher's description of the 4 Books in 1 edition. Topics carry no chapter numbers until the printed table of contents is checked (see docs/BOOK_CONTENTS.md).
 
-**28** of **28** topics have a lesson · **6** log entries
+**28** of **28** topics have a lesson · **7** log entries
 
 ## Contents and status
 
@@ -59,6 +59,13 @@ Contents: **provisional**. Structure taken from the publisher's description of t
 | 6 | Nine data mining techniques | done | Data mining techniques (`src/chapters/data-mining`) | 2026-12-27 |
 
 ## Daily development log
+
+### 2026-12-27 · Language tracks: Python, SQL, JavaScript, Rust and Go
+Lessons: `track/python/text-cleaning`, `track/python/counting-with-dicts`, `track/sql/finding-trains`, `track/sql/joining-orders`, `track/javascript/cart-totals`, `track/javascript/waiting-for-food`, `track/rust/ownership`, `track/rust/maybe-and-errors`, `track/go/ticket-counter`, `track/go/payments`
+
+- A second kind of course, separate from the book: each lesson opens on a real situation, draws the idea, and ends with practice problems checked in the page.
+- Python, SQL and JavaScript run for real in the browser and practice answers are tested; Rust and Go are stepped through from prepared runs, with prediction and find-the-line problems.
+- Practice problems and finished tracks count toward the reading record and its marks.
 
 ### 2026-12-27 · Book IV complete: every topic in the book has a lesson
 Lessons: `data-science-in-business`, `why-python`, `records-and-classes`, `key-algorithms`, `aggregation-and-databases`, `data-mining`

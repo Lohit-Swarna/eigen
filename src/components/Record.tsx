@@ -14,6 +14,14 @@ const GLYPH: Record<string, string> = {
   'book-3': 'III',
   'book-4': 'IV',
   'whole-book': '∞',
+  'practice-1': '✓',
+  'practice-10': '10',
+  'practice-30': '30',
+  'track-python': 'Py',
+  'track-sql': 'SQL',
+  'track-javascript': 'JS',
+  'track-rust': 'Rs',
+  'track-go': 'Go',
 }
 
 /** Last twelve weeks as a register: one square per day, Monday at the top. */
@@ -37,6 +45,7 @@ export function Record() {
   const live = topics.filter((x) => x.status === 'live' && x.lesson)
   const finished = live.filter((x) => s.lessons[x.lesson!.id]?.completed).length
   const correct = Object.values(s.checks).filter(Boolean).length
+  const solved = Object.values(s.practice ?? {}).filter(Boolean).length
   const { current, longest } = streakOf(s.days)
   return (
     <>
@@ -53,8 +62,8 @@ export function Record() {
           <div className="k">days in a row, longest {longest}</div>
         </div>
         <div>
-          <div className="v">{correct}</div>
-          <div className="k">checks answered correctly</div>
+          <div className="v">{correct + solved}</div>
+          <div className="k">checks and practice problems solved</div>
         </div>
         <div>
           <div className="v">{Object.keys(s.marks).length}</div>

@@ -13,7 +13,8 @@ trace = ns['_manifold_trace']
 
 check = '--check' in sys.argv
 stale = []
-for path in glob.glob(os.path.join(ROOT, 'src/chapters/*/snippets.json')):
+paths = glob.glob(os.path.join(ROOT, 'src/chapters/*/snippets.json')) + glob.glob(os.path.join(ROOT, 'src/tracks/*/*.snippets.json'))
+for path in sorted(paths):
     snippets = json.load(open(path))
     result = {}
     for k, v in snippets.items():
@@ -25,7 +26,7 @@ for path in glob.glob(os.path.join(ROOT, 'src/chapters/*/snippets.json')):
                 result[k] = json.loads(trace(v))
             finally:
                 os.chdir(here)
-    out = os.path.join(os.path.dirname(path), 'snapshots.json')
+    out = path.replace('snippets.json', 'snapshots.json')
     text = json.dumps(result, indent=1, sort_keys=True) + '\n'
     if check:
         if not os.path.exists(out) or open(out).read() != text:

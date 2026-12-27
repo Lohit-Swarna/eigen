@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import type { Database } from 'sql.js'
 import { openDb, run, type RunResult } from '../../lib/sql/engine'
-import { lessonsByBook } from '../../data/curriculum'
+import { allGroups } from '../../data/groups'
 import { useProgress } from '../../lib/progress'
 
 export function ResultTable({ set, max = 50 }: { set: RunResult['sets'][number]; max?: number }) {
@@ -67,7 +67,7 @@ export function SqlLab({ setup, initial, onResult, label = 'SQL', autorun }: { s
       onResult?.(r)
       if (counts) {
         ranPython()
-        award(lessonsByBook())
+        award(allGroups())
       }
     } catch (e) {
       setStatus('error')

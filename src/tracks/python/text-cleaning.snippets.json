@@ -1,0 +1,7 @@
+{
+ "strip": "raw = \"  asha RAO \\n\"\nname = raw.strip()\nname = name.title()\nprint(repr(name))\n",
+ "phone": "phone = \"+91 98765 43210\"\ndigits = phone.replace(\" \", \"\")\nlocal = digits[-10:]\ncode = digits[:3]\nprint(code, local)\n",
+ "split": "row = \"Asha Rao,asha.rao@college.edu,CSE\"\nname, email, dept = row.split(\",\")\nuser = email.split(\"@\")[0]\nfirst = name.split()[0]\nprint(first, user, dept)\n",
+ "fstring": "first = \"Asha\"\nseat = 42\nfee = 350.0\nmsg = f\"Hi {first}, seat {seat}, fee Rs {fee:.2f}\"\nprint(msg)\n",
+ "lab": "# Clean every sign-up row, then print a tidy list.\nrows = [\"  asha RAO , asha@college.edu \", \"ravi kumar,RAVI@College.edu\", \" meera  s ,meera@college.edu\"]\nclean = []\nfor row in rows:\n    name, email = row.split(\",\")\n    name = \" \".join(name.split()).title()\n    clean.append((name, email.strip().lower()))\nprint(clean)\n"
+}

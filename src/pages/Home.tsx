@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import { PlateSurface } from '../components/PlateSurface'
 import { Stage } from '../components/Stage'
 import { book, parts, topics } from '../data/curriculum'
+import { tracks } from '../data/tracks'
 import { useProgress } from '../lib/progress'
 
 export function Home() {
@@ -95,6 +96,29 @@ export function Home() {
               </div>
             )
           })}
+        </section>
+
+        <section className="section" aria-labelledby="tracks-home-h">
+          <div className="section-head">
+            <h2 id="tracks-home-h">Language tracks</h2>
+            <p>
+              Separate from the book: short courses in programming languages. Each lesson starts from a real situation and ends with problems checked in the page. <Link to="/tracks">All tracks</Link>
+            </p>
+          </div>
+          <div className="track-grid">
+            {tracks
+              .filter((t) => t.status === 'open')
+              .map((t) => (
+                <Link key={t.id} to={`/track/${t.id}`} className="track-card">
+                  <div className="track-name">{t.name}</div>
+                  <p>{t.lessons[0]?.title}</p>
+                  <div className="track-meta">
+                    <span>{t.lessons.length} lessons</span>
+                    <span>{t.run === 'live' ? 'runs in the page' : 'stepped through'}</span>
+                  </div>
+                </Link>
+              ))}
+          </div>
         </section>
 
         <section className="section" aria-labelledby="method-h">

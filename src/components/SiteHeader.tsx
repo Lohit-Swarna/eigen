@@ -20,7 +20,7 @@ function useReadProgress(active: boolean) {
 
 export function SiteHeader() {
   const { pathname } = useLocation()
-  const inChapter = pathname.startsWith('/chapter/')
+  const inChapter = pathname.startsWith('/chapter/') || pathname.split('/').length === 4
   const progress = useReadProgress(inChapter)
   return (
     <header className="site-header">
@@ -32,6 +32,9 @@ export function SiteHeader() {
       <nav className="nav" aria-label="Main">
         <NavLink to="/" end>
           Contents
+        </NavLink>
+        <NavLink to="/tracks" className={({ isActive }) => (isActive || pathname.startsWith('/track/') ? 'active' : undefined)}>
+          Tracks
         </NavLink>
         <NavLink to="/progress">Progress</NavLink>
         <NavLink to="/about" className="hide-sm">

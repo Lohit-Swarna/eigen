@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { tracePython } from '../../lib/python/runtime'
-import { lessonsByBook } from '../../data/curriculum'
+import { allGroups } from '../../data/groups'
 import { useProgress } from '../../lib/progress'
 import type { Trace, TraceStep } from '../../lib/python/types'
 import { prefersReducedMotion } from '../../lib/quality'
@@ -133,7 +133,7 @@ export function PythonLab({ initial }: { initial: string }) {
       setStatus('idle')
       setMsg(trace.error ?? '')
       ranPython()
-      award(lessonsByBook())
+      award(allGroups())
     } catch (e) {
       setStatus('error')
       setMsg('Python could not start in this browser. ' + String(e).slice(0, 120))
