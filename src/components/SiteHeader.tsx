@@ -1,50 +1,44 @@
-import { NavLink, Link } from 'react-router-dom'
-import { useQuality } from '../lib/quality'
+import { useEffect, useState } from 'react'
+import { Link, NavLink, useLocation } from 'react-router-dom'
+import { Mark } from './Mark'
 
-export function Logo() {
-  return (
-    <svg viewBox="0 0 64 64" aria-hidden="true">
-      <defs>
-        <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0" stopColor="#5ce1ff" />
-          <stop offset=".55" stopColor="#a78bfa" />
-          <stop offset="1" stopColor="#ff6b9a" />
-        </linearGradient>
-      </defs>
-      <path d="M8 46 C 20 10, 28 12, 32 32 S 44 54, 56 18" fill="none" stroke="url(#lg)" strokeWidth="6" strokeLinecap="round" />
-      <circle cx="32" cy="32" r="4.5" fill="#fff" />
-    </svg>
-  )
+function useReadProgress(active: boolean) {
+  const [p, setP] = useState(0)
+  useEffect(() => {
+    if (!active) return
+    const on = () => {
+      const h = document.documentElement
+      const max = h.scrollHeight - h.clientHeight
+      setP(max > 0 ? h.scrollTop / max : 0)
+    }
+    on()
+    window.addEventListener('scroll', on, { passive: true })
+    return () => window.removeEventListener('scroll', on)
+  }, [active])
+  return active ? p : 0
 }
 
 export function SiteHeader() {
-  const { mode, setMode, webgl } = useQuality()
+  const { pathname } = useLocation()
+  const inChapter = pathname.startsWith('/chapter/')
+  const progress = useReadProgress(inChapter)
   return (
     <header className="site-header">
-      <Link to="/" className="brand" aria-label="Manifold home">
-        <Logo />
-        Manifold
+      <Link to="/" className="brand" aria-label="Manifold, home">
+        <Mark />
+        <span className="word">Manifold</span>
+        <span className="sub">a visual companion to Data Science for Beginners</span>
       </Link>
       <nav className="nav" aria-label="Main">
         <NavLink to="/" end>
-          Map
-        </NavLink>
-        <NavLink to="/roadmap" className="hide-sm">
-          Roadmap
+          Contents
         </NavLink>
         <NavLink to="/progress">Progress</NavLink>
-        {webgl && (
-          <button
-            className="navbtn quality-toggle"
-            onClick={() => setMode(mode === 'high' ? 'lite' : 'high')}
-            title="Switch between cinematic and lightweight graphics"
-            aria-label={`Graphics: ${mode === 'high' ? 'cinematic' : 'lite'}. Click to switch.`}
-          >
-            <span className="dot" style={{ background: mode === 'high' ? 'var(--violet)' : 'var(--text-3)' }} />
-            {mode === 'high' ? 'Cinematic' : 'Lite'}
-          </button>
-        )}
+        <NavLink to="/about" className="hide-sm">
+          About
+        </NavLink>
       </nav>
+      {inChapter && <span className="read-progress" style={{ width: `${progress * 100}%` }} aria-hidden="true" />}
     </header>
   )
 }

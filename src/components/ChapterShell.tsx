@@ -1,29 +1,34 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { Link } from 'react-router-dom'
-import { books, chapterById, chapters, subjectById } from '../data/curriculum'
+import { book, partOf, readingOrder, topicByLesson, topicIndex } from '../data/curriculum'
 
 export interface Step {
   title: string
   body: ReactNode
+  /** Figure caption for this scene; defaults to the scene title. */
+  caption?: string
 }
 
 /**
- * The chapter engine: a hero, a scroll-driven narrative on the left, a sticky
- * live stage on the right, and an outro with takeaways and sources. The stage
- * receives the index of the step the reader is on, so the scene can change
- * its camera, layers and parameters as the story moves.
+ * The lesson engine. A running head and title, then a two-column spread:
+ * the narrative on the left (one section per scene) and a sticky figure on
+ * the right that redraws itself for whichever scene is being read.
+ * The lesson ends with a summary, exercises and links to its neighbours.
  */
 export function ChapterShell(props: {
   id: string
   steps: Step[]
   stage: (active: number) => ReactNode
   takeaways: string[]
-  exercises?: string[]
+  exercises?: ReactNode[]
+  after?: ReactNode
+  hint?: string
 }) {
-  const meta = chapterById(props.id)
-  const subject = meta ? subjectById(meta.subject) : null
+  const topic = topicByLesson(props.id)
+  const lesson = topic?.lesson
+  const part = topic ? partOf(topic.book) : null
   const [active, setActive] = useState(0)
-  const stepRefs = useRef<(HTMLElement | null)[]>([])
+  const refs = useRef<(HTMLElement | null)[]>([])
 
   useEffect(() => {
     const io = new IntersectionObserver(
@@ -32,42 +37,55 @@ export function ChapterShell(props: {
       },
       { rootMargin: '-45% 0px -45% 0px' },
     )
-    stepRefs.current.forEach((el) => el && io.observe(el))
+    refs.current.forEach((el) => el && io.observe(el))
     return () => io.disconnect()
   }, [props.steps.length])
 
   useEffect(() => {
-    document.title = `${meta?.title ?? 'Chapter'} · Manifold`
+    document.title = `${lesson?.title ?? 'Lesson'} · Manifold`
     window.scrollTo(0, 0)
-  }, [meta?.title])
+  }, [lesson?.title])
 
-  const nextUp = chapters.filter((ch) => ch.prerequisites.includes(props.id)).slice(0, 4)
-  const goTo = (i: number) => stepRefs.current[i]?.scrollIntoView({ behavior: 'smooth', block: 'center' })
+  const order = readingOrder()
+  const at = order.findIndex((x) => x.lesson?.id === props.id)
+  const prev = at > 0 ? order[at - 1] : null
+  const next = at >= 0 && at < order.length - 1 ? order[at + 1] : null
+  const figNo = (at >= 0 ? at : 0) + 1
+  const goTo = (i: number) => refs.current[i]?.scrollIntoView({ behavior: 'smooth', block: 'center' })
+  const current = props.steps[active]
 
   return (
-    <article className="chapter">
-      <header className="chapter-hero">
-        <div className="crumbs">
-          <Link to="/">Map</Link>
-          <span>/</span>
-          {subject && (
-            <span className="chip">
-              <span className="dot" style={{ background: subject.color }} /> {subject.name}
+    <article className="frame">
+      <header className="chapter-head">
+        <div>
+          <div className="running">
+            <span className="label">
+              Book {part?.numeral} · {part?.title}
             </span>
-          )}
+            <span className="label">Topic {topic ? topicIndex(topic) : ''}: {topic?.title}</span>
+          </div>
+          <h1>{lesson?.title}</h1>
         </div>
-        <h1>{meta?.title}</h1>
-        <p className="lede">{meta?.summary}</p>
-        <div className="meta">
-          {meta?.minutes && <span className="chip">≈ {meta.minutes} min</span>}
-          <span className="chip">{props.steps.length} scenes</span>
-          <span className="chip">Scroll to play · drag to orbit</span>
+        <div>
+          <p className="lede">{lesson?.summary}</p>
+          <dl>
+            <dt>Reading time</dt>
+            <dd>About {lesson?.minutes} minutes</dd>
+            <dt>Scenes</dt>
+            <dd>{props.steps.length}, the last one is yours to play with</dd>
+            <dt>Book</dt>
+            <dd>
+              <em>{book.title}</em>, {book.author}
+            </dd>
+          </dl>
         </div>
       </header>
 
-      <nav className="progress-rail" aria-label="Scenes">
+      <nav className="scene-index" aria-label="Scenes">
         {props.steps.map((s, i) => (
-          <button key={i} aria-label={`Scene ${i + 1}: ${s.title}`} aria-current={i === active ? 'step' : undefined} onClick={() => goTo(i)} />
+          <button key={i} aria-label={`Scene ${i + 1}: ${s.title}`} aria-current={i === active ? 'step' : undefined} onClick={() => goTo(i)}>
+            {String(i + 1).padStart(2, '0')}
+          </button>
         ))}
       </nav>
 
@@ -79,13 +97,13 @@ export function ChapterShell(props: {
               className={'step' + (i === active ? ' active' : '')}
               data-step={i}
               ref={(el) => {
-                stepRefs.current[i] = el
+                refs.current[i] = el
               }}
               aria-labelledby={`step-${i}`}
             >
-              <div className="step-card">
-                <div className="step-num">
-                  SCENE {String(i + 1).padStart(2, '0')} / {String(props.steps.length).padStart(2, '0')}
+              <div className="step-inner">
+                <div className="step-mark">
+                  <span className="sec">§{i + 1}</span>
                 </div>
                 <h2 id={`step-${i}`}>{s.title}</h2>
                 {s.body}
@@ -93,55 +111,75 @@ export function ChapterShell(props: {
             </section>
           ))}
         </div>
-        <div className="scrolly-stage">{props.stage(active)}</div>
+        <aside className="figure" aria-label="Figure">
+          <div className="figure-meta">
+            <span>
+              <b>
+                Fig. {figNo}.{active + 1}
+              </b>
+              {current?.caption ?? current?.title}
+            </span>
+            <span className="label">{props.hint ?? 'Drag to turn'}</span>
+          </div>
+          <div className="figure-frame">{props.stage(active)}</div>
+        </aside>
       </div>
 
-      <section className="chapter-outro" aria-label="Chapter summary">
-        <div className="outro-box">
-          <h3>What to remember</h3>
-          <ul>
-            {props.takeaways.map((t, i) => (
+      <section className="chapter-end" aria-labelledby="summary-h">
+        <h2 id="summary-h">Summary</h2>
+        <ul>
+          {props.takeaways.map((t, i) => (
+            <li key={i}>{t}</li>
+          ))}
+        </ul>
+      </section>
+      {props.exercises && (
+        <section className="chapter-end" aria-labelledby="ex-h">
+          <h2 id="ex-h">Exercises</h2>
+          <ol>
+            {props.exercises.map((t, i) => (
               <li key={i}>{t}</li>
             ))}
-          </ul>
-        </div>
-        {props.exercises && (
-          <div className="outro-box">
-            <h3>Try it yourself</h3>
-            <ul>
-              {props.exercises.map((t, i) => (
-                <li key={i}>{t}</li>
-              ))}
-            </ul>
-          </div>
-        )}
-        <div className="outro-box">
-          <h3>Go deeper</h3>
-          <ul>
-            {meta?.foundations.map((r, i) => (
-              <li key={i}>
-                <em>{books[r.book].title}</em>, {books[r.book].authors}, {r.where}
-              </li>
-            ))}
-          </ul>
-          {nextUp.length > 0 && (
-            <>
-              <h3 style={{ marginTop: 18 }}>Where this leads</h3>
-              <ul>
-                {nextUp.map((ch) => (
-                  <li key={ch.id}>
-                    {ch.status === 'live' ? <Link to={`/chapter/${ch.id}`}>{ch.title}</Link> : ch.title}
-                    {ch.status !== 'live' && <span style={{ color: 'var(--text-3)' }}> · coming soon</span>}
-                  </li>
-                ))}
-              </ul>
-            </>
-          )}
-        </div>
+          </ol>
+        </section>
+      )}
+      {props.after}
+      <section className="chapter-end" aria-labelledby="src-h">
+        <h2 id="src-h">In the book</h2>
+        <p style={{ color: 'var(--ink-2)', margin: 0, maxWidth: '44rem' }}>
+          This lesson accompanies the topic <em>{topic?.title}</em> in Book {part?.numeral}, <em>{part?.title}</em>, of {book.author}’s <em>{book.title}</em>. The explanation, figures and code here are Manifold’s own, written to be read alongside the book.
+        </p>
       </section>
+      <nav className="pager" aria-label="Lessons">
+        {prev ? (
+          <Link to={`/chapter/${prev.lesson!.id}`}>
+            <span className="label">Previous</span>
+            <span className="t">{prev.lesson!.title}</span>
+          </Link>
+        ) : (
+          <span />
+        )}
+        {next ? (
+          <Link to={`/chapter/${next.lesson!.id}`}>
+            <span className="label">Next</span>
+            <span className="t">{next.lesson!.title}</span>
+          </Link>
+        ) : (
+          <Link to="/">
+            <span className="label">Back to</span>
+            <span className="t">Contents</span>
+          </Link>
+        )}
+      </nav>
     </article>
   )
 }
 
-export const Try = ({ children }: { children: ReactNode }) => <div className="try">{children}</div>
-export const Callout = ({ children }: { children: ReactNode }) => <div className="callout">{children}</div>
+export const Try = ({ children }: { children: ReactNode }) => (
+  <p className="try">
+    <span>{children}</span>
+  </p>
+)
+export const Aside = ({ children }: { children: ReactNode }) => <div className="aside">{children}</div>
+/** Back-compat alias used by older lessons. */
+export const Callout = Aside

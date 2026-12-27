@@ -6,7 +6,7 @@ import * as THREE from 'three'
 export function Arrow({
   from = [0, 0, 0],
   to,
-  color = '#ffffff',
+  color = '#17160f',
   width = 3,
   head = 0.18,
   opacity = 1,
@@ -45,7 +45,7 @@ export function Arrow({
 }
 
 /** Soft floor grid that fades out with distance. */
-export function FloorGrid({ size = 20, y = 0, color = '#2a2f55' }: { size?: number; y?: number; color?: string }) {
+export function FloorGrid({ size = 20, y = 0, color = '#d4cfc1' }: { size?: number; y?: number; color?: string }) {
   return <gridHelper args={[size, size, color, color]} position={[0, y, 0]} material-transparent material-opacity={0.35} />
 }
 
@@ -53,9 +53,9 @@ export function Axes({ length = 3, labels = true }: { length?: number; labels?: 
   void labels
   return (
     <group>
-      <Arrow to={[length, 0, 0]} color="#ff7b9c" width={1.5} head={0.14} opacity={0.75} />
-      <Arrow to={[0, length, 0]} color="#7dffb2" width={1.5} head={0.14} opacity={0.75} />
-      <Arrow to={[0, 0, length]} color="#7fc8ff" width={1.5} head={0.14} opacity={0.75} />
+      <Arrow to={[length, 0, 0]} color="#4a4740" width={1.5} head={0.14} opacity={0.75} />
+      <Arrow to={[0, length, 0]} color="#4a4740" width={1.5} head={0.14} opacity={0.75} />
+      <Arrow to={[0, 0, length]} color="#4a4740" width={1.5} head={0.14} opacity={0.75} />
     </group>
   )
 }

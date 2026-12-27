@@ -1,11 +1,11 @@
 import { lazy, Suspense } from 'react'
-import { HashRouter, Route, Routes } from 'react-router-dom'
+import { HashRouter, Navigate, Route, Routes } from 'react-router-dom'
 import { SiteHeader } from './components/SiteHeader'
 import { Home } from './pages/Home'
 
 const ChapterPage = lazy(() => import('./pages/ChapterPage'))
-const RoadmapPage = lazy(() => import('./pages/RoadmapPage'))
 const ProgressPage = lazy(() => import('./pages/ProgressPage'))
+const AboutPage = lazy(() => import('./pages/AboutPage'))
 const NotFound = lazy(() => import('./pages/NotFound'))
 
 export function App() {
@@ -16,12 +16,13 @@ export function App() {
       </a>
       <SiteHeader />
       <main id="main">
-        <Suspense fallback={<div className="loading" style={{ height: '100vh' }}>Loading</div>}>
+        <Suspense fallback={<div className="loading">Loading</div>}>
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/chapter/:id" element={<ChapterPage />} />
-            <Route path="/roadmap" element={<RoadmapPage />} />
             <Route path="/progress" element={<ProgressPage />} />
+            <Route path="/about" element={<AboutPage />} />
+            <Route path="/roadmap" element={<Navigate to="/about" replace />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </Suspense>

@@ -1,6 +1,6 @@
 import { useEffect } from 'react'
 import { Link } from 'react-router-dom'
-import { chapters, subjectById, subjects } from '../data/curriculum'
+import { book, parts, topics } from '../data/curriculum'
 import { devlog } from '../data/devlog'
 import { Footer } from './Home'
 
@@ -8,124 +8,128 @@ export default function ProgressPage() {
   useEffect(() => {
     document.title = 'Progress · Manifold'
   }, [])
-  const live = chapters.filter((c) => c.status === 'live')
-  const next = chapters.filter((c) => c.status === 'next')
+  const live = topics.filter((x) => x.status === 'live')
+  const next = topics.find((x) => x.status === 'next') ?? topics.find((x) => x.status === 'planned')
   return (
     <>
-      <div className="doc">
-        <h1>
-          Progress <span className="grad-text">tracker</span>
-        </h1>
-        <p>Manifold is built in the open, a little every day. Here is where it stands.</p>
-        <div className="stat-row">
-          <div className="stat">
+      <div className="frame doc">
+        <div className="doc-grid">
+          <span className="label">Progress</span>
+          <div className="body">
+            <h1>Working through the book.</h1>
+            <p>
+              Manifold follows <em>{book.title}</em> from the first page to the last, one topic a day. Here is where the edition stands.
+            </p>
+          </div>
+        </div>
+        <div className="figures">
+          <div>
             <div className="v">{live.length}</div>
-            <div className="k">chapters live</div>
+            <div className="k">topics with a lesson</div>
           </div>
-          <div className="stat">
-            <div className="v">{next.length}</div>
-            <div className="k">up next</div>
+          <div>
+            <div className="v">{topics.length - live.length}</div>
+            <div className="k">topics still to come</div>
           </div>
-          <div className="stat">
-            <div className="v">{chapters.length}</div>
-            <div className="k">mapped so far</div>
+          <div>
+            <div className="v">{parts.length}</div>
+            <div className="k">books in the edition</div>
           </div>
-          <div className="stat">
+          <div>
             <div className="v">{devlog.length}</div>
-            <div className="k">build days</div>
+            <div className="k">entries in the log</div>
           </div>
         </div>
 
-        <h2>By subject</h2>
-        <table>
-          <thead>
-            <tr>
-              <th>Subject</th>
-              <th>Live</th>
-              <th style={{ width: '45%' }}>Coverage</th>
-            </tr>
-          </thead>
-          <tbody>
-            {subjects.map((s) => {
-              const all = chapters.filter((c) => c.subject === s.id)
-              const done = all.filter((c) => c.status === 'live').length
-              return (
-                <tr key={s.id}>
-                  <td>
-                    <span className="dot" style={{ background: s.color, marginRight: 8 }} />
-                    {s.name}
-                  </td>
-                  <td className="mono">
-                    {done} / {all.length}
-                  </td>
-                  <td>
-                    <div className="bar">
-                      <span style={{ width: `${(done / all.length) * 100}%` }} />
-                    </div>
-                  </td>
+        <div className="doc-grid">
+          <span className="label">By book</span>
+          <div className="body">
+            <table>
+              <thead>
+                <tr>
+                  <th>Book</th>
+                  <th>Lessons</th>
+                  <th style={{ width: '40%' }}>Coverage</th>
                 </tr>
-              )
-            })}
-          </tbody>
-        </table>
-
-        <h2>Completed chapters</h2>
-        <table>
-          <thead>
-            <tr>
-              <th>Chapter</th>
-              <th>Subject</th>
-              <th>Released</th>
-            </tr>
-          </thead>
-          <tbody>
-            {live.map((c) => (
-              <tr key={c.id}>
-                <td>
-                  <Link to={`/chapter/${c.id}`}>{c.title}</Link>
-                </td>
-                <td>{subjectById(c.subject).name}</td>
-                <td className="mono">{c.released}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-
-        <h2>Up next</h2>
-        <ul>
-          {next.map((c) => (
-            <li key={c.id}>
-              <strong style={{ color: 'var(--text)' }}>{c.title}</strong> · {subjectById(c.subject).name}
-            </li>
-          ))}
-        </ul>
-
-        <h2>Daily development log</h2>
-        {devlog.map((d) => (
-          <div className="phase" key={d.date}>
-            <span className="chip mono">{d.date}</span>
-            <h3 style={{ marginTop: 10 }}>{d.title}</h3>
-            {d.chapters.length > 0 && (
-              <p style={{ margin: '0 0 6px' }}>
-                Chapters:{' '}
-                {d.chapters.map((id, i) => {
-                  const ch = chapters.find((c) => c.id === id)
+              </thead>
+              <tbody>
+                {parts.map((p) => {
+                  const all = topics.filter((x) => x.book === p.no)
+                  const done = all.filter((x) => x.status === 'live').length
                   return (
-                    <span key={id}>
-                      {i > 0 && ' · '}
-                      {ch ? <Link to={`/chapter/${id}`}>{ch.title}</Link> : id}
-                    </span>
+                    <tr key={p.no}>
+                      <td>
+                        {p.numeral}. {p.title}
+                      </td>
+                      <td className="mono">
+                        {done} / {all.length}
+                      </td>
+                      <td>
+                        <div className="meter">
+                          <span style={{ width: `${(done / all.length) * 100}%` }} />
+                        </div>
+                      </td>
+                    </tr>
                   )
                 })}
+              </tbody>
+            </table>
+            {next && (
+              <p className="note">
+                Next up: Book {parts.find((p) => p.no === next.book)?.numeral}, <em>{next.title}</em>.
               </p>
             )}
-            <ul style={{ margin: 0 }}>
-              {d.notes.map((n) => (
-                <li key={n}>{n}</li>
-              ))}
-            </ul>
           </div>
-        ))}
+        </div>
+
+        <div className="doc-grid" style={{ marginTop: 48 }}>
+          <span className="label">Lessons</span>
+          <div className="body">
+            <table>
+              <thead>
+                <tr>
+                  <th>Lesson</th>
+                  <th>Book and topic</th>
+                  <th>Published</th>
+                </tr>
+              </thead>
+              <tbody>
+                {live.map((x) => (
+                  <tr key={x.id}>
+                    <td>
+                      <Link to={`/chapter/${x.lesson!.id}`}>{x.lesson!.title}</Link>
+                    </td>
+                    <td>
+                      {parts.find((p) => p.no === x.book)?.numeral} · {x.title}
+                    </td>
+                    <td className="mono">{x.lesson!.released}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div className="doc-grid" style={{ marginTop: 48 }}>
+          <span className="label">Log</span>
+          <div className="body">
+            {devlog.map((d, i) => (
+              <div className="log-entry" key={i}>
+                <span className="mono" style={{ color: 'var(--ink-3)' }}>
+                  {d.date}
+                </span>
+                <div>
+                  <h3 style={{ fontSize: 22, margin: '0 0 8px' }}>{d.title}</h3>
+                  <ul style={{ margin: 0, paddingLeft: '1.1em', fontSize: 16 }}>
+                    {d.notes.map((n) => (
+                      <li key={n}>{n}</li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
       </div>
       <Footer />
     </>

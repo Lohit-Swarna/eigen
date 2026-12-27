@@ -61,13 +61,12 @@ const frag = /* glsl */ `
   varying vec3 vN;
   varying vec3 vW;
   vec3 palette(float t) {
-    vec3 a = vec3(0.04, 0.10, 0.32);
-    vec3 b = vec3(0.20, 0.75, 0.95);
-    vec3 c = vec3(0.62, 0.45, 0.98);
-    vec3 d = vec3(1.00, 0.62, 0.42);
-    if (t < 0.33) return mix(a, b, t / 0.33);
-    if (t < 0.66) return mix(b, c, (t - 0.33) / 0.33);
-    return mix(c, d, (t - 0.66) / 0.34);
+    // paper in the valleys, deepening to indigo ink on the heights
+    vec3 lo = vec3(0.957, 0.945, 0.910);
+    vec3 mid = vec3(0.780, 0.800, 0.840);
+    vec3 hi = vec3(0.149, 0.227, 0.420);
+    if (t < 0.5) return mix(lo, mid, t / 0.5);
+    return mix(mid, hi, (t - 0.5) / 0.5);
   }
   void main() {
     float t = clamp(vH, 0.0, 1.0);
@@ -78,9 +77,9 @@ const frag = /* glsl */ `
     float w = max(fwidth(k), 1e-4);
     float d = abs(fract(k + 0.5) - 0.5);
     float line = 1.0 - smoothstep(0.0, w * 1.5, d);
-    vec3 col = mix(base * diff * 0.85, vec3(1.0), clamp(line, 0.0, 1.0) * 0.35);
+    vec3 col = mix(base * (0.82 + 0.18 * diff), vec3(0.09, 0.086, 0.06), clamp(line, 0.0, 1.0) * 0.55);
     if (uFlat > 0.5) {
-      gl_FragColor = vec4(base * 1.2, clamp(line, 0.0, 1.0) * uOpacity);
+      gl_FragColor = vec4(vec3(0.09, 0.086, 0.06), clamp(line, 0.0, 1.0) * uOpacity * 0.6);
     } else {
       gl_FragColor = vec4(col, uOpacity);
     }
@@ -123,7 +122,7 @@ export function LossSurface({
       new THREE.ShaderMaterial({
         vertexShader: vert,
         fragmentShader: frag,
-        uniforms: { uContours: { value: 16 }, uOpacity: { value: 0.96 }, uFlat: { value: 0 } },
+        uniforms: { uContours: { value: 16 }, uOpacity: { value: 1.0 }, uFlat: { value: 0 } },
         side: THREE.DoubleSide,
         transparent: true,
       }),

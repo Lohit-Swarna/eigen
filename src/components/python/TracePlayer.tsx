@@ -1,0 +1,158 @@
+import { useEffect, useRef, useState } from 'react'
+import { tracePython } from '../../lib/python/runtime'
+import type { Trace } from '../../lib/python/types'
+import { prefersReducedMotion } from '../../lib/quality'
+import { highlight } from './highlight'
+import { MemoryDiagram } from './MemoryDiagram'
+
+/** Names whose binding changed between two steps. */
+function changedNames(trace: Trace, i: number): string[] {
+  if (i <= 0) return []
+  const a = trace.steps[i - 1]
+  const b = trace.steps[i]
+  return b.names.filter((n) => a.names.find((m) => m.name === n.name)?.ref !== n.ref || JSON.stringify(a.objects[n.ref]) !== JSON.stringify(b.objects[n.ref])).map((n) => n.name)
+}
+
+/**
+ * Code on top, memory below. Steps through a pre-computed (or live) trace,
+ * one statement at a time, highlighting the line that just ran.
+ */
+export function TracePlayer({ code, trace, autoplay = true }: { code: string; trace: Trace; autoplay?: boolean }) {
+  const last = Math.max(0, trace.steps.length - 1)
+  const [i, setI] = useState(prefersReducedMotion() || !autoplay ? last : 0)
+  const [playing, setPlaying] = useState(autoplay && !prefersReducedMotion())
+  const lines = code.replace(/\n$/, '').split('\n')
+
+  useEffect(() => {
+    setI(prefersReducedMotion() || !autoplay ? last : 0)
+    setPlaying(autoplay && !prefersReducedMotion())
+  }, [trace, autoplay, last])
+
+  useEffect(() => {
+    if (!playing) return
+    const id = window.setTimeout(() => setI((v) => (v >= last ? 0 : v + 1)), i >= last ? 3200 : 1500)
+    return () => window.clearTimeout(id)
+  }, [playing, i, last])
+
+  const step = trace.steps[i]
+  if (!step)
+    return (
+      <div className="fallback">
+        <p>{trace.error ?? 'Nothing to show yet.'}</p>
+      </div>
+    )
+  const runLine = step.line
+
+  return (
+    <div style={{ display: 'flex', flexDirection: 'column', height: '100%', minHeight: 0 }}>
+      <div className="code" style={{ margin: 0, borderTop: 0 }}>
+        <pre>
+          {lines.map((l, k) => {
+            const n = k + 1
+            const isRun = n === runLine
+            return (
+              <div
+                key={k}
+                onClick={() => {
+                  const target = trace.steps.reduce((best, s, idx) => (s.line <= n && s.line > 0 ? idx : best), 0)
+                  setPlaying(false)
+                  setI(target)
+                }}
+                style={{ cursor: 'pointer', background: isRun ? 'rgba(200,64,28,0.09)' : undefined, boxShadow: isRun ? 'inset 2px 0 0 #c8401c' : undefined, opacity: n > runLine && runLine > 0 ? 0.45 : 1 }}
+              >
+                <span className="ln">{n}</span>
+                {highlight(l)}
+              </div>
+            )
+          })}
+        </pre>
+        {(step.stdout || step.error) && (
+          <div className="out">
+            {step.stdout}
+            {step.error && <span style={{ color: '#c8401c' }}>{step.error}</span>}
+          </div>
+        )}
+        <div className="code-bar">
+          <span>
+            {i === 0 ? 'Before any line runs' : `After line ${runLine}`} · step {i} of {last}
+          </span>
+          <span style={{ display: 'flex', gap: 6 }}>
+            <button className="btn small" onClick={() => (setPlaying(false), setI((v) => Math.max(0, v - 1)))} aria-label="Previous step">
+              ←
+            </button>
+            <button className="btn small" onClick={() => setPlaying((p) => !p)}>
+              {playing ? 'Pause' : 'Play'}
+            </button>
+            <button className="btn small" onClick={() => (setPlaying(false), setI((v) => Math.min(last, v + 1)))} aria-label="Next step">
+              →
+            </button>
+          </span>
+        </div>
+      </div>
+      <div style={{ flex: 1, minHeight: 0, padding: '10px 6px 6px', overflow: 'auto' }}>
+        <MemoryDiagram step={step} prev={i > 0 ? trace.steps[i - 1] : undefined} changed={changedNames(trace, i)} />
+      </div>
+    </div>
+  )
+}
+
+/** An editable program that runs in the browser with Pyodide, then plays its trace. */
+export function PythonLab({ initial }: { initial: string }) {
+  const [code, setCode] = useState(initial)
+  const [ran, setRan] = useState<{ code: string; trace: Trace } | null>(null)
+  const [status, setStatus] = useState<'idle' | 'loading' | 'running' | 'error'>('idle')
+  const [msg, setMsg] = useState('')
+  const firstRun = useRef(true)
+
+  const run = async () => {
+    setStatus(firstRun.current ? 'loading' : 'running')
+    try {
+      const trace = await tracePython(code)
+      firstRun.current = false
+      setRan({ code, trace })
+      setStatus('idle')
+      setMsg(trace.error ?? '')
+    } catch (e) {
+      setStatus('error')
+      setMsg('Python could not start in this browser. ' + String(e).slice(0, 120))
+    }
+  }
+
+  if (ran)
+    return (
+      <div style={{ display: 'flex', flexDirection: 'column', height: '100%' }}>
+        <div className="code-bar" style={{ borderTop: 0, borderBottom: '1px solid var(--rule)' }}>
+          <span>{msg || 'Your program, one statement at a time'}</span>
+          <button className="btn small" onClick={() => setRan(null)}>
+            Edit code
+          </button>
+        </div>
+        <div style={{ flex: 1, minHeight: 0 }}>
+          <TracePlayer code={ran.code} trace={ran.trace} autoplay />
+        </div>
+      </div>
+    )
+
+  return (
+    <div style={{ display: 'flex', flexDirection: 'column', height: '100%' }}>
+      <div className="code" style={{ margin: 0, borderTop: 0, flex: 1, display: 'flex', flexDirection: 'column' }}>
+        <textarea className="code-editor" style={{ flex: 1 }} value={code} spellCheck={false} aria-label="Python code" onChange={(e) => setCode(e.target.value)} onKeyDown={(e) => {
+          if ((e.ctrlKey || e.metaKey) && e.key === 'Enter') run()
+          if (e.key === 'Tab') {
+            e.preventDefault()
+            const t = e.currentTarget
+            const s = t.selectionStart
+            setCode(code.slice(0, s) + '    ' + code.slice(t.selectionEnd))
+            requestAnimationFrame(() => t.setSelectionRange(s + 4, s + 4))
+          }
+        }} />
+        <div className="code-bar">
+          <span>{status === 'loading' ? 'Starting Python in your browser (about 13 MB, only the first time)…' : status === 'running' ? 'Running…' : status === 'error' ? msg : 'Real Python 3, running in this page. Ctrl + Enter to run.'}</span>
+          <button className="btn small solid" onClick={run} disabled={status === 'loading' || status === 'running'}>
+            Run →
+          </button>
+        </div>
+      </div>
+    </div>
+  )
+}

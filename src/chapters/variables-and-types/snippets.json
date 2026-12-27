@@ -1,0 +1,10 @@
+{
+ "bind": "age = 21\nprint(age)\n",
+ "rebind": "score = 72\nscore = 85\nscore = score + 5\nprint(score)\n",
+ "types": "count = 3\nprice = 4.99\nname = \"Asha\"\nis_member = True\nnothing = None\nprint(type(price))\n",
+ "ops": "a = 7\nb = 2\nhalf = a / b\nwhole = a // b\nglued = \"7\" + \"2\"\nprint(half, whole, glued)\n",
+ "convert": "text = \"42\"\nnumber = int(text)\nshare = float(number) / 8\nprint(number + 1, share)\nlabel = \"Age: \" + number\n",
+ "alias": "marks = [72, 85]\nalso = marks\nalso.append(90)\nprint(marks)\n",
+ "immutable": "word = \"data\"\nloud = word.upper()\npoint = (3, 4)\nprint(word, loud, point)\n",
+ "lab": "# Change anything here, then press Run.\nname = \"Asha\"\nscores = [72, 85]\nbest = max(scores)\nscores.append(best + 5)\nsummary = {\"name\": name, \"best\": best}\nprint(summary)\n"
+}

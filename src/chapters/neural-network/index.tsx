@@ -30,9 +30,9 @@ const SURF_Y = -1.6
 const SURF_Z = 0.6
 const HSCALE = 1.2
 
-const ROSE = new THREE.Color('#ff6b9a')
-const CYAN = new THREE.Color('#5ce1ff')
-const MID = new THREE.Color('#141833')
+const ROSE = new THREE.Color('#c8401c')
+const CYAN = new THREE.Color('#263a6b')
+const MID = new THREE.Color('#f2efe7')
 
 function colorFor(p: number, out = new THREE.Color()) {
   if (p < 0.5) out.copy(ROSE).lerp(MID, p / 0.5)
@@ -101,7 +101,7 @@ function DataPoints({ data, net, version }: { data: Sample[]; net: Network; vers
         return (
           <mesh key={i} position={pos}>
             <sphereGeometry args={[wrong ? 0.075 : 0.055, 10, 10]} />
-            <meshBasicMaterial color={wrong ? '#ffffff' : s.y === 1 ? '#9df0ff' : '#ffb3c9'} toneMapped={false} />
+            <meshBasicMaterial color={wrong ? '#17160f' : s.y === 1 ? '#263a6b' : '#c8401c'} toneMapped={false} />
           </mesh>
         )
       })}
@@ -153,7 +153,7 @@ function NetworkGraph({
       else {
         const f = pulse === 'backward' ? 1 - t : t
         tmp.position.set(e.a[0] + (e.b[0] - e.a[0]) * f, e.a[1] + (e.b[1] - e.a[1]) * f, e.a[2])
-        tmp.scale.setScalar(0.06 + Math.min(Math.abs(net.layers[e.l].W[e.j][e.i]), 2) * 0.05)
+        tmp.scale.setScalar(0.035 + Math.min(Math.abs(net.layers[e.l].W[e.j][e.i]), 2) * 0.025)
       }
       tmp.updateMatrix()
       inst.current!.setMatrixAt(k, tmp.matrix)
@@ -167,12 +167,12 @@ function NetworkGraph({
       {edges.map((e, k) => {
         const wgt = net.layers[e.l].W[e.j][e.i]
         const lit = !highlight || (highlight.layer === e.l && highlight.index === e.j)
-        return <Line key={k} points={[e.a, e.b]} color={wgt > 0 ? '#5ce1ff' : '#ff6b9a'} lineWidth={0.6 + Math.min(Math.abs(wgt), 2.5) * 1.3} transparent opacity={lit ? 0.25 + Math.min(Math.abs(wgt), 2) * 0.3 : 0.05} />
+        return <Line key={k} points={[e.a, e.b]} color={wgt > 0 ? '#263a6b' : '#c8401c'} lineWidth={0.6 + Math.min(Math.abs(wgt), 2.5) * 1.3} transparent opacity={lit ? 0.25 + Math.min(Math.abs(wgt), 2) * 0.3 : 0.05} />
       })}
       {pulse && (
         <instancedMesh ref={inst} args={[undefined, undefined, edges.length]}>
           <sphereGeometry args={[1, 10, 10]} />
-          <meshBasicMaterial color={pulse === 'forward' ? new THREE.Color('#ffffff').multiplyScalar(2) : new THREE.Color('#ffb86b').multiplyScalar(2)} toneMapped={false} />
+          <meshBasicMaterial color={pulse === 'forward' ? new THREE.Color('#c8401c') : new THREE.Color('#a97617')} toneMapped={false} />
         </instancedMesh>
       )}
       {sizes.map((n, l) =>
@@ -181,19 +181,19 @@ function NetworkGraph({
           if (showDelta && l > 0) v = Math.tanh(grads.delta[l - 1][i] * 4)
           else if (l === sizes.length - 1) v = trace.output * 2 - 1
           else v = Math.max(-1, Math.min(1, trace.a[l][i]))
-          const c = v >= 0 ? new THREE.Color('#141833').lerp(showDelta ? new THREE.Color('#ffb86b') : CYAN, v) : new THREE.Color('#141833').lerp(ROSE, -v)
+          const c = v >= 0 ? new THREE.Color('#cfc9bb').lerp(showDelta ? new THREE.Color('#a97617') : CYAN, v) : new THREE.Color('#cfc9bb').lerp(ROSE, -v)
           const isHi = highlight && highlight.layer + 1 === l && highlight.index === i
           return (
             <mesh key={`${l}-${i}`} position={nodePos(sizes, l, i)}>
               <sphereGeometry args={[isHi ? 0.24 : 0.17, 22, 22]} />
-              <meshBasicMaterial color={c.multiplyScalar(isHi ? 2.2 : 1.5)} toneMapped={false} />
+              <meshBasicMaterial color={c} toneMapped={false} />
             </mesh>
           )
         }),
       )}
       {sizes.map((n, l) => (
         <Html key={l} position={[nodePos(sizes, l, 0)[0], 3.7 - ((n - 1) / 2) * 0.62 - 0.4, -2.2]} center style={{ pointerEvents: 'none' }} zIndexRange={[5, 0]}>
-          <div style={{ color: '#7c829f', fontSize: 12, whiteSpace: 'nowrap', fontFamily: 'var(--font-mono)' }}>{labels[l] ?? ''}</div>
+          <div className="fig-label" style={{ color: '#86827a' }}>{labels[l] ?? ''}</div>
         </Html>
       ))}
     </group>
@@ -208,7 +208,7 @@ function Sparkline({ values }: { values: number[] }) {
   const d = values.map((v, i) => `${i ? 'L' : 'M'}${((i / (values.length - 1)) * W).toFixed(1)},${(H - (v / max) * H).toFixed(1)}`).join('')
   return (
     <svg width={W} height={H} aria-hidden="true" style={{ display: 'block', marginTop: 4 }}>
-      <path d={d} fill="none" stroke="#c084fc" strokeWidth={1.6} />
+      <path d={d} fill="none" stroke="#c8401c" strokeWidth={1.6} />
     </svg>
   )
 }
@@ -244,7 +244,7 @@ export default function NeuralNetwork() {
           <p>A single artificial neuron takes its inputs, weighs them, adds a bias, and squashes the result:</p>
           <Tex block>{'a = \\tanh(w_1 x_1 + w_2 x_2 + b)'}</Tex>
           <p>
-            Over the 2D input plane, that is a <strong>ridge</strong>: a smooth step from −1 to +1 along the direction of <Tex>{'w'}</Tex>. The surface on the right is the output of the <span style={{ color: 'var(--cyan)' }}>highlighted neuron</span> for every possible input. Its edge is a straight line: one neuron alone can only make a linear cut.
+            Over the 2D input plane, that is a <strong>ridge</strong>: a smooth step from −1 to +1 along the direction of <Tex>{'w'}</Tex>. The surface on the right is the output of the <span style={{ color: 'var(--indigo)' }}>highlighted neuron</span> for every possible input. Its edge is a straight line: one neuron alone can only make a linear cut.
           </p>
         </>
       ),
@@ -267,7 +267,7 @@ export default function NeuralNetwork() {
           <p>To make a prediction, signals flow left to right, one layer at a time:</p>
           <Tex block>{'\\begin{aligned} h^{(1)} &= \\tanh(W^{(1)}x + b^{(1)}) \\\\ h^{(2)} &= \\tanh(W^{(2)}h^{(1)} + b^{(2)}) \\\\ \\hat y &= \\sigma(w^{(3)}\\cdot h^{(2)} + b^{(3)}) \\end{aligned}'}</Tex>
           <p>
-            Node colours show the activations for one <strong>probe input</strong> (the glowing point on the surface). Edge colour is the sign of the weight (<span style={{ color: 'var(--cyan)' }}>positive</span>, <span style={{ color: 'var(--rose)' }}>negative</span>), and thickness is its size. The final sigmoid <Tex>{'\\sigma'}</Tex> turns the last number into a probability.
+            Node colours show the activations for one <strong>probe input</strong> (the glowing point on the surface). Edge colour is the sign of the weight (<span style={{ color: 'var(--indigo)' }}>positive</span>, <span style={{ color: 'var(--vermilion)' }}>negative</span>), and thickness is its size. The final sigmoid <Tex>{'\\sigma'}</Tex> turns the last number into a probability.
           </p>
         </>
       ),
@@ -277,7 +277,7 @@ export default function NeuralNetwork() {
       body: (
         <>
           <p>
-            Here is the data: two interleaved crescents, <span style={{ color: '#9df0ff' }}>class 1</span> and <span style={{ color: '#ffb3c9' }}>class 0</span>. White points are misclassified. Before training, the network is just guessing.
+            Here is the data: two interleaved crescents, <span style={{ color: '#263a6b' }}>class 1</span> and <span style={{ color: '#c8401c' }}>class 0</span>. White points are misclassified. Before training, the network is just guessing.
           </p>
           <p>We score it with the <strong>binary cross-entropy</strong>, which punishes confident mistakes hardest:</p>
           <Tex block>{'L = -\\frac1N\\sum_{i}\\big[y_i \\log \\hat y_i + (1-y_i)\\log(1-\\hat y_i)\\big]'}</Tex>
@@ -401,8 +401,7 @@ function NNStage(props: {
 
   return (
     <>
-      <Stage label="A neural network drawn as layers of nodes and weighted edges, next to the 3D probability surface it computes over a 2D input plane." camera={{ position: [-1, 6, 10.5], fov: 45 }} bloom={0.7}>
-        <color attach="background" args={['#06070e']} />
+      <Stage label="A neural network drawn as layers of nodes and weighted edges, next to the 3D probability surface it computes over a 2D input plane." camera={{ position: [-1, 6, 10.5], fov: 45 }}>
         <OrbitControls makeDefault enableDamping minDistance={3} maxDistance={26} />
         <CameraRig position={shot.cam} target={shot.target} />
         <Trainer trainer={trainer} data={data} training={training} setVersion={setVersion} setHistory={setHistory} lr={lab.lr} />
@@ -411,7 +410,7 @@ function NNStage(props: {
         {active >= 3 && <DataPoints data={data} net={net} version={version} />}
         <mesh position={surfPos(shownProbe[0], shownProbe[1], mode.kind === 'output' ? predict(net, shownProbe[0], shownProbe[1]) : (forward(net, shownProbe).a[mode.layer + 1][mode.index] + 1) / 2)}>
           <sphereGeometry args={[0.12, 20, 20]} />
-          <meshBasicMaterial color={new THREE.Color('#ffffff').multiplyScalar(2.5)} toneMapped={false} />
+          <meshBasicMaterial color={new THREE.Color('#17160f')} toneMapped={false} />
         </mesh>
       </Stage>
       <div className="stage-hud" aria-live="polite">

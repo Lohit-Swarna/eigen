@@ -20,12 +20,12 @@ const OBS_O = obs([0, 0, 0])
 /** data-space point (x, y) → world coordinates of the left-hand chart */
 const dp = (x: number, y: number, z = 0): V3 => [DATA_ORIGIN[0] + x * 1.1, DATA_ORIGIN[1] + y * 1.1, DATA_ORIGIN[2] + z]
 
-const C = { y: '#ffffff', one: '#5ce1ff', x: '#ffb86b', yhat: '#c084fc', r: '#ff6b9a', cand: '#5eead4', mean: '#7c829f' }
+const C = { y: '#17160f', one: '#557352', x: '#a97617', yhat: '#263a6b', r: '#c8401c', cand: '#4a4740', mean: '#86827a' }
 
 function Label({ at, color, children }: { at: V3; color: string; children: string }) {
   return (
     <Html position={at} center style={{ pointerEvents: 'none' }} zIndexRange={[5, 0]}>
-      <div style={{ color, fontFamily: 'var(--font-display)', fontWeight: 600, fontSize: 15, textShadow: '0 2px 10px #000', whiteSpace: 'nowrap' }}>{children}</div>
+      <div className="fig-label serif" style={{ color }}>{children}</div>
     </Html>
   )
 }
@@ -35,16 +35,16 @@ function DataChart({ y, b0, b1, best, showSquares, showBest }: { y: Vec; b0: num
   return (
     <group>
       {/* axes and grid */}
-      <Line points={[dp(-2, 0), dp(3, 0)]} color="#3b4170" lineWidth={1.5} />
-      <Line points={[dp(0, -1), dp(0, 3.6)]} color="#3b4170" lineWidth={1.5} />
+      <Line points={[dp(-2, 0), dp(3, 0)]} color="#9c968a" lineWidth={1.5} />
+      <Line points={[dp(0, -1), dp(0, 3.6)]} color="#9c968a" lineWidth={1.5} />
       {[-1, 1, 2, 3].map((v) => (
-        <Line key={'h' + v} points={[dp(-2, v), dp(3, v)]} color="#1a1e3a" lineWidth={1} />
+        <Line key={'h' + v} points={[dp(-2, v), dp(3, v)]} color="#e6e1d5" lineWidth={1} />
       ))}
       {[-1, 1, 2].map((v) => (
-        <Line key={'v' + v} points={[dp(v, -1), dp(v, 3.6)]} color="#1a1e3a" lineWidth={1} />
+        <Line key={'v' + v} points={[dp(v, -1), dp(v, 3.6)]} color="#e6e1d5" lineWidth={1} />
       ))}
-      <Label at={dp(3.25, 0)} color="#7c829f">x</Label>
-      <Label at={dp(0, 3.85)} color="#7c829f">y</Label>
+      <Label at={dp(3.25, 0)} color="#86827a">x</Label>
+      <Label at={dp(0, 3.85)} color="#86827a">y</Label>
       {showBest && <Line points={line(best[0], best[1])} color={C.yhat} lineWidth={3} />}
       <Line points={line(b0, b1)} color={C.cand} lineWidth={2} dashed={showBest} dashSize={0.15} gapSize={0.1} />
       {XS.map((x, i) => {
@@ -62,7 +62,7 @@ function DataChart({ y, b0, b1, best, showSquares, showBest }: { y: Vec; b0: num
             )}
             <mesh position={dp(x, y[i], 0.03)}>
               <sphereGeometry args={[0.11, 24, 24]} />
-              <meshBasicMaterial color={new THREE.Color('#ffffff').multiplyScalar(1.6)} toneMapped={false} />
+              <meshBasicMaterial color={new THREE.Color('#17160f')} toneMapped={false} />
             </mesh>
           </group>
         )
@@ -95,10 +95,10 @@ function Plane({ u, v, size = 2.6 }: { u: Vec; v: Vec; size?: number }) {
   return (
     <group>
       <mesh geometry={geo}>
-        <meshBasicMaterial color="#6d5bd0" transparent opacity={0.13} side={THREE.DoubleSide} depthWrite={false} />
+        <meshBasicMaterial color="#263a6b" transparent opacity={0.13} side={THREE.DoubleSide} depthWrite={false} />
       </mesh>
       {grid.map((pts, i) => (
-        <Line key={i} points={pts} color="#8b7bff" lineWidth={1} transparent opacity={0.22} />
+        <Line key={i} points={pts} color="#263a6b" lineWidth={1} transparent opacity={0.22} />
       ))}
     </group>
   )
@@ -110,7 +110,7 @@ function RightAngle({ at, a, b, s = 0.22 }: { at: Vec; a: Vec; b: Vec; s?: numbe
   if (na < 1e-6 || nb < 1e-6) return null
   const ua = scale(a, s / na / OBS_SCALE)
   const ub = scale(b, s / nb / OBS_SCALE)
-  return <Line points={[obs(add(at, ua)), obs(add(add(at, ua), ub)), obs(add(at, ub))]} color="#ffffff" lineWidth={1.5} />
+  return <Line points={[obs(add(at, ua)), obs(add(add(at, ua), ub)), obs(add(at, ub))]} color="#17160f" lineWidth={1.5} />
 }
 
 const SHOTS: { cam: V3; target: V3 }[] = [
@@ -265,20 +265,19 @@ export default function LeastSquares() {
     const shownLine = active === 0 || active >= 4 ? { b0: beta[0], b1: beta[1] } : cand
     return (
       <>
-        <Stage label="Two linked views of least squares: a line through three points, and the projection of the data vector onto a plane in 3D." camera={{ position: [-6.5, 1.2, 8.5], fov: 45 }} bloom={0.6}>
-          <color attach="background" args={['#06070e']} />
-          <OrbitControls makeDefault enableDamping minDistance={3} maxDistance={24} />
+        <Stage label="Two linked views of least squares: a line through three points, and the projection of the data vector onto a plane in 3D." camera={{ position: [-6.5, 1.2, 8.5], fov: 45 }}>
+            <OrbitControls makeDefault enableDamping minDistance={3} maxDistance={24} />
           <CameraRig position={s.cam} target={s.target} />
           <DataChart y={y} b0={shownLine.b0} b1={shownLine.b1} best={beta} showSquares={active === 1 || active === 3 || free} showBest={active === 1 || active === 3} />
           {showObs && (
             <group>
               {/* observation axes */}
-              <Arrow from={OBS_O} to={obs([2.6, 0, 0])} color="#3b4170" width={1.2} head={0.12} />
-              <Arrow from={OBS_O} to={obs([0, 2.6, 0])} color="#3b4170" width={1.2} head={0.12} />
-              <Arrow from={OBS_O} to={obs([0, 0, 2.6])} color="#3b4170" width={1.2} head={0.12} />
-              <Label at={obs([2.85, 0, 0])} color="#7c829f">obs 1</Label>
-              <Label at={obs([0, 2.85, 0])} color="#7c829f">obs 2</Label>
-              <Label at={obs([0, 0, 2.85])} color="#7c829f">obs 3</Label>
+              <Arrow from={OBS_O} to={obs([2.6, 0, 0])} color="#9c968a" width={1.2} head={0.12} />
+              <Arrow from={OBS_O} to={obs([0, 2.6, 0])} color="#9c968a" width={1.2} head={0.12} />
+              <Arrow from={OBS_O} to={obs([0, 0, 2.6])} color="#9c968a" width={1.2} head={0.12} />
+              <Label at={obs([2.85, 0, 0])} color="#86827a">obs 1</Label>
+              <Label at={obs([0, 2.85, 0])} color="#86827a">obs 2</Label>
+              <Label at={obs([0, 0, 2.85])} color="#86827a">obs 3</Label>
               <Arrow from={OBS_O} to={obs(y)} color={C.y} width={3.5} head={0.22} />
               <Label at={obs(scale(y, 1.12))} color={C.y}>y</Label>
               {showCols && (
@@ -294,7 +293,7 @@ export default function LeastSquares() {
                 <>
                   <mesh position={obs(candPred)}>
                     <sphereGeometry args={[0.09, 20, 20]} />
-                    <meshBasicMaterial color={new THREE.Color(C.cand).multiplyScalar(1.8)} toneMapped={false} />
+                    <meshBasicMaterial color={new THREE.Color(C.cand)} toneMapped={false} />
                   </mesh>
                   <Line points={[obs(candPred), obs(y)]} color={C.cand} lineWidth={2} dashed dashSize={0.1} gapSize={0.07} />
                 </>
@@ -306,17 +305,17 @@ export default function LeastSquares() {
                   <Arrow from={obs(yHat)} to={obs(y)} color={C.r} width={3} head={0.16} />
                   <Label at={obs(add(yHat, scale(residual, 0.55)))} color={C.r}>r</Label>
                   <RightAngle at={yHat} a={residual} b={sub(meanVec, yHat)} />
-                  <Line points={[obs(y), obs(yHat)]} color="#ffffff" lineWidth={0.5} transparent opacity={0.3} />
+                  <Line points={[obs(y), obs(yHat)]} color="#17160f" lineWidth={0.5} transparent opacity={0.3} />
                 </>
               )}
               {active >= 6 && (
                 <>
                   <mesh position={obs(meanVec)}>
                     <sphereGeometry args={[0.08, 20, 20]} />
-                    <meshBasicMaterial color="#ffffff" />
+                    <meshBasicMaterial color="#17160f" />
                   </mesh>
                   <Label at={obs(add(meanVec, [0.15, -0.25, -0.2]))} color={C.mean}>ȳ𝟏</Label>
-                  <Line points={[obs(meanVec), obs(y)]} color="#ffffff" lineWidth={2} dashed dashSize={0.08} gapSize={0.06} />
+                  <Line points={[obs(meanVec), obs(y)]} color="#17160f" lineWidth={2} dashed dashSize={0.08} gapSize={0.06} />
                   <Line points={[obs(meanVec), obs(yHat)]} color={C.yhat} lineWidth={2} dashed dashSize={0.08} gapSize={0.06} />
                 </>
               )}

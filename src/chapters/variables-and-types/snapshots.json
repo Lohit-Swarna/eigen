@@ -1,0 +1,1324 @@
+{
+ "alias": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "line": 0,
+    "names": [],
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "line": 1,
+    "names": [
+     {
+      "name": "marks",
+      "ref": "o0"
+     }
+    ],
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "72",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "85",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "line": 2,
+    "names": [
+     {
+      "name": "marks",
+      "ref": "o0"
+     },
+     {
+      "name": "also",
+      "ref": "o0"
+     }
+    ],
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "72",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "85",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "line": 3,
+    "names": [
+     {
+      "name": "marks",
+      "ref": "o0"
+     },
+     {
+      "name": "also",
+      "ref": "o0"
+     }
+    ],
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "72",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "85",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "90",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "line": 4,
+    "names": [
+     {
+      "name": "marks",
+      "ref": "o0"
+     },
+     {
+      "name": "also",
+      "ref": "o0"
+     }
+    ],
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "72",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "85",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "90",
+      "type": "int"
+     }
+    },
+    "stdout": "[72, 85, 90]\n"
+   }
+  ]
+ },
+ "bind": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "line": 0,
+    "names": [],
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "line": 1,
+    "names": [
+     {
+      "name": "age",
+      "ref": "o0"
+     }
+    ],
+    "objects": {
+     "o0": {
+      "repr": "21",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "line": 2,
+    "names": [
+     {
+      "name": "age",
+      "ref": "o0"
+     }
+    ],
+    "objects": {
+     "o0": {
+      "repr": "21",
+      "type": "int"
+     }
+    },
+    "stdout": "21\n"
+   }
+  ]
+ },
+ "convert": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "line": 0,
+    "names": [],
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "line": 1,
+    "names": [
+     {
+      "name": "text",
+      "ref": "o0"
+     }
+    ],
+    "objects": {
+     "o0": {
+      "repr": "'42'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "line": 2,
+    "names": [
+     {
+      "name": "text",
+      "ref": "o0"
+     },
+     {
+      "name": "number",
+      "ref": "o1"
+     }
+    ],
+    "objects": {
+     "o0": {
+      "repr": "'42'",
+      "type": "str"
+     },
+     "o1": {
+      "repr": "42",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "line": 3,
+    "names": [
+     {
+      "name": "text",
+      "ref": "o0"
+     },
+     {
+      "name": "number",
+      "ref": "o1"
+     },
+     {
+      "name": "share",
+      "ref": "o2"
+     }
+    ],
+    "objects": {
+     "o0": {
+      "repr": "'42'",
+      "type": "str"
+     },
+     "o1": {
+      "repr": "42",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "5.25",
+      "type": "float"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "line": 4,
+    "names": [
+     {
+      "name": "text",
+      "ref": "o0"
+     },
+     {
+      "name": "number",
+      "ref": "o1"
+     },
+     {
+      "name": "share",
+      "ref": "o2"
+     }
+    ],
+    "objects": {
+     "o0": {
+      "repr": "'42'",
+      "type": "str"
+     },
+     "o1": {
+      "repr": "42",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "5.25",
+      "type": "float"
+     }
+    },
+    "stdout": "43 5.25\n"
+   },
+   {
+    "error": "TypeError: can only concatenate str (not \"int\") to str",
+    "line": 5,
+    "names": [
+     {
+      "name": "text",
+      "ref": "o0"
+     },
+     {
+      "name": "number",
+      "ref": "o1"
+     },
+     {
+      "name": "share",
+      "ref": "o2"
+     }
+    ],
+    "objects": {
+     "o0": {
+      "repr": "'42'",
+      "type": "str"
+     },
+     "o1": {
+      "repr": "42",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "5.25",
+      "type": "float"
+     }
+    },
+    "stdout": "43 5.25\n"
+   }
+  ]
+ },
+ "immutable": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "line": 0,
+    "names": [],
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "line": 1,
+    "names": [
+     {
+      "name": "word",
+      "ref": "o0"
+     }
+    ],
+    "objects": {
+     "o0": {
+      "repr": "'data'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "line": 2,
+    "names": [
+     {
+      "name": "word",
+      "ref": "o0"
+     },
+     {
+      "name": "loud",
+      "ref": "o1"
+     }
+    ],
+    "objects": {
+     "o0": {
+      "repr": "'data'",
+      "type": "str"
+     },
+     "o1": {
+      "repr": "'DATA'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "line": 3,
+    "names": [
+     {
+      "name": "word",
+      "ref": "o0"
+     },
+     {
+      "name": "loud",
+      "ref": "o1"
+     },
+     {
+      "name": "point",
+      "ref": "o2"
+     }
+    ],
+    "objects": {
+     "o0": {
+      "repr": "'data'",
+      "type": "str"
+     },
+     "o1": {
+      "repr": "'DATA'",
+      "type": "str"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o3": {
+      "repr": "3",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "4",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "line": 4,
+    "names": [
+     {
+      "name": "word",
+      "ref": "o0"
+     },
+     {
+      "name": "loud",
+      "ref": "o1"
+     },
+     {
+      "name": "point",
+      "ref": "o2"
+     }
+    ],
+    "objects": {
+     "o0": {
+      "repr": "'data'",
+      "type": "str"
+     },
+     "o1": {
+      "repr": "'DATA'",
+      "type": "str"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o3": {
+      "repr": "3",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "4",
+      "type": "int"
+     }
+    },
+    "stdout": "data DATA (3, 4)\n"
+   }
+  ]
+ },
+ "lab": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "line": 0,
+    "names": [],
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "line": 2,
+    "names": [
+     {
+      "name": "name",
+      "ref": "o0"
+     }
+    ],
+    "objects": {
+     "o0": {
+      "repr": "'Asha'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "line": 3,
+    "names": [
+     {
+      "name": "name",
+      "ref": "o0"
+     },
+     {
+      "name": "scores",
+      "ref": "o1"
+     }
+    ],
+    "objects": {
+     "o0": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o3"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o2": {
+      "repr": "72",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "85",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "line": 4,
+    "names": [
+     {
+      "name": "name",
+      "ref": "o0"
+     },
+     {
+      "name": "scores",
+      "ref": "o1"
+     },
+     {
+      "name": "best",
+      "ref": "o3"
+     }
+    ],
+    "objects": {
+     "o0": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o3"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o2": {
+      "repr": "72",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "85",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "line": 5,
+    "names": [
+     {
+      "name": "name",
+      "ref": "o0"
+     },
+     {
+      "name": "scores",
+      "ref": "o1"
+     },
+     {
+      "name": "best",
+      "ref": "o3"
+     }
+    ],
+    "objects": {
+     "o0": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o3",
+       "o4"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o2": {
+      "repr": "72",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "85",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "90",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "line": 6,
+    "names": [
+     {
+      "name": "name",
+      "ref": "o0"
+     },
+     {
+      "name": "scores",
+      "ref": "o1"
+     },
+     {
+      "name": "best",
+      "ref": "o3"
+     },
+     {
+      "name": "summary",
+      "ref": "o5"
+     }
+    ],
+    "objects": {
+     "o0": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o3",
+       "o4"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o2": {
+      "repr": "72",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "85",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "90",
+      "type": "int"
+     },
+     "o5": {
+      "len": 2,
+      "pairs": [
+       [
+        "o6",
+        "o0"
+       ],
+       [
+        "o7",
+        "o3"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o6": {
+      "repr": "'name'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "'best'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "line": 7,
+    "names": [
+     {
+      "name": "name",
+      "ref": "o0"
+     },
+     {
+      "name": "scores",
+      "ref": "o1"
+     },
+     {
+      "name": "best",
+      "ref": "o3"
+     },
+     {
+      "name": "summary",
+      "ref": "o5"
+     }
+    ],
+    "objects": {
+     "o0": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o3",
+       "o4"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o2": {
+      "repr": "72",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "85",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "90",
+      "type": "int"
+     },
+     "o5": {
+      "len": 2,
+      "pairs": [
+       [
+        "o6",
+        "o0"
+       ],
+       [
+        "o7",
+        "o3"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o6": {
+      "repr": "'name'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "'best'",
+      "type": "str"
+     }
+    },
+    "stdout": "{'name': 'Asha', 'best': 85}\n"
+   }
+  ]
+ },
+ "ops": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "line": 0,
+    "names": [],
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "line": 1,
+    "names": [
+     {
+      "name": "a",
+      "ref": "o0"
+     }
+    ],
+    "objects": {
+     "o0": {
+      "repr": "7",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "line": 2,
+    "names": [
+     {
+      "name": "a",
+      "ref": "o0"
+     },
+     {
+      "name": "b",
+      "ref": "o1"
+     }
+    ],
+    "objects": {
+     "o0": {
+      "repr": "7",
+      "type": "int"
+     },
+     "o1": {
+      "repr": "2",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "line": 3,
+    "names": [
+     {
+      "name": "a",
+      "ref": "o0"
+     },
+     {
+      "name": "b",
+      "ref": "o1"
+     },
+     {
+      "name": "half",
+      "ref": "o2"
+     }
+    ],
+    "objects": {
+     "o0": {
+      "repr": "7",
+      "type": "int"
+     },
+     "o1": {
+      "repr": "2",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "3.5",
+      "type": "float"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "line": 4,
+    "names": [
+     {
+      "name": "a",
+      "ref": "o0"
+     },
+     {
+      "name": "b",
+      "ref": "o1"
+     },
+     {
+      "name": "half",
+      "ref": "o2"
+     },
+     {
+      "name": "whole",
+      "ref": "o3"
+     }
+    ],
+    "objects": {
+     "o0": {
+      "repr": "7",
+      "type": "int"
+     },
+     "o1": {
+      "repr": "2",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "3.5",
+      "type": "float"
+     },
+     "o3": {
+      "repr": "3",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "line": 5,
+    "names": [
+     {
+      "name": "a",
+      "ref": "o0"
+     },
+     {
+      "name": "b",
+      "ref": "o1"
+     },
+     {
+      "name": "half",
+      "ref": "o2"
+     },
+     {
+      "name": "whole",
+      "ref": "o3"
+     },
+     {
+      "name": "glued",
+      "ref": "o4"
+     }
+    ],
+    "objects": {
+     "o0": {
+      "repr": "7",
+      "type": "int"
+     },
+     "o1": {
+      "repr": "2",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "3.5",
+      "type": "float"
+     },
+     "o3": {
+      "repr": "3",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "'72'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "line": 6,
+    "names": [
+     {
+      "name": "a",
+      "ref": "o0"
+     },
+     {
+      "name": "b",
+      "ref": "o1"
+     },
+     {
+      "name": "half",
+      "ref": "o2"
+     },
+     {
+      "name": "whole",
+      "ref": "o3"
+     },
+     {
+      "name": "glued",
+      "ref": "o4"
+     }
+    ],
+    "objects": {
+     "o0": {
+      "repr": "7",
+      "type": "int"
+     },
+     "o1": {
+      "repr": "2",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "3.5",
+      "type": "float"
+     },
+     "o3": {
+      "repr": "3",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "'72'",
+      "type": "str"
+     }
+    },
+    "stdout": "3.5 3 72\n"
+   }
+  ]
+ },
+ "rebind": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "line": 0,
+    "names": [],
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "line": 1,
+    "names": [
+     {
+      "name": "score",
+      "ref": "o0"
+     }
+    ],
+    "objects": {
+     "o0": {
+      "repr": "72",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "line": 2,
+    "names": [
+     {
+      "name": "score",
+      "ref": "o1"
+     }
+    ],
+    "objects": {
+     "o1": {
+      "repr": "85",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "line": 3,
+    "names": [
+     {
+      "name": "score",
+      "ref": "o2"
+     }
+    ],
+    "objects": {
+     "o2": {
+      "repr": "90",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "line": 4,
+    "names": [
+     {
+      "name": "score",
+      "ref": "o2"
+     }
+    ],
+    "objects": {
+     "o2": {
+      "repr": "90",
+      "type": "int"
+     }
+    },
+    "stdout": "90\n"
+   }
+  ]
+ },
+ "types": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "line": 0,
+    "names": [],
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "line": 1,
+    "names": [
+     {
+      "name": "count",
+      "ref": "o0"
+     }
+    ],
+    "objects": {
+     "o0": {
+      "repr": "3",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "line": 2,
+    "names": [
+     {
+      "name": "count",
+      "ref": "o0"
+     },
+     {
+      "name": "price",
+      "ref": "o1"
+     }
+    ],
+    "objects": {
+     "o0": {
+      "repr": "3",
+      "type": "int"
+     },
+     "o1": {
+      "repr": "4.99",
+      "type": "float"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "line": 3,
+    "names": [
+     {
+      "name": "count",
+      "ref": "o0"
+     },
+     {
+      "name": "price",
+      "ref": "o1"
+     },
+     {
+      "name": "name",
+      "ref": "o2"
+     }
+    ],
+    "objects": {
+     "o0": {
+      "repr": "3",
+      "type": "int"
+     },
+     "o1": {
+      "repr": "4.99",
+      "type": "float"
+     },
+     "o2": {
+      "repr": "'Asha'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "line": 4,
+    "names": [
+     {
+      "name": "count",
+      "ref": "o0"
+     },
+     {
+      "name": "price",
+      "ref": "o1"
+     },
+     {
+      "name": "name",
+      "ref": "o2"
+     },
+     {
+      "name": "is_member",
+      "ref": "o3"
+     }
+    ],
+    "objects": {
+     "o0": {
+      "repr": "3",
+      "type": "int"
+     },
+     "o1": {
+      "repr": "4.99",
+      "type": "float"
+     },
+     "o2": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "True",
+      "type": "bool"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "line": 5,
+    "names": [
+     {
+      "name": "count",
+      "ref": "o0"
+     },
+     {
+      "name": "price",
+      "ref": "o1"
+     },
+     {
+      "name": "name",
+      "ref": "o2"
+     },
+     {
+      "name": "is_member",
+      "ref": "o3"
+     },
+     {
+      "name": "nothing",
+      "ref": "o4"
+     }
+    ],
+    "objects": {
+     "o0": {
+      "repr": "3",
+      "type": "int"
+     },
+     "o1": {
+      "repr": "4.99",
+      "type": "float"
+     },
+     "o2": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "True",
+      "type": "bool"
+     },
+     "o4": {
+      "repr": "None",
+      "type": "NoneType"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "line": 6,
+    "names": [
+     {
+      "name": "count",
+      "ref": "o0"
+     },
+     {
+      "name": "price",
+      "ref": "o1"
+     },
+     {
+      "name": "name",
+      "ref": "o2"
+     },
+     {
+      "name": "is_member",
+      "ref": "o3"
+     },
+     {
+      "name": "nothing",
+      "ref": "o4"
+     }
+    ],
+    "objects": {
+     "o0": {
+      "repr": "3",
+      "type": "int"
+     },
+     "o1": {
+      "repr": "4.99",
+      "type": "float"
+     },
+     "o2": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "True",
+      "type": "bool"
+     },
+     "o4": {
+      "repr": "None",
+      "type": "NoneType"
+     }
+    },
+    "stdout": "<class 'float'>\n"
+   }
+  ]
+ }
+}

@@ -31,7 +31,7 @@ interface Shot {
 }
 
 const sgd = (lr: number, noise = 0): OptimizerConfig => ({ kind: 'sgd', lr, beta: 0, noise })
-const BASIN = ['#5ce1ff', '#ffb86b', '#ff6b9a']
+const BASIN = ['#263a6b', '#a97617', '#c8401c']
 
 function wellsRing(): Ball[] {
   const s = surfaces.wells
@@ -49,14 +49,14 @@ function wellsRing(): Ball[] {
 
 const SHOTS: Shot[] = [
   { surface: 'bowl', balls: [], camera: [8, 7, 9] },
-  { surface: 'bowl', balls: [{ start: surfaces.bowl.start, cfg: sgd(0.4), color: '#ffffff', label: 'you are here', steps: 0 }], camera: [3, 6.5, 7.5], target: [-2, 1, -1], gradient: true },
-  { surface: 'bowl', balls: [{ start: surfaces.bowl.start, cfg: sgd(0.4), color: '#5ce1ff', label: 'η = 0.4' }], camera: [7, 6, 8], speed: 8 },
+  { surface: 'bowl', balls: [{ start: surfaces.bowl.start, cfg: sgd(0.4), color: '#17160f', label: 'you are here', steps: 0 }], camera: [3, 6.5, 7.5], target: [-2, 1, -1], gradient: true },
+  { surface: 'bowl', balls: [{ start: surfaces.bowl.start, cfg: sgd(0.4), color: '#263a6b', label: 'η = 0.4' }], camera: [7, 6, 8], speed: 8 },
   {
     surface: 'bowl',
     balls: [
-      { start: surfaces.bowl.start, cfg: sgd(0.05), color: '#5eead4', label: 'η = 0.05 · crawls' },
-      { start: surfaces.bowl.start, cfg: sgd(0.9), color: '#ffb86b', label: 'η = 0.9 · zig-zags' },
-      { start: surfaces.bowl.start, cfg: sgd(1.02), color: '#ff6b9a', label: 'η = 1.02 · diverges' },
+      { start: surfaces.bowl.start, cfg: sgd(0.05), color: '#557352', label: 'η = 0.05 · crawls' },
+      { start: surfaces.bowl.start, cfg: sgd(0.9), color: '#a97617', label: 'η = 0.9 · zig-zags' },
+      { start: surfaces.bowl.start, cfg: sgd(1.02), color: '#c8401c', label: 'η = 1.02 · diverges' },
     ],
     camera: [0.5, 9, 7.5],
     speed: 10,
@@ -64,8 +64,8 @@ const SHOTS: Shot[] = [
   {
     surface: 'valley',
     balls: [
-      { start: surfaces.valley.start, cfg: sgd(0.012), color: '#5ce1ff', label: 'plain gradient descent', steps: 900 },
-      { start: surfaces.valley.start, cfg: { kind: 'momentum', lr: 0.006, beta: 0.9 }, color: '#ffb86b', label: 'momentum β = 0.9', steps: 900 },
+      { start: surfaces.valley.start, cfg: sgd(0.012), color: '#263a6b', label: 'plain gradient descent', steps: 900 },
+      { start: surfaces.valley.start, cfg: { kind: 'momentum', lr: 0.006, beta: 0.9 }, color: '#a97617', label: 'momentum β = 0.9', steps: 900 },
     ],
     camera: [7.5, 7, 7],
     speed: 60,
@@ -73,9 +73,9 @@ const SHOTS: Shot[] = [
   {
     surface: 'valley',
     balls: [
-      { start: surfaces.valley.start, cfg: sgd(0.012), color: '#5ce1ff', label: 'gradient descent', steps: 900 },
-      { start: surfaces.valley.start, cfg: { kind: 'momentum', lr: 0.006, beta: 0.9 }, color: '#ffb86b', label: 'momentum', steps: 900 },
-      { start: surfaces.valley.start, cfg: { kind: 'adam', lr: 0.06, beta: 0 }, color: '#ff6b9a', label: 'Adam', steps: 900 },
+      { start: surfaces.valley.start, cfg: sgd(0.012), color: '#263a6b', label: 'gradient descent', steps: 900 },
+      { start: surfaces.valley.start, cfg: { kind: 'momentum', lr: 0.006, beta: 0.9 }, color: '#a97617', label: 'momentum', steps: 900 },
+      { start: surfaces.valley.start, cfg: { kind: 'adam', lr: 0.06, beta: 0 }, color: '#c8401c', label: 'Adam', steps: 900 },
     ],
     camera: [-7, 7.5, 7],
     speed: 60,
@@ -84,8 +84,8 @@ const SHOTS: Shot[] = [
   {
     surface: 'saddle',
     balls: [
-      { start: surfaces.saddle.start, cfg: sgd(0.05), color: '#5ce1ff', label: 'exact gradient', steps: 260 },
-      { start: surfaces.saddle.start, cfg: sgd(0.05, 0.6), color: '#ffb86b', label: 'noisy (stochastic) gradient', steps: 260 },
+      { start: surfaces.saddle.start, cfg: sgd(0.05), color: '#263a6b', label: 'exact gradient', steps: 260 },
+      { start: surfaces.saddle.start, cfg: sgd(0.05, 0.6), color: '#a97617', label: 'noisy (stochastic) gradient', steps: 260 },
     ],
     camera: [8, 5, 5],
     speed: 24,
@@ -135,12 +135,12 @@ function AnimatedBall({ surface, ball, speed, loop, seed }: { surface: Surface; 
       {visible.length > 1 && <Line points={visible} color={ball.color} lineWidth={2.4} transparent opacity={0.95} />}
       <mesh ref={mesh} position={[pts[0][0], pts[0][1] + 0.1, pts[0][2]]}>
         <sphereGeometry args={[0.13, 24, 24]} />
-        <meshBasicMaterial color={new THREE.Color(ball.color).multiplyScalar(2)} toneMapped={false} />
+        <meshBasicMaterial color={new THREE.Color(ball.color)} toneMapped={false} />
       </mesh>
       {diverges && shown >= pts.length && (
         <mesh position={pts[pts.length - 1]}>
           <ringGeometry args={[0.2, 0.26, 32]} />
-          <meshBasicMaterial color="#ff6b9a" side={THREE.DoubleSide} />
+          <meshBasicMaterial color="#c8401c" side={THREE.DoubleSide} />
         </mesh>
       )}
     </group>
@@ -158,9 +158,9 @@ function GradientArrows({ surface, at }: { surface: Surface; at: V2 }) {
   const down = mapper.toWorld(at[0] - d[0] * len, at[1] - d[1] * len, 0.12)
   return (
     <group>
-      <Arrow from={p0} to={up} color="#ff6b9a" width={4} head={0.3} />
-      <Arrow from={p0} to={down} color="#5eead4" width={4} head={0.3} />
-      <Arrow from={[p0[0], -0.58, p0[2]]} to={[up[0], -0.58, up[2]]} color="#ff6b9a" width={2} head={0.22} opacity={0.7} />
+      <Arrow from={p0} to={up} color="#c8401c" width={4} head={0.3} />
+      <Arrow from={p0} to={down} color="#557352" width={4} head={0.3} />
+      <Arrow from={[p0[0], -0.58, p0[2]]} to={[up[0], -0.58, up[2]]} color="#c8401c" width={2} head={0.22} opacity={0.7} />
     </group>
   )
 }
@@ -174,7 +174,7 @@ function Minima({ surface }: { surface: Surface }) {
         return (
           <mesh key={i} position={p} rotation={[-Math.PI / 2, 0, 0]}>
             <ringGeometry args={[0.12, 0.17, 32]} />
-            <meshBasicMaterial color="#ffffff" transparent opacity={0.8} side={THREE.DoubleSide} />
+            <meshBasicMaterial color="#17160f" transparent opacity={0.8} side={THREE.DoubleSide} />
           </mesh>
         )
       })}
@@ -221,7 +221,7 @@ export default function GradientDescent() {
           <p>What it can feel is the slope. The <strong>gradient</strong> collects the slope in every direction into a single vector:</p>
           <Tex block>{'\\nabla L(w) = \\left( \\frac{\\partial L}{\\partial w_1},\\; \\frac{\\partial L}{\\partial w_2} \\right)'}</Tex>
           <p>
-            It points in the direction of <span style={{ color: '#ff6b9a' }}>steepest ascent</span>. So the direction of steepest descent is simply <span style={{ color: '#5eead4' }}>minus the gradient</span>. Notice how the arrow on the floor crosses the contour lines at right angles: the gradient is always perpendicular to the level sets.
+            It points in the direction of <span style={{ color: '#c8401c' }}>steepest ascent</span>. So the direction of steepest descent is simply <span style={{ color: '#557352' }}>minus the gradient</span>. Notice how the arrow on the floor crosses the contour lines at right angles: the gradient is always perpendicular to the level sets.
           </p>
         </>
       ),
@@ -245,7 +245,7 @@ export default function GradientDescent() {
           <p>This bowl is 10 times steeper across than along. For a quadratic like this, plain gradient descent only stays stable if</p>
           <Tex block>{'\\eta < \\frac{2}{\\lambda_{\\max}}'}</Tex>
           <p>
-            where <Tex>{'\\lambda_{\\max}'}</Tex> is the curvature of the steepest direction (here 2, so the limit is <Tex>{'\\eta < 1'}</Tex>). The <span style={{ color: '#5eead4' }}>small step</span> is safe but slow. The <span style={{ color: '#ffb86b' }}>large one</span> overshoots and zig-zags. Past the limit, <span style={{ color: '#ff6b9a' }}>every step overshoots further</span> and the loss explodes.
+            where <Tex>{'\\lambda_{\\max}'}</Tex> is the curvature of the steepest direction (here 2, so the limit is <Tex>{'\\eta < 1'}</Tex>). The <span style={{ color: '#557352' }}>small step</span> is safe but slow. The <span style={{ color: '#a97617' }}>large one</span> overshoots and zig-zags. Past the limit, <span style={{ color: '#c8401c' }}>every step overshoots further</span> and the loss explodes.
           </p>
           <p>The gentle direction is the bottleneck: its curvature is only 0.2, so any stable step moves slowly along it. This mismatch is called <strong>ill-conditioning</strong>.</p>
         </>
@@ -297,7 +297,7 @@ export default function GradientDescent() {
             In high dimensions, the main trap is not local minima but <strong>saddle points</strong>: flat spots that curve up in some directions and down in others. The gradient there is almost zero, so descent stalls.
           </p>
           <p>
-            Both balls start almost exactly on the ridge. The one using the <span style={{ color: '#5ce1ff' }}>exact gradient</span> lingers for a long time. The <span style={{ color: '#ffb86b' }}>noisy one</span>, like stochastic gradient descent on random mini-batches, gets kicked off the ridge and escapes sooner.
+            Both balls start almost exactly on the ridge. The one using the <span style={{ color: '#263a6b' }}>exact gradient</span> lingers for a long time. The <span style={{ color: '#a97617' }}>noisy one</span>, like stochastic gradient descent on random mini-batches, gets kicked off the ridge and escapes sooner.
           </p>
         </>
       ),
@@ -320,7 +320,7 @@ export default function GradientDescent() {
     const shot: Shot = isPlay
       ? {
           surface: play.surface,
-          balls: [{ start: play.start, cfg: { kind: play.kind, lr: play.lr, beta: play.beta, noise: play.noise }, color: '#ffffff', label: 'your ball', steps: 500 }],
+          balls: [{ start: play.start, cfg: { kind: play.kind, lr: play.lr, beta: play.beta, noise: play.noise }, color: '#c8401c', label: 'your ball', steps: 500 }],
           camera: [7, 8, 8],
           speed: 30,
         }
@@ -329,9 +329,8 @@ export default function GradientDescent() {
     const legend = shot.balls.filter((b) => b.label && b.steps !== 0)
     return (
       <>
-        <Stage label={`3D loss landscape: ${surface.name}. ${surface.blurb}`} camera={{ position: [8, 7, 9], fov: 42 }} bloom={0.8}>
-          <color attach="background" args={['#06070e']} />
-          <OrbitControls makeDefault enablePan={false} minDistance={4} maxDistance={22} enableDamping />
+        <Stage label={`3D loss landscape: ${surface.name}. ${surface.blurb}`} camera={{ position: [8, 7, 9], fov: 42 }}>
+            <OrbitControls makeDefault enablePan={false} minDistance={4} maxDistance={22} enableDamping />
           <CameraRig position={shot.camera} target={shot.target ?? [0, 0.8, 0]} />
           <LossSurface
             surface={surface}
@@ -344,7 +343,7 @@ export default function GradientDescent() {
             b.steps === 0 ? (
               <mesh key={`${active}-${i}`} position={makeMapper(surface).toWorld(b.start[0], b.start[1], 0.16)}>
                 <sphereGeometry args={[0.14, 24, 24]} />
-                <meshBasicMaterial color={new THREE.Color('#ffffff').multiplyScalar(2)} toneMapped={false} />
+                <meshBasicMaterial color={new THREE.Color('#17160f')} toneMapped={false} />
               </mesh>
             ) : (
               <AnimatedBall key={`${active}-${i}-${isPlay ? JSON.stringify(play) : ''}`} surface={surface} ball={b} speed={shot.speed ?? 12} loop={!isPlay} seed={isPlay ? play.seed : 3 + i} />

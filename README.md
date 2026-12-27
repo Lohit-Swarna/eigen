@@ -1,49 +1,36 @@
-# Manifold · a visual university for data science and AI
+# Manifold
 
-**Live site:** https://lohit-swarna.github.io/manifold-academy/
+**A visual companion to Andrew Park's *Data Science for Beginners*.**
+Live: https://lohit-swarna.github.io/manifold-academy/
 
-Manifold teaches statistics, machine learning, deep learning, AI and generative AI as places you can walk around. Every chapter is a short, interactive film: scroll to move the story, drag to orbit the 3D scene, and change the numbers to watch the mathematics respond. Think 3Blue1Brown meets an explorable 3D world.
+Manifold follows the book's four parts (Python for Beginners, Python for Data Analysis, Python Machine Learning, Python Data Science) in order and gives each topic a short illustrated lesson: narrative on the left, a live figure on the right that changes scene by scene, and a final scene where the reader takes the controls. Python runs in the browser, so code can be edited and run inside the lesson.
 
-- **A living 3D knowledge map** of seven subjects, with every chapter placed by its prerequisites.
-- **Scroll-driven chapters** with a sticky 3D stage, KaTeX equations, live controls and a free-play lab at the end.
-- **Honest simulations**: optimisers really step, networks really train, projections really solve the normal equations, all in the browser from unit-tested code.
-- **Grows every day**: see the [progress tracker](docs/PROGRESS.md) and the [roadmap](docs/ROADMAP.md).
+Manifold is independent and not affiliated with the author or publisher. Its writing, figures and code are original, made to be read alongside the book.
 
-## Chapters live
+## Status
 
-| Chapter | Subject |
-| --- | --- |
-| Gradient descent on a loss landscape | Machine learning |
-| Least squares as projection | Statistics |
-| The bias–variance tradeoff | Machine learning |
-| Inside a neural network: forward pass and backprop | Deep learning |
-| Attention: how tokens talk to each other | Generative AI |
-
-The full, always-current list is in [docs/PROGRESS.md](docs/PROGRESS.md).
+See [docs/PROGRESS.md](docs/PROGRESS.md) for lessons done and the next topic. The book's structure and how it was sourced is in [docs/BOOK_CONTENTS.md](docs/BOOK_CONTENTS.md).
 
 ## Develop
 
 ```bash
-npm ci            # install
-npm run dev       # local dev server
-npm test          # unit tests for the math engines
-npm run build     # type-check and production build
-npm run progress  # regenerate docs/PROGRESS.md from the curriculum
+npm ci
+npm run dev        # http://localhost:5173/manifold-academy/
+npm test           # maths and model tests
+npm run build      # type-check, snapshot check, production build
+npm run progress   # regenerate docs/PROGRESS.md
+python3 scripts/python_snapshots.py   # recompute traced Python figures
 ```
 
-Requires Node 22.18 or newer.
+Requires Node 22.18+ and Python 3.
 
 ## Docs
 
-- [Architecture](docs/ARCHITECTURE.md): stack, folders, the chapter engine and design decisions
-- [Roadmap](docs/ROADMAP.md): research, curriculum map and phases
-- [Adding a chapter](docs/ADDING_A_CHAPTER.md): the exact steps for each new daily chapter
-- [Progress](docs/PROGRESS.md): completed chapters, what's next and the daily log
+- [Adding the next lesson](docs/ADDING_A_CHAPTER.md)
+- [Design system](docs/DESIGN.md)
+- [Architecture](docs/ARCHITECTURE.md)
+- [Roadmap](docs/ROADMAP.md)
 
 ## Deployment
 
-Every push to `main` runs `.github/workflows/deploy.yml`: install, test, type-check, build and deploy to GitHub Pages. For this to work the repository must be public (or on a plan that allows private Pages) and **Settings → Pages → Build and deployment → Source** must be set to **GitHub Actions**.
-
-## Foundations and credits
-
-Chapters build on the ideas in *An Introduction to Statistical Learning*, *The Elements of Statistical Learning*, Bishop's *Pattern Recognition and Machine Learning*, Goodfellow, Bengio & Courville's *Deep Learning*, Géron's *Hands-On Machine Learning*, Russell & Norvig's *AIMA*, Sutton & Barto, and Prince's *Understanding Deep Learning*. All explanations, code and visuals are original; no text or figures are copied.
+Every push to `main` runs `.github/workflows/deploy.yml`: install, test, build and deploy to GitHub Pages.

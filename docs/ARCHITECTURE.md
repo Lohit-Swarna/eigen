@@ -6,7 +6,7 @@
 | --- | --- | --- |
 | App | Vite + React 19 + TypeScript | Fast builds, code-splitting per chapter, strict types |
 | 3D | three.js via React Three Fiber + drei | Declarative scenes that re-render from state; drei gives orbit controls, lines, HTML labels, performance helpers |
-| Post-processing | @react-three/postprocessing (bloom, vignette) | The cinematic glow; switched off in lite mode |
+| Python | Pyodide, self-hosted under `/pyodide/` | Real CPython in the browser for the live labs; loaded only when a reader presses Run |
 | Maths typesetting | KaTeX | Renders synchronously and fast; no layout jank while scrolling |
 | State | React state + a tiny zustand store for graphics quality | Chapters are self-contained; only the quality mode is global |
 | Routing | React Router with `HashRouter` | Deep links work on GitHub Pages without server rewrites |
@@ -20,21 +20,27 @@ src/
   App.tsx, main.tsx            entry, routes
   components/
     ChapterShell.tsx           the chapter engine (hero, scroll narrative, sticky stage, outro)
-    Stage.tsx                  shared <Canvas>: quality modes, adaptive DPR, bloom, no-WebGL fallback
-    KnowledgeMap.tsx           the 3D galaxy on the home page
+    Stage.tsx                  shared <Canvas>: paper background, adaptive DPR, no-WebGL fallback
+    PlateSurface.tsx           Plate I on the home page: an engraved error surface
+    Mark.tsx                   the Manifold mark
+    python/                    TracePlayer + MemoryDiagram (traced Python), PythonLab (Pyodide), Terminal, CodeBlock
     Controls.tsx               Slider, Segmented, ControlBar
     Tex.tsx                    KaTeX wrapper
     three/CameraRig.tsx        glides the camera between per-scene shots
     three/Primitives.tsx       Arrow, grids, axes
   chapters/<id>/index.tsx      one folder per chapter; auto-registered (see registry.ts)
   chapters/registry.ts         import.meta.glob → lazy chapter components
-  data/curriculum.ts           single source of truth: subjects, chapters, statuses, prerequisites, textbook refs
+  data/curriculum.ts           single source of truth: the book, its four parts, topics, statuses and lessons
   data/devlog.ts               daily development log
-  data/roadmap.ts              phases shown on the Roadmap page
+  lib/palette.ts               figure colours (mirror of the CSS tokens)
+  lib/python/                  inspector.py (statement-by-statement memory tracer), Pyodide runtime
+  archive/                     lessons outside the book's topics; not routed
   lib/math/*.ts                pure maths engines + *.test.ts
   lib/quality.ts               graphics quality store and WebGL detection
-  pages/                       Home, ChapterPage, RoadmapPage, ProgressPage, NotFound
+  pages/                       Home (masthead + contents), ChapterPage, ProgressPage, AboutPage, NotFound
 scripts/generate-progress.ts   writes docs/PROGRESS.md from the data files
+scripts/python_snapshots.py    pre-computes traced Python figures (snippets.json → snapshots.json)
+scripts/copy-pyodide.mjs       copies the Pyodide runtime into public/pyodide before dev/build
 ```
 
 ## The chapter engine
@@ -51,11 +57,11 @@ Conventions every chapter follows:
 2. **One camera shot per scene** via `<CameraRig position target />`; the user can still orbit.
 3. **Real computation.** Visuals are driven by functions in `src/lib/math` (or a chapter-local `model.ts`) that have unit tests.
 4. **Accessible.** The `<Stage label>` describes the scene; all controls are native inputs with labels; the narrative text carries the full explanation; reduced-motion users get instant camera moves.
-5. **Performance.** Respect `useQuality().mode === 'lite'` (fewer segments, no bloom). `<Stage>` also degrades automatically on slow frames.
+5. **Performance.** Respect `useQuality().mode === 'lite'` (fewer segments). `<Stage>` also degrades automatically on slow frames.
 
 ## Rendering and performance
 
-- `Stage` sets DPR `[1, 2]` (cinematic) or `[1, 1.25]` (lite), adds `PerformanceMonitor` + `AdaptiveDpr`, and only mounts bloom in cinematic mode.
+- `Stage` sets DPR `[1, 2]` or `[1, 1.25]` (lite), adds `PerformanceMonitor` + `AdaptiveDpr`, and paints the paper background. There is no post-processing.
 - The first visit picks lite mode automatically on devices with ≤ 4 cores or ≤ 4 GB memory; the header toggle overrides and persists it.
 - Each chapter is its own lazily loaded chunk, so adding chapters never slows the home page.
 - Without WebGL, every stage shows a text fallback and the home page keeps the full curriculum list.
@@ -66,6 +72,8 @@ Conventions every chapter follows:
 
 ## Design decisions
 
+- **Design:** see DESIGN.md. Light paper theme, one accent, figures as drawings.
+- **Traced Python figures are pre-computed** with the same inspector that runs in Pyodide, so lessons load instantly and only the lab downloads Python.
 - **React Three Fiber over Manim for the interactive layer.** Manim renders beautiful video but is not interactive. Students need to grab the parameters. Manim is on the roadmap for pre-rendered intro clips generated in CI.
 - **Hand-rolled camera easing instead of GSAP for now.** Scenes only need damped camera moves; GSAP can be added for complex timelines without changing the chapter API.
 - **Hash routing.** GitHub Pages can't rewrite paths; hash URLs keep every chapter linkable.
