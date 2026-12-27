@@ -1,87 +1,190 @@
-import { Aside, Try } from '../../components/ChapterShell'
-import { PyLesson } from '../../components/PyLesson'
+import { PictureLesson } from '../../components/picture/PictureLesson'
+import { beats, framesPicture } from '../../components/picture/frames'
+import { Belt, C, Person, T, Till } from '../../components/picture/kit'
+import { pyInside } from '../../components/picture/py'
+import { PythonLab } from '../../components/python/TracePlayer'
 import snapshots from './loops.snapshots.json'
 import snippets from './loops.snippets.json'
 
+const inside = (k: string) => pyInside(snippets, snapshots, k)
+const order = (n: number, x: number) => ({ k: 'token' as const, x, y: 236, r: 26, label: String(n), fill: C.ochreSoft, size: 14 })
+
+const cashier = framesPicture(
+  beats(
+    { a: order(240, 60), b: order(410, 130), c: order(380, 200), cap: { k: 'text', x: 130, y: 300, text: 'orders', mono: true, size: 13 } },
+    { total: { k: 'text', x: 517, y: 158, text: '0', size: 26, c: C.paper, mono: true } },
+    { a: { x: 330 }, amt: { k: 'tag', x: 300, y: 180, text: 'amount' } },
+    { a: { x: 517, y: 236 }, total: { text: '240' } },
+    { b: { x: 330 } },
+    { b: { x: 517 }, a: null, total: { text: '650' } },
+    { c: { x: 330 } },
+    { c: { x: 517 }, b: null, total: { text: '1030' } },
+    { c: null, amt: null, out: { k: 'bubble', x: 517, y: 70, text: '1030' } },
+  ),
+  'Three orders ride a belt to the till one at a time; the total grows with each',
+  <>
+    <Belt x={30} y={264} w={560} />
+    <Till x={442} y={114} label="total" />
+  </>,
+)
+
+const tables = framesPicture(
+  beats(
+    {},
+    { t1: { k: 'crate', x: 60, y: 120, value: '1', kind: 'table', w: 90, h: 70 }, s1: { k: 'bubble', x: 105, y: 80, text: 'ready' } },
+    { t2: { k: 'crate', x: 190, y: 120, value: '2', kind: 'table', w: 90, h: 70 }, s1: null, s2: { k: 'bubble', x: 235, y: 80, text: 'ready' } },
+    { t3: { k: 'crate', x: 320, y: 120, value: '3', kind: 'table', w: 90, h: 70 }, s2: null, s3: { k: 'bubble', x: 365, y: 80, text: 'ready' } },
+    { s3: null, note: { k: 'text', x: 440, y: 160, text: 'range(1, 4) stops before 4', anchor: 'start', size: 14 } },
+    { ruler: { k: 'text', x: 320, y: 300, text: '0  1  2  3  4  5  6  7  8  9', mono: true, size: 18 }, pick: { k: 'text', x: 320, y: 340, text: 'range(0, 10, 3) → [0, 3, 6, 9]', mono: true, size: 15, c: C.red } },
+  ),
+  'Tables numbered 1 to 3 become ready one after another',
+)
+
+const sack = (stock: number) => ({ k: 'rect' as const, x: 90, y: 330 - stock * 22, w: 110, h: stock * 22, fill: C.ochreSoft, stroke: C.ink })
+const rice = framesPicture(
+  beats(
+    { s: sack(10), sv: { k: 'text', x: 145, y: 92, text: 'stock 10', mono: true, size: 15, c: C.ink } },
+    { day: { k: 'text', x: 400, y: 120, text: 'day 0', mono: true, size: 22, c: C.ink } },
+    { ask: { k: 'text', x: 400, y: 190, text: 'stock > 0 ? yes', mono: true, size: 16, c: C.sage } },
+    { s: sack(6), sv: { text: 'stock 6' }, day: { text: 'day 1' } },
+    { s: sack(2), sv: { text: 'stock 2' }, day: { text: 'day 2' } },
+    { s: { h: 0, y: 330 }, sv: { text: 'stock -2' }, day: { text: 'day 3' } },
+    { ask: { text: 'stock > 0 ? no, stop', c: C.red } },
+    { out: { k: 'bubble', x: 400, y: 280, text: 'empty after 3 days' } },
+  ),
+  'A rice sack empties four kilos a day; the loop stops when it is empty',
+  <>
+    <line x1={70} y1={330} x2={220} y2={330} stroke={C.ink} strokeWidth={1.4} />
+    <T x={145} y={354} size={12} c={C.ink3} mono>
+      the kitchen’s rice
+    </T>
+  </>,
+)
+
+const r = (v: number, i: number) => ({ k: 'token' as const, x: 50 + i * 58, y: 150, r: 22, label: String(v), fill: v === 99 ? C.redSoft : v < 0 ? C.blueSoft : C.paper, size: 13 })
+const sensor = framesPicture(
+  beats(
+    { box: { k: 'rect', x: 430, y: 230, w: 180, h: 90, fill: C.sageSoft }, bl: { k: 'text', x: 520, y: 345, text: 'kept', mono: true, size: 13 }, r0: r(31, 0), r1: r(32, 1), r2: r(99, 2), r3: r(30, 3), r4: r(-5, 4), r5: r(29, 5) },
+    { r0: { x: 460, y: 275 } },
+    { r1: { x: 505, y: 275 } },
+    { r2: { y: 70 }, why: { k: 'text', x: 166, y: 38, text: '99 is a glitch: continue skips it', size: 14, c: C.red } },
+    { r3: { x: 550, y: 275 }, why: null },
+    { r4: { y: 250 }, stop: { k: 'text', x: 282, y: 300, text: 'below zero: break stops the loop', size: 14, c: C.blue } },
+    { out: { k: 'bubble', x: 520, y: 200, text: '[31, 32, 30]' } },
+  ),
+  'Sensor readings: a glitch is skipped, a broken reading stops everything',
+  <line x1={20} y1={180} x2={400} y2={180} stroke={C.rule} strokeWidth={1} />,
+)
+
+const q = ['Asha', 'Ravi', 'Meera']
+const queue = framesPicture(
+  beats(
+    Object.fromEntries(q.map((n, i) => [n, { k: 'art' as const, x: 140 + i * 160, y: 230, node: <Person x={0} y={0} label={n} /> }])),
+    { t1: { k: 'crate', x: 112, y: 100, value: '1', w: 56, h: 52, size: 24, fill: C.redSoft } },
+    { t2: { k: 'crate', x: 272, y: 100, value: '2', w: 56, h: 52, size: 24, fill: C.redSoft } },
+    { t3: { k: 'crate', x: 432, y: 100, value: '3', w: 56, h: 52, size: 24, fill: C.redSoft } },
+  ),
+  'Three people in a queue each get a numbered ticket',
+)
+
 export default function Loops() {
   return (
-    <PyLesson
+    <PictureLesson
+      track="python"
       lesson="loops"
-      snippets={snippets}
-      snapshots={snapshots}
       scenes={[
         {
-          key: 'for',
-          title: 'Once for each item',
-          caption: 'amount takes each order in turn',
-          body: (
-            <>
-              <p>
-                A restaurant adds up the day’s orders. A <code>for</code> loop runs its indented block once per item, with the loop name (<code>amount</code>) tied to the next item each time.
-              </p>
-              <p>The pattern is everywhere: start a result before the loop, update it inside, use it after.</p>
-              <Try>Click line 4 and step: each pass adds one order to total.</Try>
-            </>
-          ),
+          title: 'Once for each order',
+          say: 'A for loop handles items one at a time, like a cashier ringing up each order.',
+          code: snippets.for,
+          beats: [
+            { line: 1, note: 'Three orders wait on the belt.' },
+            { line: 2, note: 'The till starts at 0.' },
+            { line: 3, note: 'The first order arrives; the tag amount points at it.' },
+            { line: 4, note: 'Add it: total is 240.' },
+            { line: 3, note: 'Next order.' },
+            { line: 4, note: 'Total 650.' },
+            { line: 3, note: 'Last order.' },
+            { line: 4, note: 'Total 1030.' },
+            { line: 5, note: 'No orders left, so the loop ends and prints the total.' },
+          ],
+          picture: cashier,
+          inside: inside('for'),
+          insideLabel: 'Inside Python',
         },
         {
-          key: 'range',
           title: 'Counting with range',
-          caption: 'range(1, 4) gives 1, 2, 3',
-          body: (
-            <>
-              <p>
-                <code>range(start, stop)</code> counts from start up to, but not including, stop. A third number is the step: <code>range(0, 10, 3)</code> gives 0, 3, 6, 9. With one number, <code>range(5)</code> counts 0 to 4.
-              </p>
-            </>
-          ),
+          say: 'range gives you numbers to loop over: start, stop before the end, and an optional step.',
+          code: snippets.range,
+          beats: [
+            { line: 1, note: 'range(1, 4) gives 1, 2, 3.' },
+            { line: 2, note: 'Table 1 is ready.' },
+            { line: 2, note: 'Table 2.' },
+            { line: 2, note: 'Table 3.' },
+            { line: 1, note: 'It stops before 4.' },
+            { line: 3, note: 'A step of 3 picks every third number.' },
+          ],
+          picture: tables,
+          inside: inside('range'),
+          insideLabel: 'Inside Python',
         },
         {
-          key: 'while',
-          title: 'Repeat until something changes',
-          caption: 'Stock runs out after three days',
-          body: (
-            <>
-              <p>
-                A <code>while</code> loop repeats as long as its condition is true. Use it when you don’t know in advance how many passes you need: how many days until the stock runs out?
-              </p>
-              <Aside>Something inside the loop must eventually make the condition false. If not, the loop never ends. In the labs, Python stops it for you after a while.</Aside>
-            </>
-          ),
+          title: 'Repeat while it’s true',
+          say: 'A while loop keeps going as long as a question is answered yes.',
+          code: snippets.while,
+          beats: [
+            { line: 1, note: '10 kilos of rice.' },
+            { line: 2, note: 'Day 0.' },
+            { line: 3, note: 'Is there rice left? Yes, so cook.' },
+            { line: 4, note: 'Use 4 kilos, one more day.' },
+            { line: 4, note: 'Again: 2 kilos left.' },
+            { line: 5, note: 'Again: the sack is empty.' },
+            { line: 3, note: 'Is there rice left? No, so the loop stops.' },
+            { line: 6, note: 'It ran for 3 days.' },
+          ],
+          picture: rice,
+          inside: inside('while'),
+          insideLabel: 'Inside Python',
         },
         {
-          key: 'break',
-          title: 'Skip one, or stop early',
-          caption: 'continue skips the 99; break stops at −5',
-          body: (
-            <>
-              <p>
-                A thermometer sends 99 when a reading is garbled, and a negative number when it fails. <code>continue</code> skips to the next item; <code>break</code> leaves the loop completely.
-              </p>
-            </>
-          ),
+          title: 'Skip one, or stop',
+          say: 'continue skips to the next item; break leaves the loop for good.',
+          code: snippets.break,
+          beats: [
+            { line: 1, note: 'A day of sensor readings.' },
+            { line: 8, note: '31 is fine: keep it.' },
+            { line: 8, note: '32: keep.' },
+            { line: 5, note: '99 is a glitch: continue jumps to the next reading.' },
+            { line: 8, note: '30: keep.' },
+            { line: 7, note: '−5 means the sensor broke: break ends the loop. 29 is never seen.' },
+            { line: 9, note: 'Three readings kept.' },
+          ],
+          picture: sensor,
+          inside: inside('break'),
+          insideLabel: 'Inside Python',
         },
         {
-          key: 'enumerate',
-          title: 'Counting as you go',
-          caption: 'enumerate gives each item its position',
-          body: (
-            <>
-              <p>
-                To number a queue, <code>enumerate</code> hands over pairs of (position, item). <code>start=1</code> counts from 1, the way people do.
-              </p>
-            </>
-          ),
+          title: 'Number as you go',
+          say: 'enumerate hands you each item with its position, like tickets in a queue.',
+          code: snippets.enumerate,
+          beats: [
+            { line: 1, note: 'Three people in the queue.' },
+            { line: 3, note: 'Asha gets ticket 1.' },
+            { line: 3, note: 'Ravi gets ticket 2.' },
+            { line: 3, note: 'Meera gets ticket 3.' },
+          ],
+          picture: queue,
+          inside: inside('enumerate'),
+          insideLabel: 'Inside Python',
         },
       ]}
-      lab={{ caption: 'A multiplication table', body: <p>The lab prints the 7 times table with aligned columns. Change the number, or nest a second loop to print tables 2 to 5.</p> }}
-      takeaways={[
-        'for runs its block once per item; build results by updating a variable inside the loop.',
-        'range(start, stop, step) counts up to, not including, stop.',
-        'while repeats while its condition is true; make sure something changes.',
-        'continue skips to the next pass; break leaves the loop.',
-        'enumerate gives (position, item) pairs.',
+      examples={[
+        { where: 'Sending a message to every friend', code: 'for friend in friends:\n    send(friend, "Happy Diwali!")' },
+        { where: 'Retrying until the Wi-Fi connects', code: 'while not connected():\n    try_again()' },
+        { where: 'A countdown timer', code: 'for s in range(10, 0, -1):\n    print(s)' },
       ]}
+      lab={{ prompt: 'A multiplication table. Change the number and run it.', node: <PythonLab initial={snippets.lab} /> }}
+      remember={['for goes through items one at a time.', 'while repeats as long as something is true.', 'continue skips one; break stops the loop.']}
       practice={[
         {
           kind: 'choose',
