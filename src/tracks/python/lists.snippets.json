@@ -1,0 +1,7 @@
+{
+ "index": "playlist = [\"Kesariya\", \"Raataan Lambiyan\", \"Tum Hi Ho\"]\nfirst = playlist[0]\nlast = playlist[-1]\ncount = len(playlist)\nprint(first, \"/\", last, count)\n",
+ "change": "playlist = [\"Kesariya\", \"Tum Hi Ho\"]\nplaylist.append(\"Kun Faya Kun\")\nplaylist.insert(1, \"Ilahi\")\nplaylist.remove(\"Tum Hi Ho\")\nlast = playlist.pop()\nprint(playlist, last)\n",
+ "slice": "week = [31, 33, 30, 29, 34, 35, 32]\nweekend = week[5:]\nfirst3 = week[:3]\nevery_other = week[::2]\nprint(weekend, first3, every_other)\n",
+ "sort": "marks = [72, 91, 64, 88]\nranked = sorted(marks, reverse=True)\nmarks.sort()\nprint(ranked, marks, max(marks), sum(marks) / len(marks))\n",
+ "lab": "# A to-do list. Add, finish and print.\ntodo = [\"buy milk\", \"pay electricity bill\"]\ntodo.append(\"call grandma\")\ndone = todo.pop(0)\nprint(\"done:\", done)\nfor i, task in enumerate(todo, start=1):\n    print(i, task)\n"
+}

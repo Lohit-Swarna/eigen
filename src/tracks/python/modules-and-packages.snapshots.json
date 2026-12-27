@@ -1,0 +1,1125 @@
+{
+ "alias": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "js",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "module json",
+      "type": "module"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "js",
+        "ref": "o0"
+       },
+       {
+        "name": "order",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "module json",
+      "type": "module"
+     },
+     "o1": {
+      "len": 2,
+      "pairs": [
+       [
+        "o2",
+        "o3"
+       ],
+       [
+        "o4",
+        "o5"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o2": {
+      "repr": "'item'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'dosa'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'qty'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "2",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "js",
+        "ref": "o0"
+       },
+       {
+        "name": "order",
+        "ref": "o1"
+       },
+       {
+        "name": "text",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "module json",
+      "type": "module"
+     },
+     "o1": {
+      "len": 2,
+      "pairs": [
+       [
+        "o2",
+        "o3"
+       ],
+       [
+        "o4",
+        "o5"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o2": {
+      "repr": "'item'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'dosa'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'qty'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "2",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "'{\"item\": \"dosa\", \"qty\": 2}'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "js",
+        "ref": "o0"
+       },
+       {
+        "name": "order",
+        "ref": "o1"
+       },
+       {
+        "name": "text",
+        "ref": "o6"
+       },
+       {
+        "name": "back",
+        "ref": "o7"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "module json",
+      "type": "module"
+     },
+     "o1": {
+      "len": 2,
+      "pairs": [
+       [
+        "o2",
+        "o3"
+       ],
+       [
+        "o4",
+        "o5"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o10": {
+      "repr": "'qty'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'item'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'dosa'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'qty'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "2",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "'{\"item\": \"dosa\", \"qty\": 2}'",
+      "type": "str"
+     },
+     "o7": {
+      "len": 2,
+      "pairs": [
+       [
+        "o8",
+        "o9"
+       ],
+       [
+        "o10",
+        "o5"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o8": {
+      "repr": "'item'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "'dosa'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "js",
+        "ref": "o0"
+       },
+       {
+        "name": "order",
+        "ref": "o1"
+       },
+       {
+        "name": "text",
+        "ref": "o6"
+       },
+       {
+        "name": "back",
+        "ref": "o7"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "module json",
+      "type": "module"
+     },
+     "o1": {
+      "len": 2,
+      "pairs": [
+       [
+        "o2",
+        "o3"
+       ],
+       [
+        "o4",
+        "o5"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o10": {
+      "repr": "'qty'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'item'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'dosa'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'qty'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "2",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "'{\"item\": \"dosa\", \"qty\": 2}'",
+      "type": "str"
+     },
+     "o7": {
+      "len": 2,
+      "pairs": [
+       [
+        "o8",
+        "o9"
+       ],
+       [
+        "o10",
+        "o5"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o8": {
+      "repr": "'item'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "'dosa'",
+      "type": "str"
+     }
+    },
+    "stdout": "{\"item\": \"dosa\", \"qty\": 2} 2\n"
+   }
+  ]
+ },
+ "from": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "choice",
+        "ref": "o0"
+       },
+       {
+        "name": "seed",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "<bound method Random.choice o...",
+      "type": "method"
+     },
+     "o1": {
+      "repr": "<bound method Random.seed of ...",
+      "type": "method"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "choice",
+        "ref": "o0"
+       },
+       {
+        "name": "seed",
+        "ref": "o1"
+       },
+       {
+        "name": "date",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "<bound method Random.choice o...",
+      "type": "method"
+     },
+     "o1": {
+      "repr": "<bound method Random.seed of ...",
+      "type": "method"
+     },
+     "o2": {
+      "repr": "class date",
+      "type": "class"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "choice",
+        "ref": "o0"
+       },
+       {
+        "name": "seed",
+        "ref": "o1"
+       },
+       {
+        "name": "date",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "<bound method Random.choice o...",
+      "type": "method"
+     },
+     "o1": {
+      "repr": "<bound method Random.seed of ...",
+      "type": "method"
+     },
+     "o2": {
+      "repr": "class date",
+      "type": "class"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "choice",
+        "ref": "o0"
+       },
+       {
+        "name": "seed",
+        "ref": "o1"
+       },
+       {
+        "name": "date",
+        "ref": "o2"
+       },
+       {
+        "name": "winner",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "<bound method Random.choice o...",
+      "type": "method"
+     },
+     "o1": {
+      "repr": "<bound method Random.seed of ...",
+      "type": "method"
+     },
+     "o2": {
+      "repr": "class date",
+      "type": "class"
+     },
+     "o3": {
+      "repr": "'Asha'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "choice",
+        "ref": "o0"
+       },
+       {
+        "name": "seed",
+        "ref": "o1"
+       },
+       {
+        "name": "date",
+        "ref": "o2"
+       },
+       {
+        "name": "winner",
+        "ref": "o3"
+       },
+       {
+        "name": "exam",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 7,
+    "objects": {
+     "o0": {
+      "repr": "<bound method Random.choice o...",
+      "type": "method"
+     },
+     "o1": {
+      "repr": "<bound method Random.seed of ...",
+      "type": "method"
+     },
+     "o2": {
+      "repr": "class date",
+      "type": "class"
+     },
+     "o3": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "datetime.date(2027, 3, 15)",
+      "type": "date"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "choice",
+        "ref": "o0"
+       },
+       {
+        "name": "seed",
+        "ref": "o1"
+       },
+       {
+        "name": "date",
+        "ref": "o2"
+       },
+       {
+        "name": "winner",
+        "ref": "o3"
+       },
+       {
+        "name": "exam",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "<bound method Random.choice o...",
+      "type": "method"
+     },
+     "o1": {
+      "repr": "<bound method Random.seed of ...",
+      "type": "method"
+     },
+     "o2": {
+      "repr": "class date",
+      "type": "class"
+     },
+     "o3": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "datetime.date(2027, 3, 15)",
+      "type": "date"
+     }
+    },
+    "stdout": "Asha 15 Mar 2027\n"
+   }
+  ]
+ },
+ "import": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "math",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "module math",
+      "type": "module"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "math",
+        "ref": "o0"
+       },
+       {
+        "name": "statistics",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "module math",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "module statistics",
+      "type": "module"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "math",
+        "ref": "o0"
+       },
+       {
+        "name": "statistics",
+        "ref": "o1"
+       },
+       {
+        "name": "radius",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "module math",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "module statistics",
+      "type": "module"
+     },
+     "o2": {
+      "repr": "7",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "math",
+        "ref": "o0"
+       },
+       {
+        "name": "statistics",
+        "ref": "o1"
+       },
+       {
+        "name": "radius",
+        "ref": "o2"
+       },
+       {
+        "name": "area",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "module math",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "module statistics",
+      "type": "module"
+     },
+     "o2": {
+      "repr": "7",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "153.93804002589985",
+      "type": "float"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "math",
+        "ref": "o0"
+       },
+       {
+        "name": "statistics",
+        "ref": "o1"
+       },
+       {
+        "name": "radius",
+        "ref": "o2"
+       },
+       {
+        "name": "area",
+        "ref": "o3"
+       },
+       {
+        "name": "marks",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 7,
+    "objects": {
+     "o0": {
+      "repr": "module math",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "module statistics",
+      "type": "module"
+     },
+     "o2": {
+      "repr": "7",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "153.93804002589985",
+      "type": "float"
+     },
+     "o4": {
+      "items": [
+       "o5",
+       "o6",
+       "o7",
+       "o8"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o5": {
+      "repr": "72",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "91",
+      "type": "int"
+     },
+     "o7": {
+      "repr": "64",
+      "type": "int"
+     },
+     "o8": {
+      "repr": "88",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "math",
+        "ref": "o0"
+       },
+       {
+        "name": "statistics",
+        "ref": "o1"
+       },
+       {
+        "name": "radius",
+        "ref": "o2"
+       },
+       {
+        "name": "area",
+        "ref": "o3"
+       },
+       {
+        "name": "marks",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "module math",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "module statistics",
+      "type": "module"
+     },
+     "o2": {
+      "repr": "7",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "153.93804002589985",
+      "type": "float"
+     },
+     "o4": {
+      "items": [
+       "o5",
+       "o6",
+       "o7",
+       "o8"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o5": {
+      "repr": "72",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "91",
+      "type": "int"
+     },
+     "o7": {
+      "repr": "64",
+      "type": "int"
+     },
+     "o8": {
+      "repr": "88",
+      "type": "int"
+     }
+    },
+    "stdout": "153.9 80.0\n"
+   }
+  ]
+ },
+ "lab": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 2,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "math",
+        "ref": "o0"
+       },
+       {
+        "name": "statistics",
+        "ref": "o1"
+       },
+       {
+        "name": "string",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "module math",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "module statistics",
+      "type": "module"
+     },
+     "o2": {
+      "repr": "module string",
+      "type": "module"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "math",
+        "ref": "o0"
+       },
+       {
+        "name": "statistics",
+        "ref": "o1"
+       },
+       {
+        "name": "string",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "module math",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "module statistics",
+      "type": "module"
+     },
+     "o2": {
+      "repr": "module string",
+      "type": "module"
+     }
+    },
+    "stdout": "12 1.4142135623730951\n"
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "math",
+        "ref": "o0"
+       },
+       {
+        "name": "statistics",
+        "ref": "o1"
+       },
+       {
+        "name": "string",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "module math",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "module statistics",
+      "type": "module"
+     },
+     "o2": {
+      "repr": "module string",
+      "type": "module"
+     }
+    },
+    "stdout": "12 1.4142135623730951\n5\n"
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "math",
+        "ref": "o0"
+       },
+       {
+        "name": "statistics",
+        "ref": "o1"
+       },
+       {
+        "name": "string",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "module math",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "module statistics",
+      "type": "module"
+     },
+     "o2": {
+      "repr": "module string",
+      "type": "module"
+     }
+    },
+    "stdout": "12 1.4142135623730951\n5\nABCDE\n"
+   }
+  ]
+ }
+}

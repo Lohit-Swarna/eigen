@@ -12,6 +12,17 @@ export interface DevlogEntry {
 export const devlog: DevlogEntry[] = [
   {
     date: '2026-12-27',
+    title: 'The Python track becomes a complete course',
+    lessons: ['track/python/install-and-run', 'track/python/variables', 'track/python/numbers', 'track/python/input-output', 'track/python/conditions', 'track/python/loops', 'track/python/lists', 'track/python/tuples-and-sets', 'track/python/comprehensions', 'track/python/functions', 'track/python/arguments-and-scope', 'track/python/modules-and-packages', 'track/python/files', 'track/python/errors', 'track/python/classes', 'track/python/inheritance', 'track/python/iterators-and-generators', 'track/python/decorators-and-context-managers', 'track/python/dates-and-times', 'track/python/testing', 'track/python/type-hints-and-dataclasses', 'track/python/final-project'],
+    notes: [
+      'Twenty-four lessons in six parts plus a project: installing Python, variables, numbers and strings, through loops, collections, functions, modules, files, errors, classes, generators, decorators, dates, testing and type hints.',
+      'Every lesson traces real Python line by line, has a lab to edit and run, and ends with practice problems tested in the page. Practice can now check that code raises the right error.',
+      'The final project, an expense tracker, uses a piece from every part.',
+      'Traced values no longer show memory addresses, so snapshot checks give the same result on every machine.',
+    ],
+  },
+  {
+    date: '2026-12-27',
     title: 'Language tracks: Python, SQL, JavaScript, Rust and Go',
     lessons: ['track/python/text-cleaning', 'track/python/counting-with-dicts', 'track/sql/finding-trains', 'track/sql/joining-orders', 'track/javascript/cart-totals', 'track/javascript/waiting-for-food', 'track/rust/ownership', 'track/rust/maybe-and-errors', 'track/go/ticket-counter', 'track/go/payments'],
     notes: [

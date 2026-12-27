@@ -1,0 +1,3139 @@
+{
+ "csv": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "f",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "fields": [
+       [
+        "mode",
+        "o2"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o2": {
+      "repr": "'w'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "f",
+        "ref": "o1"
+       },
+       {
+        "name": "w",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "fields": [
+       [
+        "mode",
+        "o2"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o2": {
+      "repr": "'w'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "<_csv.writer object>",
+      "type": "writer"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "f",
+        "ref": "o1"
+       },
+       {
+        "name": "w",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "fields": [
+       [
+        "mode",
+        "o2"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o2": {
+      "repr": "'w'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "<_csv.writer object>",
+      "type": "writer"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "f",
+        "ref": "o1"
+       },
+       {
+        "name": "w",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "fields": [
+       [
+        "mode",
+        "o2"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o2": {
+      "repr": "'w'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "<_csv.writer object>",
+      "type": "writer"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "f",
+        "ref": "o1"
+       },
+       {
+        "name": "w",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 7,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "fields": [
+       [
+        "mode",
+        "o2"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o2": {
+      "repr": "'w'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "<_csv.writer object>",
+      "type": "writer"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "f",
+        "ref": "o4"
+       },
+       {
+        "name": "w",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 8,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o3": {
+      "repr": "<_csv.writer object>",
+      "type": "writer"
+     },
+     "o4": {
+      "fields": [
+       [
+        "mode",
+        "o5"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o5": {
+      "repr": "'r'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "f",
+        "ref": "o4"
+       },
+       {
+        "name": "w",
+        "ref": "o3"
+       },
+       {
+        "name": "rows",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 7,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o10": {
+      "repr": "'qty'",
+      "type": "str"
+     },
+     "o11": {
+      "repr": "'12'",
+      "type": "str"
+     },
+     "o12": {
+      "len": 2,
+      "pairs": [
+       [
+        "o8",
+        "o13"
+       ],
+       [
+        "o10",
+        "o14"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o13": {
+      "repr": "'coffee'",
+      "type": "str"
+     },
+     "o14": {
+      "repr": "'18'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "<_csv.writer object>",
+      "type": "writer"
+     },
+     "o4": {
+      "fields": [
+       [
+        "mode",
+        "o5"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o5": {
+      "repr": "'r'",
+      "type": "str"
+     },
+     "o6": {
+      "items": [
+       "o7",
+       "o12"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o7": {
+      "len": 2,
+      "pairs": [
+       [
+        "o8",
+        "o9"
+       ],
+       [
+        "o10",
+        "o11"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o8": {
+      "repr": "'item'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "'tea'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "f",
+        "ref": "o4"
+       },
+       {
+        "name": "w",
+        "ref": "o3"
+       },
+       {
+        "name": "rows",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 9,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o10": {
+      "repr": "'qty'",
+      "type": "str"
+     },
+     "o11": {
+      "repr": "'12'",
+      "type": "str"
+     },
+     "o12": {
+      "len": 2,
+      "pairs": [
+       [
+        "o8",
+        "o13"
+       ],
+       [
+        "o10",
+        "o14"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o13": {
+      "repr": "'coffee'",
+      "type": "str"
+     },
+     "o14": {
+      "repr": "'18'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "<_csv.writer object>",
+      "type": "writer"
+     },
+     "o4": {
+      "fields": [
+       [
+        "mode",
+        "o5"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o5": {
+      "repr": "'r'",
+      "type": "str"
+     },
+     "o6": {
+      "items": [
+       "o7",
+       "o12"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o7": {
+      "len": 2,
+      "pairs": [
+       [
+        "o8",
+        "o9"
+       ],
+       [
+        "o10",
+        "o11"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o8": {
+      "repr": "'item'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "'tea'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "f",
+        "ref": "o4"
+       },
+       {
+        "name": "w",
+        "ref": "o3"
+       },
+       {
+        "name": "rows",
+        "ref": "o6"
+       }
+      ]
+     },
+     {
+      "name": "<genexpr>()",
+      "names": [
+       {
+        "name": ".0",
+        "ref": "o15"
+       }
+      ]
+     }
+    ],
+    "line": 9,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o10": {
+      "repr": "'qty'",
+      "type": "str"
+     },
+     "o11": {
+      "repr": "'12'",
+      "type": "str"
+     },
+     "o12": {
+      "len": 2,
+      "pairs": [
+       [
+        "o8",
+        "o13"
+       ],
+       [
+        "o10",
+        "o14"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o13": {
+      "repr": "'coffee'",
+      "type": "str"
+     },
+     "o14": {
+      "repr": "'18'",
+      "type": "str"
+     },
+     "o15": {
+      "repr": "<list_iterator object>",
+      "type": "list_iterator"
+     },
+     "o3": {
+      "repr": "<_csv.writer object>",
+      "type": "writer"
+     },
+     "o4": {
+      "fields": [
+       [
+        "mode",
+        "o5"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o5": {
+      "repr": "'r'",
+      "type": "str"
+     },
+     "o6": {
+      "items": [
+       "o7",
+       "o12"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o7": {
+      "len": 2,
+      "pairs": [
+       [
+        "o8",
+        "o9"
+       ],
+       [
+        "o10",
+        "o11"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o8": {
+      "repr": "'item'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "'tea'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "f",
+        "ref": "o4"
+       },
+       {
+        "name": "w",
+        "ref": "o3"
+       },
+       {
+        "name": "rows",
+        "ref": "o6"
+       }
+      ]
+     },
+     {
+      "name": "<genexpr>()",
+      "names": [
+       {
+        "name": ".0",
+        "ref": "o15"
+       },
+       {
+        "name": "r",
+        "ref": "o7"
+       }
+      ]
+     }
+    ],
+    "func": "<genexpr>",
+    "line": 9,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o10": {
+      "repr": "'qty'",
+      "type": "str"
+     },
+     "o11": {
+      "repr": "'12'",
+      "type": "str"
+     },
+     "o12": {
+      "len": 2,
+      "pairs": [
+       [
+        "o8",
+        "o13"
+       ],
+       [
+        "o10",
+        "o14"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o13": {
+      "repr": "'coffee'",
+      "type": "str"
+     },
+     "o14": {
+      "repr": "'18'",
+      "type": "str"
+     },
+     "o15": {
+      "repr": "<list_iterator object>",
+      "type": "list_iterator"
+     },
+     "o3": {
+      "repr": "<_csv.writer object>",
+      "type": "writer"
+     },
+     "o4": {
+      "fields": [
+       [
+        "mode",
+        "o5"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o5": {
+      "repr": "'r'",
+      "type": "str"
+     },
+     "o6": {
+      "items": [
+       "o7",
+       "o12"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o7": {
+      "len": 2,
+      "pairs": [
+       [
+        "o8",
+        "o9"
+       ],
+       [
+        "o10",
+        "o11"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o8": {
+      "repr": "'item'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "'tea'",
+      "type": "str"
+     }
+    },
+    "returns": "12",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "f",
+        "ref": "o4"
+       },
+       {
+        "name": "w",
+        "ref": "o3"
+       },
+       {
+        "name": "rows",
+        "ref": "o6"
+       }
+      ]
+     },
+     {
+      "name": "<genexpr>()",
+      "names": [
+       {
+        "name": ".0",
+        "ref": "o15"
+       },
+       {
+        "name": "r",
+        "ref": "o7"
+       }
+      ]
+     }
+    ],
+    "line": 9,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o10": {
+      "repr": "'qty'",
+      "type": "str"
+     },
+     "o11": {
+      "repr": "'12'",
+      "type": "str"
+     },
+     "o12": {
+      "len": 2,
+      "pairs": [
+       [
+        "o8",
+        "o13"
+       ],
+       [
+        "o10",
+        "o14"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o13": {
+      "repr": "'coffee'",
+      "type": "str"
+     },
+     "o14": {
+      "repr": "'18'",
+      "type": "str"
+     },
+     "o15": {
+      "repr": "<list_iterator object>",
+      "type": "list_iterator"
+     },
+     "o3": {
+      "repr": "<_csv.writer object>",
+      "type": "writer"
+     },
+     "o4": {
+      "fields": [
+       [
+        "mode",
+        "o5"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o5": {
+      "repr": "'r'",
+      "type": "str"
+     },
+     "o6": {
+      "items": [
+       "o7",
+       "o12"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o7": {
+      "len": 2,
+      "pairs": [
+       [
+        "o8",
+        "o9"
+       ],
+       [
+        "o10",
+        "o11"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o8": {
+      "repr": "'item'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "'tea'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "f",
+        "ref": "o4"
+       },
+       {
+        "name": "w",
+        "ref": "o3"
+       },
+       {
+        "name": "rows",
+        "ref": "o6"
+       }
+      ]
+     },
+     {
+      "name": "<genexpr>()",
+      "names": [
+       {
+        "name": ".0",
+        "ref": "o15"
+       },
+       {
+        "name": "r",
+        "ref": "o12"
+       }
+      ]
+     }
+    ],
+    "func": "<genexpr>",
+    "line": 9,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o10": {
+      "repr": "'qty'",
+      "type": "str"
+     },
+     "o11": {
+      "repr": "'12'",
+      "type": "str"
+     },
+     "o12": {
+      "len": 2,
+      "pairs": [
+       [
+        "o8",
+        "o13"
+       ],
+       [
+        "o10",
+        "o14"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o13": {
+      "repr": "'coffee'",
+      "type": "str"
+     },
+     "o14": {
+      "repr": "'18'",
+      "type": "str"
+     },
+     "o15": {
+      "repr": "<list_iterator object>",
+      "type": "list_iterator"
+     },
+     "o3": {
+      "repr": "<_csv.writer object>",
+      "type": "writer"
+     },
+     "o4": {
+      "fields": [
+       [
+        "mode",
+        "o5"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o5": {
+      "repr": "'r'",
+      "type": "str"
+     },
+     "o6": {
+      "items": [
+       "o7",
+       "o12"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o7": {
+      "len": 2,
+      "pairs": [
+       [
+        "o8",
+        "o9"
+       ],
+       [
+        "o10",
+        "o11"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o8": {
+      "repr": "'item'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "'tea'",
+      "type": "str"
+     }
+    },
+    "returns": "18",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "f",
+        "ref": "o4"
+       },
+       {
+        "name": "w",
+        "ref": "o3"
+       },
+       {
+        "name": "rows",
+        "ref": "o6"
+       }
+      ]
+     },
+     {
+      "name": "<genexpr>()",
+      "names": [
+       {
+        "name": ".0",
+        "ref": "o15"
+       },
+       {
+        "name": "r",
+        "ref": "o12"
+       }
+      ]
+     }
+    ],
+    "line": 9,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o10": {
+      "repr": "'qty'",
+      "type": "str"
+     },
+     "o11": {
+      "repr": "'12'",
+      "type": "str"
+     },
+     "o12": {
+      "len": 2,
+      "pairs": [
+       [
+        "o8",
+        "o13"
+       ],
+       [
+        "o10",
+        "o14"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o13": {
+      "repr": "'coffee'",
+      "type": "str"
+     },
+     "o14": {
+      "repr": "'18'",
+      "type": "str"
+     },
+     "o15": {
+      "repr": "<list_iterator object>",
+      "type": "list_iterator"
+     },
+     "o3": {
+      "repr": "<_csv.writer object>",
+      "type": "writer"
+     },
+     "o4": {
+      "fields": [
+       [
+        "mode",
+        "o5"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o5": {
+      "repr": "'r'",
+      "type": "str"
+     },
+     "o6": {
+      "items": [
+       "o7",
+       "o12"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o7": {
+      "len": 2,
+      "pairs": [
+       [
+        "o8",
+        "o9"
+       ],
+       [
+        "o10",
+        "o11"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o8": {
+      "repr": "'item'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "'tea'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "f",
+        "ref": "o4"
+       },
+       {
+        "name": "w",
+        "ref": "o3"
+       },
+       {
+        "name": "rows",
+        "ref": "o6"
+       }
+      ]
+     },
+     {
+      "name": "<genexpr>()",
+      "names": [
+       {
+        "name": ".0",
+        "ref": "o15"
+       },
+       {
+        "name": "r",
+        "ref": "o12"
+       }
+      ]
+     }
+    ],
+    "func": "<genexpr>",
+    "line": 9,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o10": {
+      "repr": "'qty'",
+      "type": "str"
+     },
+     "o11": {
+      "repr": "'12'",
+      "type": "str"
+     },
+     "o12": {
+      "len": 2,
+      "pairs": [
+       [
+        "o8",
+        "o13"
+       ],
+       [
+        "o10",
+        "o14"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o13": {
+      "repr": "'coffee'",
+      "type": "str"
+     },
+     "o14": {
+      "repr": "'18'",
+      "type": "str"
+     },
+     "o15": {
+      "repr": "<list_iterator object>",
+      "type": "list_iterator"
+     },
+     "o3": {
+      "repr": "<_csv.writer object>",
+      "type": "writer"
+     },
+     "o4": {
+      "fields": [
+       [
+        "mode",
+        "o5"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o5": {
+      "repr": "'r'",
+      "type": "str"
+     },
+     "o6": {
+      "items": [
+       "o7",
+       "o12"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o7": {
+      "len": 2,
+      "pairs": [
+       [
+        "o8",
+        "o9"
+       ],
+       [
+        "o10",
+        "o11"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o8": {
+      "repr": "'item'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "'tea'",
+      "type": "str"
+     }
+    },
+    "returns": "None",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "f",
+        "ref": "o4"
+       },
+       {
+        "name": "w",
+        "ref": "o3"
+       },
+       {
+        "name": "rows",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o10": {
+      "repr": "'qty'",
+      "type": "str"
+     },
+     "o11": {
+      "repr": "'12'",
+      "type": "str"
+     },
+     "o12": {
+      "len": 2,
+      "pairs": [
+       [
+        "o8",
+        "o13"
+       ],
+       [
+        "o10",
+        "o14"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o13": {
+      "repr": "'coffee'",
+      "type": "str"
+     },
+     "o14": {
+      "repr": "'18'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "<_csv.writer object>",
+      "type": "writer"
+     },
+     "o4": {
+      "fields": [
+       [
+        "mode",
+        "o5"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o5": {
+      "repr": "'r'",
+      "type": "str"
+     },
+     "o6": {
+      "items": [
+       "o7",
+       "o12"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o7": {
+      "len": 2,
+      "pairs": [
+       [
+        "o8",
+        "o9"
+       ],
+       [
+        "o10",
+        "o11"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o8": {
+      "repr": "'item'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "'tea'",
+      "type": "str"
+     }
+    },
+    "stdout": "30\n"
+   }
+  ]
+ },
+ "json": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "json",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "module json",
+      "type": "module"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "json",
+        "ref": "o0"
+       },
+       {
+        "name": "settings",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "module json",
+      "type": "module"
+     },
+     "o1": {
+      "len": 2,
+      "pairs": [
+       [
+        "o2",
+        "o3"
+       ],
+       [
+        "o4",
+        "o5"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o2": {
+      "repr": "'theme'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'dark'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'font'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "14",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "json",
+        "ref": "o0"
+       },
+       {
+        "name": "settings",
+        "ref": "o1"
+       },
+       {
+        "name": "f",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "module json",
+      "type": "module"
+     },
+     "o1": {
+      "len": 2,
+      "pairs": [
+       [
+        "o2",
+        "o3"
+       ],
+       [
+        "o4",
+        "o5"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o2": {
+      "repr": "'theme'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'dark'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'font'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "14",
+      "type": "int"
+     },
+     "o6": {
+      "fields": [
+       [
+        "mode",
+        "o7"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o7": {
+      "repr": "'w'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "json",
+        "ref": "o0"
+       },
+       {
+        "name": "settings",
+        "ref": "o1"
+       },
+       {
+        "name": "f",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "module json",
+      "type": "module"
+     },
+     "o1": {
+      "len": 2,
+      "pairs": [
+       [
+        "o2",
+        "o3"
+       ],
+       [
+        "o4",
+        "o5"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o2": {
+      "repr": "'theme'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'dark'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'font'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "14",
+      "type": "int"
+     },
+     "o6": {
+      "fields": [
+       [
+        "mode",
+        "o7"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o7": {
+      "repr": "'w'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "json",
+        "ref": "o0"
+       },
+       {
+        "name": "settings",
+        "ref": "o1"
+       },
+       {
+        "name": "f",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "module json",
+      "type": "module"
+     },
+     "o1": {
+      "len": 2,
+      "pairs": [
+       [
+        "o2",
+        "o3"
+       ],
+       [
+        "o4",
+        "o5"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o2": {
+      "repr": "'theme'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'dark'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'font'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "14",
+      "type": "int"
+     },
+     "o6": {
+      "fields": [
+       [
+        "mode",
+        "o7"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o7": {
+      "repr": "'w'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "json",
+        "ref": "o0"
+       },
+       {
+        "name": "settings",
+        "ref": "o1"
+       },
+       {
+        "name": "f",
+        "ref": "o8"
+       }
+      ]
+     }
+    ],
+    "line": 7,
+    "objects": {
+     "o0": {
+      "repr": "module json",
+      "type": "module"
+     },
+     "o1": {
+      "len": 2,
+      "pairs": [
+       [
+        "o2",
+        "o3"
+       ],
+       [
+        "o4",
+        "o5"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o2": {
+      "repr": "'theme'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'dark'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'font'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "14",
+      "type": "int"
+     },
+     "o8": {
+      "fields": [
+       [
+        "mode",
+        "o9"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o9": {
+      "repr": "'r'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "json",
+        "ref": "o0"
+       },
+       {
+        "name": "settings",
+        "ref": "o1"
+       },
+       {
+        "name": "f",
+        "ref": "o8"
+       },
+       {
+        "name": "loaded",
+        "ref": "o10"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "module json",
+      "type": "module"
+     },
+     "o1": {
+      "len": 2,
+      "pairs": [
+       [
+        "o2",
+        "o3"
+       ],
+       [
+        "o4",
+        "o5"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o10": {
+      "len": 2,
+      "pairs": [
+       [
+        "o11",
+        "o12"
+       ],
+       [
+        "o13",
+        "o5"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o11": {
+      "repr": "'theme'",
+      "type": "str"
+     },
+     "o12": {
+      "repr": "'dark'",
+      "type": "str"
+     },
+     "o13": {
+      "repr": "'font'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'theme'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'dark'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'font'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "14",
+      "type": "int"
+     },
+     "o8": {
+      "fields": [
+       [
+        "mode",
+        "o9"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o9": {
+      "repr": "'r'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "json",
+        "ref": "o0"
+       },
+       {
+        "name": "settings",
+        "ref": "o1"
+       },
+       {
+        "name": "f",
+        "ref": "o8"
+       },
+       {
+        "name": "loaded",
+        "ref": "o10"
+       }
+      ]
+     }
+    ],
+    "line": 8,
+    "objects": {
+     "o0": {
+      "repr": "module json",
+      "type": "module"
+     },
+     "o1": {
+      "len": 2,
+      "pairs": [
+       [
+        "o2",
+        "o3"
+       ],
+       [
+        "o4",
+        "o5"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o10": {
+      "len": 2,
+      "pairs": [
+       [
+        "o11",
+        "o12"
+       ],
+       [
+        "o13",
+        "o5"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o11": {
+      "repr": "'theme'",
+      "type": "str"
+     },
+     "o12": {
+      "repr": "'dark'",
+      "type": "str"
+     },
+     "o13": {
+      "repr": "'font'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'theme'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'dark'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'font'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "14",
+      "type": "int"
+     },
+     "o8": {
+      "fields": [
+       [
+        "mode",
+        "o9"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o9": {
+      "repr": "'r'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "json",
+        "ref": "o0"
+       },
+       {
+        "name": "settings",
+        "ref": "o1"
+       },
+       {
+        "name": "f",
+        "ref": "o8"
+       },
+       {
+        "name": "loaded",
+        "ref": "o10"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "module json",
+      "type": "module"
+     },
+     "o1": {
+      "len": 2,
+      "pairs": [
+       [
+        "o2",
+        "o3"
+       ],
+       [
+        "o4",
+        "o5"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o10": {
+      "len": 2,
+      "pairs": [
+       [
+        "o11",
+        "o12"
+       ],
+       [
+        "o13",
+        "o5"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o11": {
+      "repr": "'theme'",
+      "type": "str"
+     },
+     "o12": {
+      "repr": "'dark'",
+      "type": "str"
+     },
+     "o13": {
+      "repr": "'font'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'theme'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'dark'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'font'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "14",
+      "type": "int"
+     },
+     "o8": {
+      "fields": [
+       [
+        "mode",
+        "o9"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o9": {
+      "repr": "'r'",
+      "type": "str"
+     }
+    },
+    "stdout": "dark True\n"
+   }
+  ]
+ },
+ "lab": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 2,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "f",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "fields": [
+       [
+        "mode",
+        "o1"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o1": {
+      "repr": "'a'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "f",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "fields": [
+       [
+        "mode",
+        "o1"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o1": {
+      "repr": "'a'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "f",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "fields": [
+       [
+        "mode",
+        "o1"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o1": {
+      "repr": "'a'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "f",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o2": {
+      "fields": [
+       [
+        "mode",
+        "o3"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o3": {
+      "repr": "'r'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "f",
+        "ref": "o2"
+       },
+       {
+        "name": "number",
+        "ref": "o4"
+       },
+       {
+        "name": "line",
+        "ref": "o5"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o2": {
+      "fields": [
+       [
+        "mode",
+        "o3"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o3": {
+      "repr": "'r'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "1",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "'27 Dec: learned files in Pyt...",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "f",
+        "ref": "o2"
+       },
+       {
+        "name": "number",
+        "ref": "o4"
+       },
+       {
+        "name": "line",
+        "ref": "o5"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o2": {
+      "fields": [
+       [
+        "mode",
+        "o3"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o3": {
+      "repr": "'r'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "1",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "'27 Dec: learned files in Pyt...",
+      "type": "str"
+     }
+    },
+    "stdout": "1 27 Dec: learned files in Python\n"
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "f",
+        "ref": "o2"
+       },
+       {
+        "name": "number",
+        "ref": "o4"
+       },
+       {
+        "name": "line",
+        "ref": "o5"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o2": {
+      "fields": [
+       [
+        "mode",
+        "o3"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o3": {
+      "repr": "'r'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "1",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "'27 Dec: learned files in Pyt...",
+      "type": "str"
+     }
+    },
+    "stdout": "1 27 Dec: learned files in Python\n"
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "f",
+        "ref": "o2"
+       },
+       {
+        "name": "number",
+        "ref": "o4"
+       },
+       {
+        "name": "line",
+        "ref": "o5"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o2": {
+      "fields": [
+       [
+        "mode",
+        "o3"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o3": {
+      "repr": "'r'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "1",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "'27 Dec: learned files in Pyt...",
+      "type": "str"
+     }
+    },
+    "stdout": "1 27 Dec: learned files in Python\n"
+   }
+  ]
+ },
+ "read": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "f",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "fields": [
+       [
+        "mode",
+        "o1"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o1": {
+      "repr": "'w'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "f",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 1,
+    "objects": {
+     "o0": {
+      "fields": [
+       [
+        "mode",
+        "o1"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o1": {
+      "repr": "'w'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "f",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "fields": [
+       [
+        "mode",
+        "o1"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o1": {
+      "repr": "'w'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "f",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o2": {
+      "fields": [
+       [
+        "mode",
+        "o3"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o3": {
+      "repr": "'r'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "line",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o4": {
+      "repr": "'Buy milk\\n'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "line",
+        "ref": "o5"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o5": {
+      "repr": "'Pay rent\\n'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "line",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o6": {
+      "repr": "'Call home\\n'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "f",
+        "ref": "o2"
+       },
+       {
+        "name": "lines",
+        "ref": "o7"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o10": {
+      "repr": "'Call home'",
+      "type": "str"
+     },
+     "o2": {
+      "fields": [
+       [
+        "mode",
+        "o3"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o3": {
+      "repr": "'r'",
+      "type": "str"
+     },
+     "o7": {
+      "items": [
+       "o8",
+       "o9",
+       "o10"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o8": {
+      "repr": "'Buy milk'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "'Pay rent'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "f",
+        "ref": "o2"
+       },
+       {
+        "name": "lines",
+        "ref": "o7"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o10": {
+      "repr": "'Call home'",
+      "type": "str"
+     },
+     "o2": {
+      "fields": [
+       [
+        "mode",
+        "o3"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o3": {
+      "repr": "'r'",
+      "type": "str"
+     },
+     "o7": {
+      "items": [
+       "o8",
+       "o9",
+       "o10"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o8": {
+      "repr": "'Buy milk'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "'Pay rent'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "f",
+        "ref": "o2"
+       },
+       {
+        "name": "lines",
+        "ref": "o7"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o10": {
+      "repr": "'Call home'",
+      "type": "str"
+     },
+     "o2": {
+      "fields": [
+       [
+        "mode",
+        "o3"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o3": {
+      "repr": "'r'",
+      "type": "str"
+     },
+     "o7": {
+      "items": [
+       "o8",
+       "o9",
+       "o10"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o8": {
+      "repr": "'Buy milk'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "'Pay rent'",
+      "type": "str"
+     }
+    },
+    "stdout": "['Buy milk', 'Pay rent', 'Call home']\n"
+   }
+  ]
+ },
+ "write": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "f",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "fields": [
+       [
+        "mode",
+        "o1"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o1": {
+      "repr": "'w'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "f",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "fields": [
+       [
+        "mode",
+        "o1"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o1": {
+      "repr": "'w'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "f",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 1,
+    "objects": {
+     "o0": {
+      "fields": [
+       [
+        "mode",
+        "o1"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o1": {
+      "repr": "'w'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "f",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "fields": [
+       [
+        "mode",
+        "o1"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o1": {
+      "repr": "'w'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "f",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o2": {
+      "fields": [
+       [
+        "mode",
+        "o3"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o3": {
+      "repr": "'a'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "f",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o2": {
+      "fields": [
+       [
+        "mode",
+        "o3"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o3": {
+      "repr": "'a'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "f",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o2": {
+      "fields": [
+       [
+        "mode",
+        "o3"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o3": {
+      "repr": "'a'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "f",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o2": {
+      "fields": [
+       [
+        "mode",
+        "o3"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o3": {
+      "repr": "'a'",
+      "type": "str"
+     }
+    },
+    "stdout": "saved\n"
+   }
+  ]
+ }
+}

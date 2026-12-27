@@ -39,10 +39,11 @@ export function TrackIndex() {
         <section className="section">
           <ol className="toc track-toc">
             {t.lessons.map((l, i) => {
+              const head = l.part && l.part !== t.lessons[i - 1]?.part ? l.part : null
               const r = rec[recordId(t.id, l.id)]
               const solved = Object.entries(practice).filter(([k, v]) => v && k.startsWith(recordId(t.id, l.id) + ':')).length
               return (
-                <li key={l.id}>
+                <li key={l.id} className={head ? 'with-part' : undefined} data-part={head ?? undefined}>
                   <span className="n">{String(i + 1).padStart(2, '0')}</span>
                   <span className="t">
                     <Link to={`/track/${t.id}/${l.id}`}>{l.title}</Link>

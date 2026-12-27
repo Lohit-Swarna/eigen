@@ -1,0 +1,7 @@
+{
+ "crash": "prices = [\"120\", \"45\", \"n/a\", \"80\"]\ntotal = 0\nfor p in prices:\n    total = total + int(p)\nprint(total)\n",
+ "try": "prices = [\"120\", \"45\", \"n/a\", \"80\"]\ntotal = 0\nbad = []\nfor p in prices:\n    try:\n        total = total + int(p)\n    except ValueError:\n        bad.append(p)\nprint(total, bad)\n",
+ "kinds": "def safe_divide(a, b):\n    try:\n        return a / b\n    except ZeroDivisionError:\n        return None\n    except TypeError:\n        return \"numbers only\"\n\nprint(safe_divide(10, 4), safe_divide(1, 0), safe_divide(\"1\", 2))\n",
+ "raise": "def withdraw(balance, amount):\n    if amount > balance:\n        raise ValueError(\"insufficient balance\")\n    return balance - amount\n\ntry:\n    left = withdraw(500, 800)\nexcept ValueError as e:\n    left = None\n    message = str(e)\nprint(left, message)\n",
+ "lab": "# Ask until the answer is a number (with typed answers written in).\nanswers = [\"twenty\", \"\", \"21\"]\nfor text in answers:\n    try:\n        age = int(text)\n        break\n    except ValueError:\n        print(\"not a number:\", repr(text))\nprint(\"age is\", age)\n"
+}

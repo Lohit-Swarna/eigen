@@ -1,0 +1,6 @@
+{
+ "date": "from datetime import date\n\nexam = date(2027, 3, 15)\ntoday = date(2026, 12, 27)\nleft = exam - today\nprint(left.days, exam.strftime(\"%A, %d %B %Y\"))\n",
+ "add": "from datetime import date, timedelta\n\nborrowed = date(2026, 12, 27)\ndue = borrowed + timedelta(days=14)\nprint(due, due.weekday())\n",
+ "parse": "from datetime import datetime\n\ntext = \"27/12/2026 18:45\"\nwhen = datetime.strptime(text, \"%d/%m/%Y %H:%M\")\nlater = when.replace(hour=21)\nprint(when.hour, later.strftime(\"%I:%M %p\"))\n",
+ "lab": "# How old is someone, in years and days?\nfrom datetime import date\n\nborn = date(2005, 8, 15)\ntoday = date(2026, 12, 27)\nyears = today.year - born.year - ((today.month, today.day) < (born.month, born.day))\nprint(years, \"years,\", (today - born).days, \"days\")\n"
+}

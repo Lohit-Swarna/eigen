@@ -1,0 +1,7 @@
+{
+ "ops": "a = 17\nb = 5\nprint(a + b, a - b, a * b)\nprint(a / b, a // b, a % b)\nprint(2 ** 10)\n",
+ "float": "x = 0.1 + 0.2\nprint(x)\nprint(x == 0.3)\nprint(round(x, 2) == 0.3)\nprint(abs(x - 0.3) < 1e-9)\n",
+ "convert": "price_text = \"249\"\nprice = int(price_text)\nwith_gst = price * 1.18\nprint(with_gst, round(with_gst), int(with_gst))\n",
+ "bill": "total = 1840\npeople = 3\ntip = total * 10 / 100\neach = (total + tip) / people\nprint(round(each, 2))\n",
+ "lab": "# Minutes to hours and minutes, the way a train app shows a journey.\nminutes = 437\nhours = minutes // 60\nleft = minutes % 60\nprint(hours, \"h\", left, \"min\")\n"
+}

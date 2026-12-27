@@ -1,0 +1,3997 @@
+{
+ "expr": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "squares",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "<generator object <genexpr>>",
+      "type": "generator"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "squares",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "<genexpr>()",
+      "names": [
+       {
+        "name": ".0",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 1,
+    "objects": {
+     "o0": {
+      "repr": "<generator object <genexpr>>",
+      "type": "generator"
+     },
+     "o1": {
+      "repr": "<range_iterator object>",
+      "type": "range_iterator"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "squares",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "<genexpr>()",
+      "names": [
+       {
+        "name": ".0",
+        "ref": "o1"
+       },
+       {
+        "name": "n",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "func": "<genexpr>",
+    "line": 1,
+    "objects": {
+     "o0": {
+      "repr": "<generator object <genexpr>>",
+      "type": "generator"
+     },
+     "o1": {
+      "repr": "<range_iterator object>",
+      "type": "range_iterator"
+     },
+     "o2": {
+      "repr": "1",
+      "type": "int"
+     }
+    },
+    "returns": "1",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "squares",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "<genexpr>()",
+      "names": [
+       {
+        "name": ".0",
+        "ref": "o1"
+       },
+       {
+        "name": "n",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 1,
+    "objects": {
+     "o0": {
+      "repr": "<generator object <genexpr>>",
+      "type": "generator"
+     },
+     "o1": {
+      "repr": "<range_iterator object>",
+      "type": "range_iterator"
+     },
+     "o2": {
+      "repr": "1",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "squares",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "<genexpr>()",
+      "names": [
+       {
+        "name": ".0",
+        "ref": "o1"
+       },
+       {
+        "name": "n",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "func": "<genexpr>",
+    "line": 1,
+    "objects": {
+     "o0": {
+      "repr": "<generator object <genexpr>>",
+      "type": "generator"
+     },
+     "o1": {
+      "repr": "<range_iterator object>",
+      "type": "range_iterator"
+     },
+     "o3": {
+      "repr": "2",
+      "type": "int"
+     }
+    },
+    "returns": "4",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "squares",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "<genexpr>()",
+      "names": [
+       {
+        "name": ".0",
+        "ref": "o1"
+       },
+       {
+        "name": "n",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 1,
+    "objects": {
+     "o0": {
+      "repr": "<generator object <genexpr>>",
+      "type": "generator"
+     },
+     "o1": {
+      "repr": "<range_iterator object>",
+      "type": "range_iterator"
+     },
+     "o3": {
+      "repr": "2",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "squares",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "<genexpr>()",
+      "names": [
+       {
+        "name": ".0",
+        "ref": "o1"
+       },
+       {
+        "name": "n",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "func": "<genexpr>",
+    "line": 1,
+    "objects": {
+     "o0": {
+      "repr": "<generator object <genexpr>>",
+      "type": "generator"
+     },
+     "o1": {
+      "repr": "<range_iterator object>",
+      "type": "range_iterator"
+     },
+     "o4": {
+      "repr": "3",
+      "type": "int"
+     }
+    },
+    "returns": "9",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "squares",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "<genexpr>()",
+      "names": [
+       {
+        "name": ".0",
+        "ref": "o1"
+       },
+       {
+        "name": "n",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 1,
+    "objects": {
+     "o0": {
+      "repr": "<generator object <genexpr>>",
+      "type": "generator"
+     },
+     "o1": {
+      "repr": "<range_iterator object>",
+      "type": "range_iterator"
+     },
+     "o4": {
+      "repr": "3",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "squares",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "<genexpr>()",
+      "names": [
+       {
+        "name": ".0",
+        "ref": "o1"
+       },
+       {
+        "name": "n",
+        "ref": "o5"
+       }
+      ]
+     }
+    ],
+    "func": "<genexpr>",
+    "line": 1,
+    "objects": {
+     "o0": {
+      "repr": "<generator object <genexpr>>",
+      "type": "generator"
+     },
+     "o1": {
+      "repr": "<range_iterator object>",
+      "type": "range_iterator"
+     },
+     "o5": {
+      "repr": "4",
+      "type": "int"
+     }
+    },
+    "returns": "16",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "squares",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "<genexpr>()",
+      "names": [
+       {
+        "name": ".0",
+        "ref": "o1"
+       },
+       {
+        "name": "n",
+        "ref": "o5"
+       }
+      ]
+     }
+    ],
+    "line": 1,
+    "objects": {
+     "o0": {
+      "repr": "<generator object <genexpr>>",
+      "type": "generator"
+     },
+     "o1": {
+      "repr": "<range_iterator object>",
+      "type": "range_iterator"
+     },
+     "o5": {
+      "repr": "4",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "squares",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "<genexpr>()",
+      "names": [
+       {
+        "name": ".0",
+        "ref": "o1"
+       },
+       {
+        "name": "n",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "func": "<genexpr>",
+    "line": 1,
+    "objects": {
+     "o0": {
+      "repr": "<generator object <genexpr>>",
+      "type": "generator"
+     },
+     "o1": {
+      "repr": "<range_iterator object>",
+      "type": "range_iterator"
+     },
+     "o6": {
+      "repr": "5",
+      "type": "int"
+     }
+    },
+    "returns": "25",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "squares",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "<genexpr>()",
+      "names": [
+       {
+        "name": ".0",
+        "ref": "o1"
+       },
+       {
+        "name": "n",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 1,
+    "objects": {
+     "o0": {
+      "repr": "<generator object <genexpr>>",
+      "type": "generator"
+     },
+     "o1": {
+      "repr": "<range_iterator object>",
+      "type": "range_iterator"
+     },
+     "o6": {
+      "repr": "5",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "squares",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "<genexpr>()",
+      "names": [
+       {
+        "name": ".0",
+        "ref": "o1"
+       },
+       {
+        "name": "n",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "func": "<genexpr>",
+    "line": 1,
+    "objects": {
+     "o0": {
+      "repr": "<generator object <genexpr>>",
+      "type": "generator"
+     },
+     "o1": {
+      "repr": "<range_iterator object>",
+      "type": "range_iterator"
+     },
+     "o6": {
+      "repr": "5",
+      "type": "int"
+     }
+    },
+    "returns": "None",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "squares",
+        "ref": "o0"
+       },
+       {
+        "name": "total",
+        "ref": "o7"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "<generator object <genexpr>>",
+      "type": "generator"
+     },
+     "o7": {
+      "repr": "55",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "squares",
+        "ref": "o0"
+       },
+       {
+        "name": "total",
+        "ref": "o7"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "<generator object <genexpr>>",
+      "type": "generator"
+     },
+     "o7": {
+      "repr": "55",
+      "type": "int"
+     }
+    },
+    "stdout": "55\n"
+   }
+  ]
+ },
+ "gen": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "tokens",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 7,
+    "objects": {
+     "o0": {
+      "repr": "function tokens()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "tokens",
+        "ref": "o0"
+       },
+       {
+        "name": "machine",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 8,
+    "objects": {
+     "o0": {
+      "repr": "function tokens()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "<generator object tokens>",
+      "type": "generator"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "tokens",
+        "ref": "o0"
+       },
+       {
+        "name": "machine",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "tokens()",
+      "names": [
+       {
+        "name": "start",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "function tokens()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "<generator object tokens>",
+      "type": "generator"
+     },
+     "o2": {
+      "repr": "7",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "tokens",
+        "ref": "o0"
+       },
+       {
+        "name": "machine",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "tokens()",
+      "names": [
+       {
+        "name": "start",
+        "ref": "o2"
+       },
+       {
+        "name": "n",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "function tokens()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "<generator object tokens>",
+      "type": "generator"
+     },
+     "o2": {
+      "repr": "7",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "tokens",
+        "ref": "o0"
+       },
+       {
+        "name": "machine",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "tokens()",
+      "names": [
+       {
+        "name": "start",
+        "ref": "o2"
+       },
+       {
+        "name": "n",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "function tokens()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "<generator object tokens>",
+      "type": "generator"
+     },
+     "o2": {
+      "repr": "7",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "tokens",
+        "ref": "o0"
+       },
+       {
+        "name": "machine",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "tokens()",
+      "names": [
+       {
+        "name": "start",
+        "ref": "o2"
+       },
+       {
+        "name": "n",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "func": "tokens",
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "function tokens()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "<generator object tokens>",
+      "type": "generator"
+     },
+     "o2": {
+      "repr": "7",
+      "type": "int"
+     }
+    },
+    "returns": "'A007'",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "tokens",
+        "ref": "o0"
+       },
+       {
+        "name": "machine",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "tokens()",
+      "names": [
+       {
+        "name": "start",
+        "ref": "o2"
+       },
+       {
+        "name": "n",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "function tokens()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "<generator object tokens>",
+      "type": "generator"
+     },
+     "o2": {
+      "repr": "7",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "tokens",
+        "ref": "o0"
+       },
+       {
+        "name": "machine",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "tokens()",
+      "names": [
+       {
+        "name": "start",
+        "ref": "o2"
+       },
+       {
+        "name": "n",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "function tokens()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "<generator object tokens>",
+      "type": "generator"
+     },
+     "o2": {
+      "repr": "7",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "8",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "tokens",
+        "ref": "o0"
+       },
+       {
+        "name": "machine",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "tokens()",
+      "names": [
+       {
+        "name": "start",
+        "ref": "o2"
+       },
+       {
+        "name": "n",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "function tokens()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "<generator object tokens>",
+      "type": "generator"
+     },
+     "o2": {
+      "repr": "7",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "8",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "tokens",
+        "ref": "o0"
+       },
+       {
+        "name": "machine",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "tokens()",
+      "names": [
+       {
+        "name": "start",
+        "ref": "o2"
+       },
+       {
+        "name": "n",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "func": "tokens",
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "function tokens()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "<generator object tokens>",
+      "type": "generator"
+     },
+     "o2": {
+      "repr": "7",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "8",
+      "type": "int"
+     }
+    },
+    "returns": "'A008'",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "tokens",
+        "ref": "o0"
+       },
+       {
+        "name": "machine",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "tokens()",
+      "names": [
+       {
+        "name": "start",
+        "ref": "o2"
+       },
+       {
+        "name": "n",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "function tokens()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "<generator object tokens>",
+      "type": "generator"
+     },
+     "o2": {
+      "repr": "7",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "8",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "tokens",
+        "ref": "o0"
+       },
+       {
+        "name": "machine",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "tokens()",
+      "names": [
+       {
+        "name": "start",
+        "ref": "o2"
+       },
+       {
+        "name": "n",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "function tokens()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "<generator object tokens>",
+      "type": "generator"
+     },
+     "o2": {
+      "repr": "7",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "9",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "tokens",
+        "ref": "o0"
+       },
+       {
+        "name": "machine",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "tokens()",
+      "names": [
+       {
+        "name": "start",
+        "ref": "o2"
+       },
+       {
+        "name": "n",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "function tokens()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "<generator object tokens>",
+      "type": "generator"
+     },
+     "o2": {
+      "repr": "7",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "9",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "tokens",
+        "ref": "o0"
+       },
+       {
+        "name": "machine",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "tokens()",
+      "names": [
+       {
+        "name": "start",
+        "ref": "o2"
+       },
+       {
+        "name": "n",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "func": "tokens",
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "function tokens()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "<generator object tokens>",
+      "type": "generator"
+     },
+     "o2": {
+      "repr": "7",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "9",
+      "type": "int"
+     }
+    },
+    "returns": "'A009'",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "tokens",
+        "ref": "o0"
+       },
+       {
+        "name": "machine",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "function tokens()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "<generator object tokens>",
+      "type": "generator"
+     }
+    },
+    "stdout": "A007 A008 A009\n"
+   }
+  ]
+ },
+ "iter": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "queue",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'Ravi'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "queue",
+        "ref": "o0"
+       },
+       {
+        "name": "it",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "<list_iterator object>",
+      "type": "list_iterator"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "queue",
+        "ref": "o0"
+       },
+       {
+        "name": "it",
+        "ref": "o3"
+       },
+       {
+        "name": "first",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "<list_iterator object>",
+      "type": "list_iterator"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "queue",
+        "ref": "o0"
+       },
+       {
+        "name": "it",
+        "ref": "o3"
+       },
+       {
+        "name": "first",
+        "ref": "o1"
+       },
+       {
+        "name": "second",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "<list_iterator object>",
+      "type": "list_iterator"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "queue",
+        "ref": "o0"
+       },
+       {
+        "name": "it",
+        "ref": "o3"
+       },
+       {
+        "name": "first",
+        "ref": "o1"
+       },
+       {
+        "name": "second",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "<list_iterator object>",
+      "type": "list_iterator"
+     }
+    },
+    "stdout": "Asha Ravi\n"
+   }
+  ]
+ },
+ "lab": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 2,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "log",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "'ok\\nok\\nERROR disk\\nok\\nERRO...",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "log",
+        "ref": "o0"
+       },
+       {
+        "name": "errors",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 9,
+    "objects": {
+     "o0": {
+      "repr": "'ok\\nok\\nERROR disk\\nok\\nERRO...",
+      "type": "str"
+     },
+     "o1": {
+      "repr": "function errors()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "log",
+        "ref": "o0"
+       },
+       {
+        "name": "errors",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "errors()",
+      "names": [
+       {
+        "name": "text",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "'ok\\nok\\nERROR disk\\nok\\nERRO...",
+      "type": "str"
+     },
+     "o1": {
+      "repr": "function errors()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "log",
+        "ref": "o0"
+       },
+       {
+        "name": "errors",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "errors()",
+      "names": [
+       {
+        "name": "text",
+        "ref": "o0"
+       },
+       {
+        "name": "line",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "'ok\\nok\\nERROR disk\\nok\\nERRO...",
+      "type": "str"
+     },
+     "o1": {
+      "repr": "function errors()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "'ok'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "log",
+        "ref": "o0"
+       },
+       {
+        "name": "errors",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "errors()",
+      "names": [
+       {
+        "name": "text",
+        "ref": "o0"
+       },
+       {
+        "name": "line",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "'ok\\nok\\nERROR disk\\nok\\nERRO...",
+      "type": "str"
+     },
+     "o1": {
+      "repr": "function errors()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "'ok'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "log",
+        "ref": "o0"
+       },
+       {
+        "name": "errors",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "errors()",
+      "names": [
+       {
+        "name": "text",
+        "ref": "o0"
+       },
+       {
+        "name": "line",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "'ok\\nok\\nERROR disk\\nok\\nERRO...",
+      "type": "str"
+     },
+     "o1": {
+      "repr": "function errors()",
+      "type": "function"
+     },
+     "o3": {
+      "repr": "'ok'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "log",
+        "ref": "o0"
+       },
+       {
+        "name": "errors",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "errors()",
+      "names": [
+       {
+        "name": "text",
+        "ref": "o0"
+       },
+       {
+        "name": "line",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "'ok\\nok\\nERROR disk\\nok\\nERRO...",
+      "type": "str"
+     },
+     "o1": {
+      "repr": "function errors()",
+      "type": "function"
+     },
+     "o3": {
+      "repr": "'ok'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "log",
+        "ref": "o0"
+       },
+       {
+        "name": "errors",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "errors()",
+      "names": [
+       {
+        "name": "text",
+        "ref": "o0"
+       },
+       {
+        "name": "line",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "'ok\\nok\\nERROR disk\\nok\\nERRO...",
+      "type": "str"
+     },
+     "o1": {
+      "repr": "function errors()",
+      "type": "function"
+     },
+     "o4": {
+      "repr": "'ERROR disk'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "log",
+        "ref": "o0"
+       },
+       {
+        "name": "errors",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "errors()",
+      "names": [
+       {
+        "name": "text",
+        "ref": "o0"
+       },
+       {
+        "name": "line",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 7,
+    "objects": {
+     "o0": {
+      "repr": "'ok\\nok\\nERROR disk\\nok\\nERRO...",
+      "type": "str"
+     },
+     "o1": {
+      "repr": "function errors()",
+      "type": "function"
+     },
+     "o4": {
+      "repr": "'ERROR disk'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "log",
+        "ref": "o0"
+       },
+       {
+        "name": "errors",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "errors()",
+      "names": [
+       {
+        "name": "text",
+        "ref": "o0"
+       },
+       {
+        "name": "line",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "func": "errors",
+    "line": 7,
+    "objects": {
+     "o0": {
+      "repr": "'ok\\nok\\nERROR disk\\nok\\nERRO...",
+      "type": "str"
+     },
+     "o1": {
+      "repr": "function errors()",
+      "type": "function"
+     },
+     "o4": {
+      "repr": "'ERROR disk'",
+      "type": "str"
+     }
+    },
+    "returns": "'disk'",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "log",
+        "ref": "o0"
+       },
+       {
+        "name": "errors",
+        "ref": "o1"
+       },
+       {
+        "name": "e",
+        "ref": "o5"
+       }
+      ]
+     }
+    ],
+    "line": 10,
+    "objects": {
+     "o0": {
+      "repr": "'ok\\nok\\nERROR disk\\nok\\nERRO...",
+      "type": "str"
+     },
+     "o1": {
+      "repr": "function errors()",
+      "type": "function"
+     },
+     "o5": {
+      "repr": "'disk'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "log",
+        "ref": "o0"
+       },
+       {
+        "name": "errors",
+        "ref": "o1"
+       },
+       {
+        "name": "e",
+        "ref": "o5"
+       }
+      ]
+     }
+    ],
+    "line": 9,
+    "objects": {
+     "o0": {
+      "repr": "'ok\\nok\\nERROR disk\\nok\\nERRO...",
+      "type": "str"
+     },
+     "o1": {
+      "repr": "function errors()",
+      "type": "function"
+     },
+     "o5": {
+      "repr": "'disk'",
+      "type": "str"
+     }
+    },
+    "stdout": "problem: disk\n"
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "log",
+        "ref": "o0"
+       },
+       {
+        "name": "errors",
+        "ref": "o1"
+       },
+       {
+        "name": "e",
+        "ref": "o5"
+       }
+      ]
+     },
+     {
+      "name": "errors()",
+      "names": [
+       {
+        "name": "text",
+        "ref": "o0"
+       },
+       {
+        "name": "line",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "'ok\\nok\\nERROR disk\\nok\\nERRO...",
+      "type": "str"
+     },
+     "o1": {
+      "repr": "function errors()",
+      "type": "function"
+     },
+     "o4": {
+      "repr": "'ERROR disk'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "'disk'",
+      "type": "str"
+     }
+    },
+    "stdout": "problem: disk\n"
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "log",
+        "ref": "o0"
+       },
+       {
+        "name": "errors",
+        "ref": "o1"
+       },
+       {
+        "name": "e",
+        "ref": "o5"
+       }
+      ]
+     },
+     {
+      "name": "errors()",
+      "names": [
+       {
+        "name": "text",
+        "ref": "o0"
+       },
+       {
+        "name": "line",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "'ok\\nok\\nERROR disk\\nok\\nERRO...",
+      "type": "str"
+     },
+     "o1": {
+      "repr": "function errors()",
+      "type": "function"
+     },
+     "o5": {
+      "repr": "'disk'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "'ok'",
+      "type": "str"
+     }
+    },
+    "stdout": "problem: disk\n"
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "log",
+        "ref": "o0"
+       },
+       {
+        "name": "errors",
+        "ref": "o1"
+       },
+       {
+        "name": "e",
+        "ref": "o5"
+       }
+      ]
+     },
+     {
+      "name": "errors()",
+      "names": [
+       {
+        "name": "text",
+        "ref": "o0"
+       },
+       {
+        "name": "line",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "'ok\\nok\\nERROR disk\\nok\\nERRO...",
+      "type": "str"
+     },
+     "o1": {
+      "repr": "function errors()",
+      "type": "function"
+     },
+     "o5": {
+      "repr": "'disk'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "'ok'",
+      "type": "str"
+     }
+    },
+    "stdout": "problem: disk\n"
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "log",
+        "ref": "o0"
+       },
+       {
+        "name": "errors",
+        "ref": "o1"
+       },
+       {
+        "name": "e",
+        "ref": "o5"
+       }
+      ]
+     },
+     {
+      "name": "errors()",
+      "names": [
+       {
+        "name": "text",
+        "ref": "o0"
+       },
+       {
+        "name": "line",
+        "ref": "o7"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "'ok\\nok\\nERROR disk\\nok\\nERRO...",
+      "type": "str"
+     },
+     "o1": {
+      "repr": "function errors()",
+      "type": "function"
+     },
+     "o5": {
+      "repr": "'disk'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "'ERROR net'",
+      "type": "str"
+     }
+    },
+    "stdout": "problem: disk\n"
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "log",
+        "ref": "o0"
+       },
+       {
+        "name": "errors",
+        "ref": "o1"
+       },
+       {
+        "name": "e",
+        "ref": "o5"
+       }
+      ]
+     },
+     {
+      "name": "errors()",
+      "names": [
+       {
+        "name": "text",
+        "ref": "o0"
+       },
+       {
+        "name": "line",
+        "ref": "o7"
+       }
+      ]
+     }
+    ],
+    "line": 7,
+    "objects": {
+     "o0": {
+      "repr": "'ok\\nok\\nERROR disk\\nok\\nERRO...",
+      "type": "str"
+     },
+     "o1": {
+      "repr": "function errors()",
+      "type": "function"
+     },
+     "o5": {
+      "repr": "'disk'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "'ERROR net'",
+      "type": "str"
+     }
+    },
+    "stdout": "problem: disk\n"
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "log",
+        "ref": "o0"
+       },
+       {
+        "name": "errors",
+        "ref": "o1"
+       },
+       {
+        "name": "e",
+        "ref": "o5"
+       }
+      ]
+     },
+     {
+      "name": "errors()",
+      "names": [
+       {
+        "name": "text",
+        "ref": "o0"
+       },
+       {
+        "name": "line",
+        "ref": "o7"
+       }
+      ]
+     }
+    ],
+    "func": "errors",
+    "line": 7,
+    "objects": {
+     "o0": {
+      "repr": "'ok\\nok\\nERROR disk\\nok\\nERRO...",
+      "type": "str"
+     },
+     "o1": {
+      "repr": "function errors()",
+      "type": "function"
+     },
+     "o5": {
+      "repr": "'disk'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "'ERROR net'",
+      "type": "str"
+     }
+    },
+    "returns": "'net'",
+    "stdout": "problem: disk\n"
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "log",
+        "ref": "o0"
+       },
+       {
+        "name": "errors",
+        "ref": "o1"
+       },
+       {
+        "name": "e",
+        "ref": "o8"
+       }
+      ]
+     }
+    ],
+    "line": 10,
+    "objects": {
+     "o0": {
+      "repr": "'ok\\nok\\nERROR disk\\nok\\nERRO...",
+      "type": "str"
+     },
+     "o1": {
+      "repr": "function errors()",
+      "type": "function"
+     },
+     "o8": {
+      "repr": "'net'",
+      "type": "str"
+     }
+    },
+    "stdout": "problem: disk\n"
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "log",
+        "ref": "o0"
+       },
+       {
+        "name": "errors",
+        "ref": "o1"
+       },
+       {
+        "name": "e",
+        "ref": "o8"
+       }
+      ]
+     }
+    ],
+    "line": 9,
+    "objects": {
+     "o0": {
+      "repr": "'ok\\nok\\nERROR disk\\nok\\nERRO...",
+      "type": "str"
+     },
+     "o1": {
+      "repr": "function errors()",
+      "type": "function"
+     },
+     "o8": {
+      "repr": "'net'",
+      "type": "str"
+     }
+    },
+    "stdout": "problem: disk\nproblem: net\n"
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "log",
+        "ref": "o0"
+       },
+       {
+        "name": "errors",
+        "ref": "o1"
+       },
+       {
+        "name": "e",
+        "ref": "o8"
+       }
+      ]
+     },
+     {
+      "name": "errors()",
+      "names": [
+       {
+        "name": "text",
+        "ref": "o0"
+       },
+       {
+        "name": "line",
+        "ref": "o7"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "'ok\\nok\\nERROR disk\\nok\\nERRO...",
+      "type": "str"
+     },
+     "o1": {
+      "repr": "function errors()",
+      "type": "function"
+     },
+     "o7": {
+      "repr": "'ERROR net'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'net'",
+      "type": "str"
+     }
+    },
+    "stdout": "problem: disk\nproblem: net\n"
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "log",
+        "ref": "o0"
+       },
+       {
+        "name": "errors",
+        "ref": "o1"
+       },
+       {
+        "name": "e",
+        "ref": "o8"
+       }
+      ]
+     },
+     {
+      "name": "errors()",
+      "names": [
+       {
+        "name": "text",
+        "ref": "o0"
+       },
+       {
+        "name": "line",
+        "ref": "o9"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "'ok\\nok\\nERROR disk\\nok\\nERRO...",
+      "type": "str"
+     },
+     "o1": {
+      "repr": "function errors()",
+      "type": "function"
+     },
+     "o8": {
+      "repr": "'net'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "'ok'",
+      "type": "str"
+     }
+    },
+    "stdout": "problem: disk\nproblem: net\n"
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "log",
+        "ref": "o0"
+       },
+       {
+        "name": "errors",
+        "ref": "o1"
+       },
+       {
+        "name": "e",
+        "ref": "o8"
+       }
+      ]
+     },
+     {
+      "name": "errors()",
+      "names": [
+       {
+        "name": "text",
+        "ref": "o0"
+       },
+       {
+        "name": "line",
+        "ref": "o9"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "'ok\\nok\\nERROR disk\\nok\\nERRO...",
+      "type": "str"
+     },
+     "o1": {
+      "repr": "function errors()",
+      "type": "function"
+     },
+     "o8": {
+      "repr": "'net'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "'ok'",
+      "type": "str"
+     }
+    },
+    "stdout": "problem: disk\nproblem: net\n"
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "log",
+        "ref": "o0"
+       },
+       {
+        "name": "errors",
+        "ref": "o1"
+       },
+       {
+        "name": "e",
+        "ref": "o8"
+       }
+      ]
+     },
+     {
+      "name": "errors()",
+      "names": [
+       {
+        "name": "text",
+        "ref": "o0"
+       },
+       {
+        "name": "line",
+        "ref": "o9"
+       }
+      ]
+     }
+    ],
+    "func": "errors",
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "'ok\\nok\\nERROR disk\\nok\\nERRO...",
+      "type": "str"
+     },
+     "o1": {
+      "repr": "function errors()",
+      "type": "function"
+     },
+     "o8": {
+      "repr": "'net'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "'ok'",
+      "type": "str"
+     }
+    },
+    "returns": "None",
+    "stdout": "problem: disk\nproblem: net\n"
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "log",
+        "ref": "o0"
+       },
+       {
+        "name": "errors",
+        "ref": "o1"
+       },
+       {
+        "name": "e",
+        "ref": "o8"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "'ok\\nok\\nERROR disk\\nok\\nERRO...",
+      "type": "str"
+     },
+     "o1": {
+      "repr": "function errors()",
+      "type": "function"
+     },
+     "o8": {
+      "repr": "'net'",
+      "type": "str"
+     }
+    },
+    "stdout": "problem: disk\nproblem: net\n"
+   }
+  ]
+ },
+ "lazy": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "big_orders",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "function big_orders()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "big_orders",
+        "ref": "o0"
+       },
+       {
+        "name": "found",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 7,
+    "objects": {
+     "o0": {
+      "repr": "function big_orders()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "<generator object big_orders>",
+      "type": "generator"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "big_orders",
+        "ref": "o0"
+       },
+       {
+        "name": "found",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "big_orders()",
+      "names": [
+       {
+        "name": "orders",
+        "ref": "o2"
+       },
+       {
+        "name": "limit",
+        "ref": "o7"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "function big_orders()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "<generator object big_orders>",
+      "type": "generator"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4",
+       "o5",
+       "o6"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "120",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "950",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "300",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "1200",
+      "type": "int"
+     },
+     "o7": {
+      "repr": "500",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "big_orders",
+        "ref": "o0"
+       },
+       {
+        "name": "found",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "big_orders()",
+      "names": [
+       {
+        "name": "orders",
+        "ref": "o2"
+       },
+       {
+        "name": "limit",
+        "ref": "o7"
+       },
+       {
+        "name": "o",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "function big_orders()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "<generator object big_orders>",
+      "type": "generator"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4",
+       "o5",
+       "o6"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "120",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "950",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "300",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "1200",
+      "type": "int"
+     },
+     "o7": {
+      "repr": "500",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "big_orders",
+        "ref": "o0"
+       },
+       {
+        "name": "found",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "big_orders()",
+      "names": [
+       {
+        "name": "orders",
+        "ref": "o2"
+       },
+       {
+        "name": "limit",
+        "ref": "o7"
+       },
+       {
+        "name": "o",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "function big_orders()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "<generator object big_orders>",
+      "type": "generator"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4",
+       "o5",
+       "o6"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "120",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "950",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "300",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "1200",
+      "type": "int"
+     },
+     "o7": {
+      "repr": "500",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "big_orders",
+        "ref": "o0"
+       },
+       {
+        "name": "found",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "big_orders()",
+      "names": [
+       {
+        "name": "orders",
+        "ref": "o2"
+       },
+       {
+        "name": "limit",
+        "ref": "o7"
+       },
+       {
+        "name": "o",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "function big_orders()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "<generator object big_orders>",
+      "type": "generator"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4",
+       "o5",
+       "o6"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "120",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "950",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "300",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "1200",
+      "type": "int"
+     },
+     "o7": {
+      "repr": "500",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "big_orders",
+        "ref": "o0"
+       },
+       {
+        "name": "found",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "big_orders()",
+      "names": [
+       {
+        "name": "orders",
+        "ref": "o2"
+       },
+       {
+        "name": "limit",
+        "ref": "o7"
+       },
+       {
+        "name": "o",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "function big_orders()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "<generator object big_orders>",
+      "type": "generator"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4",
+       "o5",
+       "o6"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "120",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "950",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "300",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "1200",
+      "type": "int"
+     },
+     "o7": {
+      "repr": "500",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "big_orders",
+        "ref": "o0"
+       },
+       {
+        "name": "found",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "big_orders()",
+      "names": [
+       {
+        "name": "orders",
+        "ref": "o2"
+       },
+       {
+        "name": "limit",
+        "ref": "o7"
+       },
+       {
+        "name": "o",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "func": "big_orders",
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "function big_orders()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "<generator object big_orders>",
+      "type": "generator"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4",
+       "o5",
+       "o6"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "120",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "950",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "300",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "1200",
+      "type": "int"
+     },
+     "o7": {
+      "repr": "500",
+      "type": "int"
+     }
+    },
+    "returns": "950",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "big_orders",
+        "ref": "o0"
+       },
+       {
+        "name": "found",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "big_orders()",
+      "names": [
+       {
+        "name": "orders",
+        "ref": "o2"
+       },
+       {
+        "name": "limit",
+        "ref": "o7"
+       },
+       {
+        "name": "o",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "function big_orders()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "<generator object big_orders>",
+      "type": "generator"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4",
+       "o5",
+       "o6"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "120",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "950",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "300",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "1200",
+      "type": "int"
+     },
+     "o7": {
+      "repr": "500",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "big_orders",
+        "ref": "o0"
+       },
+       {
+        "name": "found",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "big_orders()",
+      "names": [
+       {
+        "name": "orders",
+        "ref": "o2"
+       },
+       {
+        "name": "limit",
+        "ref": "o7"
+       },
+       {
+        "name": "o",
+        "ref": "o5"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "function big_orders()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "<generator object big_orders>",
+      "type": "generator"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4",
+       "o5",
+       "o6"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "120",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "950",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "300",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "1200",
+      "type": "int"
+     },
+     "o7": {
+      "repr": "500",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "big_orders",
+        "ref": "o0"
+       },
+       {
+        "name": "found",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "big_orders()",
+      "names": [
+       {
+        "name": "orders",
+        "ref": "o2"
+       },
+       {
+        "name": "limit",
+        "ref": "o7"
+       },
+       {
+        "name": "o",
+        "ref": "o5"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "function big_orders()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "<generator object big_orders>",
+      "type": "generator"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4",
+       "o5",
+       "o6"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "120",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "950",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "300",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "1200",
+      "type": "int"
+     },
+     "o7": {
+      "repr": "500",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "big_orders",
+        "ref": "o0"
+       },
+       {
+        "name": "found",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "big_orders()",
+      "names": [
+       {
+        "name": "orders",
+        "ref": "o2"
+       },
+       {
+        "name": "limit",
+        "ref": "o7"
+       },
+       {
+        "name": "o",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "function big_orders()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "<generator object big_orders>",
+      "type": "generator"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4",
+       "o5",
+       "o6"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "120",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "950",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "300",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "1200",
+      "type": "int"
+     },
+     "o7": {
+      "repr": "500",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "big_orders",
+        "ref": "o0"
+       },
+       {
+        "name": "found",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "big_orders()",
+      "names": [
+       {
+        "name": "orders",
+        "ref": "o2"
+       },
+       {
+        "name": "limit",
+        "ref": "o7"
+       },
+       {
+        "name": "o",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "function big_orders()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "<generator object big_orders>",
+      "type": "generator"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4",
+       "o5",
+       "o6"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "120",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "950",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "300",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "1200",
+      "type": "int"
+     },
+     "o7": {
+      "repr": "500",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "big_orders",
+        "ref": "o0"
+       },
+       {
+        "name": "found",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "big_orders()",
+      "names": [
+       {
+        "name": "orders",
+        "ref": "o2"
+       },
+       {
+        "name": "limit",
+        "ref": "o7"
+       },
+       {
+        "name": "o",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "func": "big_orders",
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "function big_orders()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "<generator object big_orders>",
+      "type": "generator"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4",
+       "o5",
+       "o6"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "120",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "950",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "300",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "1200",
+      "type": "int"
+     },
+     "o7": {
+      "repr": "500",
+      "type": "int"
+     }
+    },
+    "returns": "1200",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "big_orders",
+        "ref": "o0"
+       },
+       {
+        "name": "found",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "big_orders()",
+      "names": [
+       {
+        "name": "orders",
+        "ref": "o2"
+       },
+       {
+        "name": "limit",
+        "ref": "o7"
+       },
+       {
+        "name": "o",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "function big_orders()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "<generator object big_orders>",
+      "type": "generator"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4",
+       "o5",
+       "o6"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "120",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "950",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "300",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "1200",
+      "type": "int"
+     },
+     "o7": {
+      "repr": "500",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "big_orders",
+        "ref": "o0"
+       },
+       {
+        "name": "found",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "big_orders()",
+      "names": [
+       {
+        "name": "orders",
+        "ref": "o2"
+       },
+       {
+        "name": "limit",
+        "ref": "o7"
+       },
+       {
+        "name": "o",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "func": "big_orders",
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "function big_orders()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "<generator object big_orders>",
+      "type": "generator"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4",
+       "o5",
+       "o6"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "120",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "950",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "300",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "1200",
+      "type": "int"
+     },
+     "o7": {
+      "repr": "500",
+      "type": "int"
+     }
+    },
+    "returns": "None",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "big_orders",
+        "ref": "o0"
+       },
+       {
+        "name": "found",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "function big_orders()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "<generator object big_orders>",
+      "type": "generator"
+     }
+    },
+    "stdout": "[950, 1200]\n"
+   }
+  ]
+ }
+}

@@ -1,0 +1,1758 @@
+{
+ "calls": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "subtotal",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "function subtotal()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "subtotal",
+        "ref": "o0"
+       },
+       {
+        "name": "bill",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 8,
+    "objects": {
+     "o0": {
+      "repr": "function subtotal()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function bill()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "subtotal",
+        "ref": "o0"
+       },
+       {
+        "name": "bill",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "bill()",
+      "names": [
+       {
+        "name": "items",
+        "ref": "o2"
+       },
+       {
+        "name": "tip",
+        "ref": "o5"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "function subtotal()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function bill()",
+      "type": "function"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "240",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "160",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "10",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "subtotal",
+        "ref": "o0"
+       },
+       {
+        "name": "bill",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "bill()",
+      "names": [
+       {
+        "name": "items",
+        "ref": "o2"
+       },
+       {
+        "name": "tip",
+        "ref": "o5"
+       }
+      ]
+     },
+     {
+      "name": "subtotal()",
+      "names": [
+       {
+        "name": "items",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "function subtotal()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function bill()",
+      "type": "function"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "240",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "160",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "10",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "subtotal",
+        "ref": "o0"
+       },
+       {
+        "name": "bill",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "bill()",
+      "names": [
+       {
+        "name": "items",
+        "ref": "o2"
+       },
+       {
+        "name": "tip",
+        "ref": "o5"
+       }
+      ]
+     },
+     {
+      "name": "subtotal()",
+      "names": [
+       {
+        "name": "items",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "func": "subtotal",
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "function subtotal()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function bill()",
+      "type": "function"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "240",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "160",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "10",
+      "type": "int"
+     }
+    },
+    "returns": "400",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "subtotal",
+        "ref": "o0"
+       },
+       {
+        "name": "bill",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "bill()",
+      "names": [
+       {
+        "name": "items",
+        "ref": "o2"
+       },
+       {
+        "name": "tip",
+        "ref": "o5"
+       },
+       {
+        "name": "base",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "function subtotal()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function bill()",
+      "type": "function"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "240",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "160",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "10",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "400",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "subtotal",
+        "ref": "o0"
+       },
+       {
+        "name": "bill",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "bill()",
+      "names": [
+       {
+        "name": "items",
+        "ref": "o2"
+       },
+       {
+        "name": "tip",
+        "ref": "o5"
+       },
+       {
+        "name": "base",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "func": "bill",
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "function subtotal()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function bill()",
+      "type": "function"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "240",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "160",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "10",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "400",
+      "type": "int"
+     }
+    },
+    "returns": "440.0",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "subtotal",
+        "ref": "o0"
+       },
+       {
+        "name": "bill",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "function subtotal()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function bill()",
+      "type": "function"
+     }
+    },
+    "stdout": "440.0\n"
+   }
+  ]
+ },
+ "define": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "gst",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "function gst()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "gst",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "gst()",
+      "names": [
+       {
+        "name": "price",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "function gst()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "500",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "gst",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "gst()",
+      "names": [
+       {
+        "name": "price",
+        "ref": "o1"
+       },
+       {
+        "name": "tax",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "function gst()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "500",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "90.0",
+      "type": "float"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "gst",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "gst()",
+      "names": [
+       {
+        "name": "price",
+        "ref": "o1"
+       },
+       {
+        "name": "tax",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "func": "gst",
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "function gst()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "500",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "90.0",
+      "type": "float"
+     }
+    },
+    "returns": "590.0",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "gst",
+        "ref": "o0"
+       },
+       {
+        "name": "shirt",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "function gst()",
+      "type": "function"
+     },
+     "o3": {
+      "repr": "590.0",
+      "type": "float"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "gst",
+        "ref": "o0"
+       },
+       {
+        "name": "shirt",
+        "ref": "o3"
+       }
+      ]
+     },
+     {
+      "name": "gst()",
+      "names": [
+       {
+        "name": "price",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "function gst()",
+      "type": "function"
+     },
+     "o3": {
+      "repr": "590.0",
+      "type": "float"
+     },
+     "o4": {
+      "repr": "1200",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "gst",
+        "ref": "o0"
+       },
+       {
+        "name": "shirt",
+        "ref": "o3"
+       }
+      ]
+     },
+     {
+      "name": "gst()",
+      "names": [
+       {
+        "name": "price",
+        "ref": "o4"
+       },
+       {
+        "name": "tax",
+        "ref": "o5"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "function gst()",
+      "type": "function"
+     },
+     "o3": {
+      "repr": "590.0",
+      "type": "float"
+     },
+     "o4": {
+      "repr": "1200",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "216.0",
+      "type": "float"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "gst",
+        "ref": "o0"
+       },
+       {
+        "name": "shirt",
+        "ref": "o3"
+       }
+      ]
+     },
+     {
+      "name": "gst()",
+      "names": [
+       {
+        "name": "price",
+        "ref": "o4"
+       },
+       {
+        "name": "tax",
+        "ref": "o5"
+       }
+      ]
+     }
+    ],
+    "func": "gst",
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "function gst()",
+      "type": "function"
+     },
+     "o3": {
+      "repr": "590.0",
+      "type": "float"
+     },
+     "o4": {
+      "repr": "1200",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "216.0",
+      "type": "float"
+     }
+    },
+    "returns": "1416.0",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "gst",
+        "ref": "o0"
+       },
+       {
+        "name": "shirt",
+        "ref": "o3"
+       },
+       {
+        "name": "shoes",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 7,
+    "objects": {
+     "o0": {
+      "repr": "function gst()",
+      "type": "function"
+     },
+     "o3": {
+      "repr": "590.0",
+      "type": "float"
+     },
+     "o6": {
+      "repr": "1416.0",
+      "type": "float"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "gst",
+        "ref": "o0"
+       },
+       {
+        "name": "shirt",
+        "ref": "o3"
+       },
+       {
+        "name": "shoes",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "function gst()",
+      "type": "function"
+     },
+     "o3": {
+      "repr": "590.0",
+      "type": "float"
+     },
+     "o6": {
+      "repr": "1416.0",
+      "type": "float"
+     }
+    },
+    "stdout": "590.0 1416.0\n"
+   }
+  ]
+ },
+ "early": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "ticket_price",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 8,
+    "objects": {
+     "o0": {
+      "repr": "function ticket_price()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "ticket_price",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "ticket_price()",
+      "names": [
+       {
+        "name": "age",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "function ticket_price()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "3",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "ticket_price",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "ticket_price()",
+      "names": [
+       {
+        "name": "age",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "function ticket_price()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "3",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "ticket_price",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "ticket_price()",
+      "names": [
+       {
+        "name": "age",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "func": "ticket_price",
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "function ticket_price()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "3",
+      "type": "int"
+     }
+    },
+    "returns": "0",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "ticket_price",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "ticket_price()",
+      "names": [
+       {
+        "name": "age",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "function ticket_price()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "65",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "ticket_price",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "ticket_price()",
+      "names": [
+       {
+        "name": "age",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "function ticket_price()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "65",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "ticket_price",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "ticket_price()",
+      "names": [
+       {
+        "name": "age",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "function ticket_price()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "65",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "ticket_price",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "ticket_price()",
+      "names": [
+       {
+        "name": "age",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "func": "ticket_price",
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "function ticket_price()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "65",
+      "type": "int"
+     }
+    },
+    "returns": "50",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "ticket_price",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "ticket_price()",
+      "names": [
+       {
+        "name": "age",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "function ticket_price()",
+      "type": "function"
+     },
+     "o3": {
+      "repr": "30",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "ticket_price",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "ticket_price()",
+      "names": [
+       {
+        "name": "age",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "function ticket_price()",
+      "type": "function"
+     },
+     "o3": {
+      "repr": "30",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "ticket_price",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "ticket_price()",
+      "names": [
+       {
+        "name": "age",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "function ticket_price()",
+      "type": "function"
+     },
+     "o3": {
+      "repr": "30",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "ticket_price",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "ticket_price()",
+      "names": [
+       {
+        "name": "age",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "func": "ticket_price",
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "function ticket_price()",
+      "type": "function"
+     },
+     "o3": {
+      "repr": "30",
+      "type": "int"
+     }
+    },
+    "returns": "100",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "ticket_price",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "function ticket_price()",
+      "type": "function"
+     }
+    },
+    "stdout": "0 50 100\n"
+   }
+  ]
+ },
+ "lab": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 2,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "emi",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "function emi()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "emi",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "emi()",
+      "names": [
+       {
+        "name": "principal",
+        "ref": "o1"
+       },
+       {
+        "name": "yearly_rate",
+        "ref": "o2"
+       },
+       {
+        "name": "months",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "function emi()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "50000",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "12",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "emi",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "emi()",
+      "names": [
+       {
+        "name": "principal",
+        "ref": "o1"
+       },
+       {
+        "name": "yearly_rate",
+        "ref": "o2"
+       },
+       {
+        "name": "months",
+        "ref": "o2"
+       },
+       {
+        "name": "r",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "function emi()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "50000",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "12",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "0.01",
+      "type": "float"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "emi",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "emi()",
+      "names": [
+       {
+        "name": "principal",
+        "ref": "o1"
+       },
+       {
+        "name": "yearly_rate",
+        "ref": "o2"
+       },
+       {
+        "name": "months",
+        "ref": "o2"
+       },
+       {
+        "name": "r",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "func": "emi",
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "function emi()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "50000",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "12",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "0.01",
+      "type": "float"
+     }
+    },
+    "returns": "4442.439433917083",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "emi",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "function emi()",
+      "type": "function"
+     }
+    },
+    "stdout": "4442.44\n"
+   }
+  ]
+ },
+ "none": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "greet",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "function greet()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "greet",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "greet()",
+      "names": [
+       {
+        "name": "name",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "function greet()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "'Asha'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "greet",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "greet()",
+      "names": [
+       {
+        "name": "name",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "func": "greet",
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "function greet()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "'Asha'",
+      "type": "str"
+     }
+    },
+    "returns": "None",
+    "stdout": "Hello, Asha\n"
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "greet",
+        "ref": "o0"
+       },
+       {
+        "name": "result",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "function greet()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "None",
+      "type": "NoneType"
+     }
+    },
+    "stdout": "Hello, Asha\n"
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "greet",
+        "ref": "o0"
+       },
+       {
+        "name": "result",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "function greet()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "None",
+      "type": "NoneType"
+     }
+    },
+    "stdout": "Hello, Asha\nNone\n"
+   }
+  ]
+ }
+}

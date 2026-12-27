@@ -7,7 +7,7 @@ import { openDb, run, sameResult } from '../lib/sql/engine'
 import { CodeBlock, highlightAs, type Lang } from './python/highlight'
 import { ResultTable } from './sql/SqlLab'
 
-type Test = { expr: string; expect: string; label?: string } | { stdout: string; label?: string }
+type Test = { expr: string; expect: string; label?: string } | { stdout: string; label?: string } | { raises: string; error: string; label?: string }
 
 export type PracticeItem =
   | { kind: 'choose'; prompt: ReactNode; code?: string; lang?: Lang; options: ReactNode[]; answer: number; explain: ReactNode }
@@ -148,7 +148,7 @@ function Code({ item, onAnswer }: { item: Extract<PracticeItem, { kind: 'python'
   const check = async () => {
     setBusy(true)
     try {
-      const r = item.kind === 'python' ? await checkPython(code, item.tests) : await runJs(code, item.tests)
+      const r = item.kind === 'python' ? await checkPython(code, item.tests) : await runJs(code, item.tests.filter((t): t is Exclude<Test, { raises: string }> => !('raises' in t)))
       setRes(r)
       onAnswer(!r.error && r.tests.length > 0 && r.tests.every((t) => t.ok))
     } catch (e) {
@@ -181,7 +181,7 @@ function Code({ item, onAnswer }: { item: Extract<PracticeItem, { kind: 'python'
             <ul className="problem-tests">
               {item.tests.map((t, i) => (
                 <li key={i} className={res.tests[i]?.ok ? 'ok' : 'no'}>
-                  <span className="mono">{res.tests[i]?.ok ? '✓' : '✕'}</span> {t.label ?? ('expr' in t ? <code>{t.expr}</code> : 'the printed output')}
+                  <span className="mono">{res.tests[i]?.ok ? '✓' : '✕'}</span> {t.label ?? ('expr' in t ? <code>{t.expr}</code> : 'raises' in t ? <><code>{t.raises}</code> raises {t.error}</> : 'the printed output')}
                   {!res.tests[i]?.ok && res.tests[i] && <span className="got"> gave {res.tests[i].got || 'nothing'}</span>}
                 </li>
               ))}

@@ -1,0 +1,7 @@
+{
+ "write": "with open(\"notes.txt\", \"w\") as f:\n    f.write(\"Buy milk\\n\")\n    f.write(\"Pay rent\\n\")\nwith open(\"notes.txt\", \"a\") as f:\n    f.write(\"Call home\\n\")\nprint(\"saved\")\n",
+ "read": "with open(\"notes.txt\", \"w\") as f:\n    f.write(\"Buy milk\\nPay rent\\nCall home\\n\")\nwith open(\"notes.txt\") as f:\n    lines = [line.strip() for line in f]\nprint(lines)\n",
+ "csv": "import csv\n\nwith open(\"sales.csv\", \"w\", newline=\"\") as f:\n    w = csv.writer(f)\n    w.writerow([\"item\", \"qty\"])\n    w.writerows([[\"tea\", 12], [\"coffee\", 18]])\nwith open(\"sales.csv\") as f:\n    rows = list(csv.DictReader(f))\nprint(sum(int(r[\"qty\"]) for r in rows))\n",
+ "json": "import json\n\nsettings = {\"theme\": \"dark\", \"font\": 14}\nwith open(\"settings.json\", \"w\") as f:\n    json.dump(settings, f)\nwith open(\"settings.json\") as f:\n    loaded = json.load(f)\nprint(loaded[\"theme\"], loaded == settings)\n",
+ "lab": "# A tiny diary: add today's line, then read everything back.\nwith open(\"diary.txt\", \"a\") as f:\n    f.write(\"27 Dec: learned files in Python\\n\")\nwith open(\"diary.txt\") as f:\n    for number, line in enumerate(f, start=1):\n        print(number, line.strip())\n"
+}

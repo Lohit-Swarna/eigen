@@ -1,0 +1,2619 @@
+{
+ "attrs": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Product",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 11,
+    "objects": {
+     "o0": {
+      "repr": "class Product",
+      "type": "class"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Product",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "__init__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "name",
+        "ref": "o2"
+       },
+       {
+        "name": "price",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "class Product",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [],
+      "type": "Product"
+     },
+     "o2": {
+      "repr": "'Pen'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "50",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Product",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "__init__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "name",
+        "ref": "o2"
+       },
+       {
+        "name": "price",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "class Product",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "name",
+        "o2"
+       ]
+      ],
+      "type": "Product"
+     },
+     "o2": {
+      "repr": "'Pen'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "50",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Product",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "__init__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "name",
+        "ref": "o2"
+       },
+       {
+        "name": "price",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "func": "__init__",
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "class Product",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "name",
+        "o2"
+       ],
+       [
+        "price",
+        "o3"
+       ]
+      ],
+      "type": "Product"
+     },
+     "o2": {
+      "repr": "'Pen'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "50",
+      "type": "int"
+     }
+    },
+    "returns": "None",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Product",
+        "ref": "o0"
+       },
+       {
+        "name": "pen",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 12,
+    "objects": {
+     "o0": {
+      "repr": "class Product",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "name",
+        "o2"
+       ],
+       [
+        "price",
+        "o3"
+       ]
+      ],
+      "type": "Product"
+     },
+     "o2": {
+      "repr": "'Pen'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "50",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Product",
+        "ref": "o0"
+       },
+       {
+        "name": "pen",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "final_price()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 9,
+    "objects": {
+     "o0": {
+      "repr": "class Product",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "name",
+        "o2"
+       ],
+       [
+        "price",
+        "o3"
+       ]
+      ],
+      "type": "Product"
+     },
+     "o2": {
+      "repr": "'Pen'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "50",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Product",
+        "ref": "o0"
+       },
+       {
+        "name": "pen",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "final_price()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "func": "final_price",
+    "line": 9,
+    "objects": {
+     "o0": {
+      "repr": "class Product",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "name",
+        "o2"
+       ],
+       [
+        "price",
+        "o3"
+       ]
+      ],
+      "type": "Product"
+     },
+     "o2": {
+      "repr": "'Pen'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "50",
+      "type": "int"
+     }
+    },
+    "returns": "59.0",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Product",
+        "ref": "o0"
+       },
+       {
+        "name": "pen",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "class Product",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "name",
+        "o2"
+       ],
+       [
+        "price",
+        "o3"
+       ]
+      ],
+      "type": "Product"
+     },
+     "o2": {
+      "repr": "'Pen'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "50",
+      "type": "int"
+     }
+    },
+    "stdout": "59.0 0.18\n"
+   }
+  ]
+ },
+ "class": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Account",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "class Account",
+      "type": "class"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Account",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "__init__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "owner",
+        "ref": "o2"
+       },
+       {
+        "name": "balance",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "class Account",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [],
+      "type": "Account"
+     },
+     "o2": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "500",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Account",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "__init__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "owner",
+        "ref": "o2"
+       },
+       {
+        "name": "balance",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "class Account",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "owner",
+        "o2"
+       ]
+      ],
+      "type": "Account"
+     },
+     "o2": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "500",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Account",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "__init__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "owner",
+        "ref": "o2"
+       },
+       {
+        "name": "balance",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "func": "__init__",
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "class Account",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "owner",
+        "o2"
+       ],
+       [
+        "balance",
+        "o3"
+       ]
+      ],
+      "type": "Account"
+     },
+     "o2": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "500",
+      "type": "int"
+     }
+    },
+    "returns": "None",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Account",
+        "ref": "o0"
+       },
+       {
+        "name": "asha",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 7,
+    "objects": {
+     "o0": {
+      "repr": "class Account",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "owner",
+        "o2"
+       ],
+       [
+        "balance",
+        "o3"
+       ]
+      ],
+      "type": "Account"
+     },
+     "o2": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "500",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Account",
+        "ref": "o0"
+       },
+       {
+        "name": "asha",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "__init__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o4"
+       },
+       {
+        "name": "owner",
+        "ref": "o5"
+       },
+       {
+        "name": "balance",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "class Account",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "owner",
+        "o2"
+       ],
+       [
+        "balance",
+        "o3"
+       ]
+      ],
+      "type": "Account"
+     },
+     "o2": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "500",
+      "type": "int"
+     },
+     "o4": {
+      "fields": [],
+      "type": "Account"
+     },
+     "o5": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "0",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Account",
+        "ref": "o0"
+       },
+       {
+        "name": "asha",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "__init__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o4"
+       },
+       {
+        "name": "owner",
+        "ref": "o5"
+       },
+       {
+        "name": "balance",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "class Account",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "owner",
+        "o2"
+       ],
+       [
+        "balance",
+        "o3"
+       ]
+      ],
+      "type": "Account"
+     },
+     "o2": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "500",
+      "type": "int"
+     },
+     "o4": {
+      "fields": [
+       [
+        "owner",
+        "o5"
+       ]
+      ],
+      "type": "Account"
+     },
+     "o5": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "0",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Account",
+        "ref": "o0"
+       },
+       {
+        "name": "asha",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "__init__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o4"
+       },
+       {
+        "name": "owner",
+        "ref": "o5"
+       },
+       {
+        "name": "balance",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "func": "__init__",
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "class Account",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "owner",
+        "o2"
+       ],
+       [
+        "balance",
+        "o3"
+       ]
+      ],
+      "type": "Account"
+     },
+     "o2": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "500",
+      "type": "int"
+     },
+     "o4": {
+      "fields": [
+       [
+        "owner",
+        "o5"
+       ],
+       [
+        "balance",
+        "o6"
+       ]
+      ],
+      "type": "Account"
+     },
+     "o5": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "0",
+      "type": "int"
+     }
+    },
+    "returns": "None",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Account",
+        "ref": "o0"
+       },
+       {
+        "name": "asha",
+        "ref": "o1"
+       },
+       {
+        "name": "ravi",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 8,
+    "objects": {
+     "o0": {
+      "repr": "class Account",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "owner",
+        "o2"
+       ],
+       [
+        "balance",
+        "o3"
+       ]
+      ],
+      "type": "Account"
+     },
+     "o2": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "500",
+      "type": "int"
+     },
+     "o4": {
+      "fields": [
+       [
+        "owner",
+        "o5"
+       ],
+       [
+        "balance",
+        "o6"
+       ]
+      ],
+      "type": "Account"
+     },
+     "o5": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "0",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Account",
+        "ref": "o0"
+       },
+       {
+        "name": "asha",
+        "ref": "o1"
+       },
+       {
+        "name": "ravi",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "class Account",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "owner",
+        "o2"
+       ],
+       [
+        "balance",
+        "o3"
+       ]
+      ],
+      "type": "Account"
+     },
+     "o2": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "500",
+      "type": "int"
+     },
+     "o4": {
+      "fields": [
+       [
+        "owner",
+        "o5"
+       ],
+       [
+        "balance",
+        "o6"
+       ]
+      ],
+      "type": "Account"
+     },
+     "o5": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "0",
+      "type": "int"
+     }
+    },
+    "stdout": "500 0\n"
+   }
+  ]
+ },
+ "lab": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 2,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Book",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 13,
+    "objects": {
+     "o0": {
+      "repr": "class Book",
+      "type": "class"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Book",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "__init__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "title",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "class Book",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [],
+      "type": "Book"
+     },
+     "o2": {
+      "repr": "'Malgudi Days'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Book",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "__init__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "title",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "class Book",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "title",
+        "o2"
+       ]
+      ],
+      "type": "Book"
+     },
+     "o2": {
+      "repr": "'Malgudi Days'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Book",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "__init__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "title",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "func": "__init__",
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "class Book",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "title",
+        "o2"
+       ],
+       [
+        "borrower",
+        "o3"
+       ]
+      ],
+      "type": "Book"
+     },
+     "o2": {
+      "repr": "'Malgudi Days'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "None",
+      "type": "NoneType"
+     }
+    },
+    "returns": "None",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Book",
+        "ref": "o0"
+       },
+       {
+        "name": "b",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 14,
+    "objects": {
+     "o0": {
+      "repr": "class Book",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "title",
+        "o2"
+       ],
+       [
+        "borrower",
+        "o3"
+       ]
+      ],
+      "type": "Book"
+     },
+     "o2": {
+      "repr": "'Malgudi Days'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "None",
+      "type": "NoneType"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Book",
+        "ref": "o0"
+       },
+       {
+        "name": "b",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "borrow()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "name",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 8,
+    "objects": {
+     "o0": {
+      "repr": "class Book",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "title",
+        "o2"
+       ],
+       [
+        "borrower",
+        "o3"
+       ]
+      ],
+      "type": "Book"
+     },
+     "o2": {
+      "repr": "'Malgudi Days'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "None",
+      "type": "NoneType"
+     },
+     "o4": {
+      "repr": "'Asha'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Book",
+        "ref": "o0"
+       },
+       {
+        "name": "b",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "borrow()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "name",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 10,
+    "objects": {
+     "o0": {
+      "repr": "class Book",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "title",
+        "o2"
+       ],
+       [
+        "borrower",
+        "o3"
+       ]
+      ],
+      "type": "Book"
+     },
+     "o2": {
+      "repr": "'Malgudi Days'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "None",
+      "type": "NoneType"
+     },
+     "o4": {
+      "repr": "'Asha'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Book",
+        "ref": "o0"
+       },
+       {
+        "name": "b",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "borrow()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "name",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 11,
+    "objects": {
+     "o0": {
+      "repr": "class Book",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "title",
+        "o2"
+       ],
+       [
+        "borrower",
+        "o4"
+       ]
+      ],
+      "type": "Book"
+     },
+     "o2": {
+      "repr": "'Malgudi Days'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'Asha'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Book",
+        "ref": "o0"
+       },
+       {
+        "name": "b",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "borrow()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "name",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "func": "borrow",
+    "line": 11,
+    "objects": {
+     "o0": {
+      "repr": "class Book",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "title",
+        "o2"
+       ],
+       [
+        "borrower",
+        "o4"
+       ]
+      ],
+      "type": "Book"
+     },
+     "o2": {
+      "repr": "'Malgudi Days'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'Asha'",
+      "type": "str"
+     }
+    },
+    "returns": "'Asha borrowed Malgudi Days'",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Book",
+        "ref": "o0"
+       },
+       {
+        "name": "b",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 15,
+    "objects": {
+     "o0": {
+      "repr": "class Book",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "title",
+        "o2"
+       ],
+       [
+        "borrower",
+        "o4"
+       ]
+      ],
+      "type": "Book"
+     },
+     "o2": {
+      "repr": "'Malgudi Days'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'Asha'",
+      "type": "str"
+     }
+    },
+    "stdout": "Asha borrowed Malgudi Days\n"
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Book",
+        "ref": "o0"
+       },
+       {
+        "name": "b",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "borrow()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "name",
+        "ref": "o5"
+       }
+      ]
+     }
+    ],
+    "line": 8,
+    "objects": {
+     "o0": {
+      "repr": "class Book",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "title",
+        "o2"
+       ],
+       [
+        "borrower",
+        "o4"
+       ]
+      ],
+      "type": "Book"
+     },
+     "o2": {
+      "repr": "'Malgudi Days'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "'Ravi'",
+      "type": "str"
+     }
+    },
+    "stdout": "Asha borrowed Malgudi Days\n"
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Book",
+        "ref": "o0"
+       },
+       {
+        "name": "b",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "borrow()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "name",
+        "ref": "o5"
+       }
+      ]
+     }
+    ],
+    "line": 9,
+    "objects": {
+     "o0": {
+      "repr": "class Book",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "title",
+        "o2"
+       ],
+       [
+        "borrower",
+        "o4"
+       ]
+      ],
+      "type": "Book"
+     },
+     "o2": {
+      "repr": "'Malgudi Days'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "'Ravi'",
+      "type": "str"
+     }
+    },
+    "stdout": "Asha borrowed Malgudi Days\n"
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Book",
+        "ref": "o0"
+       },
+       {
+        "name": "b",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "borrow()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "name",
+        "ref": "o5"
+       }
+      ]
+     }
+    ],
+    "func": "borrow",
+    "line": 9,
+    "objects": {
+     "o0": {
+      "repr": "class Book",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "title",
+        "o2"
+       ],
+       [
+        "borrower",
+        "o4"
+       ]
+      ],
+      "type": "Book"
+     },
+     "o2": {
+      "repr": "'Malgudi Days'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "'Ravi'",
+      "type": "str"
+     }
+    },
+    "returns": "'Malgudi Days is with Asha'",
+    "stdout": "Asha borrowed Malgudi Days\n"
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Book",
+        "ref": "o0"
+       },
+       {
+        "name": "b",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "class Book",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "title",
+        "o2"
+       ],
+       [
+        "borrower",
+        "o4"
+       ]
+      ],
+      "type": "Book"
+     },
+     "o2": {
+      "repr": "'Malgudi Days'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'Asha'",
+      "type": "str"
+     }
+    },
+    "stdout": "Asha borrowed Malgudi Days\nMalgudi Days is with Asha\n"
+   }
+  ]
+ },
+ "methods": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Account",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 15,
+    "objects": {
+     "o0": {
+      "repr": "class Account",
+      "type": "class"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Account",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "__init__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "owner",
+        "ref": "o2"
+       },
+       {
+        "name": "balance",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "class Account",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [],
+      "type": "Account"
+     },
+     "o2": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "500",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Account",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "__init__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "owner",
+        "ref": "o2"
+       },
+       {
+        "name": "balance",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "class Account",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "owner",
+        "o2"
+       ]
+      ],
+      "type": "Account"
+     },
+     "o2": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "500",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Account",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "__init__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "owner",
+        "ref": "o2"
+       },
+       {
+        "name": "balance",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "func": "__init__",
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "class Account",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "owner",
+        "o2"
+       ],
+       [
+        "balance",
+        "o3"
+       ]
+      ],
+      "type": "Account"
+     },
+     "o2": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "500",
+      "type": "int"
+     }
+    },
+    "returns": "None",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Account",
+        "ref": "o0"
+       },
+       {
+        "name": "acct",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 16,
+    "objects": {
+     "o0": {
+      "repr": "class Account",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "owner",
+        "o2"
+       ],
+       [
+        "balance",
+        "o3"
+       ]
+      ],
+      "type": "Account"
+     },
+     "o2": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "500",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Account",
+        "ref": "o0"
+       },
+       {
+        "name": "acct",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "deposit()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "amount",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 7,
+    "objects": {
+     "o0": {
+      "repr": "class Account",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "owner",
+        "o2"
+       ],
+       [
+        "balance",
+        "o3"
+       ]
+      ],
+      "type": "Account"
+     },
+     "o2": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "500",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "200",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Account",
+        "ref": "o0"
+       },
+       {
+        "name": "acct",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "deposit()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "amount",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "func": "deposit",
+    "line": 7,
+    "objects": {
+     "o0": {
+      "repr": "class Account",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "owner",
+        "o2"
+       ],
+       [
+        "balance",
+        "o5"
+       ]
+      ],
+      "type": "Account"
+     },
+     "o2": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "200",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "700",
+      "type": "int"
+     }
+    },
+    "returns": "None",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Account",
+        "ref": "o0"
+       },
+       {
+        "name": "acct",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 17,
+    "objects": {
+     "o0": {
+      "repr": "class Account",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "owner",
+        "o2"
+       ],
+       [
+        "balance",
+        "o5"
+       ]
+      ],
+      "type": "Account"
+     },
+     "o2": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "700",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Account",
+        "ref": "o0"
+       },
+       {
+        "name": "acct",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "pay()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "amount",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 10,
+    "objects": {
+     "o0": {
+      "repr": "class Account",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "owner",
+        "o2"
+       ],
+       [
+        "balance",
+        "o5"
+       ]
+      ],
+      "type": "Account"
+     },
+     "o2": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "700",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "900",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Account",
+        "ref": "o0"
+       },
+       {
+        "name": "acct",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "pay()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "amount",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 11,
+    "objects": {
+     "o0": {
+      "repr": "class Account",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "owner",
+        "o2"
+       ],
+       [
+        "balance",
+        "o5"
+       ]
+      ],
+      "type": "Account"
+     },
+     "o2": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "700",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "900",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Account",
+        "ref": "o0"
+       },
+       {
+        "name": "acct",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "pay()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "amount",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "func": "pay",
+    "line": 11,
+    "objects": {
+     "o0": {
+      "repr": "class Account",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "owner",
+        "o2"
+       ],
+       [
+        "balance",
+        "o5"
+       ]
+      ],
+      "type": "Account"
+     },
+     "o2": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "700",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "900",
+      "type": "int"
+     }
+    },
+    "returns": "False",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Account",
+        "ref": "o0"
+       },
+       {
+        "name": "acct",
+        "ref": "o1"
+       },
+       {
+        "name": "ok",
+        "ref": "o7"
+       }
+      ]
+     }
+    ],
+    "line": 18,
+    "objects": {
+     "o0": {
+      "repr": "class Account",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "owner",
+        "o2"
+       ],
+       [
+        "balance",
+        "o5"
+       ]
+      ],
+      "type": "Account"
+     },
+     "o2": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "700",
+      "type": "int"
+     },
+     "o7": {
+      "repr": "False",
+      "type": "bool"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Account",
+        "ref": "o0"
+       },
+       {
+        "name": "acct",
+        "ref": "o1"
+       },
+       {
+        "name": "ok",
+        "ref": "o7"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "class Account",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "owner",
+        "o2"
+       ],
+       [
+        "balance",
+        "o5"
+       ]
+      ],
+      "type": "Account"
+     },
+     "o2": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "700",
+      "type": "int"
+     },
+     "o7": {
+      "repr": "False",
+      "type": "bool"
+     }
+    },
+    "stdout": "False 700\n"
+   }
+  ]
+ }
+}

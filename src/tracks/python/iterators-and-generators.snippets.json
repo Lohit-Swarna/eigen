@@ -1,0 +1,7 @@
+{
+ "iter": "queue = [\"Asha\", \"Ravi\"]\nit = iter(queue)\nfirst = next(it)\nsecond = next(it)\nprint(first, second)\n",
+ "gen": "def tokens(start):\n    n = start\n    while True:\n        yield f\"A{n:03}\"\n        n += 1\n\nmachine = tokens(7)\nprint(next(machine), next(machine), next(machine))\n",
+ "lazy": "def big_orders(orders, limit):\n    for o in orders:\n        if o > limit:\n            yield o\n\nfound = big_orders([120, 950, 300, 1200], 500)\nprint(list(found))\n",
+ "expr": "squares = (n * n for n in range(1, 6))\ntotal = sum(squares)\nprint(total)\n",
+ "lab": "# A generator that reads a long log one line at a time.\nlog = \"ok\\nok\\nERROR disk\\nok\\nERROR net\\nok\"\n\ndef errors(text):\n    for line in text.split(\"\\n\"):\n        if line.startswith(\"ERROR\"):\n            yield line[6:]\n\nfor e in errors(log):\n    print(\"problem:\", e)\n"
+}

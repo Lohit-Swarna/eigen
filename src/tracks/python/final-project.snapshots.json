@@ -1,0 +1,12285 @@
+{
+ "lab": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 2,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "dataclass",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "function dataclass()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "dataclass",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "function dataclass()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "dataclass",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "function dataclass()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "dataclass",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "function dataclass()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "dataclass",
+        "ref": "o1"
+       },
+       {
+        "name": "Expense",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 11,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "class Expense",
+      "type": "class"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "dataclass",
+        "ref": "o1"
+       },
+       {
+        "name": "Expense",
+        "ref": "o2"
+       },
+       {
+        "name": "Tracker",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 34,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "class Expense",
+      "type": "class"
+     },
+     "o3": {
+      "repr": "class Tracker",
+      "type": "class"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "dataclass",
+        "ref": "o1"
+       },
+       {
+        "name": "Expense",
+        "ref": "o2"
+       },
+       {
+        "name": "Tracker",
+        "ref": "o3"
+       }
+      ]
+     },
+     {
+      "name": "__init__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o4"
+       },
+       {
+        "name": "budget",
+        "ref": "o5"
+       }
+      ]
+     }
+    ],
+    "line": 13,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "class Expense",
+      "type": "class"
+     },
+     "o3": {
+      "repr": "class Tracker",
+      "type": "class"
+     },
+     "o4": {
+      "fields": [],
+      "type": "Tracker"
+     },
+     "o5": {
+      "repr": "1000",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "dataclass",
+        "ref": "o1"
+       },
+       {
+        "name": "Expense",
+        "ref": "o2"
+       },
+       {
+        "name": "Tracker",
+        "ref": "o3"
+       }
+      ]
+     },
+     {
+      "name": "__init__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o4"
+       },
+       {
+        "name": "budget",
+        "ref": "o5"
+       }
+      ]
+     }
+    ],
+    "line": 14,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "class Expense",
+      "type": "class"
+     },
+     "o3": {
+      "repr": "class Tracker",
+      "type": "class"
+     },
+     "o4": {
+      "fields": [
+       [
+        "budget",
+        "o5"
+       ]
+      ],
+      "type": "Tracker"
+     },
+     "o5": {
+      "repr": "1000",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "dataclass",
+        "ref": "o1"
+       },
+       {
+        "name": "Expense",
+        "ref": "o2"
+       },
+       {
+        "name": "Tracker",
+        "ref": "o3"
+       }
+      ]
+     },
+     {
+      "name": "__init__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o4"
+       },
+       {
+        "name": "budget",
+        "ref": "o5"
+       }
+      ]
+     }
+    ],
+    "func": "__init__",
+    "line": 14,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "class Expense",
+      "type": "class"
+     },
+     "o3": {
+      "repr": "class Tracker",
+      "type": "class"
+     },
+     "o4": {
+      "fields": [
+       [
+        "budget",
+        "o5"
+       ],
+       [
+        "items",
+        "o6"
+       ]
+      ],
+      "type": "Tracker"
+     },
+     "o5": {
+      "repr": "1000",
+      "type": "int"
+     },
+     "o6": {
+      "items": [],
+      "len": 0,
+      "type": "list"
+     }
+    },
+    "returns": "None",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "dataclass",
+        "ref": "o1"
+       },
+       {
+        "name": "Expense",
+        "ref": "o2"
+       },
+       {
+        "name": "Tracker",
+        "ref": "o3"
+       },
+       {
+        "name": "t",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 35,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "class Expense",
+      "type": "class"
+     },
+     "o3": {
+      "repr": "class Tracker",
+      "type": "class"
+     },
+     "o4": {
+      "fields": [
+       [
+        "budget",
+        "o5"
+       ],
+       [
+        "items",
+        "o6"
+       ]
+      ],
+      "type": "Tracker"
+     },
+     "o5": {
+      "repr": "1000",
+      "type": "int"
+     },
+     "o6": {
+      "items": [],
+      "len": 0,
+      "type": "list"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "dataclass",
+        "ref": "o1"
+       },
+       {
+        "name": "Expense",
+        "ref": "o2"
+       },
+       {
+        "name": "Tracker",
+        "ref": "o3"
+       },
+       {
+        "name": "t",
+        "ref": "o4"
+       }
+      ]
+     },
+     {
+      "name": "add()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o4"
+       },
+       {
+        "name": "day",
+        "ref": "o7"
+       },
+       {
+        "name": "category",
+        "ref": "o8"
+       },
+       {
+        "name": "amount",
+        "ref": "o9"
+       }
+      ]
+     }
+    ],
+    "line": 17,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "class Expense",
+      "type": "class"
+     },
+     "o3": {
+      "repr": "class Tracker",
+      "type": "class"
+     },
+     "o4": {
+      "fields": [
+       [
+        "budget",
+        "o5"
+       ],
+       [
+        "items",
+        "o6"
+       ]
+      ],
+      "type": "Tracker"
+     },
+     "o5": {
+      "repr": "1000",
+      "type": "int"
+     },
+     "o6": {
+      "items": [],
+      "len": 0,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "240",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "dataclass",
+        "ref": "o1"
+       },
+       {
+        "name": "Expense",
+        "ref": "o2"
+       },
+       {
+        "name": "Tracker",
+        "ref": "o3"
+       },
+       {
+        "name": "t",
+        "ref": "o4"
+       }
+      ]
+     },
+     {
+      "name": "add()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o4"
+       },
+       {
+        "name": "day",
+        "ref": "o7"
+       },
+       {
+        "name": "category",
+        "ref": "o8"
+       },
+       {
+        "name": "amount",
+        "ref": "o9"
+       }
+      ]
+     }
+    ],
+    "line": 19,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "class Expense",
+      "type": "class"
+     },
+     "o3": {
+      "repr": "class Tracker",
+      "type": "class"
+     },
+     "o4": {
+      "fields": [
+       [
+        "budget",
+        "o5"
+       ],
+       [
+        "items",
+        "o6"
+       ]
+      ],
+      "type": "Tracker"
+     },
+     "o5": {
+      "repr": "1000",
+      "type": "int"
+     },
+     "o6": {
+      "items": [],
+      "len": 0,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "240",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "dataclass",
+        "ref": "o1"
+       },
+       {
+        "name": "Expense",
+        "ref": "o2"
+       },
+       {
+        "name": "Tracker",
+        "ref": "o3"
+       },
+       {
+        "name": "t",
+        "ref": "o4"
+       }
+      ]
+     },
+     {
+      "name": "add()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o4"
+       },
+       {
+        "name": "day",
+        "ref": "o7"
+       },
+       {
+        "name": "category",
+        "ref": "o8"
+       },
+       {
+        "name": "amount",
+        "ref": "o9"
+       }
+      ]
+     }
+    ],
+    "func": "add",
+    "line": 19,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o10": {
+      "fields": [
+       [
+        "day",
+        "o7"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o9"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o2": {
+      "repr": "class Expense",
+      "type": "class"
+     },
+     "o3": {
+      "repr": "class Tracker",
+      "type": "class"
+     },
+     "o4": {
+      "fields": [
+       [
+        "budget",
+        "o5"
+       ],
+       [
+        "items",
+        "o6"
+       ]
+      ],
+      "type": "Tracker"
+     },
+     "o5": {
+      "repr": "1000",
+      "type": "int"
+     },
+     "o6": {
+      "items": [
+       "o10"
+      ],
+      "len": 1,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "240",
+      "type": "int"
+     }
+    },
+    "returns": "None",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "dataclass",
+        "ref": "o1"
+       },
+       {
+        "name": "Expense",
+        "ref": "o2"
+       },
+       {
+        "name": "Tracker",
+        "ref": "o3"
+       },
+       {
+        "name": "t",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 36,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o10": {
+      "fields": [
+       [
+        "day",
+        "o7"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o9"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o2": {
+      "repr": "class Expense",
+      "type": "class"
+     },
+     "o3": {
+      "repr": "class Tracker",
+      "type": "class"
+     },
+     "o4": {
+      "fields": [
+       [
+        "budget",
+        "o5"
+       ],
+       [
+        "items",
+        "o6"
+       ]
+      ],
+      "type": "Tracker"
+     },
+     "o5": {
+      "repr": "1000",
+      "type": "int"
+     },
+     "o6": {
+      "items": [
+       "o10"
+      ],
+      "len": 1,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "240",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "dataclass",
+        "ref": "o1"
+       },
+       {
+        "name": "Expense",
+        "ref": "o2"
+       },
+       {
+        "name": "Tracker",
+        "ref": "o3"
+       },
+       {
+        "name": "t",
+        "ref": "o4"
+       }
+      ]
+     },
+     {
+      "name": "add()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o4"
+       },
+       {
+        "name": "day",
+        "ref": "o11"
+       },
+       {
+        "name": "category",
+        "ref": "o12"
+       },
+       {
+        "name": "amount",
+        "ref": "o13"
+       }
+      ]
+     }
+    ],
+    "line": 17,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o10": {
+      "fields": [
+       [
+        "day",
+        "o7"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o9"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o11": {
+      "repr": "'Tue'",
+      "type": "str"
+     },
+     "o12": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o13": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "class Expense",
+      "type": "class"
+     },
+     "o3": {
+      "repr": "class Tracker",
+      "type": "class"
+     },
+     "o4": {
+      "fields": [
+       [
+        "budget",
+        "o5"
+       ],
+       [
+        "items",
+        "o6"
+       ]
+      ],
+      "type": "Tracker"
+     },
+     "o5": {
+      "repr": "1000",
+      "type": "int"
+     },
+     "o6": {
+      "items": [
+       "o10"
+      ],
+      "len": 1,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "240",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "dataclass",
+        "ref": "o1"
+       },
+       {
+        "name": "Expense",
+        "ref": "o2"
+       },
+       {
+        "name": "Tracker",
+        "ref": "o3"
+       },
+       {
+        "name": "t",
+        "ref": "o4"
+       }
+      ]
+     },
+     {
+      "name": "add()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o4"
+       },
+       {
+        "name": "day",
+        "ref": "o11"
+       },
+       {
+        "name": "category",
+        "ref": "o12"
+       },
+       {
+        "name": "amount",
+        "ref": "o13"
+       }
+      ]
+     }
+    ],
+    "line": 19,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o10": {
+      "fields": [
+       [
+        "day",
+        "o7"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o9"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o11": {
+      "repr": "'Tue'",
+      "type": "str"
+     },
+     "o12": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o13": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "class Expense",
+      "type": "class"
+     },
+     "o3": {
+      "repr": "class Tracker",
+      "type": "class"
+     },
+     "o4": {
+      "fields": [
+       [
+        "budget",
+        "o5"
+       ],
+       [
+        "items",
+        "o6"
+       ]
+      ],
+      "type": "Tracker"
+     },
+     "o5": {
+      "repr": "1000",
+      "type": "int"
+     },
+     "o6": {
+      "items": [
+       "o10"
+      ],
+      "len": 1,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "240",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "dataclass",
+        "ref": "o1"
+       },
+       {
+        "name": "Expense",
+        "ref": "o2"
+       },
+       {
+        "name": "Tracker",
+        "ref": "o3"
+       },
+       {
+        "name": "t",
+        "ref": "o4"
+       }
+      ]
+     },
+     {
+      "name": "add()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o4"
+       },
+       {
+        "name": "day",
+        "ref": "o11"
+       },
+       {
+        "name": "category",
+        "ref": "o12"
+       },
+       {
+        "name": "amount",
+        "ref": "o13"
+       }
+      ]
+     }
+    ],
+    "func": "add",
+    "line": 19,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o10": {
+      "fields": [
+       [
+        "day",
+        "o7"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o9"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o11": {
+      "repr": "'Tue'",
+      "type": "str"
+     },
+     "o12": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o13": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o14": {
+      "fields": [
+       [
+        "day",
+        "o11"
+       ],
+       [
+        "category",
+        "o12"
+       ],
+       [
+        "amount",
+        "o13"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o2": {
+      "repr": "class Expense",
+      "type": "class"
+     },
+     "o3": {
+      "repr": "class Tracker",
+      "type": "class"
+     },
+     "o4": {
+      "fields": [
+       [
+        "budget",
+        "o5"
+       ],
+       [
+        "items",
+        "o6"
+       ]
+      ],
+      "type": "Tracker"
+     },
+     "o5": {
+      "repr": "1000",
+      "type": "int"
+     },
+     "o6": {
+      "items": [
+       "o10",
+       "o14"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "240",
+      "type": "int"
+     }
+    },
+    "returns": "None",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "dataclass",
+        "ref": "o1"
+       },
+       {
+        "name": "Expense",
+        "ref": "o2"
+       },
+       {
+        "name": "Tracker",
+        "ref": "o3"
+       },
+       {
+        "name": "t",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 37,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o10": {
+      "fields": [
+       [
+        "day",
+        "o7"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o9"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o11": {
+      "repr": "'Tue'",
+      "type": "str"
+     },
+     "o12": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o13": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o14": {
+      "fields": [
+       [
+        "day",
+        "o11"
+       ],
+       [
+        "category",
+        "o12"
+       ],
+       [
+        "amount",
+        "o13"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o2": {
+      "repr": "class Expense",
+      "type": "class"
+     },
+     "o3": {
+      "repr": "class Tracker",
+      "type": "class"
+     },
+     "o4": {
+      "fields": [
+       [
+        "budget",
+        "o5"
+       ],
+       [
+        "items",
+        "o6"
+       ]
+      ],
+      "type": "Tracker"
+     },
+     "o5": {
+      "repr": "1000",
+      "type": "int"
+     },
+     "o6": {
+      "items": [
+       "o10",
+       "o14"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "240",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "dataclass",
+        "ref": "o1"
+       },
+       {
+        "name": "Expense",
+        "ref": "o2"
+       },
+       {
+        "name": "Tracker",
+        "ref": "o3"
+       },
+       {
+        "name": "t",
+        "ref": "o4"
+       }
+      ]
+     },
+     {
+      "name": "add()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o4"
+       },
+       {
+        "name": "day",
+        "ref": "o15"
+       },
+       {
+        "name": "category",
+        "ref": "o8"
+       },
+       {
+        "name": "amount",
+        "ref": "o16"
+       }
+      ]
+     }
+    ],
+    "line": 17,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o10": {
+      "fields": [
+       [
+        "day",
+        "o7"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o9"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o11": {
+      "repr": "'Tue'",
+      "type": "str"
+     },
+     "o12": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o13": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o14": {
+      "fields": [
+       [
+        "day",
+        "o11"
+       ],
+       [
+        "category",
+        "o12"
+       ],
+       [
+        "amount",
+        "o13"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o15": {
+      "repr": "'Wed'",
+      "type": "str"
+     },
+     "o16": {
+      "repr": "380",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "class Expense",
+      "type": "class"
+     },
+     "o3": {
+      "repr": "class Tracker",
+      "type": "class"
+     },
+     "o4": {
+      "fields": [
+       [
+        "budget",
+        "o5"
+       ],
+       [
+        "items",
+        "o6"
+       ]
+      ],
+      "type": "Tracker"
+     },
+     "o5": {
+      "repr": "1000",
+      "type": "int"
+     },
+     "o6": {
+      "items": [
+       "o10",
+       "o14"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "240",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "dataclass",
+        "ref": "o1"
+       },
+       {
+        "name": "Expense",
+        "ref": "o2"
+       },
+       {
+        "name": "Tracker",
+        "ref": "o3"
+       },
+       {
+        "name": "t",
+        "ref": "o4"
+       }
+      ]
+     },
+     {
+      "name": "add()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o4"
+       },
+       {
+        "name": "day",
+        "ref": "o15"
+       },
+       {
+        "name": "category",
+        "ref": "o8"
+       },
+       {
+        "name": "amount",
+        "ref": "o16"
+       }
+      ]
+     }
+    ],
+    "line": 19,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o10": {
+      "fields": [
+       [
+        "day",
+        "o7"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o9"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o11": {
+      "repr": "'Tue'",
+      "type": "str"
+     },
+     "o12": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o13": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o14": {
+      "fields": [
+       [
+        "day",
+        "o11"
+       ],
+       [
+        "category",
+        "o12"
+       ],
+       [
+        "amount",
+        "o13"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o15": {
+      "repr": "'Wed'",
+      "type": "str"
+     },
+     "o16": {
+      "repr": "380",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "class Expense",
+      "type": "class"
+     },
+     "o3": {
+      "repr": "class Tracker",
+      "type": "class"
+     },
+     "o4": {
+      "fields": [
+       [
+        "budget",
+        "o5"
+       ],
+       [
+        "items",
+        "o6"
+       ]
+      ],
+      "type": "Tracker"
+     },
+     "o5": {
+      "repr": "1000",
+      "type": "int"
+     },
+     "o6": {
+      "items": [
+       "o10",
+       "o14"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "240",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "dataclass",
+        "ref": "o1"
+       },
+       {
+        "name": "Expense",
+        "ref": "o2"
+       },
+       {
+        "name": "Tracker",
+        "ref": "o3"
+       },
+       {
+        "name": "t",
+        "ref": "o4"
+       }
+      ]
+     },
+     {
+      "name": "add()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o4"
+       },
+       {
+        "name": "day",
+        "ref": "o15"
+       },
+       {
+        "name": "category",
+        "ref": "o8"
+       },
+       {
+        "name": "amount",
+        "ref": "o16"
+       }
+      ]
+     }
+    ],
+    "func": "add",
+    "line": 19,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o10": {
+      "fields": [
+       [
+        "day",
+        "o7"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o9"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o11": {
+      "repr": "'Tue'",
+      "type": "str"
+     },
+     "o12": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o13": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o14": {
+      "fields": [
+       [
+        "day",
+        "o11"
+       ],
+       [
+        "category",
+        "o12"
+       ],
+       [
+        "amount",
+        "o13"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o15": {
+      "repr": "'Wed'",
+      "type": "str"
+     },
+     "o16": {
+      "repr": "380",
+      "type": "int"
+     },
+     "o17": {
+      "fields": [
+       [
+        "day",
+        "o15"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o16"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o2": {
+      "repr": "class Expense",
+      "type": "class"
+     },
+     "o3": {
+      "repr": "class Tracker",
+      "type": "class"
+     },
+     "o4": {
+      "fields": [
+       [
+        "budget",
+        "o5"
+       ],
+       [
+        "items",
+        "o6"
+       ]
+      ],
+      "type": "Tracker"
+     },
+     "o5": {
+      "repr": "1000",
+      "type": "int"
+     },
+     "o6": {
+      "items": [
+       "o10",
+       "o14",
+       "o17"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "240",
+      "type": "int"
+     }
+    },
+    "returns": "None",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "dataclass",
+        "ref": "o1"
+       },
+       {
+        "name": "Expense",
+        "ref": "o2"
+       },
+       {
+        "name": "Tracker",
+        "ref": "o3"
+       },
+       {
+        "name": "t",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 38,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o10": {
+      "fields": [
+       [
+        "day",
+        "o7"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o9"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o11": {
+      "repr": "'Tue'",
+      "type": "str"
+     },
+     "o12": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o13": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o14": {
+      "fields": [
+       [
+        "day",
+        "o11"
+       ],
+       [
+        "category",
+        "o12"
+       ],
+       [
+        "amount",
+        "o13"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o15": {
+      "repr": "'Wed'",
+      "type": "str"
+     },
+     "o16": {
+      "repr": "380",
+      "type": "int"
+     },
+     "o17": {
+      "fields": [
+       [
+        "day",
+        "o15"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o16"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o2": {
+      "repr": "class Expense",
+      "type": "class"
+     },
+     "o3": {
+      "repr": "class Tracker",
+      "type": "class"
+     },
+     "o4": {
+      "fields": [
+       [
+        "budget",
+        "o5"
+       ],
+       [
+        "items",
+        "o6"
+       ]
+      ],
+      "type": "Tracker"
+     },
+     "o5": {
+      "repr": "1000",
+      "type": "int"
+     },
+     "o6": {
+      "items": [
+       "o10",
+       "o14",
+       "o17"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "240",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "dataclass",
+        "ref": "o1"
+       },
+       {
+        "name": "Expense",
+        "ref": "o2"
+       },
+       {
+        "name": "Tracker",
+        "ref": "o3"
+       },
+       {
+        "name": "t",
+        "ref": "o4"
+       }
+      ]
+     },
+     {
+      "name": "by_category()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 25,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o10": {
+      "fields": [
+       [
+        "day",
+        "o7"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o9"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o11": {
+      "repr": "'Tue'",
+      "type": "str"
+     },
+     "o12": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o13": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o14": {
+      "fields": [
+       [
+        "day",
+        "o11"
+       ],
+       [
+        "category",
+        "o12"
+       ],
+       [
+        "amount",
+        "o13"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o15": {
+      "repr": "'Wed'",
+      "type": "str"
+     },
+     "o16": {
+      "repr": "380",
+      "type": "int"
+     },
+     "o17": {
+      "fields": [
+       [
+        "day",
+        "o15"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o16"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o2": {
+      "repr": "class Expense",
+      "type": "class"
+     },
+     "o3": {
+      "repr": "class Tracker",
+      "type": "class"
+     },
+     "o4": {
+      "fields": [
+       [
+        "budget",
+        "o5"
+       ],
+       [
+        "items",
+        "o6"
+       ]
+      ],
+      "type": "Tracker"
+     },
+     "o5": {
+      "repr": "1000",
+      "type": "int"
+     },
+     "o6": {
+      "items": [
+       "o10",
+       "o14",
+       "o17"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "240",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "dataclass",
+        "ref": "o1"
+       },
+       {
+        "name": "Expense",
+        "ref": "o2"
+       },
+       {
+        "name": "Tracker",
+        "ref": "o3"
+       },
+       {
+        "name": "t",
+        "ref": "o4"
+       }
+      ]
+     },
+     {
+      "name": "by_category()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o4"
+       },
+       {
+        "name": "out",
+        "ref": "o18"
+       }
+      ]
+     }
+    ],
+    "line": 26,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o10": {
+      "fields": [
+       [
+        "day",
+        "o7"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o9"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o11": {
+      "repr": "'Tue'",
+      "type": "str"
+     },
+     "o12": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o13": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o14": {
+      "fields": [
+       [
+        "day",
+        "o11"
+       ],
+       [
+        "category",
+        "o12"
+       ],
+       [
+        "amount",
+        "o13"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o15": {
+      "repr": "'Wed'",
+      "type": "str"
+     },
+     "o16": {
+      "repr": "380",
+      "type": "int"
+     },
+     "o17": {
+      "fields": [
+       [
+        "day",
+        "o15"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o16"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o18": {
+      "len": 0,
+      "pairs": [],
+      "type": "dict"
+     },
+     "o2": {
+      "repr": "class Expense",
+      "type": "class"
+     },
+     "o3": {
+      "repr": "class Tracker",
+      "type": "class"
+     },
+     "o4": {
+      "fields": [
+       [
+        "budget",
+        "o5"
+       ],
+       [
+        "items",
+        "o6"
+       ]
+      ],
+      "type": "Tracker"
+     },
+     "o5": {
+      "repr": "1000",
+      "type": "int"
+     },
+     "o6": {
+      "items": [
+       "o10",
+       "o14",
+       "o17"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "240",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "dataclass",
+        "ref": "o1"
+       },
+       {
+        "name": "Expense",
+        "ref": "o2"
+       },
+       {
+        "name": "Tracker",
+        "ref": "o3"
+       },
+       {
+        "name": "t",
+        "ref": "o4"
+       }
+      ]
+     },
+     {
+      "name": "by_category()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o4"
+       },
+       {
+        "name": "out",
+        "ref": "o18"
+       },
+       {
+        "name": "e",
+        "ref": "o10"
+       }
+      ]
+     }
+    ],
+    "line": 27,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o10": {
+      "fields": [
+       [
+        "day",
+        "o7"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o9"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o11": {
+      "repr": "'Tue'",
+      "type": "str"
+     },
+     "o12": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o13": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o14": {
+      "fields": [
+       [
+        "day",
+        "o11"
+       ],
+       [
+        "category",
+        "o12"
+       ],
+       [
+        "amount",
+        "o13"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o15": {
+      "repr": "'Wed'",
+      "type": "str"
+     },
+     "o16": {
+      "repr": "380",
+      "type": "int"
+     },
+     "o17": {
+      "fields": [
+       [
+        "day",
+        "o15"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o16"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o18": {
+      "len": 0,
+      "pairs": [],
+      "type": "dict"
+     },
+     "o2": {
+      "repr": "class Expense",
+      "type": "class"
+     },
+     "o3": {
+      "repr": "class Tracker",
+      "type": "class"
+     },
+     "o4": {
+      "fields": [
+       [
+        "budget",
+        "o5"
+       ],
+       [
+        "items",
+        "o6"
+       ]
+      ],
+      "type": "Tracker"
+     },
+     "o5": {
+      "repr": "1000",
+      "type": "int"
+     },
+     "o6": {
+      "items": [
+       "o10",
+       "o14",
+       "o17"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "240",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "dataclass",
+        "ref": "o1"
+       },
+       {
+        "name": "Expense",
+        "ref": "o2"
+       },
+       {
+        "name": "Tracker",
+        "ref": "o3"
+       },
+       {
+        "name": "t",
+        "ref": "o4"
+       }
+      ]
+     },
+     {
+      "name": "by_category()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o4"
+       },
+       {
+        "name": "out",
+        "ref": "o18"
+       },
+       {
+        "name": "e",
+        "ref": "o10"
+       }
+      ]
+     }
+    ],
+    "line": 26,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o10": {
+      "fields": [
+       [
+        "day",
+        "o7"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o9"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o11": {
+      "repr": "'Tue'",
+      "type": "str"
+     },
+     "o12": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o13": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o14": {
+      "fields": [
+       [
+        "day",
+        "o11"
+       ],
+       [
+        "category",
+        "o12"
+       ],
+       [
+        "amount",
+        "o13"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o15": {
+      "repr": "'Wed'",
+      "type": "str"
+     },
+     "o16": {
+      "repr": "380",
+      "type": "int"
+     },
+     "o17": {
+      "fields": [
+       [
+        "day",
+        "o15"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o16"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o18": {
+      "len": 1,
+      "pairs": [
+       [
+        "o8",
+        "o9"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o2": {
+      "repr": "class Expense",
+      "type": "class"
+     },
+     "o3": {
+      "repr": "class Tracker",
+      "type": "class"
+     },
+     "o4": {
+      "fields": [
+       [
+        "budget",
+        "o5"
+       ],
+       [
+        "items",
+        "o6"
+       ]
+      ],
+      "type": "Tracker"
+     },
+     "o5": {
+      "repr": "1000",
+      "type": "int"
+     },
+     "o6": {
+      "items": [
+       "o10",
+       "o14",
+       "o17"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "240",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "dataclass",
+        "ref": "o1"
+       },
+       {
+        "name": "Expense",
+        "ref": "o2"
+       },
+       {
+        "name": "Tracker",
+        "ref": "o3"
+       },
+       {
+        "name": "t",
+        "ref": "o4"
+       }
+      ]
+     },
+     {
+      "name": "by_category()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o4"
+       },
+       {
+        "name": "out",
+        "ref": "o18"
+       },
+       {
+        "name": "e",
+        "ref": "o14"
+       }
+      ]
+     }
+    ],
+    "line": 27,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o10": {
+      "fields": [
+       [
+        "day",
+        "o7"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o9"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o11": {
+      "repr": "'Tue'",
+      "type": "str"
+     },
+     "o12": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o13": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o14": {
+      "fields": [
+       [
+        "day",
+        "o11"
+       ],
+       [
+        "category",
+        "o12"
+       ],
+       [
+        "amount",
+        "o13"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o15": {
+      "repr": "'Wed'",
+      "type": "str"
+     },
+     "o16": {
+      "repr": "380",
+      "type": "int"
+     },
+     "o17": {
+      "fields": [
+       [
+        "day",
+        "o15"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o16"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o18": {
+      "len": 1,
+      "pairs": [
+       [
+        "o8",
+        "o9"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o2": {
+      "repr": "class Expense",
+      "type": "class"
+     },
+     "o3": {
+      "repr": "class Tracker",
+      "type": "class"
+     },
+     "o4": {
+      "fields": [
+       [
+        "budget",
+        "o5"
+       ],
+       [
+        "items",
+        "o6"
+       ]
+      ],
+      "type": "Tracker"
+     },
+     "o5": {
+      "repr": "1000",
+      "type": "int"
+     },
+     "o6": {
+      "items": [
+       "o10",
+       "o14",
+       "o17"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "240",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "dataclass",
+        "ref": "o1"
+       },
+       {
+        "name": "Expense",
+        "ref": "o2"
+       },
+       {
+        "name": "Tracker",
+        "ref": "o3"
+       },
+       {
+        "name": "t",
+        "ref": "o4"
+       }
+      ]
+     },
+     {
+      "name": "by_category()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o4"
+       },
+       {
+        "name": "out",
+        "ref": "o18"
+       },
+       {
+        "name": "e",
+        "ref": "o14"
+       }
+      ]
+     }
+    ],
+    "line": 26,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o10": {
+      "fields": [
+       [
+        "day",
+        "o7"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o9"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o11": {
+      "repr": "'Tue'",
+      "type": "str"
+     },
+     "o12": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o13": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o14": {
+      "fields": [
+       [
+        "day",
+        "o11"
+       ],
+       [
+        "category",
+        "o12"
+       ],
+       [
+        "amount",
+        "o13"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o15": {
+      "repr": "'Wed'",
+      "type": "str"
+     },
+     "o16": {
+      "repr": "380",
+      "type": "int"
+     },
+     "o17": {
+      "fields": [
+       [
+        "day",
+        "o15"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o16"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o18": {
+      "len": 2,
+      "pairs": [
+       [
+        "o8",
+        "o9"
+       ],
+       [
+        "o12",
+        "o19"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o19": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "class Expense",
+      "type": "class"
+     },
+     "o3": {
+      "repr": "class Tracker",
+      "type": "class"
+     },
+     "o4": {
+      "fields": [
+       [
+        "budget",
+        "o5"
+       ],
+       [
+        "items",
+        "o6"
+       ]
+      ],
+      "type": "Tracker"
+     },
+     "o5": {
+      "repr": "1000",
+      "type": "int"
+     },
+     "o6": {
+      "items": [
+       "o10",
+       "o14",
+       "o17"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "240",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "dataclass",
+        "ref": "o1"
+       },
+       {
+        "name": "Expense",
+        "ref": "o2"
+       },
+       {
+        "name": "Tracker",
+        "ref": "o3"
+       },
+       {
+        "name": "t",
+        "ref": "o4"
+       }
+      ]
+     },
+     {
+      "name": "by_category()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o4"
+       },
+       {
+        "name": "out",
+        "ref": "o18"
+       },
+       {
+        "name": "e",
+        "ref": "o17"
+       }
+      ]
+     }
+    ],
+    "line": 27,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o10": {
+      "fields": [
+       [
+        "day",
+        "o7"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o9"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o11": {
+      "repr": "'Tue'",
+      "type": "str"
+     },
+     "o12": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o13": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o14": {
+      "fields": [
+       [
+        "day",
+        "o11"
+       ],
+       [
+        "category",
+        "o12"
+       ],
+       [
+        "amount",
+        "o13"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o15": {
+      "repr": "'Wed'",
+      "type": "str"
+     },
+     "o16": {
+      "repr": "380",
+      "type": "int"
+     },
+     "o17": {
+      "fields": [
+       [
+        "day",
+        "o15"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o16"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o18": {
+      "len": 2,
+      "pairs": [
+       [
+        "o8",
+        "o9"
+       ],
+       [
+        "o12",
+        "o19"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o19": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "class Expense",
+      "type": "class"
+     },
+     "o3": {
+      "repr": "class Tracker",
+      "type": "class"
+     },
+     "o4": {
+      "fields": [
+       [
+        "budget",
+        "o5"
+       ],
+       [
+        "items",
+        "o6"
+       ]
+      ],
+      "type": "Tracker"
+     },
+     "o5": {
+      "repr": "1000",
+      "type": "int"
+     },
+     "o6": {
+      "items": [
+       "o10",
+       "o14",
+       "o17"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "240",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "dataclass",
+        "ref": "o1"
+       },
+       {
+        "name": "Expense",
+        "ref": "o2"
+       },
+       {
+        "name": "Tracker",
+        "ref": "o3"
+       },
+       {
+        "name": "t",
+        "ref": "o4"
+       }
+      ]
+     },
+     {
+      "name": "by_category()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o4"
+       },
+       {
+        "name": "out",
+        "ref": "o18"
+       },
+       {
+        "name": "e",
+        "ref": "o17"
+       }
+      ]
+     }
+    ],
+    "line": 26,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o10": {
+      "fields": [
+       [
+        "day",
+        "o7"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o9"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o11": {
+      "repr": "'Tue'",
+      "type": "str"
+     },
+     "o12": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o13": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o14": {
+      "fields": [
+       [
+        "day",
+        "o11"
+       ],
+       [
+        "category",
+        "o12"
+       ],
+       [
+        "amount",
+        "o13"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o15": {
+      "repr": "'Wed'",
+      "type": "str"
+     },
+     "o16": {
+      "repr": "380",
+      "type": "int"
+     },
+     "o17": {
+      "fields": [
+       [
+        "day",
+        "o15"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o16"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o18": {
+      "len": 2,
+      "pairs": [
+       [
+        "o8",
+        "o20"
+       ],
+       [
+        "o12",
+        "o19"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o19": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "class Expense",
+      "type": "class"
+     },
+     "o20": {
+      "repr": "620",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "class Tracker",
+      "type": "class"
+     },
+     "o4": {
+      "fields": [
+       [
+        "budget",
+        "o5"
+       ],
+       [
+        "items",
+        "o6"
+       ]
+      ],
+      "type": "Tracker"
+     },
+     "o5": {
+      "repr": "1000",
+      "type": "int"
+     },
+     "o6": {
+      "items": [
+       "o10",
+       "o14",
+       "o17"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "240",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "dataclass",
+        "ref": "o1"
+       },
+       {
+        "name": "Expense",
+        "ref": "o2"
+       },
+       {
+        "name": "Tracker",
+        "ref": "o3"
+       },
+       {
+        "name": "t",
+        "ref": "o4"
+       }
+      ]
+     },
+     {
+      "name": "by_category()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o4"
+       },
+       {
+        "name": "out",
+        "ref": "o18"
+       },
+       {
+        "name": "e",
+        "ref": "o17"
+       }
+      ]
+     }
+    ],
+    "line": 28,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o10": {
+      "fields": [
+       [
+        "day",
+        "o7"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o9"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o11": {
+      "repr": "'Tue'",
+      "type": "str"
+     },
+     "o12": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o13": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o14": {
+      "fields": [
+       [
+        "day",
+        "o11"
+       ],
+       [
+        "category",
+        "o12"
+       ],
+       [
+        "amount",
+        "o13"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o15": {
+      "repr": "'Wed'",
+      "type": "str"
+     },
+     "o16": {
+      "repr": "380",
+      "type": "int"
+     },
+     "o17": {
+      "fields": [
+       [
+        "day",
+        "o15"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o16"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o18": {
+      "len": 2,
+      "pairs": [
+       [
+        "o8",
+        "o20"
+       ],
+       [
+        "o12",
+        "o19"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o19": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "class Expense",
+      "type": "class"
+     },
+     "o20": {
+      "repr": "620",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "class Tracker",
+      "type": "class"
+     },
+     "o4": {
+      "fields": [
+       [
+        "budget",
+        "o5"
+       ],
+       [
+        "items",
+        "o6"
+       ]
+      ],
+      "type": "Tracker"
+     },
+     "o5": {
+      "repr": "1000",
+      "type": "int"
+     },
+     "o6": {
+      "items": [
+       "o10",
+       "o14",
+       "o17"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "240",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "dataclass",
+        "ref": "o1"
+       },
+       {
+        "name": "Expense",
+        "ref": "o2"
+       },
+       {
+        "name": "Tracker",
+        "ref": "o3"
+       },
+       {
+        "name": "t",
+        "ref": "o4"
+       }
+      ]
+     },
+     {
+      "name": "by_category()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o4"
+       },
+       {
+        "name": "out",
+        "ref": "o18"
+       },
+       {
+        "name": "e",
+        "ref": "o17"
+       }
+      ]
+     }
+    ],
+    "func": "by_category",
+    "line": 28,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o10": {
+      "fields": [
+       [
+        "day",
+        "o7"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o9"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o11": {
+      "repr": "'Tue'",
+      "type": "str"
+     },
+     "o12": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o13": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o14": {
+      "fields": [
+       [
+        "day",
+        "o11"
+       ],
+       [
+        "category",
+        "o12"
+       ],
+       [
+        "amount",
+        "o13"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o15": {
+      "repr": "'Wed'",
+      "type": "str"
+     },
+     "o16": {
+      "repr": "380",
+      "type": "int"
+     },
+     "o17": {
+      "fields": [
+       [
+        "day",
+        "o15"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o16"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o18": {
+      "len": 2,
+      "pairs": [
+       [
+        "o8",
+        "o20"
+       ],
+       [
+        "o12",
+        "o19"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o19": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "class Expense",
+      "type": "class"
+     },
+     "o20": {
+      "repr": "620",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "class Tracker",
+      "type": "class"
+     },
+     "o4": {
+      "fields": [
+       [
+        "budget",
+        "o5"
+       ],
+       [
+        "items",
+        "o6"
+       ]
+      ],
+      "type": "Tracker"
+     },
+     "o5": {
+      "repr": "1000",
+      "type": "int"
+     },
+     "o6": {
+      "items": [
+       "o10",
+       "o14",
+       "o17"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "240",
+      "type": "int"
+     }
+    },
+    "returns": "{'food': 620, 'books': 450}",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "dataclass",
+        "ref": "o1"
+       },
+       {
+        "name": "Expense",
+        "ref": "o2"
+       },
+       {
+        "name": "Tracker",
+        "ref": "o3"
+       },
+       {
+        "name": "t",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 39,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o10": {
+      "fields": [
+       [
+        "day",
+        "o7"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o9"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o11": {
+      "repr": "'Tue'",
+      "type": "str"
+     },
+     "o12": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o13": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o14": {
+      "fields": [
+       [
+        "day",
+        "o11"
+       ],
+       [
+        "category",
+        "o12"
+       ],
+       [
+        "amount",
+        "o13"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o15": {
+      "repr": "'Wed'",
+      "type": "str"
+     },
+     "o16": {
+      "repr": "380",
+      "type": "int"
+     },
+     "o17": {
+      "fields": [
+       [
+        "day",
+        "o15"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o16"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o2": {
+      "repr": "class Expense",
+      "type": "class"
+     },
+     "o3": {
+      "repr": "class Tracker",
+      "type": "class"
+     },
+     "o4": {
+      "fields": [
+       [
+        "budget",
+        "o5"
+       ],
+       [
+        "items",
+        "o6"
+       ]
+      ],
+      "type": "Tracker"
+     },
+     "o5": {
+      "repr": "1000",
+      "type": "int"
+     },
+     "o6": {
+      "items": [
+       "o10",
+       "o14",
+       "o17"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "240",
+      "type": "int"
+     }
+    },
+    "stdout": "{'food': 620, 'books': 450}\n"
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "dataclass",
+        "ref": "o1"
+       },
+       {
+        "name": "Expense",
+        "ref": "o2"
+       },
+       {
+        "name": "Tracker",
+        "ref": "o3"
+       },
+       {
+        "name": "t",
+        "ref": "o4"
+       }
+      ]
+     },
+     {
+      "name": "total()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 22,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o10": {
+      "fields": [
+       [
+        "day",
+        "o7"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o9"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o11": {
+      "repr": "'Tue'",
+      "type": "str"
+     },
+     "o12": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o13": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o14": {
+      "fields": [
+       [
+        "day",
+        "o11"
+       ],
+       [
+        "category",
+        "o12"
+       ],
+       [
+        "amount",
+        "o13"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o15": {
+      "repr": "'Wed'",
+      "type": "str"
+     },
+     "o16": {
+      "repr": "380",
+      "type": "int"
+     },
+     "o17": {
+      "fields": [
+       [
+        "day",
+        "o15"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o16"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o2": {
+      "repr": "class Expense",
+      "type": "class"
+     },
+     "o3": {
+      "repr": "class Tracker",
+      "type": "class"
+     },
+     "o4": {
+      "fields": [
+       [
+        "budget",
+        "o5"
+       ],
+       [
+        "items",
+        "o6"
+       ]
+      ],
+      "type": "Tracker"
+     },
+     "o5": {
+      "repr": "1000",
+      "type": "int"
+     },
+     "o6": {
+      "items": [
+       "o10",
+       "o14",
+       "o17"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "240",
+      "type": "int"
+     }
+    },
+    "stdout": "{'food': 620, 'books': 450}\n"
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "dataclass",
+        "ref": "o1"
+       },
+       {
+        "name": "Expense",
+        "ref": "o2"
+       },
+       {
+        "name": "Tracker",
+        "ref": "o3"
+       },
+       {
+        "name": "t",
+        "ref": "o4"
+       }
+      ]
+     },
+     {
+      "name": "total()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o4"
+       }
+      ]
+     },
+     {
+      "name": "<genexpr>()",
+      "names": [
+       {
+        "name": ".0",
+        "ref": "o21"
+       }
+      ]
+     }
+    ],
+    "line": 22,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o10": {
+      "fields": [
+       [
+        "day",
+        "o7"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o9"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o11": {
+      "repr": "'Tue'",
+      "type": "str"
+     },
+     "o12": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o13": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o14": {
+      "fields": [
+       [
+        "day",
+        "o11"
+       ],
+       [
+        "category",
+        "o12"
+       ],
+       [
+        "amount",
+        "o13"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o15": {
+      "repr": "'Wed'",
+      "type": "str"
+     },
+     "o16": {
+      "repr": "380",
+      "type": "int"
+     },
+     "o17": {
+      "fields": [
+       [
+        "day",
+        "o15"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o16"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o2": {
+      "repr": "class Expense",
+      "type": "class"
+     },
+     "o21": {
+      "repr": "<list_iterator object>",
+      "type": "list_iterator"
+     },
+     "o3": {
+      "repr": "class Tracker",
+      "type": "class"
+     },
+     "o4": {
+      "fields": [
+       [
+        "budget",
+        "o5"
+       ],
+       [
+        "items",
+        "o6"
+       ]
+      ],
+      "type": "Tracker"
+     },
+     "o5": {
+      "repr": "1000",
+      "type": "int"
+     },
+     "o6": {
+      "items": [
+       "o10",
+       "o14",
+       "o17"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "240",
+      "type": "int"
+     }
+    },
+    "stdout": "{'food': 620, 'books': 450}\n"
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "dataclass",
+        "ref": "o1"
+       },
+       {
+        "name": "Expense",
+        "ref": "o2"
+       },
+       {
+        "name": "Tracker",
+        "ref": "o3"
+       },
+       {
+        "name": "t",
+        "ref": "o4"
+       }
+      ]
+     },
+     {
+      "name": "total()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o4"
+       }
+      ]
+     },
+     {
+      "name": "<genexpr>()",
+      "names": [
+       {
+        "name": ".0",
+        "ref": "o21"
+       },
+       {
+        "name": "e",
+        "ref": "o10"
+       }
+      ]
+     }
+    ],
+    "func": "<genexpr>",
+    "line": 22,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o10": {
+      "fields": [
+       [
+        "day",
+        "o7"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o9"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o11": {
+      "repr": "'Tue'",
+      "type": "str"
+     },
+     "o12": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o13": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o14": {
+      "fields": [
+       [
+        "day",
+        "o11"
+       ],
+       [
+        "category",
+        "o12"
+       ],
+       [
+        "amount",
+        "o13"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o15": {
+      "repr": "'Wed'",
+      "type": "str"
+     },
+     "o16": {
+      "repr": "380",
+      "type": "int"
+     },
+     "o17": {
+      "fields": [
+       [
+        "day",
+        "o15"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o16"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o2": {
+      "repr": "class Expense",
+      "type": "class"
+     },
+     "o21": {
+      "repr": "<list_iterator object>",
+      "type": "list_iterator"
+     },
+     "o3": {
+      "repr": "class Tracker",
+      "type": "class"
+     },
+     "o4": {
+      "fields": [
+       [
+        "budget",
+        "o5"
+       ],
+       [
+        "items",
+        "o6"
+       ]
+      ],
+      "type": "Tracker"
+     },
+     "o5": {
+      "repr": "1000",
+      "type": "int"
+     },
+     "o6": {
+      "items": [
+       "o10",
+       "o14",
+       "o17"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "240",
+      "type": "int"
+     }
+    },
+    "returns": "240",
+    "stdout": "{'food': 620, 'books': 450}\n"
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "dataclass",
+        "ref": "o1"
+       },
+       {
+        "name": "Expense",
+        "ref": "o2"
+       },
+       {
+        "name": "Tracker",
+        "ref": "o3"
+       },
+       {
+        "name": "t",
+        "ref": "o4"
+       }
+      ]
+     },
+     {
+      "name": "total()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o4"
+       }
+      ]
+     },
+     {
+      "name": "<genexpr>()",
+      "names": [
+       {
+        "name": ".0",
+        "ref": "o21"
+       },
+       {
+        "name": "e",
+        "ref": "o10"
+       }
+      ]
+     }
+    ],
+    "line": 22,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o10": {
+      "fields": [
+       [
+        "day",
+        "o7"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o9"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o11": {
+      "repr": "'Tue'",
+      "type": "str"
+     },
+     "o12": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o13": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o14": {
+      "fields": [
+       [
+        "day",
+        "o11"
+       ],
+       [
+        "category",
+        "o12"
+       ],
+       [
+        "amount",
+        "o13"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o15": {
+      "repr": "'Wed'",
+      "type": "str"
+     },
+     "o16": {
+      "repr": "380",
+      "type": "int"
+     },
+     "o17": {
+      "fields": [
+       [
+        "day",
+        "o15"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o16"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o2": {
+      "repr": "class Expense",
+      "type": "class"
+     },
+     "o21": {
+      "repr": "<list_iterator object>",
+      "type": "list_iterator"
+     },
+     "o3": {
+      "repr": "class Tracker",
+      "type": "class"
+     },
+     "o4": {
+      "fields": [
+       [
+        "budget",
+        "o5"
+       ],
+       [
+        "items",
+        "o6"
+       ]
+      ],
+      "type": "Tracker"
+     },
+     "o5": {
+      "repr": "1000",
+      "type": "int"
+     },
+     "o6": {
+      "items": [
+       "o10",
+       "o14",
+       "o17"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "240",
+      "type": "int"
+     }
+    },
+    "stdout": "{'food': 620, 'books': 450}\n"
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "dataclass",
+        "ref": "o1"
+       },
+       {
+        "name": "Expense",
+        "ref": "o2"
+       },
+       {
+        "name": "Tracker",
+        "ref": "o3"
+       },
+       {
+        "name": "t",
+        "ref": "o4"
+       }
+      ]
+     },
+     {
+      "name": "total()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o4"
+       }
+      ]
+     },
+     {
+      "name": "<genexpr>()",
+      "names": [
+       {
+        "name": ".0",
+        "ref": "o21"
+       },
+       {
+        "name": "e",
+        "ref": "o14"
+       }
+      ]
+     }
+    ],
+    "func": "<genexpr>",
+    "line": 22,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o10": {
+      "fields": [
+       [
+        "day",
+        "o7"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o9"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o11": {
+      "repr": "'Tue'",
+      "type": "str"
+     },
+     "o12": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o13": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o14": {
+      "fields": [
+       [
+        "day",
+        "o11"
+       ],
+       [
+        "category",
+        "o12"
+       ],
+       [
+        "amount",
+        "o13"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o15": {
+      "repr": "'Wed'",
+      "type": "str"
+     },
+     "o16": {
+      "repr": "380",
+      "type": "int"
+     },
+     "o17": {
+      "fields": [
+       [
+        "day",
+        "o15"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o16"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o2": {
+      "repr": "class Expense",
+      "type": "class"
+     },
+     "o21": {
+      "repr": "<list_iterator object>",
+      "type": "list_iterator"
+     },
+     "o3": {
+      "repr": "class Tracker",
+      "type": "class"
+     },
+     "o4": {
+      "fields": [
+       [
+        "budget",
+        "o5"
+       ],
+       [
+        "items",
+        "o6"
+       ]
+      ],
+      "type": "Tracker"
+     },
+     "o5": {
+      "repr": "1000",
+      "type": "int"
+     },
+     "o6": {
+      "items": [
+       "o10",
+       "o14",
+       "o17"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "240",
+      "type": "int"
+     }
+    },
+    "returns": "450",
+    "stdout": "{'food': 620, 'books': 450}\n"
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "dataclass",
+        "ref": "o1"
+       },
+       {
+        "name": "Expense",
+        "ref": "o2"
+       },
+       {
+        "name": "Tracker",
+        "ref": "o3"
+       },
+       {
+        "name": "t",
+        "ref": "o4"
+       }
+      ]
+     },
+     {
+      "name": "total()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o4"
+       }
+      ]
+     },
+     {
+      "name": "<genexpr>()",
+      "names": [
+       {
+        "name": ".0",
+        "ref": "o21"
+       },
+       {
+        "name": "e",
+        "ref": "o14"
+       }
+      ]
+     }
+    ],
+    "line": 22,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o10": {
+      "fields": [
+       [
+        "day",
+        "o7"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o9"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o11": {
+      "repr": "'Tue'",
+      "type": "str"
+     },
+     "o12": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o13": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o14": {
+      "fields": [
+       [
+        "day",
+        "o11"
+       ],
+       [
+        "category",
+        "o12"
+       ],
+       [
+        "amount",
+        "o13"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o15": {
+      "repr": "'Wed'",
+      "type": "str"
+     },
+     "o16": {
+      "repr": "380",
+      "type": "int"
+     },
+     "o17": {
+      "fields": [
+       [
+        "day",
+        "o15"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o16"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o2": {
+      "repr": "class Expense",
+      "type": "class"
+     },
+     "o21": {
+      "repr": "<list_iterator object>",
+      "type": "list_iterator"
+     },
+     "o3": {
+      "repr": "class Tracker",
+      "type": "class"
+     },
+     "o4": {
+      "fields": [
+       [
+        "budget",
+        "o5"
+       ],
+       [
+        "items",
+        "o6"
+       ]
+      ],
+      "type": "Tracker"
+     },
+     "o5": {
+      "repr": "1000",
+      "type": "int"
+     },
+     "o6": {
+      "items": [
+       "o10",
+       "o14",
+       "o17"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "240",
+      "type": "int"
+     }
+    },
+    "stdout": "{'food': 620, 'books': 450}\n"
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "dataclass",
+        "ref": "o1"
+       },
+       {
+        "name": "Expense",
+        "ref": "o2"
+       },
+       {
+        "name": "Tracker",
+        "ref": "o3"
+       },
+       {
+        "name": "t",
+        "ref": "o4"
+       }
+      ]
+     },
+     {
+      "name": "total()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o4"
+       }
+      ]
+     },
+     {
+      "name": "<genexpr>()",
+      "names": [
+       {
+        "name": ".0",
+        "ref": "o21"
+       },
+       {
+        "name": "e",
+        "ref": "o17"
+       }
+      ]
+     }
+    ],
+    "func": "<genexpr>",
+    "line": 22,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o10": {
+      "fields": [
+       [
+        "day",
+        "o7"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o9"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o11": {
+      "repr": "'Tue'",
+      "type": "str"
+     },
+     "o12": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o13": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o14": {
+      "fields": [
+       [
+        "day",
+        "o11"
+       ],
+       [
+        "category",
+        "o12"
+       ],
+       [
+        "amount",
+        "o13"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o15": {
+      "repr": "'Wed'",
+      "type": "str"
+     },
+     "o16": {
+      "repr": "380",
+      "type": "int"
+     },
+     "o17": {
+      "fields": [
+       [
+        "day",
+        "o15"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o16"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o2": {
+      "repr": "class Expense",
+      "type": "class"
+     },
+     "o21": {
+      "repr": "<list_iterator object>",
+      "type": "list_iterator"
+     },
+     "o3": {
+      "repr": "class Tracker",
+      "type": "class"
+     },
+     "o4": {
+      "fields": [
+       [
+        "budget",
+        "o5"
+       ],
+       [
+        "items",
+        "o6"
+       ]
+      ],
+      "type": "Tracker"
+     },
+     "o5": {
+      "repr": "1000",
+      "type": "int"
+     },
+     "o6": {
+      "items": [
+       "o10",
+       "o14",
+       "o17"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "240",
+      "type": "int"
+     }
+    },
+    "returns": "380",
+    "stdout": "{'food': 620, 'books': 450}\n"
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "dataclass",
+        "ref": "o1"
+       },
+       {
+        "name": "Expense",
+        "ref": "o2"
+       },
+       {
+        "name": "Tracker",
+        "ref": "o3"
+       },
+       {
+        "name": "t",
+        "ref": "o4"
+       }
+      ]
+     },
+     {
+      "name": "total()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o4"
+       }
+      ]
+     },
+     {
+      "name": "<genexpr>()",
+      "names": [
+       {
+        "name": ".0",
+        "ref": "o21"
+       },
+       {
+        "name": "e",
+        "ref": "o17"
+       }
+      ]
+     }
+    ],
+    "line": 22,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o10": {
+      "fields": [
+       [
+        "day",
+        "o7"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o9"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o11": {
+      "repr": "'Tue'",
+      "type": "str"
+     },
+     "o12": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o13": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o14": {
+      "fields": [
+       [
+        "day",
+        "o11"
+       ],
+       [
+        "category",
+        "o12"
+       ],
+       [
+        "amount",
+        "o13"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o15": {
+      "repr": "'Wed'",
+      "type": "str"
+     },
+     "o16": {
+      "repr": "380",
+      "type": "int"
+     },
+     "o17": {
+      "fields": [
+       [
+        "day",
+        "o15"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o16"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o2": {
+      "repr": "class Expense",
+      "type": "class"
+     },
+     "o21": {
+      "repr": "<list_iterator object>",
+      "type": "list_iterator"
+     },
+     "o3": {
+      "repr": "class Tracker",
+      "type": "class"
+     },
+     "o4": {
+      "fields": [
+       [
+        "budget",
+        "o5"
+       ],
+       [
+        "items",
+        "o6"
+       ]
+      ],
+      "type": "Tracker"
+     },
+     "o5": {
+      "repr": "1000",
+      "type": "int"
+     },
+     "o6": {
+      "items": [
+       "o10",
+       "o14",
+       "o17"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "240",
+      "type": "int"
+     }
+    },
+    "stdout": "{'food': 620, 'books': 450}\n"
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "dataclass",
+        "ref": "o1"
+       },
+       {
+        "name": "Expense",
+        "ref": "o2"
+       },
+       {
+        "name": "Tracker",
+        "ref": "o3"
+       },
+       {
+        "name": "t",
+        "ref": "o4"
+       }
+      ]
+     },
+     {
+      "name": "total()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o4"
+       }
+      ]
+     },
+     {
+      "name": "<genexpr>()",
+      "names": [
+       {
+        "name": ".0",
+        "ref": "o21"
+       },
+       {
+        "name": "e",
+        "ref": "o17"
+       }
+      ]
+     }
+    ],
+    "func": "<genexpr>",
+    "line": 22,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o10": {
+      "fields": [
+       [
+        "day",
+        "o7"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o9"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o11": {
+      "repr": "'Tue'",
+      "type": "str"
+     },
+     "o12": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o13": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o14": {
+      "fields": [
+       [
+        "day",
+        "o11"
+       ],
+       [
+        "category",
+        "o12"
+       ],
+       [
+        "amount",
+        "o13"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o15": {
+      "repr": "'Wed'",
+      "type": "str"
+     },
+     "o16": {
+      "repr": "380",
+      "type": "int"
+     },
+     "o17": {
+      "fields": [
+       [
+        "day",
+        "o15"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o16"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o2": {
+      "repr": "class Expense",
+      "type": "class"
+     },
+     "o21": {
+      "repr": "<list_iterator object>",
+      "type": "list_iterator"
+     },
+     "o3": {
+      "repr": "class Tracker",
+      "type": "class"
+     },
+     "o4": {
+      "fields": [
+       [
+        "budget",
+        "o5"
+       ],
+       [
+        "items",
+        "o6"
+       ]
+      ],
+      "type": "Tracker"
+     },
+     "o5": {
+      "repr": "1000",
+      "type": "int"
+     },
+     "o6": {
+      "items": [
+       "o10",
+       "o14",
+       "o17"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "240",
+      "type": "int"
+     }
+    },
+    "returns": "None",
+    "stdout": "{'food': 620, 'books': 450}\n"
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "dataclass",
+        "ref": "o1"
+       },
+       {
+        "name": "Expense",
+        "ref": "o2"
+       },
+       {
+        "name": "Tracker",
+        "ref": "o3"
+       },
+       {
+        "name": "t",
+        "ref": "o4"
+       }
+      ]
+     },
+     {
+      "name": "total()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "func": "total",
+    "line": 22,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o10": {
+      "fields": [
+       [
+        "day",
+        "o7"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o9"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o11": {
+      "repr": "'Tue'",
+      "type": "str"
+     },
+     "o12": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o13": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o14": {
+      "fields": [
+       [
+        "day",
+        "o11"
+       ],
+       [
+        "category",
+        "o12"
+       ],
+       [
+        "amount",
+        "o13"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o15": {
+      "repr": "'Wed'",
+      "type": "str"
+     },
+     "o16": {
+      "repr": "380",
+      "type": "int"
+     },
+     "o17": {
+      "fields": [
+       [
+        "day",
+        "o15"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o16"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o2": {
+      "repr": "class Expense",
+      "type": "class"
+     },
+     "o3": {
+      "repr": "class Tracker",
+      "type": "class"
+     },
+     "o4": {
+      "fields": [
+       [
+        "budget",
+        "o5"
+       ],
+       [
+        "items",
+        "o6"
+       ]
+      ],
+      "type": "Tracker"
+     },
+     "o5": {
+      "repr": "1000",
+      "type": "int"
+     },
+     "o6": {
+      "items": [
+       "o10",
+       "o14",
+       "o17"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "240",
+      "type": "int"
+     }
+    },
+    "returns": "1070",
+    "stdout": "{'food': 620, 'books': 450}\n"
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "dataclass",
+        "ref": "o1"
+       },
+       {
+        "name": "Expense",
+        "ref": "o2"
+       },
+       {
+        "name": "Tracker",
+        "ref": "o3"
+       },
+       {
+        "name": "t",
+        "ref": "o4"
+       },
+       {
+        "name": "left",
+        "ref": "o22"
+       }
+      ]
+     }
+    ],
+    "line": 40,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o10": {
+      "fields": [
+       [
+        "day",
+        "o7"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o9"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o11": {
+      "repr": "'Tue'",
+      "type": "str"
+     },
+     "o12": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o13": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o14": {
+      "fields": [
+       [
+        "day",
+        "o11"
+       ],
+       [
+        "category",
+        "o12"
+       ],
+       [
+        "amount",
+        "o13"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o15": {
+      "repr": "'Wed'",
+      "type": "str"
+     },
+     "o16": {
+      "repr": "380",
+      "type": "int"
+     },
+     "o17": {
+      "fields": [
+       [
+        "day",
+        "o15"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o16"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o2": {
+      "repr": "class Expense",
+      "type": "class"
+     },
+     "o22": {
+      "repr": "-70",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "class Tracker",
+      "type": "class"
+     },
+     "o4": {
+      "fields": [
+       [
+        "budget",
+        "o5"
+       ],
+       [
+        "items",
+        "o6"
+       ]
+      ],
+      "type": "Tracker"
+     },
+     "o5": {
+      "repr": "1000",
+      "type": "int"
+     },
+     "o6": {
+      "items": [
+       "o10",
+       "o14",
+       "o17"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "240",
+      "type": "int"
+     }
+    },
+    "stdout": "{'food': 620, 'books': 450}\n"
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "dataclass",
+        "ref": "o1"
+       },
+       {
+        "name": "Expense",
+        "ref": "o2"
+       },
+       {
+        "name": "Tracker",
+        "ref": "o3"
+       },
+       {
+        "name": "t",
+        "ref": "o4"
+       },
+       {
+        "name": "left",
+        "ref": "o22"
+       }
+      ]
+     }
+    ],
+    "line": 41,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o10": {
+      "fields": [
+       [
+        "day",
+        "o7"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o9"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o11": {
+      "repr": "'Tue'",
+      "type": "str"
+     },
+     "o12": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o13": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o14": {
+      "fields": [
+       [
+        "day",
+        "o11"
+       ],
+       [
+        "category",
+        "o12"
+       ],
+       [
+        "amount",
+        "o13"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o15": {
+      "repr": "'Wed'",
+      "type": "str"
+     },
+     "o16": {
+      "repr": "380",
+      "type": "int"
+     },
+     "o17": {
+      "fields": [
+       [
+        "day",
+        "o15"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o16"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o2": {
+      "repr": "class Expense",
+      "type": "class"
+     },
+     "o22": {
+      "repr": "-70",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "class Tracker",
+      "type": "class"
+     },
+     "o4": {
+      "fields": [
+       [
+        "budget",
+        "o5"
+       ],
+       [
+        "items",
+        "o6"
+       ]
+      ],
+      "type": "Tracker"
+     },
+     "o5": {
+      "repr": "1000",
+      "type": "int"
+     },
+     "o6": {
+      "items": [
+       "o10",
+       "o14",
+       "o17"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "240",
+      "type": "int"
+     }
+    },
+    "stdout": "{'food': 620, 'books': 450}\nover budget by 70\n"
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "dataclass",
+        "ref": "o1"
+       },
+       {
+        "name": "Expense",
+        "ref": "o2"
+       },
+       {
+        "name": "Tracker",
+        "ref": "o3"
+       },
+       {
+        "name": "t",
+        "ref": "o4"
+       },
+       {
+        "name": "left",
+        "ref": "o22"
+       }
+      ]
+     },
+     {
+      "name": "save()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o4"
+       },
+       {
+        "name": "path",
+        "ref": "o23"
+       }
+      ]
+     }
+    ],
+    "line": 31,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o10": {
+      "fields": [
+       [
+        "day",
+        "o7"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o9"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o11": {
+      "repr": "'Tue'",
+      "type": "str"
+     },
+     "o12": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o13": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o14": {
+      "fields": [
+       [
+        "day",
+        "o11"
+       ],
+       [
+        "category",
+        "o12"
+       ],
+       [
+        "amount",
+        "o13"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o15": {
+      "repr": "'Wed'",
+      "type": "str"
+     },
+     "o16": {
+      "repr": "380",
+      "type": "int"
+     },
+     "o17": {
+      "fields": [
+       [
+        "day",
+        "o15"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o16"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o2": {
+      "repr": "class Expense",
+      "type": "class"
+     },
+     "o22": {
+      "repr": "-70",
+      "type": "int"
+     },
+     "o23": {
+      "repr": "'week.csv'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "class Tracker",
+      "type": "class"
+     },
+     "o4": {
+      "fields": [
+       [
+        "budget",
+        "o5"
+       ],
+       [
+        "items",
+        "o6"
+       ]
+      ],
+      "type": "Tracker"
+     },
+     "o5": {
+      "repr": "1000",
+      "type": "int"
+     },
+     "o6": {
+      "items": [
+       "o10",
+       "o14",
+       "o17"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "240",
+      "type": "int"
+     }
+    },
+    "stdout": "{'food': 620, 'books': 450}\nover budget by 70\n"
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "dataclass",
+        "ref": "o1"
+       },
+       {
+        "name": "Expense",
+        "ref": "o2"
+       },
+       {
+        "name": "Tracker",
+        "ref": "o3"
+       },
+       {
+        "name": "t",
+        "ref": "o4"
+       },
+       {
+        "name": "left",
+        "ref": "o22"
+       }
+      ]
+     },
+     {
+      "name": "save()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o4"
+       },
+       {
+        "name": "path",
+        "ref": "o23"
+       },
+       {
+        "name": "f",
+        "ref": "o24"
+       }
+      ]
+     }
+    ],
+    "line": 32,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o10": {
+      "fields": [
+       [
+        "day",
+        "o7"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o9"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o11": {
+      "repr": "'Tue'",
+      "type": "str"
+     },
+     "o12": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o13": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o14": {
+      "fields": [
+       [
+        "day",
+        "o11"
+       ],
+       [
+        "category",
+        "o12"
+       ],
+       [
+        "amount",
+        "o13"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o15": {
+      "repr": "'Wed'",
+      "type": "str"
+     },
+     "o16": {
+      "repr": "380",
+      "type": "int"
+     },
+     "o17": {
+      "fields": [
+       [
+        "day",
+        "o15"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o16"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o2": {
+      "repr": "class Expense",
+      "type": "class"
+     },
+     "o22": {
+      "repr": "-70",
+      "type": "int"
+     },
+     "o23": {
+      "repr": "'week.csv'",
+      "type": "str"
+     },
+     "o24": {
+      "fields": [
+       [
+        "mode",
+        "o25"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o25": {
+      "repr": "'w'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "class Tracker",
+      "type": "class"
+     },
+     "o4": {
+      "fields": [
+       [
+        "budget",
+        "o5"
+       ],
+       [
+        "items",
+        "o6"
+       ]
+      ],
+      "type": "Tracker"
+     },
+     "o5": {
+      "repr": "1000",
+      "type": "int"
+     },
+     "o6": {
+      "items": [
+       "o10",
+       "o14",
+       "o17"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "240",
+      "type": "int"
+     }
+    },
+    "stdout": "{'food': 620, 'books': 450}\nover budget by 70\n"
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "dataclass",
+        "ref": "o1"
+       },
+       {
+        "name": "Expense",
+        "ref": "o2"
+       },
+       {
+        "name": "Tracker",
+        "ref": "o3"
+       },
+       {
+        "name": "t",
+        "ref": "o4"
+       },
+       {
+        "name": "left",
+        "ref": "o22"
+       }
+      ]
+     },
+     {
+      "name": "save()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o4"
+       },
+       {
+        "name": "path",
+        "ref": "o23"
+       },
+       {
+        "name": "f",
+        "ref": "o24"
+       }
+      ]
+     },
+     {
+      "name": "<genexpr>()",
+      "names": [
+       {
+        "name": ".0",
+        "ref": "o26"
+       }
+      ]
+     }
+    ],
+    "line": 32,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o10": {
+      "fields": [
+       [
+        "day",
+        "o7"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o9"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o11": {
+      "repr": "'Tue'",
+      "type": "str"
+     },
+     "o12": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o13": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o14": {
+      "fields": [
+       [
+        "day",
+        "o11"
+       ],
+       [
+        "category",
+        "o12"
+       ],
+       [
+        "amount",
+        "o13"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o15": {
+      "repr": "'Wed'",
+      "type": "str"
+     },
+     "o16": {
+      "repr": "380",
+      "type": "int"
+     },
+     "o17": {
+      "fields": [
+       [
+        "day",
+        "o15"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o16"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o2": {
+      "repr": "class Expense",
+      "type": "class"
+     },
+     "o22": {
+      "repr": "-70",
+      "type": "int"
+     },
+     "o23": {
+      "repr": "'week.csv'",
+      "type": "str"
+     },
+     "o24": {
+      "fields": [
+       [
+        "mode",
+        "o25"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o25": {
+      "repr": "'w'",
+      "type": "str"
+     },
+     "o26": {
+      "repr": "<list_iterator object>",
+      "type": "list_iterator"
+     },
+     "o3": {
+      "repr": "class Tracker",
+      "type": "class"
+     },
+     "o4": {
+      "fields": [
+       [
+        "budget",
+        "o5"
+       ],
+       [
+        "items",
+        "o6"
+       ]
+      ],
+      "type": "Tracker"
+     },
+     "o5": {
+      "repr": "1000",
+      "type": "int"
+     },
+     "o6": {
+      "items": [
+       "o10",
+       "o14",
+       "o17"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "240",
+      "type": "int"
+     }
+    },
+    "stdout": "{'food': 620, 'books': 450}\nover budget by 70\n"
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "dataclass",
+        "ref": "o1"
+       },
+       {
+        "name": "Expense",
+        "ref": "o2"
+       },
+       {
+        "name": "Tracker",
+        "ref": "o3"
+       },
+       {
+        "name": "t",
+        "ref": "o4"
+       },
+       {
+        "name": "left",
+        "ref": "o22"
+       }
+      ]
+     },
+     {
+      "name": "save()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o4"
+       },
+       {
+        "name": "path",
+        "ref": "o23"
+       },
+       {
+        "name": "f",
+        "ref": "o24"
+       }
+      ]
+     },
+     {
+      "name": "<genexpr>()",
+      "names": [
+       {
+        "name": ".0",
+        "ref": "o26"
+       },
+       {
+        "name": "e",
+        "ref": "o10"
+       }
+      ]
+     }
+    ],
+    "func": "<genexpr>",
+    "line": 32,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o10": {
+      "fields": [
+       [
+        "day",
+        "o7"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o9"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o11": {
+      "repr": "'Tue'",
+      "type": "str"
+     },
+     "o12": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o13": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o14": {
+      "fields": [
+       [
+        "day",
+        "o11"
+       ],
+       [
+        "category",
+        "o12"
+       ],
+       [
+        "amount",
+        "o13"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o15": {
+      "repr": "'Wed'",
+      "type": "str"
+     },
+     "o16": {
+      "repr": "380",
+      "type": "int"
+     },
+     "o17": {
+      "fields": [
+       [
+        "day",
+        "o15"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o16"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o2": {
+      "repr": "class Expense",
+      "type": "class"
+     },
+     "o22": {
+      "repr": "-70",
+      "type": "int"
+     },
+     "o23": {
+      "repr": "'week.csv'",
+      "type": "str"
+     },
+     "o24": {
+      "fields": [
+       [
+        "mode",
+        "o25"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o25": {
+      "repr": "'w'",
+      "type": "str"
+     },
+     "o26": {
+      "repr": "<list_iterator object>",
+      "type": "list_iterator"
+     },
+     "o3": {
+      "repr": "class Tracker",
+      "type": "class"
+     },
+     "o4": {
+      "fields": [
+       [
+        "budget",
+        "o5"
+       ],
+       [
+        "items",
+        "o6"
+       ]
+      ],
+      "type": "Tracker"
+     },
+     "o5": {
+      "repr": "1000",
+      "type": "int"
+     },
+     "o6": {
+      "items": [
+       "o10",
+       "o14",
+       "o17"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "240",
+      "type": "int"
+     }
+    },
+    "returns": "('Mon', 'food', 240)",
+    "stdout": "{'food': 620, 'books': 450}\nover budget by 70\n"
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "dataclass",
+        "ref": "o1"
+       },
+       {
+        "name": "Expense",
+        "ref": "o2"
+       },
+       {
+        "name": "Tracker",
+        "ref": "o3"
+       },
+       {
+        "name": "t",
+        "ref": "o4"
+       },
+       {
+        "name": "left",
+        "ref": "o22"
+       }
+      ]
+     },
+     {
+      "name": "save()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o4"
+       },
+       {
+        "name": "path",
+        "ref": "o23"
+       },
+       {
+        "name": "f",
+        "ref": "o24"
+       }
+      ]
+     },
+     {
+      "name": "<genexpr>()",
+      "names": [
+       {
+        "name": ".0",
+        "ref": "o26"
+       },
+       {
+        "name": "e",
+        "ref": "o10"
+       }
+      ]
+     }
+    ],
+    "line": 32,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o10": {
+      "fields": [
+       [
+        "day",
+        "o7"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o9"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o11": {
+      "repr": "'Tue'",
+      "type": "str"
+     },
+     "o12": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o13": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o14": {
+      "fields": [
+       [
+        "day",
+        "o11"
+       ],
+       [
+        "category",
+        "o12"
+       ],
+       [
+        "amount",
+        "o13"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o15": {
+      "repr": "'Wed'",
+      "type": "str"
+     },
+     "o16": {
+      "repr": "380",
+      "type": "int"
+     },
+     "o17": {
+      "fields": [
+       [
+        "day",
+        "o15"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o16"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o2": {
+      "repr": "class Expense",
+      "type": "class"
+     },
+     "o22": {
+      "repr": "-70",
+      "type": "int"
+     },
+     "o23": {
+      "repr": "'week.csv'",
+      "type": "str"
+     },
+     "o24": {
+      "fields": [
+       [
+        "mode",
+        "o25"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o25": {
+      "repr": "'w'",
+      "type": "str"
+     },
+     "o26": {
+      "repr": "<list_iterator object>",
+      "type": "list_iterator"
+     },
+     "o3": {
+      "repr": "class Tracker",
+      "type": "class"
+     },
+     "o4": {
+      "fields": [
+       [
+        "budget",
+        "o5"
+       ],
+       [
+        "items",
+        "o6"
+       ]
+      ],
+      "type": "Tracker"
+     },
+     "o5": {
+      "repr": "1000",
+      "type": "int"
+     },
+     "o6": {
+      "items": [
+       "o10",
+       "o14",
+       "o17"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "240",
+      "type": "int"
+     }
+    },
+    "stdout": "{'food': 620, 'books': 450}\nover budget by 70\n"
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "dataclass",
+        "ref": "o1"
+       },
+       {
+        "name": "Expense",
+        "ref": "o2"
+       },
+       {
+        "name": "Tracker",
+        "ref": "o3"
+       },
+       {
+        "name": "t",
+        "ref": "o4"
+       },
+       {
+        "name": "left",
+        "ref": "o22"
+       }
+      ]
+     },
+     {
+      "name": "save()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o4"
+       },
+       {
+        "name": "path",
+        "ref": "o23"
+       },
+       {
+        "name": "f",
+        "ref": "o24"
+       }
+      ]
+     },
+     {
+      "name": "<genexpr>()",
+      "names": [
+       {
+        "name": ".0",
+        "ref": "o26"
+       },
+       {
+        "name": "e",
+        "ref": "o14"
+       }
+      ]
+     }
+    ],
+    "func": "<genexpr>",
+    "line": 32,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o10": {
+      "fields": [
+       [
+        "day",
+        "o7"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o9"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o11": {
+      "repr": "'Tue'",
+      "type": "str"
+     },
+     "o12": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o13": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o14": {
+      "fields": [
+       [
+        "day",
+        "o11"
+       ],
+       [
+        "category",
+        "o12"
+       ],
+       [
+        "amount",
+        "o13"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o15": {
+      "repr": "'Wed'",
+      "type": "str"
+     },
+     "o16": {
+      "repr": "380",
+      "type": "int"
+     },
+     "o17": {
+      "fields": [
+       [
+        "day",
+        "o15"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o16"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o2": {
+      "repr": "class Expense",
+      "type": "class"
+     },
+     "o22": {
+      "repr": "-70",
+      "type": "int"
+     },
+     "o23": {
+      "repr": "'week.csv'",
+      "type": "str"
+     },
+     "o24": {
+      "fields": [
+       [
+        "mode",
+        "o25"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o25": {
+      "repr": "'w'",
+      "type": "str"
+     },
+     "o26": {
+      "repr": "<list_iterator object>",
+      "type": "list_iterator"
+     },
+     "o3": {
+      "repr": "class Tracker",
+      "type": "class"
+     },
+     "o4": {
+      "fields": [
+       [
+        "budget",
+        "o5"
+       ],
+       [
+        "items",
+        "o6"
+       ]
+      ],
+      "type": "Tracker"
+     },
+     "o5": {
+      "repr": "1000",
+      "type": "int"
+     },
+     "o6": {
+      "items": [
+       "o10",
+       "o14",
+       "o17"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "240",
+      "type": "int"
+     }
+    },
+    "returns": "('Tue', 'books', 450)",
+    "stdout": "{'food': 620, 'books': 450}\nover budget by 70\n"
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "dataclass",
+        "ref": "o1"
+       },
+       {
+        "name": "Expense",
+        "ref": "o2"
+       },
+       {
+        "name": "Tracker",
+        "ref": "o3"
+       },
+       {
+        "name": "t",
+        "ref": "o4"
+       },
+       {
+        "name": "left",
+        "ref": "o22"
+       }
+      ]
+     },
+     {
+      "name": "save()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o4"
+       },
+       {
+        "name": "path",
+        "ref": "o23"
+       },
+       {
+        "name": "f",
+        "ref": "o24"
+       }
+      ]
+     },
+     {
+      "name": "<genexpr>()",
+      "names": [
+       {
+        "name": ".0",
+        "ref": "o26"
+       },
+       {
+        "name": "e",
+        "ref": "o14"
+       }
+      ]
+     }
+    ],
+    "line": 32,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o10": {
+      "fields": [
+       [
+        "day",
+        "o7"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o9"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o11": {
+      "repr": "'Tue'",
+      "type": "str"
+     },
+     "o12": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o13": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o14": {
+      "fields": [
+       [
+        "day",
+        "o11"
+       ],
+       [
+        "category",
+        "o12"
+       ],
+       [
+        "amount",
+        "o13"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o15": {
+      "repr": "'Wed'",
+      "type": "str"
+     },
+     "o16": {
+      "repr": "380",
+      "type": "int"
+     },
+     "o17": {
+      "fields": [
+       [
+        "day",
+        "o15"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o16"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o2": {
+      "repr": "class Expense",
+      "type": "class"
+     },
+     "o22": {
+      "repr": "-70",
+      "type": "int"
+     },
+     "o23": {
+      "repr": "'week.csv'",
+      "type": "str"
+     },
+     "o24": {
+      "fields": [
+       [
+        "mode",
+        "o25"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o25": {
+      "repr": "'w'",
+      "type": "str"
+     },
+     "o26": {
+      "repr": "<list_iterator object>",
+      "type": "list_iterator"
+     },
+     "o3": {
+      "repr": "class Tracker",
+      "type": "class"
+     },
+     "o4": {
+      "fields": [
+       [
+        "budget",
+        "o5"
+       ],
+       [
+        "items",
+        "o6"
+       ]
+      ],
+      "type": "Tracker"
+     },
+     "o5": {
+      "repr": "1000",
+      "type": "int"
+     },
+     "o6": {
+      "items": [
+       "o10",
+       "o14",
+       "o17"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "240",
+      "type": "int"
+     }
+    },
+    "stdout": "{'food': 620, 'books': 450}\nover budget by 70\n"
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "dataclass",
+        "ref": "o1"
+       },
+       {
+        "name": "Expense",
+        "ref": "o2"
+       },
+       {
+        "name": "Tracker",
+        "ref": "o3"
+       },
+       {
+        "name": "t",
+        "ref": "o4"
+       },
+       {
+        "name": "left",
+        "ref": "o22"
+       }
+      ]
+     },
+     {
+      "name": "save()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o4"
+       },
+       {
+        "name": "path",
+        "ref": "o23"
+       },
+       {
+        "name": "f",
+        "ref": "o24"
+       }
+      ]
+     },
+     {
+      "name": "<genexpr>()",
+      "names": [
+       {
+        "name": ".0",
+        "ref": "o26"
+       },
+       {
+        "name": "e",
+        "ref": "o17"
+       }
+      ]
+     }
+    ],
+    "func": "<genexpr>",
+    "line": 32,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o10": {
+      "fields": [
+       [
+        "day",
+        "o7"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o9"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o11": {
+      "repr": "'Tue'",
+      "type": "str"
+     },
+     "o12": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o13": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o14": {
+      "fields": [
+       [
+        "day",
+        "o11"
+       ],
+       [
+        "category",
+        "o12"
+       ],
+       [
+        "amount",
+        "o13"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o15": {
+      "repr": "'Wed'",
+      "type": "str"
+     },
+     "o16": {
+      "repr": "380",
+      "type": "int"
+     },
+     "o17": {
+      "fields": [
+       [
+        "day",
+        "o15"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o16"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o2": {
+      "repr": "class Expense",
+      "type": "class"
+     },
+     "o22": {
+      "repr": "-70",
+      "type": "int"
+     },
+     "o23": {
+      "repr": "'week.csv'",
+      "type": "str"
+     },
+     "o24": {
+      "fields": [
+       [
+        "mode",
+        "o25"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o25": {
+      "repr": "'w'",
+      "type": "str"
+     },
+     "o26": {
+      "repr": "<list_iterator object>",
+      "type": "list_iterator"
+     },
+     "o3": {
+      "repr": "class Tracker",
+      "type": "class"
+     },
+     "o4": {
+      "fields": [
+       [
+        "budget",
+        "o5"
+       ],
+       [
+        "items",
+        "o6"
+       ]
+      ],
+      "type": "Tracker"
+     },
+     "o5": {
+      "repr": "1000",
+      "type": "int"
+     },
+     "o6": {
+      "items": [
+       "o10",
+       "o14",
+       "o17"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "240",
+      "type": "int"
+     }
+    },
+    "returns": "('Wed', 'food', 380)",
+    "stdout": "{'food': 620, 'books': 450}\nover budget by 70\n"
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "dataclass",
+        "ref": "o1"
+       },
+       {
+        "name": "Expense",
+        "ref": "o2"
+       },
+       {
+        "name": "Tracker",
+        "ref": "o3"
+       },
+       {
+        "name": "t",
+        "ref": "o4"
+       },
+       {
+        "name": "left",
+        "ref": "o22"
+       }
+      ]
+     },
+     {
+      "name": "save()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o4"
+       },
+       {
+        "name": "path",
+        "ref": "o23"
+       },
+       {
+        "name": "f",
+        "ref": "o24"
+       }
+      ]
+     },
+     {
+      "name": "<genexpr>()",
+      "names": [
+       {
+        "name": ".0",
+        "ref": "o26"
+       },
+       {
+        "name": "e",
+        "ref": "o17"
+       }
+      ]
+     }
+    ],
+    "line": 32,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o10": {
+      "fields": [
+       [
+        "day",
+        "o7"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o9"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o11": {
+      "repr": "'Tue'",
+      "type": "str"
+     },
+     "o12": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o13": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o14": {
+      "fields": [
+       [
+        "day",
+        "o11"
+       ],
+       [
+        "category",
+        "o12"
+       ],
+       [
+        "amount",
+        "o13"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o15": {
+      "repr": "'Wed'",
+      "type": "str"
+     },
+     "o16": {
+      "repr": "380",
+      "type": "int"
+     },
+     "o17": {
+      "fields": [
+       [
+        "day",
+        "o15"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o16"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o2": {
+      "repr": "class Expense",
+      "type": "class"
+     },
+     "o22": {
+      "repr": "-70",
+      "type": "int"
+     },
+     "o23": {
+      "repr": "'week.csv'",
+      "type": "str"
+     },
+     "o24": {
+      "fields": [
+       [
+        "mode",
+        "o25"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o25": {
+      "repr": "'w'",
+      "type": "str"
+     },
+     "o26": {
+      "repr": "<list_iterator object>",
+      "type": "list_iterator"
+     },
+     "o3": {
+      "repr": "class Tracker",
+      "type": "class"
+     },
+     "o4": {
+      "fields": [
+       [
+        "budget",
+        "o5"
+       ],
+       [
+        "items",
+        "o6"
+       ]
+      ],
+      "type": "Tracker"
+     },
+     "o5": {
+      "repr": "1000",
+      "type": "int"
+     },
+     "o6": {
+      "items": [
+       "o10",
+       "o14",
+       "o17"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "240",
+      "type": "int"
+     }
+    },
+    "stdout": "{'food': 620, 'books': 450}\nover budget by 70\n"
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "dataclass",
+        "ref": "o1"
+       },
+       {
+        "name": "Expense",
+        "ref": "o2"
+       },
+       {
+        "name": "Tracker",
+        "ref": "o3"
+       },
+       {
+        "name": "t",
+        "ref": "o4"
+       },
+       {
+        "name": "left",
+        "ref": "o22"
+       }
+      ]
+     },
+     {
+      "name": "save()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o4"
+       },
+       {
+        "name": "path",
+        "ref": "o23"
+       },
+       {
+        "name": "f",
+        "ref": "o24"
+       }
+      ]
+     },
+     {
+      "name": "<genexpr>()",
+      "names": [
+       {
+        "name": ".0",
+        "ref": "o26"
+       },
+       {
+        "name": "e",
+        "ref": "o17"
+       }
+      ]
+     }
+    ],
+    "func": "<genexpr>",
+    "line": 32,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o10": {
+      "fields": [
+       [
+        "day",
+        "o7"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o9"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o11": {
+      "repr": "'Tue'",
+      "type": "str"
+     },
+     "o12": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o13": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o14": {
+      "fields": [
+       [
+        "day",
+        "o11"
+       ],
+       [
+        "category",
+        "o12"
+       ],
+       [
+        "amount",
+        "o13"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o15": {
+      "repr": "'Wed'",
+      "type": "str"
+     },
+     "o16": {
+      "repr": "380",
+      "type": "int"
+     },
+     "o17": {
+      "fields": [
+       [
+        "day",
+        "o15"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o16"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o2": {
+      "repr": "class Expense",
+      "type": "class"
+     },
+     "o22": {
+      "repr": "-70",
+      "type": "int"
+     },
+     "o23": {
+      "repr": "'week.csv'",
+      "type": "str"
+     },
+     "o24": {
+      "fields": [
+       [
+        "mode",
+        "o25"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o25": {
+      "repr": "'w'",
+      "type": "str"
+     },
+     "o26": {
+      "repr": "<list_iterator object>",
+      "type": "list_iterator"
+     },
+     "o3": {
+      "repr": "class Tracker",
+      "type": "class"
+     },
+     "o4": {
+      "fields": [
+       [
+        "budget",
+        "o5"
+       ],
+       [
+        "items",
+        "o6"
+       ]
+      ],
+      "type": "Tracker"
+     },
+     "o5": {
+      "repr": "1000",
+      "type": "int"
+     },
+     "o6": {
+      "items": [
+       "o10",
+       "o14",
+       "o17"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "240",
+      "type": "int"
+     }
+    },
+    "returns": "None",
+    "stdout": "{'food': 620, 'books': 450}\nover budget by 70\n"
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "dataclass",
+        "ref": "o1"
+       },
+       {
+        "name": "Expense",
+        "ref": "o2"
+       },
+       {
+        "name": "Tracker",
+        "ref": "o3"
+       },
+       {
+        "name": "t",
+        "ref": "o4"
+       },
+       {
+        "name": "left",
+        "ref": "o22"
+       }
+      ]
+     },
+     {
+      "name": "save()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o4"
+       },
+       {
+        "name": "path",
+        "ref": "o23"
+       },
+       {
+        "name": "f",
+        "ref": "o24"
+       }
+      ]
+     }
+    ],
+    "line": 31,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o10": {
+      "fields": [
+       [
+        "day",
+        "o7"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o9"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o11": {
+      "repr": "'Tue'",
+      "type": "str"
+     },
+     "o12": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o13": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o14": {
+      "fields": [
+       [
+        "day",
+        "o11"
+       ],
+       [
+        "category",
+        "o12"
+       ],
+       [
+        "amount",
+        "o13"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o15": {
+      "repr": "'Wed'",
+      "type": "str"
+     },
+     "o16": {
+      "repr": "380",
+      "type": "int"
+     },
+     "o17": {
+      "fields": [
+       [
+        "day",
+        "o15"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o16"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o2": {
+      "repr": "class Expense",
+      "type": "class"
+     },
+     "o22": {
+      "repr": "-70",
+      "type": "int"
+     },
+     "o23": {
+      "repr": "'week.csv'",
+      "type": "str"
+     },
+     "o24": {
+      "fields": [
+       [
+        "mode",
+        "o25"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o25": {
+      "repr": "'w'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "class Tracker",
+      "type": "class"
+     },
+     "o4": {
+      "fields": [
+       [
+        "budget",
+        "o5"
+       ],
+       [
+        "items",
+        "o6"
+       ]
+      ],
+      "type": "Tracker"
+     },
+     "o5": {
+      "repr": "1000",
+      "type": "int"
+     },
+     "o6": {
+      "items": [
+       "o10",
+       "o14",
+       "o17"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "240",
+      "type": "int"
+     }
+    },
+    "stdout": "{'food': 620, 'books': 450}\nover budget by 70\n"
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "dataclass",
+        "ref": "o1"
+       },
+       {
+        "name": "Expense",
+        "ref": "o2"
+       },
+       {
+        "name": "Tracker",
+        "ref": "o3"
+       },
+       {
+        "name": "t",
+        "ref": "o4"
+       },
+       {
+        "name": "left",
+        "ref": "o22"
+       }
+      ]
+     },
+     {
+      "name": "save()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o4"
+       },
+       {
+        "name": "path",
+        "ref": "o23"
+       },
+       {
+        "name": "f",
+        "ref": "o24"
+       }
+      ]
+     }
+    ],
+    "func": "save",
+    "line": 31,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o10": {
+      "fields": [
+       [
+        "day",
+        "o7"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o9"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o11": {
+      "repr": "'Tue'",
+      "type": "str"
+     },
+     "o12": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o13": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o14": {
+      "fields": [
+       [
+        "day",
+        "o11"
+       ],
+       [
+        "category",
+        "o12"
+       ],
+       [
+        "amount",
+        "o13"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o15": {
+      "repr": "'Wed'",
+      "type": "str"
+     },
+     "o16": {
+      "repr": "380",
+      "type": "int"
+     },
+     "o17": {
+      "fields": [
+       [
+        "day",
+        "o15"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o16"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o2": {
+      "repr": "class Expense",
+      "type": "class"
+     },
+     "o22": {
+      "repr": "-70",
+      "type": "int"
+     },
+     "o23": {
+      "repr": "'week.csv'",
+      "type": "str"
+     },
+     "o24": {
+      "fields": [
+       [
+        "mode",
+        "o25"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o25": {
+      "repr": "'w'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "class Tracker",
+      "type": "class"
+     },
+     "o4": {
+      "fields": [
+       [
+        "budget",
+        "o5"
+       ],
+       [
+        "items",
+        "o6"
+       ]
+      ],
+      "type": "Tracker"
+     },
+     "o5": {
+      "repr": "1000",
+      "type": "int"
+     },
+     "o6": {
+      "items": [
+       "o10",
+       "o14",
+       "o17"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "240",
+      "type": "int"
+     }
+    },
+    "returns": "None",
+    "stdout": "{'food': 620, 'books': 450}\nover budget by 70\n"
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "dataclass",
+        "ref": "o1"
+       },
+       {
+        "name": "Expense",
+        "ref": "o2"
+       },
+       {
+        "name": "Tracker",
+        "ref": "o3"
+       },
+       {
+        "name": "t",
+        "ref": "o4"
+       },
+       {
+        "name": "left",
+        "ref": "o22"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o10": {
+      "fields": [
+       [
+        "day",
+        "o7"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o9"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o11": {
+      "repr": "'Tue'",
+      "type": "str"
+     },
+     "o12": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o13": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o14": {
+      "fields": [
+       [
+        "day",
+        "o11"
+       ],
+       [
+        "category",
+        "o12"
+       ],
+       [
+        "amount",
+        "o13"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o15": {
+      "repr": "'Wed'",
+      "type": "str"
+     },
+     "o16": {
+      "repr": "380",
+      "type": "int"
+     },
+     "o17": {
+      "fields": [
+       [
+        "day",
+        "o15"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o16"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o2": {
+      "repr": "class Expense",
+      "type": "class"
+     },
+     "o22": {
+      "repr": "-70",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "class Tracker",
+      "type": "class"
+     },
+     "o4": {
+      "fields": [
+       [
+        "budget",
+        "o5"
+       ],
+       [
+        "items",
+        "o6"
+       ]
+      ],
+      "type": "Tracker"
+     },
+     "o5": {
+      "repr": "1000",
+      "type": "int"
+     },
+     "o6": {
+      "items": [
+       "o10",
+       "o14",
+       "o17"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o7": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "240",
+      "type": "int"
+     }
+    },
+    "stdout": "{'food': 620, 'books': 450}\nover budget by 70\n"
+   }
+  ]
+ },
+ "model": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "dataclass",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "function dataclass()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "dataclass",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "function dataclass()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "dataclass",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "function dataclass()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "dataclass",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "function dataclass()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "dataclass",
+        "ref": "o0"
+       },
+       {
+        "name": "Expense",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 9,
+    "objects": {
+     "o0": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "class Expense",
+      "type": "class"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "dataclass",
+        "ref": "o0"
+       },
+       {
+        "name": "Expense",
+        "ref": "o1"
+       },
+       {
+        "name": "spent",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 10,
+    "objects": {
+     "o0": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "class Expense",
+      "type": "class"
+     },
+     "o10": {
+      "fields": [
+       [
+        "day",
+        "o11"
+       ],
+       [
+        "category",
+        "o5"
+       ],
+       [
+        "amount",
+        "o12"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o11": {
+      "repr": "'Tue'",
+      "type": "str"
+     },
+     "o12": {
+      "repr": "180",
+      "type": "int"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o7",
+       "o10"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o3": {
+      "fields": [
+       [
+        "day",
+        "o4"
+       ],
+       [
+        "category",
+        "o5"
+       ],
+       [
+        "amount",
+        "o6"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o4": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "240",
+      "type": "int"
+     },
+     "o7": {
+      "fields": [
+       [
+        "day",
+        "o4"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o9"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o8": {
+      "repr": "'travel'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "60",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "dataclass",
+        "ref": "o0"
+       },
+       {
+        "name": "Expense",
+        "ref": "o1"
+       },
+       {
+        "name": "spent",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "class Expense",
+      "type": "class"
+     },
+     "o10": {
+      "fields": [
+       [
+        "day",
+        "o11"
+       ],
+       [
+        "category",
+        "o5"
+       ],
+       [
+        "amount",
+        "o12"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o11": {
+      "repr": "'Tue'",
+      "type": "str"
+     },
+     "o12": {
+      "repr": "180",
+      "type": "int"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o7",
+       "o10"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o3": {
+      "fields": [
+       [
+        "day",
+        "o4"
+       ],
+       [
+        "category",
+        "o5"
+       ],
+       [
+        "amount",
+        "o6"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o4": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "240",
+      "type": "int"
+     },
+     "o7": {
+      "fields": [
+       [
+        "day",
+        "o4"
+       ],
+       [
+        "category",
+        "o8"
+       ],
+       [
+        "amount",
+        "o9"
+       ]
+      ],
+      "type": "Expense"
+     },
+     "o8": {
+      "repr": "'travel'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "60",
+      "type": "int"
+     }
+    },
+    "stdout": "3 Expense(day='Mon', category='food', amount=240)\n"
+   }
+  ]
+ },
+ "save": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "spent",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o6"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4",
+       "o5"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o3": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "240",
+      "type": "int"
+     },
+     "o6": {
+      "items": [
+       "o7",
+       "o8",
+       "o9"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o7": {
+      "repr": "'Tue'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "450",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "spent",
+        "ref": "o1"
+       },
+       {
+        "name": "f",
+        "ref": "o10"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o6"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o10": {
+      "fields": [
+       [
+        "mode",
+        "o11"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o11": {
+      "repr": "'w'",
+      "type": "str"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4",
+       "o5"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o3": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "240",
+      "type": "int"
+     },
+     "o6": {
+      "items": [
+       "o7",
+       "o8",
+       "o9"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o7": {
+      "repr": "'Tue'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "450",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "spent",
+        "ref": "o1"
+       },
+       {
+        "name": "f",
+        "ref": "o10"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o6"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o10": {
+      "fields": [
+       [
+        "mode",
+        "o11"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o11": {
+      "repr": "'w'",
+      "type": "str"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4",
+       "o5"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o3": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "240",
+      "type": "int"
+     },
+     "o6": {
+      "items": [
+       "o7",
+       "o8",
+       "o9"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o7": {
+      "repr": "'Tue'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "450",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "spent",
+        "ref": "o1"
+       },
+       {
+        "name": "f",
+        "ref": "o10"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o6"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o10": {
+      "fields": [
+       [
+        "mode",
+        "o11"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o11": {
+      "repr": "'w'",
+      "type": "str"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4",
+       "o5"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o3": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "240",
+      "type": "int"
+     },
+     "o6": {
+      "items": [
+       "o7",
+       "o8",
+       "o9"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o7": {
+      "repr": "'Tue'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "450",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "spent",
+        "ref": "o1"
+       },
+       {
+        "name": "f",
+        "ref": "o12"
+       }
+      ]
+     }
+    ],
+    "line": 7,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o6"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o12": {
+      "fields": [
+       [
+        "mode",
+        "o13"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o13": {
+      "repr": "'r'",
+      "type": "str"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4",
+       "o5"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o3": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "240",
+      "type": "int"
+     },
+     "o6": {
+      "items": [
+       "o7",
+       "o8",
+       "o9"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o7": {
+      "repr": "'Tue'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "450",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "d",
+        "ref": "o14"
+       },
+       {
+        "name": "c",
+        "ref": "o15"
+       },
+       {
+        "name": "a",
+        "ref": "o16"
+       }
+      ]
+     }
+    ],
+    "line": 7,
+    "objects": {
+     "o14": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o15": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o16": {
+      "repr": "'240'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "d",
+        "ref": "o17"
+       },
+       {
+        "name": "c",
+        "ref": "o18"
+       },
+       {
+        "name": "a",
+        "ref": "o19"
+       }
+      ]
+     }
+    ],
+    "line": 7,
+    "objects": {
+     "o17": {
+      "repr": "'Tue'",
+      "type": "str"
+     },
+     "o18": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o19": {
+      "repr": "'450'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "spent",
+        "ref": "o1"
+       },
+       {
+        "name": "f",
+        "ref": "o12"
+       },
+       {
+        "name": "back",
+        "ref": "o20"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o6"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o12": {
+      "fields": [
+       [
+        "mode",
+        "o13"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o13": {
+      "repr": "'r'",
+      "type": "str"
+     },
+     "o14": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o15": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o17": {
+      "repr": "'Tue'",
+      "type": "str"
+     },
+     "o18": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4",
+       "o5"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o20": {
+      "items": [
+       "o21",
+       "o23"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o21": {
+      "items": [
+       "o14",
+       "o15",
+       "o22"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o22": {
+      "repr": "240.0",
+      "type": "float"
+     },
+     "o23": {
+      "items": [
+       "o17",
+       "o18",
+       "o24"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o24": {
+      "repr": "450.0",
+      "type": "float"
+     },
+     "o3": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "240",
+      "type": "int"
+     },
+     "o6": {
+      "items": [
+       "o7",
+       "o8",
+       "o9"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o7": {
+      "repr": "'Tue'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "450",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "spent",
+        "ref": "o1"
+       },
+       {
+        "name": "f",
+        "ref": "o12"
+       },
+       {
+        "name": "back",
+        "ref": "o20"
+       }
+      ]
+     }
+    ],
+    "line": 8,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o6"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o12": {
+      "fields": [
+       [
+        "mode",
+        "o13"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o13": {
+      "repr": "'r'",
+      "type": "str"
+     },
+     "o14": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o15": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o17": {
+      "repr": "'Tue'",
+      "type": "str"
+     },
+     "o18": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4",
+       "o5"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o20": {
+      "items": [
+       "o21",
+       "o23"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o21": {
+      "items": [
+       "o14",
+       "o15",
+       "o22"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o22": {
+      "repr": "240.0",
+      "type": "float"
+     },
+     "o23": {
+      "items": [
+       "o17",
+       "o18",
+       "o24"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o24": {
+      "repr": "450.0",
+      "type": "float"
+     },
+     "o3": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "240",
+      "type": "int"
+     },
+     "o6": {
+      "items": [
+       "o7",
+       "o8",
+       "o9"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o7": {
+      "repr": "'Tue'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "450",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "spent",
+        "ref": "o1"
+       },
+       {
+        "name": "f",
+        "ref": "o12"
+       },
+       {
+        "name": "back",
+        "ref": "o20"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o6"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o12": {
+      "fields": [
+       [
+        "mode",
+        "o13"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o13": {
+      "repr": "'r'",
+      "type": "str"
+     },
+     "o14": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o15": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o17": {
+      "repr": "'Tue'",
+      "type": "str"
+     },
+     "o18": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4",
+       "o5"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o20": {
+      "items": [
+       "o21",
+       "o23"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o21": {
+      "items": [
+       "o14",
+       "o15",
+       "o22"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o22": {
+      "repr": "240.0",
+      "type": "float"
+     },
+     "o23": {
+      "items": [
+       "o17",
+       "o18",
+       "o24"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o24": {
+      "repr": "450.0",
+      "type": "float"
+     },
+     "o3": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "240",
+      "type": "int"
+     },
+     "o6": {
+      "items": [
+       "o7",
+       "o8",
+       "o9"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o7": {
+      "repr": "'Tue'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "450",
+      "type": "int"
+     }
+    },
+    "stdout": "[('Mon', 'food', 240.0), ('Tue', 'books', 450.0)]\n"
+   }
+  ]
+ },
+ "summary": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "spent",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o5",
+       "o8",
+       "o11"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o3",
+       "o4"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o10": {
+      "repr": "180",
+      "type": "int"
+     },
+     "o11": {
+      "items": [
+       "o9",
+       "o12",
+       "o13"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o12": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o13": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "240",
+      "type": "int"
+     },
+     "o5": {
+      "items": [
+       "o2",
+       "o6",
+       "o7"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o6": {
+      "repr": "'travel'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "60",
+      "type": "int"
+     },
+     "o8": {
+      "items": [
+       "o9",
+       "o3",
+       "o10"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o9": {
+      "repr": "'Tue'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "spent",
+        "ref": "o0"
+       },
+       {
+        "name": "by_cat",
+        "ref": "o14"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o5",
+       "o8",
+       "o11"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o3",
+       "o4"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o10": {
+      "repr": "180",
+      "type": "int"
+     },
+     "o11": {
+      "items": [
+       "o9",
+       "o12",
+       "o13"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o12": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o13": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o14": {
+      "len": 0,
+      "pairs": [],
+      "type": "dict"
+     },
+     "o2": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "240",
+      "type": "int"
+     },
+     "o5": {
+      "items": [
+       "o2",
+       "o6",
+       "o7"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o6": {
+      "repr": "'travel'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "60",
+      "type": "int"
+     },
+     "o8": {
+      "items": [
+       "o9",
+       "o3",
+       "o10"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o9": {
+      "repr": "'Tue'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "spent",
+        "ref": "o0"
+       },
+       {
+        "name": "by_cat",
+        "ref": "o14"
+       },
+       {
+        "name": "day",
+        "ref": "o2"
+       },
+       {
+        "name": "cat",
+        "ref": "o3"
+       },
+       {
+        "name": "amount",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o5",
+       "o8",
+       "o11"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o3",
+       "o4"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o10": {
+      "repr": "180",
+      "type": "int"
+     },
+     "o11": {
+      "items": [
+       "o9",
+       "o12",
+       "o13"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o12": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o13": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o14": {
+      "len": 0,
+      "pairs": [],
+      "type": "dict"
+     },
+     "o2": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "240",
+      "type": "int"
+     },
+     "o5": {
+      "items": [
+       "o2",
+       "o6",
+       "o7"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o6": {
+      "repr": "'travel'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "60",
+      "type": "int"
+     },
+     "o8": {
+      "items": [
+       "o9",
+       "o3",
+       "o10"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o9": {
+      "repr": "'Tue'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "spent",
+        "ref": "o0"
+       },
+       {
+        "name": "by_cat",
+        "ref": "o14"
+       },
+       {
+        "name": "day",
+        "ref": "o2"
+       },
+       {
+        "name": "cat",
+        "ref": "o3"
+       },
+       {
+        "name": "amount",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o5",
+       "o8",
+       "o11"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o3",
+       "o4"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o10": {
+      "repr": "180",
+      "type": "int"
+     },
+     "o11": {
+      "items": [
+       "o9",
+       "o12",
+       "o13"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o12": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o13": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o14": {
+      "len": 1,
+      "pairs": [
+       [
+        "o3",
+        "o4"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o2": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "240",
+      "type": "int"
+     },
+     "o5": {
+      "items": [
+       "o2",
+       "o6",
+       "o7"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o6": {
+      "repr": "'travel'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "60",
+      "type": "int"
+     },
+     "o8": {
+      "items": [
+       "o9",
+       "o3",
+       "o10"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o9": {
+      "repr": "'Tue'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "spent",
+        "ref": "o0"
+       },
+       {
+        "name": "by_cat",
+        "ref": "o14"
+       },
+       {
+        "name": "day",
+        "ref": "o2"
+       },
+       {
+        "name": "cat",
+        "ref": "o6"
+       },
+       {
+        "name": "amount",
+        "ref": "o7"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o5",
+       "o8",
+       "o11"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o3",
+       "o4"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o10": {
+      "repr": "180",
+      "type": "int"
+     },
+     "o11": {
+      "items": [
+       "o9",
+       "o12",
+       "o13"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o12": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o13": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o14": {
+      "len": 1,
+      "pairs": [
+       [
+        "o3",
+        "o4"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o2": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "240",
+      "type": "int"
+     },
+     "o5": {
+      "items": [
+       "o2",
+       "o6",
+       "o7"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o6": {
+      "repr": "'travel'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "60",
+      "type": "int"
+     },
+     "o8": {
+      "items": [
+       "o9",
+       "o3",
+       "o10"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o9": {
+      "repr": "'Tue'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "spent",
+        "ref": "o0"
+       },
+       {
+        "name": "by_cat",
+        "ref": "o14"
+       },
+       {
+        "name": "day",
+        "ref": "o2"
+       },
+       {
+        "name": "cat",
+        "ref": "o6"
+       },
+       {
+        "name": "amount",
+        "ref": "o7"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o5",
+       "o8",
+       "o11"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o3",
+       "o4"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o10": {
+      "repr": "180",
+      "type": "int"
+     },
+     "o11": {
+      "items": [
+       "o9",
+       "o12",
+       "o13"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o12": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o13": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o14": {
+      "len": 2,
+      "pairs": [
+       [
+        "o3",
+        "o4"
+       ],
+       [
+        "o6",
+        "o7"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o2": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "240",
+      "type": "int"
+     },
+     "o5": {
+      "items": [
+       "o2",
+       "o6",
+       "o7"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o6": {
+      "repr": "'travel'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "60",
+      "type": "int"
+     },
+     "o8": {
+      "items": [
+       "o9",
+       "o3",
+       "o10"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o9": {
+      "repr": "'Tue'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "spent",
+        "ref": "o0"
+       },
+       {
+        "name": "by_cat",
+        "ref": "o14"
+       },
+       {
+        "name": "day",
+        "ref": "o9"
+       },
+       {
+        "name": "cat",
+        "ref": "o3"
+       },
+       {
+        "name": "amount",
+        "ref": "o10"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o5",
+       "o8",
+       "o11"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o3",
+       "o4"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o10": {
+      "repr": "180",
+      "type": "int"
+     },
+     "o11": {
+      "items": [
+       "o9",
+       "o12",
+       "o13"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o12": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o13": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o14": {
+      "len": 2,
+      "pairs": [
+       [
+        "o3",
+        "o4"
+       ],
+       [
+        "o6",
+        "o7"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o2": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "240",
+      "type": "int"
+     },
+     "o5": {
+      "items": [
+       "o2",
+       "o6",
+       "o7"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o6": {
+      "repr": "'travel'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "60",
+      "type": "int"
+     },
+     "o8": {
+      "items": [
+       "o9",
+       "o3",
+       "o10"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o9": {
+      "repr": "'Tue'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "spent",
+        "ref": "o0"
+       },
+       {
+        "name": "by_cat",
+        "ref": "o14"
+       },
+       {
+        "name": "day",
+        "ref": "o9"
+       },
+       {
+        "name": "cat",
+        "ref": "o3"
+       },
+       {
+        "name": "amount",
+        "ref": "o10"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o5",
+       "o8",
+       "o11"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o3",
+       "o4"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o10": {
+      "repr": "180",
+      "type": "int"
+     },
+     "o11": {
+      "items": [
+       "o9",
+       "o12",
+       "o13"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o12": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o13": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o14": {
+      "len": 2,
+      "pairs": [
+       [
+        "o3",
+        "o15"
+       ],
+       [
+        "o6",
+        "o7"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o15": {
+      "repr": "420",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "240",
+      "type": "int"
+     },
+     "o5": {
+      "items": [
+       "o2",
+       "o6",
+       "o7"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o6": {
+      "repr": "'travel'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "60",
+      "type": "int"
+     },
+     "o8": {
+      "items": [
+       "o9",
+       "o3",
+       "o10"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o9": {
+      "repr": "'Tue'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "spent",
+        "ref": "o0"
+       },
+       {
+        "name": "by_cat",
+        "ref": "o14"
+       },
+       {
+        "name": "day",
+        "ref": "o9"
+       },
+       {
+        "name": "cat",
+        "ref": "o12"
+       },
+       {
+        "name": "amount",
+        "ref": "o13"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o5",
+       "o8",
+       "o11"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o3",
+       "o4"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o10": {
+      "repr": "180",
+      "type": "int"
+     },
+     "o11": {
+      "items": [
+       "o9",
+       "o12",
+       "o13"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o12": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o13": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o14": {
+      "len": 2,
+      "pairs": [
+       [
+        "o3",
+        "o15"
+       ],
+       [
+        "o6",
+        "o7"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o15": {
+      "repr": "420",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "240",
+      "type": "int"
+     },
+     "o5": {
+      "items": [
+       "o2",
+       "o6",
+       "o7"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o6": {
+      "repr": "'travel'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "60",
+      "type": "int"
+     },
+     "o8": {
+      "items": [
+       "o9",
+       "o3",
+       "o10"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o9": {
+      "repr": "'Tue'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "spent",
+        "ref": "o0"
+       },
+       {
+        "name": "by_cat",
+        "ref": "o14"
+       },
+       {
+        "name": "day",
+        "ref": "o9"
+       },
+       {
+        "name": "cat",
+        "ref": "o12"
+       },
+       {
+        "name": "amount",
+        "ref": "o13"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o5",
+       "o8",
+       "o11"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o3",
+       "o4"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o10": {
+      "repr": "180",
+      "type": "int"
+     },
+     "o11": {
+      "items": [
+       "o9",
+       "o12",
+       "o13"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o12": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o13": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o14": {
+      "len": 3,
+      "pairs": [
+       [
+        "o3",
+        "o15"
+       ],
+       [
+        "o6",
+        "o7"
+       ],
+       [
+        "o12",
+        "o16"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o15": {
+      "repr": "420",
+      "type": "int"
+     },
+     "o16": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "240",
+      "type": "int"
+     },
+     "o5": {
+      "items": [
+       "o2",
+       "o6",
+       "o7"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o6": {
+      "repr": "'travel'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "60",
+      "type": "int"
+     },
+     "o8": {
+      "items": [
+       "o9",
+       "o3",
+       "o10"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o9": {
+      "repr": "'Tue'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "spent",
+        "ref": "o0"
+       },
+       {
+        "name": "by_cat",
+        "ref": "o14"
+       },
+       {
+        "name": "day",
+        "ref": "o9"
+       },
+       {
+        "name": "cat",
+        "ref": "o12"
+       },
+       {
+        "name": "amount",
+        "ref": "o13"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o5",
+       "o8",
+       "o11"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o3",
+       "o4"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o10": {
+      "repr": "180",
+      "type": "int"
+     },
+     "o11": {
+      "items": [
+       "o9",
+       "o12",
+       "o13"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o12": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o13": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o14": {
+      "len": 3,
+      "pairs": [
+       [
+        "o3",
+        "o15"
+       ],
+       [
+        "o6",
+        "o7"
+       ],
+       [
+        "o12",
+        "o16"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o15": {
+      "repr": "420",
+      "type": "int"
+     },
+     "o16": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "240",
+      "type": "int"
+     },
+     "o5": {
+      "items": [
+       "o2",
+       "o6",
+       "o7"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o6": {
+      "repr": "'travel'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "60",
+      "type": "int"
+     },
+     "o8": {
+      "items": [
+       "o9",
+       "o3",
+       "o10"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o9": {
+      "repr": "'Tue'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "spent",
+        "ref": "o0"
+       },
+       {
+        "name": "by_cat",
+        "ref": "o14"
+       },
+       {
+        "name": "day",
+        "ref": "o9"
+       },
+       {
+        "name": "cat",
+        "ref": "o12"
+       },
+       {
+        "name": "amount",
+        "ref": "o13"
+       },
+       {
+        "name": "biggest",
+        "ref": "o12"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o5",
+       "o8",
+       "o11"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o3",
+       "o4"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o10": {
+      "repr": "180",
+      "type": "int"
+     },
+     "o11": {
+      "items": [
+       "o9",
+       "o12",
+       "o13"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o12": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o13": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o14": {
+      "len": 3,
+      "pairs": [
+       [
+        "o3",
+        "o15"
+       ],
+       [
+        "o6",
+        "o7"
+       ],
+       [
+        "o12",
+        "o16"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o15": {
+      "repr": "420",
+      "type": "int"
+     },
+     "o16": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "240",
+      "type": "int"
+     },
+     "o5": {
+      "items": [
+       "o2",
+       "o6",
+       "o7"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o6": {
+      "repr": "'travel'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "60",
+      "type": "int"
+     },
+     "o8": {
+      "items": [
+       "o9",
+       "o3",
+       "o10"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o9": {
+      "repr": "'Tue'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "spent",
+        "ref": "o0"
+       },
+       {
+        "name": "by_cat",
+        "ref": "o14"
+       },
+       {
+        "name": "day",
+        "ref": "o9"
+       },
+       {
+        "name": "cat",
+        "ref": "o12"
+       },
+       {
+        "name": "amount",
+        "ref": "o13"
+       },
+       {
+        "name": "biggest",
+        "ref": "o12"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o5",
+       "o8",
+       "o11"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o3",
+       "o4"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o10": {
+      "repr": "180",
+      "type": "int"
+     },
+     "o11": {
+      "items": [
+       "o9",
+       "o12",
+       "o13"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o12": {
+      "repr": "'books'",
+      "type": "str"
+     },
+     "o13": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o14": {
+      "len": 3,
+      "pairs": [
+       [
+        "o3",
+        "o15"
+       ],
+       [
+        "o6",
+        "o7"
+       ],
+       [
+        "o12",
+        "o16"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o15": {
+      "repr": "420",
+      "type": "int"
+     },
+     "o16": {
+      "repr": "450",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "'Mon'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'food'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "240",
+      "type": "int"
+     },
+     "o5": {
+      "items": [
+       "o2",
+       "o6",
+       "o7"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o6": {
+      "repr": "'travel'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "60",
+      "type": "int"
+     },
+     "o8": {
+      "items": [
+       "o9",
+       "o3",
+       "o10"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o9": {
+      "repr": "'Tue'",
+      "type": "str"
+     }
+    },
+    "stdout": "{'food': 420, 'travel': 60, 'books': 450} books\n"
+   }
+  ]
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "for": "orders = [240, 410, 380]\ntotal = 0\nfor amount in orders:\n    total = total + amount\nprint(total)\n",
+ "range": "for table in range(1, 4):\n    print(\"table\", table, \"ready\")\nprint(list(range(0, 10, 3)))\n",
+ "while": "stock = 10\nday = 0\nwhile stock > 0:\n    stock = stock - 4\n    day = day + 1\nprint(\"empty after\", day, \"days\")\n",
+ "break": "readings = [31, 32, 99, 30, -5, 29]\nkept = []\nfor r in readings:\n    if r == 99:\n        continue\n    if r < 0:\n        break\n    kept.append(r)\nprint(kept)\n",
+ "enumerate": "queue = [\"Asha\", \"Ravi\", \"Meera\"]\nfor position, name in enumerate(queue, start=1):\n    print(position, name)\n",
+ "lab": "# A multiplication table for one number.\nn = 7\nfor i in range(1, 11):\n    print(f\"{n} x {i:>2} = {n * i:>3}\")\n"
+}

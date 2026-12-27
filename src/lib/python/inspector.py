@@ -4,6 +4,8 @@
 # pre-compute lesson figures at build time) and in Pyodide (live labs).
 import ast, io, json, sys, types
 
+import re
+
 def _manifold_trace(src, max_items=12, max_steps=150, max_events=300000):
     keys = {}
     steps = []
@@ -44,7 +46,8 @@ def _manifold_trace(src, max_items=12, max_steps=150, max_events=300000):
             attrs = {a: v for a, v in vars(o).items() if not a.startswith('_')}
             node['fields'] = [[a, describe(v, objects, depth + 1)] for a, v in list(attrs.items())[:max_items]]
         else:
-            r = repr(o)
+            # memory addresses differ on every run, so leave them out
+            r = re.sub(r' at 0x[0-9a-fA-F]+', '', repr(o))
             node['repr'] = r if len(r) <= 32 else r[:29] + '...'
         return k
 
@@ -97,7 +100,7 @@ def _manifold_trace(src, max_items=12, max_steps=150, max_events=300000):
                 return tracer
             snapshot(frame, frame.f_lineno, event)
             if event == 'return':
-                r = repr(arg)
+                r = re.sub(r' at 0x[0-9a-fA-F]+', '', repr(arg))
                 steps[-1]['returns'] = r if len(r) <= 32 else r[:29] + '...'
                 steps[-1]['func'] = frame.f_code.co_name
         return tracer

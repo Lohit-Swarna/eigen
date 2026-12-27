@@ -57,11 +57,18 @@ def _manifold_check(src, tests_json):
                 if 'stdout' in t:
                     got = res['stdout'].strip()
                     ok = got == t['stdout'].strip()
+                elif 'raises' in t:
+                    try:
+                        with contextlib.redirect_stdout(io.StringIO()):
+                            v = eval(t['raises'], g)
+                        ok, got = False, 'no error, returned ' + repr(v)
+                    except BaseException as e:
+                        ok, got = type(e).__name__ == t['error'], type(e).__name__
                 else:
                     with contextlib.redirect_stdout(io.StringIO()):
                         v = eval(t['expr'], g)
                     got = repr(v)
-                    ok = v == eval(t['expect'])
+                    ok = v == eval(t['expect'], g)
             except BaseException as e:
                 ok, got = False, '%s: %s' % (type(e).__name__, e)
             res['tests'].append({'ok': bool(ok), 'got': got[:160]})
@@ -76,7 +83,7 @@ export interface CheckResult {
 }
 
 /** Runs a learner's program, then evaluates each test expression in its namespace. */
-export async function checkPython(code: string, tests: ({ expr: string; expect: string } | { stdout: string })[]): Promise<CheckResult> {
+export async function checkPython(code: string, tests: ({ expr: string; expect: string } | { stdout: string } | { raises: string; error: string })[]): Promise<CheckResult> {
   const py = await loadPython()
   if (!checkerReady) {
     py.runPython(CHECKER)

@@ -1,0 +1,6 @@
+{
+ "assert": "def discount(price, percent):\n    return price - price * percent / 100\n\nassert discount(200, 10) == 180\nassert discount(99, 0) == 99\nprint(\"all checks passed\")\n",
+ "fail": "def average(values):\n    return sum(values) / len(values)\n\nassert average([2, 4]) == 3\nassert average([]) == 0\nprint(\"all checks passed\")\n",
+ "fixed": "def average(values):\n    if not values:\n        return 0\n    return sum(values) / len(values)\n\nassert average([2, 4]) == 3\nassert average([]) == 0\nprint(\"all checks passed\")\n",
+ "lab": "# Write the tests first, then make them pass.\ndef is_valid_pin(pin):\n    return len(pin) == 6 and pin.isdigit()\n\nassert is_valid_pin(\"600020\")\nassert not is_valid_pin(\"6000\")\nassert not is_valid_pin(\"60002a\")\nprint(\"PIN code checks pass\")\n"
+}

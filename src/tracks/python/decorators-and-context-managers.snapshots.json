@@ -1,0 +1,2746 @@
+{
+ "context": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "f",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "fields": [
+       [
+        "mode",
+        "o1"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o1": {
+      "repr": "'w'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "f",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 1,
+    "objects": {
+     "o0": {
+      "fields": [
+       [
+        "mode",
+        "o1"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o1": {
+      "repr": "'w'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "f",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "fields": [
+       [
+        "mode",
+        "o1"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o1": {
+      "repr": "'w'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "f",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "fields": [
+       [
+        "mode",
+        "o1"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o1": {
+      "repr": "'w'",
+      "type": "str"
+     }
+    },
+    "stdout": "True\n"
+   }
+  ]
+ },
+ "decorator": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "logged",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 8,
+    "objects": {
+     "o0": {
+      "repr": "function logged()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "logged",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 9,
+    "objects": {
+     "o0": {
+      "repr": "function logged()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "logged",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 8,
+    "objects": {
+     "o0": {
+      "repr": "function logged()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "logged",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "logged()",
+      "names": [
+       {
+        "name": "func",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "function logged()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function add_gst()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "logged",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "logged()",
+      "names": [
+       {
+        "name": "func",
+        "ref": "o1"
+       },
+       {
+        "name": "wrapper",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "function logged()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function add_gst()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "function wrapper()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "logged",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "logged()",
+      "names": [
+       {
+        "name": "func",
+        "ref": "o1"
+       },
+       {
+        "name": "wrapper",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "func": "logged",
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "function logged()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function add_gst()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "function wrapper()",
+      "type": "function"
+     }
+    },
+    "returns": "<function logged.<locals>.wra...",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "logged",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 9,
+    "objects": {
+     "o0": {
+      "repr": "function logged()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "logged",
+        "ref": "o0"
+       },
+       {
+        "name": "add_gst",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 12,
+    "objects": {
+     "o0": {
+      "repr": "function logged()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "function wrapper()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "logged",
+        "ref": "o0"
+       },
+       {
+        "name": "add_gst",
+        "ref": "o2"
+       }
+      ]
+     },
+     {
+      "name": "wrapper()",
+      "names": [
+       {
+        "name": "args",
+        "ref": "o3"
+       },
+       {
+        "name": "func",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "function logged()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function add_gst()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "function wrapper()",
+      "type": "function"
+     },
+     "o3": {
+      "items": [
+       "o4"
+      ],
+      "len": 1,
+      "type": "tuple"
+     },
+     "o4": {
+      "repr": "500",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "logged",
+        "ref": "o0"
+       },
+       {
+        "name": "add_gst",
+        "ref": "o2"
+       }
+      ]
+     },
+     {
+      "name": "wrapper()",
+      "names": [
+       {
+        "name": "args",
+        "ref": "o3"
+       },
+       {
+        "name": "func",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "add_gst()",
+      "names": [
+       {
+        "name": "price",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 10,
+    "objects": {
+     "o0": {
+      "repr": "function logged()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function add_gst()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "function wrapper()",
+      "type": "function"
+     },
+     "o3": {
+      "items": [
+       "o4"
+      ],
+      "len": 1,
+      "type": "tuple"
+     },
+     "o4": {
+      "repr": "500",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "logged",
+        "ref": "o0"
+       },
+       {
+        "name": "add_gst",
+        "ref": "o2"
+       }
+      ]
+     },
+     {
+      "name": "wrapper()",
+      "names": [
+       {
+        "name": "args",
+        "ref": "o3"
+       },
+       {
+        "name": "func",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "add_gst()",
+      "names": [
+       {
+        "name": "price",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "func": "add_gst",
+    "line": 10,
+    "objects": {
+     "o0": {
+      "repr": "function logged()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function add_gst()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "function wrapper()",
+      "type": "function"
+     },
+     "o3": {
+      "items": [
+       "o4"
+      ],
+      "len": 1,
+      "type": "tuple"
+     },
+     "o4": {
+      "repr": "500",
+      "type": "int"
+     }
+    },
+    "returns": "590.0",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "logged",
+        "ref": "o0"
+       },
+       {
+        "name": "add_gst",
+        "ref": "o2"
+       }
+      ]
+     },
+     {
+      "name": "wrapper()",
+      "names": [
+       {
+        "name": "args",
+        "ref": "o3"
+       },
+       {
+        "name": "result",
+        "ref": "o5"
+       },
+       {
+        "name": "func",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "function logged()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function add_gst()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "function wrapper()",
+      "type": "function"
+     },
+     "o3": {
+      "items": [
+       "o4"
+      ],
+      "len": 1,
+      "type": "tuple"
+     },
+     "o4": {
+      "repr": "500",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "590.0",
+      "type": "float"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "logged",
+        "ref": "o0"
+       },
+       {
+        "name": "add_gst",
+        "ref": "o2"
+       }
+      ]
+     },
+     {
+      "name": "wrapper()",
+      "names": [
+       {
+        "name": "args",
+        "ref": "o3"
+       },
+       {
+        "name": "result",
+        "ref": "o5"
+       },
+       {
+        "name": "func",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "function logged()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function add_gst()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "function wrapper()",
+      "type": "function"
+     },
+     "o3": {
+      "items": [
+       "o4"
+      ],
+      "len": 1,
+      "type": "tuple"
+     },
+     "o4": {
+      "repr": "500",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "590.0",
+      "type": "float"
+     }
+    },
+    "stdout": "add_gst(500,) -> 590.0\n"
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "logged",
+        "ref": "o0"
+       },
+       {
+        "name": "add_gst",
+        "ref": "o2"
+       }
+      ]
+     },
+     {
+      "name": "wrapper()",
+      "names": [
+       {
+        "name": "args",
+        "ref": "o3"
+       },
+       {
+        "name": "result",
+        "ref": "o5"
+       },
+       {
+        "name": "func",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "func": "wrapper",
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "function logged()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function add_gst()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "function wrapper()",
+      "type": "function"
+     },
+     "o3": {
+      "items": [
+       "o4"
+      ],
+      "len": 1,
+      "type": "tuple"
+     },
+     "o4": {
+      "repr": "500",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "590.0",
+      "type": "float"
+     }
+    },
+    "returns": "590.0",
+    "stdout": "add_gst(500,) -> 590.0\n"
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "logged",
+        "ref": "o0"
+       },
+       {
+        "name": "add_gst",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "function logged()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "function wrapper()",
+      "type": "function"
+     }
+    },
+    "stdout": "add_gst(500,) -> 590.0\n"
+   }
+  ]
+ },
+ "funcs": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "shout",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "function shout()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "shout",
+        "ref": "o0"
+       },
+       {
+        "name": "apply",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 7,
+    "objects": {
+     "o0": {
+      "repr": "function shout()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function apply()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "shout",
+        "ref": "o0"
+       },
+       {
+        "name": "apply",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "apply()",
+      "names": [
+       {
+        "name": "f",
+        "ref": "o0"
+       },
+       {
+        "name": "value",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "function shout()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function apply()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "'sale'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "shout",
+        "ref": "o0"
+       },
+       {
+        "name": "apply",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "apply()",
+      "names": [
+       {
+        "name": "f",
+        "ref": "o0"
+       },
+       {
+        "name": "value",
+        "ref": "o2"
+       }
+      ]
+     },
+     {
+      "name": "shout()",
+      "names": [
+       {
+        "name": "text",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "function shout()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function apply()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "'sale'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "shout",
+        "ref": "o0"
+       },
+       {
+        "name": "apply",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "apply()",
+      "names": [
+       {
+        "name": "f",
+        "ref": "o0"
+       },
+       {
+        "name": "value",
+        "ref": "o2"
+       }
+      ]
+     },
+     {
+      "name": "shout()",
+      "names": [
+       {
+        "name": "text",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "func": "shout",
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "function shout()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function apply()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "'sale'",
+      "type": "str"
+     }
+    },
+    "returns": "'SALE!'",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "shout",
+        "ref": "o0"
+       },
+       {
+        "name": "apply",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "apply()",
+      "names": [
+       {
+        "name": "f",
+        "ref": "o0"
+       },
+       {
+        "name": "value",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "func": "apply",
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "function shout()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function apply()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "'sale'",
+      "type": "str"
+     }
+    },
+    "returns": "'SALE!'",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "shout",
+        "ref": "o0"
+       },
+       {
+        "name": "apply",
+        "ref": "o1"
+       },
+       {
+        "name": "result",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 8,
+    "objects": {
+     "o0": {
+      "repr": "function shout()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function apply()",
+      "type": "function"
+     },
+     "o3": {
+      "repr": "'SALE!'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "shout",
+        "ref": "o0"
+       },
+       {
+        "name": "apply",
+        "ref": "o1"
+       },
+       {
+        "name": "result",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "function shout()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function apply()",
+      "type": "function"
+     },
+     "o3": {
+      "repr": "'SALE!'",
+      "type": "str"
+     }
+    },
+    "stdout": "SALE!\n"
+   }
+  ]
+ },
+ "lab": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 2,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "counted",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 9,
+    "objects": {
+     "o0": {
+      "repr": "function counted()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "counted",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 10,
+    "objects": {
+     "o0": {
+      "repr": "function counted()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "counted",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 9,
+    "objects": {
+     "o0": {
+      "repr": "function counted()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "counted",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "counted()",
+      "names": [
+       {
+        "name": "func",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "function counted()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function greet()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "counted",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "counted()",
+      "names": [
+       {
+        "name": "func",
+        "ref": "o1"
+       },
+       {
+        "name": "wrapper",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "function counted()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function greet()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "function wrapper()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "counted",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "counted()",
+      "names": [
+       {
+        "name": "func",
+        "ref": "o1"
+       },
+       {
+        "name": "wrapper",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 7,
+    "objects": {
+     "o0": {
+      "repr": "function counted()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function greet()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "function wrapper()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "counted",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "counted()",
+      "names": [
+       {
+        "name": "func",
+        "ref": "o1"
+       },
+       {
+        "name": "wrapper",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "func": "counted",
+    "line": 7,
+    "objects": {
+     "o0": {
+      "repr": "function counted()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function greet()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "function wrapper()",
+      "type": "function"
+     }
+    },
+    "returns": "<function counted.<locals>.wr...",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "counted",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 10,
+    "objects": {
+     "o0": {
+      "repr": "function counted()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "counted",
+        "ref": "o0"
+       },
+       {
+        "name": "greet",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 13,
+    "objects": {
+     "o0": {
+      "repr": "function counted()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "function wrapper()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "counted",
+        "ref": "o0"
+       },
+       {
+        "name": "greet",
+        "ref": "o2"
+       }
+      ]
+     },
+     {
+      "name": "wrapper()",
+      "names": [
+       {
+        "name": "args",
+        "ref": "o3"
+       },
+       {
+        "name": "func",
+        "ref": "o1"
+       },
+       {
+        "name": "wrapper",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "function counted()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function greet()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "function wrapper()",
+      "type": "function"
+     },
+     "o3": {
+      "items": [
+       "o4"
+      ],
+      "len": 1,
+      "type": "tuple"
+     },
+     "o4": {
+      "repr": "'Asha'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "counted",
+        "ref": "o0"
+       },
+       {
+        "name": "greet",
+        "ref": "o2"
+       }
+      ]
+     },
+     {
+      "name": "wrapper()",
+      "names": [
+       {
+        "name": "args",
+        "ref": "o3"
+       },
+       {
+        "name": "func",
+        "ref": "o1"
+       },
+       {
+        "name": "wrapper",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "function counted()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function greet()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "function wrapper()",
+      "type": "function"
+     },
+     "o3": {
+      "items": [
+       "o4"
+      ],
+      "len": 1,
+      "type": "tuple"
+     },
+     "o4": {
+      "repr": "'Asha'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "counted",
+        "ref": "o0"
+       },
+       {
+        "name": "greet",
+        "ref": "o2"
+       }
+      ]
+     },
+     {
+      "name": "wrapper()",
+      "names": [
+       {
+        "name": "args",
+        "ref": "o3"
+       },
+       {
+        "name": "func",
+        "ref": "o1"
+       },
+       {
+        "name": "wrapper",
+        "ref": "o2"
+       }
+      ]
+     },
+     {
+      "name": "greet()",
+      "names": [
+       {
+        "name": "name",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 11,
+    "objects": {
+     "o0": {
+      "repr": "function counted()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function greet()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "function wrapper()",
+      "type": "function"
+     },
+     "o3": {
+      "items": [
+       "o4"
+      ],
+      "len": 1,
+      "type": "tuple"
+     },
+     "o4": {
+      "repr": "'Asha'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "counted",
+        "ref": "o0"
+       },
+       {
+        "name": "greet",
+        "ref": "o2"
+       }
+      ]
+     },
+     {
+      "name": "wrapper()",
+      "names": [
+       {
+        "name": "args",
+        "ref": "o3"
+       },
+       {
+        "name": "func",
+        "ref": "o1"
+       },
+       {
+        "name": "wrapper",
+        "ref": "o2"
+       }
+      ]
+     },
+     {
+      "name": "greet()",
+      "names": [
+       {
+        "name": "name",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "func": "greet",
+    "line": 11,
+    "objects": {
+     "o0": {
+      "repr": "function counted()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function greet()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "function wrapper()",
+      "type": "function"
+     },
+     "o3": {
+      "items": [
+       "o4"
+      ],
+      "len": 1,
+      "type": "tuple"
+     },
+     "o4": {
+      "repr": "'Asha'",
+      "type": "str"
+     }
+    },
+    "returns": "'Hi Asha'",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "counted",
+        "ref": "o0"
+       },
+       {
+        "name": "greet",
+        "ref": "o2"
+       }
+      ]
+     },
+     {
+      "name": "wrapper()",
+      "names": [
+       {
+        "name": "args",
+        "ref": "o3"
+       },
+       {
+        "name": "func",
+        "ref": "o1"
+       },
+       {
+        "name": "wrapper",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "func": "wrapper",
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "function counted()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function greet()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "function wrapper()",
+      "type": "function"
+     },
+     "o3": {
+      "items": [
+       "o4"
+      ],
+      "len": 1,
+      "type": "tuple"
+     },
+     "o4": {
+      "repr": "'Asha'",
+      "type": "str"
+     }
+    },
+    "returns": "'Hi Asha'",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "counted",
+        "ref": "o0"
+       },
+       {
+        "name": "greet",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 14,
+    "objects": {
+     "o0": {
+      "repr": "function counted()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "function wrapper()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "counted",
+        "ref": "o0"
+       },
+       {
+        "name": "greet",
+        "ref": "o2"
+       }
+      ]
+     },
+     {
+      "name": "wrapper()",
+      "names": [
+       {
+        "name": "args",
+        "ref": "o5"
+       },
+       {
+        "name": "func",
+        "ref": "o1"
+       },
+       {
+        "name": "wrapper",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "function counted()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function greet()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "function wrapper()",
+      "type": "function"
+     },
+     "o5": {
+      "items": [
+       "o6"
+      ],
+      "len": 1,
+      "type": "tuple"
+     },
+     "o6": {
+      "repr": "'Ravi'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "counted",
+        "ref": "o0"
+       },
+       {
+        "name": "greet",
+        "ref": "o2"
+       }
+      ]
+     },
+     {
+      "name": "wrapper()",
+      "names": [
+       {
+        "name": "args",
+        "ref": "o5"
+       },
+       {
+        "name": "func",
+        "ref": "o1"
+       },
+       {
+        "name": "wrapper",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "function counted()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function greet()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "function wrapper()",
+      "type": "function"
+     },
+     "o5": {
+      "items": [
+       "o6"
+      ],
+      "len": 1,
+      "type": "tuple"
+     },
+     "o6": {
+      "repr": "'Ravi'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "counted",
+        "ref": "o0"
+       },
+       {
+        "name": "greet",
+        "ref": "o2"
+       }
+      ]
+     },
+     {
+      "name": "wrapper()",
+      "names": [
+       {
+        "name": "args",
+        "ref": "o5"
+       },
+       {
+        "name": "func",
+        "ref": "o1"
+       },
+       {
+        "name": "wrapper",
+        "ref": "o2"
+       }
+      ]
+     },
+     {
+      "name": "greet()",
+      "names": [
+       {
+        "name": "name",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 11,
+    "objects": {
+     "o0": {
+      "repr": "function counted()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function greet()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "function wrapper()",
+      "type": "function"
+     },
+     "o5": {
+      "items": [
+       "o6"
+      ],
+      "len": 1,
+      "type": "tuple"
+     },
+     "o6": {
+      "repr": "'Ravi'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "counted",
+        "ref": "o0"
+       },
+       {
+        "name": "greet",
+        "ref": "o2"
+       }
+      ]
+     },
+     {
+      "name": "wrapper()",
+      "names": [
+       {
+        "name": "args",
+        "ref": "o5"
+       },
+       {
+        "name": "func",
+        "ref": "o1"
+       },
+       {
+        "name": "wrapper",
+        "ref": "o2"
+       }
+      ]
+     },
+     {
+      "name": "greet()",
+      "names": [
+       {
+        "name": "name",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "func": "greet",
+    "line": 11,
+    "objects": {
+     "o0": {
+      "repr": "function counted()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function greet()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "function wrapper()",
+      "type": "function"
+     },
+     "o5": {
+      "items": [
+       "o6"
+      ],
+      "len": 1,
+      "type": "tuple"
+     },
+     "o6": {
+      "repr": "'Ravi'",
+      "type": "str"
+     }
+    },
+    "returns": "'Hi Ravi'",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "counted",
+        "ref": "o0"
+       },
+       {
+        "name": "greet",
+        "ref": "o2"
+       }
+      ]
+     },
+     {
+      "name": "wrapper()",
+      "names": [
+       {
+        "name": "args",
+        "ref": "o5"
+       },
+       {
+        "name": "func",
+        "ref": "o1"
+       },
+       {
+        "name": "wrapper",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "func": "wrapper",
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "function counted()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function greet()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "function wrapper()",
+      "type": "function"
+     },
+     "o5": {
+      "items": [
+       "o6"
+      ],
+      "len": 1,
+      "type": "tuple"
+     },
+     "o6": {
+      "repr": "'Ravi'",
+      "type": "str"
+     }
+    },
+    "returns": "'Hi Ravi'",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "counted",
+        "ref": "o0"
+       },
+       {
+        "name": "greet",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 15,
+    "objects": {
+     "o0": {
+      "repr": "function counted()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "function wrapper()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "counted",
+        "ref": "o0"
+       },
+       {
+        "name": "greet",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "function counted()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "function wrapper()",
+      "type": "function"
+     }
+    },
+    "stdout": "2\n"
+   }
+  ]
+ },
+ "own": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "contextmanager",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "function contextmanager()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "contextmanager",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "function contextmanager()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "contextmanager",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "function contextmanager()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "contextmanager",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "function contextmanager()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "contextmanager",
+        "ref": "o0"
+       },
+       {
+        "name": "section",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 9,
+    "objects": {
+     "o0": {
+      "repr": "function contextmanager()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function section()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "contextmanager",
+        "ref": "o0"
+       },
+       {
+        "name": "section",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "section()",
+      "names": [
+       {
+        "name": "title",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "function contextmanager()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function section()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "'Bill'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "contextmanager",
+        "ref": "o0"
+       },
+       {
+        "name": "section",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "section()",
+      "names": [
+       {
+        "name": "title",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "function contextmanager()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function section()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "'Bill'",
+      "type": "str"
+     }
+    },
+    "stdout": "== Bill ==\n"
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "contextmanager",
+        "ref": "o0"
+       },
+       {
+        "name": "section",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "section()",
+      "names": [
+       {
+        "name": "title",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "func": "section",
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "function contextmanager()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function section()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "'Bill'",
+      "type": "str"
+     }
+    },
+    "returns": "None",
+    "stdout": "== Bill ==\n"
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "contextmanager",
+        "ref": "o0"
+       },
+       {
+        "name": "section",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 10,
+    "objects": {
+     "o0": {
+      "repr": "function contextmanager()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function section()",
+      "type": "function"
+     }
+    },
+    "stdout": "== Bill ==\n"
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "contextmanager",
+        "ref": "o0"
+       },
+       {
+        "name": "section",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 9,
+    "objects": {
+     "o0": {
+      "repr": "function contextmanager()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function section()",
+      "type": "function"
+     }
+    },
+    "stdout": "== Bill ==\ndosa 60\n"
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "contextmanager",
+        "ref": "o0"
+       },
+       {
+        "name": "section",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "section()",
+      "names": [
+       {
+        "name": "title",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 7,
+    "objects": {
+     "o0": {
+      "repr": "function contextmanager()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function section()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "'Bill'",
+      "type": "str"
+     }
+    },
+    "stdout": "== Bill ==\ndosa 60\n"
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "contextmanager",
+        "ref": "o0"
+       },
+       {
+        "name": "section",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "section()",
+      "names": [
+       {
+        "name": "title",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "func": "section",
+    "line": 7,
+    "objects": {
+     "o0": {
+      "repr": "function contextmanager()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function section()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "'Bill'",
+      "type": "str"
+     }
+    },
+    "returns": "None",
+    "stdout": "== Bill ==\ndosa 60\n== end ==\n"
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "contextmanager",
+        "ref": "o0"
+       },
+       {
+        "name": "section",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "function contextmanager()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function section()",
+      "type": "function"
+     }
+    },
+    "stdout": "== Bill ==\ndosa 60\n== end ==\n"
+   }
+  ]
+ }
+}

@@ -1,0 +1,1655 @@
+{
+ "change": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "playlist",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "'Kesariya'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'Tum Hi Ho'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "playlist",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "'Kesariya'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'Tum Hi Ho'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'Kun Faya Kun'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "playlist",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o4",
+       "o2",
+       "o3"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "'Kesariya'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'Tum Hi Ho'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'Kun Faya Kun'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'Ilahi'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "playlist",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o4",
+       "o3"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "'Kesariya'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'Kun Faya Kun'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'Ilahi'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "playlist",
+        "ref": "o0"
+       },
+       {
+        "name": "last",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o4"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "'Kesariya'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'Kun Faya Kun'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'Ilahi'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "playlist",
+        "ref": "o0"
+       },
+       {
+        "name": "last",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o4"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "'Kesariya'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'Kun Faya Kun'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'Ilahi'",
+      "type": "str"
+     }
+    },
+    "stdout": "['Kesariya', 'Ilahi'] Kun Faya Kun\n"
+   }
+  ]
+ },
+ "index": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "playlist",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "'Kesariya'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'Raataan Lambiyan'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'Tum Hi Ho'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "playlist",
+        "ref": "o0"
+       },
+       {
+        "name": "first",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "'Kesariya'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'Raataan Lambiyan'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'Tum Hi Ho'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "playlist",
+        "ref": "o0"
+       },
+       {
+        "name": "first",
+        "ref": "o1"
+       },
+       {
+        "name": "last",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "'Kesariya'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'Raataan Lambiyan'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'Tum Hi Ho'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "playlist",
+        "ref": "o0"
+       },
+       {
+        "name": "first",
+        "ref": "o1"
+       },
+       {
+        "name": "last",
+        "ref": "o3"
+       },
+       {
+        "name": "count",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "'Kesariya'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'Raataan Lambiyan'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'Tum Hi Ho'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "3",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "playlist",
+        "ref": "o0"
+       },
+       {
+        "name": "first",
+        "ref": "o1"
+       },
+       {
+        "name": "last",
+        "ref": "o3"
+       },
+       {
+        "name": "count",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "'Kesariya'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'Raataan Lambiyan'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'Tum Hi Ho'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "3",
+      "type": "int"
+     }
+    },
+    "stdout": "Kesariya / Tum Hi Ho 3\n"
+   }
+  ]
+ },
+ "lab": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 2,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "todo",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "'buy milk'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'pay electricity bill'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "todo",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "'buy milk'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'pay electricity bill'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'call grandma'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "todo",
+        "ref": "o0"
+       },
+       {
+        "name": "done",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "items": [
+       "o2",
+       "o3"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "'buy milk'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'pay electricity bill'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'call grandma'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "todo",
+        "ref": "o0"
+       },
+       {
+        "name": "done",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "items": [
+       "o2",
+       "o3"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "'buy milk'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'pay electricity bill'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'call grandma'",
+      "type": "str"
+     }
+    },
+    "stdout": "done: buy milk\n"
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "todo",
+        "ref": "o0"
+       },
+       {
+        "name": "done",
+        "ref": "o1"
+       },
+       {
+        "name": "i",
+        "ref": "o4"
+       },
+       {
+        "name": "task",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 7,
+    "objects": {
+     "o0": {
+      "items": [
+       "o2",
+       "o3"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "'buy milk'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'pay electricity bill'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'call grandma'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "1",
+      "type": "int"
+     }
+    },
+    "stdout": "done: buy milk\n"
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "todo",
+        "ref": "o0"
+       },
+       {
+        "name": "done",
+        "ref": "o1"
+       },
+       {
+        "name": "i",
+        "ref": "o4"
+       },
+       {
+        "name": "task",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "items": [
+       "o2",
+       "o3"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "'buy milk'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'pay electricity bill'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'call grandma'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "1",
+      "type": "int"
+     }
+    },
+    "stdout": "done: buy milk\n1 pay electricity bill\n"
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "todo",
+        "ref": "o0"
+       },
+       {
+        "name": "done",
+        "ref": "o1"
+       },
+       {
+        "name": "i",
+        "ref": "o5"
+       },
+       {
+        "name": "task",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 7,
+    "objects": {
+     "o0": {
+      "items": [
+       "o2",
+       "o3"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "'buy milk'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'pay electricity bill'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'call grandma'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "2",
+      "type": "int"
+     }
+    },
+    "stdout": "done: buy milk\n1 pay electricity bill\n"
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "todo",
+        "ref": "o0"
+       },
+       {
+        "name": "done",
+        "ref": "o1"
+       },
+       {
+        "name": "i",
+        "ref": "o5"
+       },
+       {
+        "name": "task",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "items": [
+       "o2",
+       "o3"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "'buy milk'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'pay electricity bill'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'call grandma'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "2",
+      "type": "int"
+     }
+    },
+    "stdout": "done: buy milk\n1 pay electricity bill\n2 call grandma\n"
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "todo",
+        "ref": "o0"
+       },
+       {
+        "name": "done",
+        "ref": "o1"
+       },
+       {
+        "name": "i",
+        "ref": "o5"
+       },
+       {
+        "name": "task",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "items": [
+       "o2",
+       "o3"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "'buy milk'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'pay electricity bill'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'call grandma'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "2",
+      "type": "int"
+     }
+    },
+    "stdout": "done: buy milk\n1 pay electricity bill\n2 call grandma\n"
+   }
+  ]
+ },
+ "slice": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "week",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3",
+       "o4",
+       "o5",
+       "o6",
+       "o7"
+      ],
+      "len": 7,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "31",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "33",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "30",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "29",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "34",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "35",
+      "type": "int"
+     },
+     "o7": {
+      "repr": "32",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "week",
+        "ref": "o0"
+       },
+       {
+        "name": "weekend",
+        "ref": "o8"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3",
+       "o4",
+       "o5",
+       "o6",
+       "o7"
+      ],
+      "len": 7,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "31",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "33",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "30",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "29",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "34",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "35",
+      "type": "int"
+     },
+     "o7": {
+      "repr": "32",
+      "type": "int"
+     },
+     "o8": {
+      "items": [
+       "o6",
+       "o7"
+      ],
+      "len": 2,
+      "type": "list"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "week",
+        "ref": "o0"
+       },
+       {
+        "name": "weekend",
+        "ref": "o8"
+       },
+       {
+        "name": "first3",
+        "ref": "o9"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3",
+       "o4",
+       "o5",
+       "o6",
+       "o7"
+      ],
+      "len": 7,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "31",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "33",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "30",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "29",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "34",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "35",
+      "type": "int"
+     },
+     "o7": {
+      "repr": "32",
+      "type": "int"
+     },
+     "o8": {
+      "items": [
+       "o6",
+       "o7"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o9": {
+      "items": [
+       "o1",
+       "o2",
+       "o3"
+      ],
+      "len": 3,
+      "type": "list"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "week",
+        "ref": "o0"
+       },
+       {
+        "name": "weekend",
+        "ref": "o8"
+       },
+       {
+        "name": "first3",
+        "ref": "o9"
+       },
+       {
+        "name": "every_other",
+        "ref": "o10"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3",
+       "o4",
+       "o5",
+       "o6",
+       "o7"
+      ],
+      "len": 7,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "31",
+      "type": "int"
+     },
+     "o10": {
+      "items": [
+       "o1",
+       "o3",
+       "o5",
+       "o7"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o2": {
+      "repr": "33",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "30",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "29",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "34",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "35",
+      "type": "int"
+     },
+     "o7": {
+      "repr": "32",
+      "type": "int"
+     },
+     "o8": {
+      "items": [
+       "o6",
+       "o7"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o9": {
+      "items": [
+       "o1",
+       "o2",
+       "o3"
+      ],
+      "len": 3,
+      "type": "list"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "week",
+        "ref": "o0"
+       },
+       {
+        "name": "weekend",
+        "ref": "o8"
+       },
+       {
+        "name": "first3",
+        "ref": "o9"
+       },
+       {
+        "name": "every_other",
+        "ref": "o10"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3",
+       "o4",
+       "o5",
+       "o6",
+       "o7"
+      ],
+      "len": 7,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "31",
+      "type": "int"
+     },
+     "o10": {
+      "items": [
+       "o1",
+       "o3",
+       "o5",
+       "o7"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o2": {
+      "repr": "33",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "30",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "29",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "34",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "35",
+      "type": "int"
+     },
+     "o7": {
+      "repr": "32",
+      "type": "int"
+     },
+     "o8": {
+      "items": [
+       "o6",
+       "o7"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o9": {
+      "items": [
+       "o1",
+       "o2",
+       "o3"
+      ],
+      "len": 3,
+      "type": "list"
+     }
+    },
+    "stdout": "[35, 32] [31, 33, 30] [31, 30, 34, 32]\n"
+   }
+  ]
+ },
+ "sort": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "marks",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3",
+       "o4"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "72",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "91",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "64",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "88",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "marks",
+        "ref": "o0"
+       },
+       {
+        "name": "ranked",
+        "ref": "o5"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3",
+       "o4"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "72",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "91",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "64",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "88",
+      "type": "int"
+     },
+     "o5": {
+      "items": [
+       "o2",
+       "o4",
+       "o1",
+       "o3"
+      ],
+      "len": 4,
+      "type": "list"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "marks",
+        "ref": "o0"
+       },
+       {
+        "name": "ranked",
+        "ref": "o5"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "items": [
+       "o3",
+       "o1",
+       "o4",
+       "o2"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "72",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "91",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "64",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "88",
+      "type": "int"
+     },
+     "o5": {
+      "items": [
+       "o2",
+       "o4",
+       "o1",
+       "o3"
+      ],
+      "len": 4,
+      "type": "list"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "marks",
+        "ref": "o0"
+       },
+       {
+        "name": "ranked",
+        "ref": "o5"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "items": [
+       "o3",
+       "o1",
+       "o4",
+       "o2"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "72",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "91",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "64",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "88",
+      "type": "int"
+     },
+     "o5": {
+      "items": [
+       "o2",
+       "o4",
+       "o1",
+       "o3"
+      ],
+      "len": 4,
+      "type": "list"
+     }
+    },
+    "stdout": "[91, 88, 72, 64] [64, 72, 88, 91] 91 78.75\n"
+   }
+  ]
+ }
+}

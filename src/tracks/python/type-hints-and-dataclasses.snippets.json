@@ -1,0 +1,6 @@
+{
+ "hints": "def total(prices: list[float], tip: float = 0.0) -> float:\n    return sum(prices) * (1 + tip)\n\nbill: float = total([240.0, 160.0], 0.25)\nprint(bill)\n",
+ "dataclass": "from dataclasses import dataclass\n\n@dataclass\nclass Order:\n    item: str\n    qty: int\n    price: float\n\n    def amount(self) -> float:\n        return self.qty * self.price\n\no = Order(\"dosa\", 2, 60.0)\nprint(o, o.amount())\n",
+ "compare": "from dataclasses import dataclass\n\n@dataclass(frozen=True)\nclass Point:\n    lat: float\n    lon: float\n\na = Point(12.97, 77.59)\nb = Point(12.97, 77.59)\nprint(a == b, a)\n",
+ "lab": "# A typed order book.\nfrom dataclasses import dataclass, field\n\n@dataclass\nclass Cart:\n    owner: str\n    items: list[tuple[str, float]] = field(default_factory=list)\n\n    def add(self, name: str, price: float) -> None:\n        self.items.append((name, price))\n\n    def total(self) -> float:\n        return sum(p for _, p in self.items)\n\nc = Cart(\"Asha\")\nc.add(\"pen\", 50)\nc.add(\"ink\", 120)\nprint(c.owner, c.total())\n"
+}

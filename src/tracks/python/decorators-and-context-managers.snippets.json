@@ -1,0 +1,7 @@
+{
+ "funcs": "def shout(text):\n    return text.upper() + \"!\"\n\ndef apply(f, value):\n    return f(value)\n\nresult = apply(shout, \"sale\")\nprint(result)\n",
+ "decorator": "def logged(func):\n    def wrapper(*args):\n        result = func(*args)\n        print(f\"{func.__name__}{args} -> {result}\")\n        return result\n    return wrapper\n\n@logged\ndef add_gst(price):\n    return round(price * 1.18, 2)\n\nadd_gst(500)\n",
+ "context": "with open(\"order.txt\", \"w\") as f:\n    f.write(\"2 dosa\")\nprint(f.closed)\n",
+ "own": "from contextlib import contextmanager\n\n@contextmanager\ndef section(title):\n    print(\"==\", title, \"==\")\n    yield\n    print(\"== end ==\")\n\nwith section(\"Bill\"):\n    print(\"dosa 60\")\n",
+ "lab": "# Count how many times a function is called.\ndef counted(func):\n    def wrapper(*args):\n        wrapper.calls += 1\n        return func(*args)\n    wrapper.calls = 0\n    return wrapper\n\n@counted\ndef greet(name):\n    return \"Hi \" + name\n\ngreet(\"Asha\")\ngreet(\"Ravi\")\nprint(greet.calls)\n"
+}

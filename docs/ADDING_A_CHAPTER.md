@@ -126,3 +126,7 @@ Language tracks are separate from the book: never attribute them to it. Data liv
 Wrap the lesson in `TrackShell track="<id>" lesson="<lesson-id>"`, add `{ id, title, world, summary, minutes, released }` to that track's `lessons` in `src/data/tracks.ts`, add a devlog entry (lesson ids as `track/<track>/<lesson-id>`), then `npm run progress`, test, build, ship as above.
 
 To open a planned track: set its `status: 'open'`, write a `runNote`, add its first two lessons, add its glyph to `GLYPH` in `src/components/Record.tsx`, and add its keywords to `highlightAs` in `src/components/python/highlight.tsx`.
+
+## A Python track lesson with `PyLesson`
+
+Most Python track lessons use `src/components/PyLesson.tsx`: write `<id>.snippets.json`, run `python3 scripts/python_snapshots.py`, then a `.tsx` that passes the scenes (each a snippet `key`, or a static `figure` such as a terminal), a lab, takeaways and practice. Practice tests can be `{expr, expect}`, `{stdout}` or `{raises, error}`. Register the lesson in `tracks.ts` with its `part`; lessons are grouped by part on the track page.

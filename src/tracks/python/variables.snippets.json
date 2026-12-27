@@ -1,0 +1,7 @@
+{
+ "bind": "seats = 40\nprint(seats)\nseats = seats - 3\nprint(seats)\n",
+ "many": "city = \"Pune\"\ntemp = 31.5\nraining = False\ncity, temp = \"Shimla\", 12.0\nprint(city, temp, raining)\n",
+ "swap": "left = \"tea\"\nright = \"coffee\"\nleft, right = right, left\nprint(left, right)\n",
+ "shared": "a = [1, 2]\nb = a\nb.append(3)\nc = a[:]\nc.append(4)\nprint(a, b, c)\n",
+ "lab": "# A bus ticket counter. Change the numbers and run it.\nseats = 40\nbooked = 0\nbooked = booked + 12\nbooked = booked + 9\nleft = seats - booked\nprint(\"booked:\", booked, \"left:\", left)\n"
+}

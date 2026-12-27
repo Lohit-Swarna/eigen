@@ -1,0 +1,2925 @@
+{
+ "compare": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "dataclass",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "function dataclass()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "dataclass",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "function dataclass()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "dataclass",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "function dataclass()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "dataclass",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "function dataclass()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "dataclass",
+        "ref": "o0"
+       },
+       {
+        "name": "Point",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 8,
+    "objects": {
+     "o0": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "class Point",
+      "type": "class"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "dataclass",
+        "ref": "o0"
+       },
+       {
+        "name": "Point",
+        "ref": "o1"
+       },
+       {
+        "name": "a",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 9,
+    "objects": {
+     "o0": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "class Point",
+      "type": "class"
+     },
+     "o2": {
+      "fields": [
+       [
+        "lat",
+        "o3"
+       ],
+       [
+        "lon",
+        "o4"
+       ]
+      ],
+      "type": "Point"
+     },
+     "o3": {
+      "repr": "12.97",
+      "type": "float"
+     },
+     "o4": {
+      "repr": "77.59",
+      "type": "float"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "dataclass",
+        "ref": "o0"
+       },
+       {
+        "name": "Point",
+        "ref": "o1"
+       },
+       {
+        "name": "a",
+        "ref": "o2"
+       },
+       {
+        "name": "b",
+        "ref": "o5"
+       }
+      ]
+     }
+    ],
+    "line": 10,
+    "objects": {
+     "o0": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "class Point",
+      "type": "class"
+     },
+     "o2": {
+      "fields": [
+       [
+        "lat",
+        "o3"
+       ],
+       [
+        "lon",
+        "o4"
+       ]
+      ],
+      "type": "Point"
+     },
+     "o3": {
+      "repr": "12.97",
+      "type": "float"
+     },
+     "o4": {
+      "repr": "77.59",
+      "type": "float"
+     },
+     "o5": {
+      "fields": [
+       [
+        "lat",
+        "o3"
+       ],
+       [
+        "lon",
+        "o4"
+       ]
+      ],
+      "type": "Point"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "dataclass",
+        "ref": "o0"
+       },
+       {
+        "name": "Point",
+        "ref": "o1"
+       },
+       {
+        "name": "a",
+        "ref": "o2"
+       },
+       {
+        "name": "b",
+        "ref": "o5"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "class Point",
+      "type": "class"
+     },
+     "o2": {
+      "fields": [
+       [
+        "lat",
+        "o3"
+       ],
+       [
+        "lon",
+        "o4"
+       ]
+      ],
+      "type": "Point"
+     },
+     "o3": {
+      "repr": "12.97",
+      "type": "float"
+     },
+     "o4": {
+      "repr": "77.59",
+      "type": "float"
+     },
+     "o5": {
+      "fields": [
+       [
+        "lat",
+        "o3"
+       ],
+       [
+        "lon",
+        "o4"
+       ]
+      ],
+      "type": "Point"
+     }
+    },
+    "stdout": "True Point(lat=12.97, lon=77.59)\n"
+   }
+  ]
+ },
+ "dataclass": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "dataclass",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "function dataclass()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "dataclass",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "function dataclass()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "dataclass",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "function dataclass()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "dataclass",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "function dataclass()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "dataclass",
+        "ref": "o0"
+       },
+       {
+        "name": "Order",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 12,
+    "objects": {
+     "o0": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "class Order",
+      "type": "class"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "dataclass",
+        "ref": "o0"
+       },
+       {
+        "name": "Order",
+        "ref": "o1"
+       },
+       {
+        "name": "o",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 13,
+    "objects": {
+     "o0": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "class Order",
+      "type": "class"
+     },
+     "o2": {
+      "fields": [
+       [
+        "item",
+        "o3"
+       ],
+       [
+        "qty",
+        "o4"
+       ],
+       [
+        "price",
+        "o5"
+       ]
+      ],
+      "type": "Order"
+     },
+     "o3": {
+      "repr": "'dosa'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "2",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "60.0",
+      "type": "float"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "dataclass",
+        "ref": "o0"
+       },
+       {
+        "name": "Order",
+        "ref": "o1"
+       },
+       {
+        "name": "o",
+        "ref": "o2"
+       }
+      ]
+     },
+     {
+      "name": "amount()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 10,
+    "objects": {
+     "o0": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "class Order",
+      "type": "class"
+     },
+     "o2": {
+      "fields": [
+       [
+        "item",
+        "o3"
+       ],
+       [
+        "qty",
+        "o4"
+       ],
+       [
+        "price",
+        "o5"
+       ]
+      ],
+      "type": "Order"
+     },
+     "o3": {
+      "repr": "'dosa'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "2",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "60.0",
+      "type": "float"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "dataclass",
+        "ref": "o0"
+       },
+       {
+        "name": "Order",
+        "ref": "o1"
+       },
+       {
+        "name": "o",
+        "ref": "o2"
+       }
+      ]
+     },
+     {
+      "name": "amount()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "func": "amount",
+    "line": 10,
+    "objects": {
+     "o0": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "class Order",
+      "type": "class"
+     },
+     "o2": {
+      "fields": [
+       [
+        "item",
+        "o3"
+       ],
+       [
+        "qty",
+        "o4"
+       ],
+       [
+        "price",
+        "o5"
+       ]
+      ],
+      "type": "Order"
+     },
+     "o3": {
+      "repr": "'dosa'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "2",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "60.0",
+      "type": "float"
+     }
+    },
+    "returns": "120.0",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "dataclass",
+        "ref": "o0"
+       },
+       {
+        "name": "Order",
+        "ref": "o1"
+       },
+       {
+        "name": "o",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "class Order",
+      "type": "class"
+     },
+     "o2": {
+      "fields": [
+       [
+        "item",
+        "o3"
+       ],
+       [
+        "qty",
+        "o4"
+       ],
+       [
+        "price",
+        "o5"
+       ]
+      ],
+      "type": "Order"
+     },
+     "o3": {
+      "repr": "'dosa'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "2",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "60.0",
+      "type": "float"
+     }
+    },
+    "stdout": "Order(item='dosa', qty=2, price=60.0) 120.0\n"
+   }
+  ]
+ },
+ "hints": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "total",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "function total()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "total",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "total()",
+      "names": [
+       {
+        "name": "prices",
+        "ref": "o1"
+       },
+       {
+        "name": "tip",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "function total()",
+      "type": "function"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o3"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o2": {
+      "repr": "240.0",
+      "type": "float"
+     },
+     "o3": {
+      "repr": "160.0",
+      "type": "float"
+     },
+     "o4": {
+      "repr": "0.25",
+      "type": "float"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "total",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "total()",
+      "names": [
+       {
+        "name": "prices",
+        "ref": "o1"
+       },
+       {
+        "name": "tip",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "func": "total",
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "function total()",
+      "type": "function"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o3"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o2": {
+      "repr": "240.0",
+      "type": "float"
+     },
+     "o3": {
+      "repr": "160.0",
+      "type": "float"
+     },
+     "o4": {
+      "repr": "0.25",
+      "type": "float"
+     }
+    },
+    "returns": "500.0",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "total",
+        "ref": "o0"
+       },
+       {
+        "name": "bill",
+        "ref": "o5"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "function total()",
+      "type": "function"
+     },
+     "o5": {
+      "repr": "500.0",
+      "type": "float"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "total",
+        "ref": "o0"
+       },
+       {
+        "name": "bill",
+        "ref": "o5"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "function total()",
+      "type": "function"
+     },
+     "o5": {
+      "repr": "500.0",
+      "type": "float"
+     }
+    },
+    "stdout": "500.0\n"
+   }
+  ]
+ },
+ "lab": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 2,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "dataclass",
+        "ref": "o0"
+       },
+       {
+        "name": "field",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function field()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "dataclass",
+        "ref": "o0"
+       },
+       {
+        "name": "field",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function field()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "dataclass",
+        "ref": "o0"
+       },
+       {
+        "name": "field",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function field()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "dataclass",
+        "ref": "o0"
+       },
+       {
+        "name": "field",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function field()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "dataclass",
+        "ref": "o0"
+       },
+       {
+        "name": "field",
+        "ref": "o1"
+       },
+       {
+        "name": "Cart",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 15,
+    "objects": {
+     "o0": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function field()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "class Cart",
+      "type": "class"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "dataclass",
+        "ref": "o0"
+       },
+       {
+        "name": "field",
+        "ref": "o1"
+       },
+       {
+        "name": "Cart",
+        "ref": "o2"
+       },
+       {
+        "name": "c",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 16,
+    "objects": {
+     "o0": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function field()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "class Cart",
+      "type": "class"
+     },
+     "o3": {
+      "fields": [
+       [
+        "owner",
+        "o4"
+       ],
+       [
+        "items",
+        "o5"
+       ]
+      ],
+      "type": "Cart"
+     },
+     "o4": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o5": {
+      "items": [],
+      "len": 0,
+      "type": "list"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "dataclass",
+        "ref": "o0"
+       },
+       {
+        "name": "field",
+        "ref": "o1"
+       },
+       {
+        "name": "Cart",
+        "ref": "o2"
+       },
+       {
+        "name": "c",
+        "ref": "o3"
+       }
+      ]
+     },
+     {
+      "name": "add()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o3"
+       },
+       {
+        "name": "name",
+        "ref": "o6"
+       },
+       {
+        "name": "price",
+        "ref": "o7"
+       }
+      ]
+     }
+    ],
+    "line": 10,
+    "objects": {
+     "o0": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function field()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "class Cart",
+      "type": "class"
+     },
+     "o3": {
+      "fields": [
+       [
+        "owner",
+        "o4"
+       ],
+       [
+        "items",
+        "o5"
+       ]
+      ],
+      "type": "Cart"
+     },
+     "o4": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o5": {
+      "items": [],
+      "len": 0,
+      "type": "list"
+     },
+     "o6": {
+      "repr": "'pen'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "50",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "dataclass",
+        "ref": "o0"
+       },
+       {
+        "name": "field",
+        "ref": "o1"
+       },
+       {
+        "name": "Cart",
+        "ref": "o2"
+       },
+       {
+        "name": "c",
+        "ref": "o3"
+       }
+      ]
+     },
+     {
+      "name": "add()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o3"
+       },
+       {
+        "name": "name",
+        "ref": "o6"
+       },
+       {
+        "name": "price",
+        "ref": "o7"
+       }
+      ]
+     }
+    ],
+    "func": "add",
+    "line": 10,
+    "objects": {
+     "o0": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function field()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "class Cart",
+      "type": "class"
+     },
+     "o3": {
+      "fields": [
+       [
+        "owner",
+        "o4"
+       ],
+       [
+        "items",
+        "o5"
+       ]
+      ],
+      "type": "Cart"
+     },
+     "o4": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o5": {
+      "items": [
+       "o8"
+      ],
+      "len": 1,
+      "type": "list"
+     },
+     "o6": {
+      "repr": "'pen'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "50",
+      "type": "int"
+     },
+     "o8": {
+      "items": [
+       "o6",
+       "o7"
+      ],
+      "len": 2,
+      "type": "tuple"
+     }
+    },
+    "returns": "None",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "dataclass",
+        "ref": "o0"
+       },
+       {
+        "name": "field",
+        "ref": "o1"
+       },
+       {
+        "name": "Cart",
+        "ref": "o2"
+       },
+       {
+        "name": "c",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 17,
+    "objects": {
+     "o0": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function field()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "class Cart",
+      "type": "class"
+     },
+     "o3": {
+      "fields": [
+       [
+        "owner",
+        "o4"
+       ],
+       [
+        "items",
+        "o5"
+       ]
+      ],
+      "type": "Cart"
+     },
+     "o4": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o5": {
+      "items": [
+       "o8"
+      ],
+      "len": 1,
+      "type": "list"
+     },
+     "o6": {
+      "repr": "'pen'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "50",
+      "type": "int"
+     },
+     "o8": {
+      "items": [
+       "o6",
+       "o7"
+      ],
+      "len": 2,
+      "type": "tuple"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "dataclass",
+        "ref": "o0"
+       },
+       {
+        "name": "field",
+        "ref": "o1"
+       },
+       {
+        "name": "Cart",
+        "ref": "o2"
+       },
+       {
+        "name": "c",
+        "ref": "o3"
+       }
+      ]
+     },
+     {
+      "name": "add()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o3"
+       },
+       {
+        "name": "name",
+        "ref": "o9"
+       },
+       {
+        "name": "price",
+        "ref": "o10"
+       }
+      ]
+     }
+    ],
+    "line": 10,
+    "objects": {
+     "o0": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function field()",
+      "type": "function"
+     },
+     "o10": {
+      "repr": "120",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "class Cart",
+      "type": "class"
+     },
+     "o3": {
+      "fields": [
+       [
+        "owner",
+        "o4"
+       ],
+       [
+        "items",
+        "o5"
+       ]
+      ],
+      "type": "Cart"
+     },
+     "o4": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o5": {
+      "items": [
+       "o8"
+      ],
+      "len": 1,
+      "type": "list"
+     },
+     "o6": {
+      "repr": "'pen'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "50",
+      "type": "int"
+     },
+     "o8": {
+      "items": [
+       "o6",
+       "o7"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o9": {
+      "repr": "'ink'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "dataclass",
+        "ref": "o0"
+       },
+       {
+        "name": "field",
+        "ref": "o1"
+       },
+       {
+        "name": "Cart",
+        "ref": "o2"
+       },
+       {
+        "name": "c",
+        "ref": "o3"
+       }
+      ]
+     },
+     {
+      "name": "add()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o3"
+       },
+       {
+        "name": "name",
+        "ref": "o9"
+       },
+       {
+        "name": "price",
+        "ref": "o10"
+       }
+      ]
+     }
+    ],
+    "func": "add",
+    "line": 10,
+    "objects": {
+     "o0": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function field()",
+      "type": "function"
+     },
+     "o10": {
+      "repr": "120",
+      "type": "int"
+     },
+     "o11": {
+      "items": [
+       "o9",
+       "o10"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o2": {
+      "repr": "class Cart",
+      "type": "class"
+     },
+     "o3": {
+      "fields": [
+       [
+        "owner",
+        "o4"
+       ],
+       [
+        "items",
+        "o5"
+       ]
+      ],
+      "type": "Cart"
+     },
+     "o4": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o5": {
+      "items": [
+       "o8",
+       "o11"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o6": {
+      "repr": "'pen'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "50",
+      "type": "int"
+     },
+     "o8": {
+      "items": [
+       "o6",
+       "o7"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o9": {
+      "repr": "'ink'",
+      "type": "str"
+     }
+    },
+    "returns": "None",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "dataclass",
+        "ref": "o0"
+       },
+       {
+        "name": "field",
+        "ref": "o1"
+       },
+       {
+        "name": "Cart",
+        "ref": "o2"
+       },
+       {
+        "name": "c",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 18,
+    "objects": {
+     "o0": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function field()",
+      "type": "function"
+     },
+     "o10": {
+      "repr": "120",
+      "type": "int"
+     },
+     "o11": {
+      "items": [
+       "o9",
+       "o10"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o2": {
+      "repr": "class Cart",
+      "type": "class"
+     },
+     "o3": {
+      "fields": [
+       [
+        "owner",
+        "o4"
+       ],
+       [
+        "items",
+        "o5"
+       ]
+      ],
+      "type": "Cart"
+     },
+     "o4": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o5": {
+      "items": [
+       "o8",
+       "o11"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o6": {
+      "repr": "'pen'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "50",
+      "type": "int"
+     },
+     "o8": {
+      "items": [
+       "o6",
+       "o7"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o9": {
+      "repr": "'ink'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "dataclass",
+        "ref": "o0"
+       },
+       {
+        "name": "field",
+        "ref": "o1"
+       },
+       {
+        "name": "Cart",
+        "ref": "o2"
+       },
+       {
+        "name": "c",
+        "ref": "o3"
+       }
+      ]
+     },
+     {
+      "name": "total()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 13,
+    "objects": {
+     "o0": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function field()",
+      "type": "function"
+     },
+     "o10": {
+      "repr": "120",
+      "type": "int"
+     },
+     "o11": {
+      "items": [
+       "o9",
+       "o10"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o2": {
+      "repr": "class Cart",
+      "type": "class"
+     },
+     "o3": {
+      "fields": [
+       [
+        "owner",
+        "o4"
+       ],
+       [
+        "items",
+        "o5"
+       ]
+      ],
+      "type": "Cart"
+     },
+     "o4": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o5": {
+      "items": [
+       "o8",
+       "o11"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o6": {
+      "repr": "'pen'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "50",
+      "type": "int"
+     },
+     "o8": {
+      "items": [
+       "o6",
+       "o7"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o9": {
+      "repr": "'ink'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "dataclass",
+        "ref": "o0"
+       },
+       {
+        "name": "field",
+        "ref": "o1"
+       },
+       {
+        "name": "Cart",
+        "ref": "o2"
+       },
+       {
+        "name": "c",
+        "ref": "o3"
+       }
+      ]
+     },
+     {
+      "name": "total()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o3"
+       }
+      ]
+     },
+     {
+      "name": "<genexpr>()",
+      "names": [
+       {
+        "name": ".0",
+        "ref": "o12"
+       }
+      ]
+     }
+    ],
+    "line": 13,
+    "objects": {
+     "o0": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function field()",
+      "type": "function"
+     },
+     "o10": {
+      "repr": "120",
+      "type": "int"
+     },
+     "o11": {
+      "items": [
+       "o9",
+       "o10"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o12": {
+      "repr": "<list_iterator object>",
+      "type": "list_iterator"
+     },
+     "o2": {
+      "repr": "class Cart",
+      "type": "class"
+     },
+     "o3": {
+      "fields": [
+       [
+        "owner",
+        "o4"
+       ],
+       [
+        "items",
+        "o5"
+       ]
+      ],
+      "type": "Cart"
+     },
+     "o4": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o5": {
+      "items": [
+       "o8",
+       "o11"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o6": {
+      "repr": "'pen'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "50",
+      "type": "int"
+     },
+     "o8": {
+      "items": [
+       "o6",
+       "o7"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o9": {
+      "repr": "'ink'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "dataclass",
+        "ref": "o0"
+       },
+       {
+        "name": "field",
+        "ref": "o1"
+       },
+       {
+        "name": "Cart",
+        "ref": "o2"
+       },
+       {
+        "name": "c",
+        "ref": "o3"
+       }
+      ]
+     },
+     {
+      "name": "total()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o3"
+       }
+      ]
+     },
+     {
+      "name": "<genexpr>()",
+      "names": [
+       {
+        "name": ".0",
+        "ref": "o12"
+       },
+       {
+        "name": "_",
+        "ref": "o6"
+       },
+       {
+        "name": "p",
+        "ref": "o7"
+       }
+      ]
+     }
+    ],
+    "func": "<genexpr>",
+    "line": 13,
+    "objects": {
+     "o0": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function field()",
+      "type": "function"
+     },
+     "o10": {
+      "repr": "120",
+      "type": "int"
+     },
+     "o11": {
+      "items": [
+       "o9",
+       "o10"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o12": {
+      "repr": "<list_iterator object>",
+      "type": "list_iterator"
+     },
+     "o2": {
+      "repr": "class Cart",
+      "type": "class"
+     },
+     "o3": {
+      "fields": [
+       [
+        "owner",
+        "o4"
+       ],
+       [
+        "items",
+        "o5"
+       ]
+      ],
+      "type": "Cart"
+     },
+     "o4": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o5": {
+      "items": [
+       "o8",
+       "o11"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o6": {
+      "repr": "'pen'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "50",
+      "type": "int"
+     },
+     "o8": {
+      "items": [
+       "o6",
+       "o7"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o9": {
+      "repr": "'ink'",
+      "type": "str"
+     }
+    },
+    "returns": "50",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "dataclass",
+        "ref": "o0"
+       },
+       {
+        "name": "field",
+        "ref": "o1"
+       },
+       {
+        "name": "Cart",
+        "ref": "o2"
+       },
+       {
+        "name": "c",
+        "ref": "o3"
+       }
+      ]
+     },
+     {
+      "name": "total()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o3"
+       }
+      ]
+     },
+     {
+      "name": "<genexpr>()",
+      "names": [
+       {
+        "name": ".0",
+        "ref": "o12"
+       },
+       {
+        "name": "_",
+        "ref": "o6"
+       },
+       {
+        "name": "p",
+        "ref": "o7"
+       }
+      ]
+     }
+    ],
+    "line": 13,
+    "objects": {
+     "o0": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function field()",
+      "type": "function"
+     },
+     "o10": {
+      "repr": "120",
+      "type": "int"
+     },
+     "o11": {
+      "items": [
+       "o9",
+       "o10"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o12": {
+      "repr": "<list_iterator object>",
+      "type": "list_iterator"
+     },
+     "o2": {
+      "repr": "class Cart",
+      "type": "class"
+     },
+     "o3": {
+      "fields": [
+       [
+        "owner",
+        "o4"
+       ],
+       [
+        "items",
+        "o5"
+       ]
+      ],
+      "type": "Cart"
+     },
+     "o4": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o5": {
+      "items": [
+       "o8",
+       "o11"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o6": {
+      "repr": "'pen'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "50",
+      "type": "int"
+     },
+     "o8": {
+      "items": [
+       "o6",
+       "o7"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o9": {
+      "repr": "'ink'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "dataclass",
+        "ref": "o0"
+       },
+       {
+        "name": "field",
+        "ref": "o1"
+       },
+       {
+        "name": "Cart",
+        "ref": "o2"
+       },
+       {
+        "name": "c",
+        "ref": "o3"
+       }
+      ]
+     },
+     {
+      "name": "total()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o3"
+       }
+      ]
+     },
+     {
+      "name": "<genexpr>()",
+      "names": [
+       {
+        "name": ".0",
+        "ref": "o12"
+       },
+       {
+        "name": "_",
+        "ref": "o9"
+       },
+       {
+        "name": "p",
+        "ref": "o10"
+       }
+      ]
+     }
+    ],
+    "func": "<genexpr>",
+    "line": 13,
+    "objects": {
+     "o0": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function field()",
+      "type": "function"
+     },
+     "o10": {
+      "repr": "120",
+      "type": "int"
+     },
+     "o11": {
+      "items": [
+       "o9",
+       "o10"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o12": {
+      "repr": "<list_iterator object>",
+      "type": "list_iterator"
+     },
+     "o2": {
+      "repr": "class Cart",
+      "type": "class"
+     },
+     "o3": {
+      "fields": [
+       [
+        "owner",
+        "o4"
+       ],
+       [
+        "items",
+        "o5"
+       ]
+      ],
+      "type": "Cart"
+     },
+     "o4": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o5": {
+      "items": [
+       "o8",
+       "o11"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o6": {
+      "repr": "'pen'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "50",
+      "type": "int"
+     },
+     "o8": {
+      "items": [
+       "o6",
+       "o7"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o9": {
+      "repr": "'ink'",
+      "type": "str"
+     }
+    },
+    "returns": "120",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "dataclass",
+        "ref": "o0"
+       },
+       {
+        "name": "field",
+        "ref": "o1"
+       },
+       {
+        "name": "Cart",
+        "ref": "o2"
+       },
+       {
+        "name": "c",
+        "ref": "o3"
+       }
+      ]
+     },
+     {
+      "name": "total()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o3"
+       }
+      ]
+     },
+     {
+      "name": "<genexpr>()",
+      "names": [
+       {
+        "name": ".0",
+        "ref": "o12"
+       },
+       {
+        "name": "_",
+        "ref": "o9"
+       },
+       {
+        "name": "p",
+        "ref": "o10"
+       }
+      ]
+     }
+    ],
+    "line": 13,
+    "objects": {
+     "o0": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function field()",
+      "type": "function"
+     },
+     "o10": {
+      "repr": "120",
+      "type": "int"
+     },
+     "o11": {
+      "items": [
+       "o9",
+       "o10"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o12": {
+      "repr": "<list_iterator object>",
+      "type": "list_iterator"
+     },
+     "o2": {
+      "repr": "class Cart",
+      "type": "class"
+     },
+     "o3": {
+      "fields": [
+       [
+        "owner",
+        "o4"
+       ],
+       [
+        "items",
+        "o5"
+       ]
+      ],
+      "type": "Cart"
+     },
+     "o4": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o5": {
+      "items": [
+       "o8",
+       "o11"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o6": {
+      "repr": "'pen'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "50",
+      "type": "int"
+     },
+     "o8": {
+      "items": [
+       "o6",
+       "o7"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o9": {
+      "repr": "'ink'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "dataclass",
+        "ref": "o0"
+       },
+       {
+        "name": "field",
+        "ref": "o1"
+       },
+       {
+        "name": "Cart",
+        "ref": "o2"
+       },
+       {
+        "name": "c",
+        "ref": "o3"
+       }
+      ]
+     },
+     {
+      "name": "total()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o3"
+       }
+      ]
+     },
+     {
+      "name": "<genexpr>()",
+      "names": [
+       {
+        "name": ".0",
+        "ref": "o12"
+       },
+       {
+        "name": "_",
+        "ref": "o9"
+       },
+       {
+        "name": "p",
+        "ref": "o10"
+       }
+      ]
+     }
+    ],
+    "func": "<genexpr>",
+    "line": 13,
+    "objects": {
+     "o0": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function field()",
+      "type": "function"
+     },
+     "o10": {
+      "repr": "120",
+      "type": "int"
+     },
+     "o11": {
+      "items": [
+       "o9",
+       "o10"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o12": {
+      "repr": "<list_iterator object>",
+      "type": "list_iterator"
+     },
+     "o2": {
+      "repr": "class Cart",
+      "type": "class"
+     },
+     "o3": {
+      "fields": [
+       [
+        "owner",
+        "o4"
+       ],
+       [
+        "items",
+        "o5"
+       ]
+      ],
+      "type": "Cart"
+     },
+     "o4": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o5": {
+      "items": [
+       "o8",
+       "o11"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o6": {
+      "repr": "'pen'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "50",
+      "type": "int"
+     },
+     "o8": {
+      "items": [
+       "o6",
+       "o7"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o9": {
+      "repr": "'ink'",
+      "type": "str"
+     }
+    },
+    "returns": "None",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "dataclass",
+        "ref": "o0"
+       },
+       {
+        "name": "field",
+        "ref": "o1"
+       },
+       {
+        "name": "Cart",
+        "ref": "o2"
+       },
+       {
+        "name": "c",
+        "ref": "o3"
+       }
+      ]
+     },
+     {
+      "name": "total()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "func": "total",
+    "line": 13,
+    "objects": {
+     "o0": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function field()",
+      "type": "function"
+     },
+     "o10": {
+      "repr": "120",
+      "type": "int"
+     },
+     "o11": {
+      "items": [
+       "o9",
+       "o10"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o2": {
+      "repr": "class Cart",
+      "type": "class"
+     },
+     "o3": {
+      "fields": [
+       [
+        "owner",
+        "o4"
+       ],
+       [
+        "items",
+        "o5"
+       ]
+      ],
+      "type": "Cart"
+     },
+     "o4": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o5": {
+      "items": [
+       "o8",
+       "o11"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o6": {
+      "repr": "'pen'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "50",
+      "type": "int"
+     },
+     "o8": {
+      "items": [
+       "o6",
+       "o7"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o9": {
+      "repr": "'ink'",
+      "type": "str"
+     }
+    },
+    "returns": "170",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "dataclass",
+        "ref": "o0"
+       },
+       {
+        "name": "field",
+        "ref": "o1"
+       },
+       {
+        "name": "Cart",
+        "ref": "o2"
+       },
+       {
+        "name": "c",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "function field()",
+      "type": "function"
+     },
+     "o10": {
+      "repr": "120",
+      "type": "int"
+     },
+     "o11": {
+      "items": [
+       "o9",
+       "o10"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o2": {
+      "repr": "class Cart",
+      "type": "class"
+     },
+     "o3": {
+      "fields": [
+       [
+        "owner",
+        "o4"
+       ],
+       [
+        "items",
+        "o5"
+       ]
+      ],
+      "type": "Cart"
+     },
+     "o4": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o5": {
+      "items": [
+       "o8",
+       "o11"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o6": {
+      "repr": "'pen'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "50",
+      "type": "int"
+     },
+     "o8": {
+      "items": [
+       "o6",
+       "o7"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o9": {
+      "repr": "'ink'",
+      "type": "str"
+     }
+    },
+    "stdout": "Asha 170\n"
+   }
+  ]
+ }
+}

@@ -1,0 +1,7 @@
+{
+ "list": "prices = [120, 45, 80, 310]\nwith_gst = [round(p * 1.18) for p in prices]\nprint(with_gst)\n",
+ "filter": "prices = [120, 45, 80, 310]\ncheap = [p for p in prices if p < 100]\nlabels = [\"cheap\" if p < 100 else \"dear\" for p in prices]\nprint(cheap, labels)\n",
+ "dict": "names = [\"asha\", \"ravi\", \"meera\"]\nlengths = {n: len(n) for n in names}\ninitials = {n[0].upper() for n in names}\nprint(lengths, sorted(initials))\n",
+ "nested": "grid = [[r * 3 + c for c in range(3)] for r in range(2)]\nflat = [x for row in grid for x in row]\nprint(grid, flat)\n",
+ "lab": "# Marks to grades, in one line each.\nmarks = {\"asha\": 91, \"ravi\": 58, \"meera\": 74, \"dev\": 39}\npassed = [n for n, m in marks.items() if m >= 40]\ngrades = {n: (\"A\" if m >= 75 else \"B\" if m >= 60 else \"C\") for n, m in marks.items()}\nprint(passed)\nprint(grades)\n"
+}

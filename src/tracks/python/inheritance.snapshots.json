@@ -1,0 +1,3685 @@
+{
+ "dunder": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Cart",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 14,
+    "objects": {
+     "o0": {
+      "repr": "class Cart",
+      "type": "class"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Cart",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "__init__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "class Cart",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [],
+      "type": "Cart"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Cart",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "__init__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "func": "__init__",
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "class Cart",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "items",
+        "o2"
+       ]
+      ],
+      "type": "Cart"
+     },
+     "o2": {
+      "items": [],
+      "len": 0,
+      "type": "list"
+     }
+    },
+    "returns": "None",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Cart",
+        "ref": "o0"
+       },
+       {
+        "name": "cart",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 15,
+    "objects": {
+     "o0": {
+      "repr": "class Cart",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "items",
+        "o2"
+       ]
+      ],
+      "type": "Cart"
+     },
+     "o2": {
+      "items": [],
+      "len": 0,
+      "type": "list"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Cart",
+        "ref": "o0"
+       },
+       {
+        "name": "cart",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "add()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "name",
+        "ref": "o3"
+       },
+       {
+        "name": "price",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "class Cart",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "items",
+        "o2"
+       ]
+      ],
+      "type": "Cart"
+     },
+     "o2": {
+      "items": [],
+      "len": 0,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "'pen'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "50",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Cart",
+        "ref": "o0"
+       },
+       {
+        "name": "cart",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "add()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "name",
+        "ref": "o3"
+       },
+       {
+        "name": "price",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "func": "add",
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "class Cart",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "items",
+        "o2"
+       ]
+      ],
+      "type": "Cart"
+     },
+     "o2": {
+      "items": [
+       "o5"
+      ],
+      "len": 1,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "'pen'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "50",
+      "type": "int"
+     },
+     "o5": {
+      "items": [
+       "o3",
+       "o4"
+      ],
+      "len": 2,
+      "type": "tuple"
+     }
+    },
+    "returns": "None",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Cart",
+        "ref": "o0"
+       },
+       {
+        "name": "cart",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 16,
+    "objects": {
+     "o0": {
+      "repr": "class Cart",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "items",
+        "o2"
+       ]
+      ],
+      "type": "Cart"
+     },
+     "o2": {
+      "items": [
+       "o5"
+      ],
+      "len": 1,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "'pen'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "50",
+      "type": "int"
+     },
+     "o5": {
+      "items": [
+       "o3",
+       "o4"
+      ],
+      "len": 2,
+      "type": "tuple"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Cart",
+        "ref": "o0"
+       },
+       {
+        "name": "cart",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "add()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "name",
+        "ref": "o6"
+       },
+       {
+        "name": "price",
+        "ref": "o7"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "class Cart",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "items",
+        "o2"
+       ]
+      ],
+      "type": "Cart"
+     },
+     "o2": {
+      "items": [
+       "o5"
+      ],
+      "len": 1,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "'pen'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "50",
+      "type": "int"
+     },
+     "o5": {
+      "items": [
+       "o3",
+       "o4"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o6": {
+      "repr": "'ink'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "120",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Cart",
+        "ref": "o0"
+       },
+       {
+        "name": "cart",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "add()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "name",
+        "ref": "o6"
+       },
+       {
+        "name": "price",
+        "ref": "o7"
+       }
+      ]
+     }
+    ],
+    "func": "add",
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "class Cart",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "items",
+        "o2"
+       ]
+      ],
+      "type": "Cart"
+     },
+     "o2": {
+      "items": [
+       "o5",
+       "o8"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "'pen'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "50",
+      "type": "int"
+     },
+     "o5": {
+      "items": [
+       "o3",
+       "o4"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o6": {
+      "repr": "'ink'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "120",
+      "type": "int"
+     },
+     "o8": {
+      "items": [
+       "o6",
+       "o7"
+      ],
+      "len": 2,
+      "type": "tuple"
+     }
+    },
+    "returns": "None",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Cart",
+        "ref": "o0"
+       },
+       {
+        "name": "cart",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 17,
+    "objects": {
+     "o0": {
+      "repr": "class Cart",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "items",
+        "o2"
+       ]
+      ],
+      "type": "Cart"
+     },
+     "o2": {
+      "items": [
+       "o5",
+       "o8"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "'pen'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "50",
+      "type": "int"
+     },
+     "o5": {
+      "items": [
+       "o3",
+       "o4"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o6": {
+      "repr": "'ink'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "120",
+      "type": "int"
+     },
+     "o8": {
+      "items": [
+       "o6",
+       "o7"
+      ],
+      "len": 2,
+      "type": "tuple"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Cart",
+        "ref": "o0"
+       },
+       {
+        "name": "cart",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "__len__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 9,
+    "objects": {
+     "o0": {
+      "repr": "class Cart",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "items",
+        "o2"
+       ]
+      ],
+      "type": "Cart"
+     },
+     "o2": {
+      "items": [
+       "o5",
+       "o8"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "'pen'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "50",
+      "type": "int"
+     },
+     "o5": {
+      "items": [
+       "o3",
+       "o4"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o6": {
+      "repr": "'ink'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "120",
+      "type": "int"
+     },
+     "o8": {
+      "items": [
+       "o6",
+       "o7"
+      ],
+      "len": 2,
+      "type": "tuple"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Cart",
+        "ref": "o0"
+       },
+       {
+        "name": "cart",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "__len__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "func": "__len__",
+    "line": 9,
+    "objects": {
+     "o0": {
+      "repr": "class Cart",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "items",
+        "o2"
+       ]
+      ],
+      "type": "Cart"
+     },
+     "o2": {
+      "items": [
+       "o5",
+       "o8"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "'pen'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "50",
+      "type": "int"
+     },
+     "o5": {
+      "items": [
+       "o3",
+       "o4"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o6": {
+      "repr": "'ink'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "120",
+      "type": "int"
+     },
+     "o8": {
+      "items": [
+       "o6",
+       "o7"
+      ],
+      "len": 2,
+      "type": "tuple"
+     }
+    },
+    "returns": "2",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Cart",
+        "ref": "o0"
+       },
+       {
+        "name": "cart",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "__repr__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 12,
+    "objects": {
+     "o0": {
+      "repr": "class Cart",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "items",
+        "o2"
+       ]
+      ],
+      "type": "Cart"
+     },
+     "o2": {
+      "items": [
+       "o5",
+       "o8"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "'pen'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "50",
+      "type": "int"
+     },
+     "o5": {
+      "items": [
+       "o3",
+       "o4"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o6": {
+      "repr": "'ink'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "120",
+      "type": "int"
+     },
+     "o8": {
+      "items": [
+       "o6",
+       "o7"
+      ],
+      "len": 2,
+      "type": "tuple"
+     }
+    },
+    "stdout": "2 "
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Cart",
+        "ref": "o0"
+       },
+       {
+        "name": "cart",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "__repr__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "__len__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 9,
+    "objects": {
+     "o0": {
+      "repr": "class Cart",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "items",
+        "o2"
+       ]
+      ],
+      "type": "Cart"
+     },
+     "o2": {
+      "items": [
+       "o5",
+       "o8"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "'pen'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "50",
+      "type": "int"
+     },
+     "o5": {
+      "items": [
+       "o3",
+       "o4"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o6": {
+      "repr": "'ink'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "120",
+      "type": "int"
+     },
+     "o8": {
+      "items": [
+       "o6",
+       "o7"
+      ],
+      "len": 2,
+      "type": "tuple"
+     }
+    },
+    "stdout": "2 "
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Cart",
+        "ref": "o0"
+       },
+       {
+        "name": "cart",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "__repr__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "__len__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "func": "__len__",
+    "line": 9,
+    "objects": {
+     "o0": {
+      "repr": "class Cart",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "items",
+        "o2"
+       ]
+      ],
+      "type": "Cart"
+     },
+     "o2": {
+      "items": [
+       "o5",
+       "o8"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "'pen'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "50",
+      "type": "int"
+     },
+     "o5": {
+      "items": [
+       "o3",
+       "o4"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o6": {
+      "repr": "'ink'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "120",
+      "type": "int"
+     },
+     "o8": {
+      "items": [
+       "o6",
+       "o7"
+      ],
+      "len": 2,
+      "type": "tuple"
+     }
+    },
+    "returns": "2",
+    "stdout": "2 "
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Cart",
+        "ref": "o0"
+       },
+       {
+        "name": "cart",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "__repr__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "func": "__repr__",
+    "line": 12,
+    "objects": {
+     "o0": {
+      "repr": "class Cart",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "items",
+        "o2"
+       ]
+      ],
+      "type": "Cart"
+     },
+     "o2": {
+      "items": [
+       "o5",
+       "o8"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "'pen'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "50",
+      "type": "int"
+     },
+     "o5": {
+      "items": [
+       "o3",
+       "o4"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o6": {
+      "repr": "'ink'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "120",
+      "type": "int"
+     },
+     "o8": {
+      "items": [
+       "o6",
+       "o7"
+      ],
+      "len": 2,
+      "type": "tuple"
+     }
+    },
+    "returns": "'Cart(2 items)'",
+    "stdout": "2 "
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Cart",
+        "ref": "o0"
+       },
+       {
+        "name": "cart",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "class Cart",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "items",
+        "o2"
+       ]
+      ],
+      "type": "Cart"
+     },
+     "o2": {
+      "items": [
+       "o5",
+       "o8"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "'pen'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "50",
+      "type": "int"
+     },
+     "o5": {
+      "items": [
+       "o3",
+       "o4"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o6": {
+      "repr": "'ink'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "120",
+      "type": "int"
+     },
+     "o8": {
+      "items": [
+       "o6",
+       "o7"
+      ],
+      "len": 2,
+      "type": "tuple"
+     }
+    },
+    "stdout": "2 Cart(2 items)\n"
+   }
+  ]
+ },
+ "inherit": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Vehicle",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 8,
+    "objects": {
+     "o0": {
+      "repr": "class Vehicle",
+      "type": "class"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Vehicle",
+        "ref": "o0"
+       },
+       {
+        "name": "AutoRickshaw",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 13,
+    "objects": {
+     "o0": {
+      "repr": "class Vehicle",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "class AutoRickshaw",
+      "type": "class"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Vehicle",
+        "ref": "o0"
+       },
+       {
+        "name": "AutoRickshaw",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "__init__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 10,
+    "objects": {
+     "o0": {
+      "repr": "class Vehicle",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "class AutoRickshaw",
+      "type": "class"
+     },
+     "o2": {
+      "fields": [],
+      "type": "AutoRickshaw"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Vehicle",
+        "ref": "o0"
+       },
+       {
+        "name": "AutoRickshaw",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "__init__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o2"
+       }
+      ]
+     },
+     {
+      "name": "__init__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o2"
+       },
+       {
+        "name": "wheels",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "class Vehicle",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "class AutoRickshaw",
+      "type": "class"
+     },
+     "o2": {
+      "fields": [],
+      "type": "AutoRickshaw"
+     },
+     "o3": {
+      "repr": "3",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Vehicle",
+        "ref": "o0"
+       },
+       {
+        "name": "AutoRickshaw",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "__init__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o2"
+       }
+      ]
+     },
+     {
+      "name": "__init__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o2"
+       },
+       {
+        "name": "wheels",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "func": "__init__",
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "class Vehicle",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "class AutoRickshaw",
+      "type": "class"
+     },
+     "o2": {
+      "fields": [
+       [
+        "wheels",
+        "o3"
+       ]
+      ],
+      "type": "AutoRickshaw"
+     },
+     "o3": {
+      "repr": "3",
+      "type": "int"
+     }
+    },
+    "returns": "None",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Vehicle",
+        "ref": "o0"
+       },
+       {
+        "name": "AutoRickshaw",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "__init__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 11,
+    "objects": {
+     "o0": {
+      "repr": "class Vehicle",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "class AutoRickshaw",
+      "type": "class"
+     },
+     "o2": {
+      "fields": [
+       [
+        "wheels",
+        "o3"
+       ]
+      ],
+      "type": "AutoRickshaw"
+     },
+     "o3": {
+      "repr": "3",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Vehicle",
+        "ref": "o0"
+       },
+       {
+        "name": "AutoRickshaw",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "__init__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "func": "__init__",
+    "line": 11,
+    "objects": {
+     "o0": {
+      "repr": "class Vehicle",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "class AutoRickshaw",
+      "type": "class"
+     },
+     "o2": {
+      "fields": [
+       [
+        "wheels",
+        "o3"
+       ],
+       [
+        "meter",
+        "o4"
+       ]
+      ],
+      "type": "AutoRickshaw"
+     },
+     "o3": {
+      "repr": "3",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "0",
+      "type": "int"
+     }
+    },
+    "returns": "None",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Vehicle",
+        "ref": "o0"
+       },
+       {
+        "name": "AutoRickshaw",
+        "ref": "o1"
+       },
+       {
+        "name": "auto",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 14,
+    "objects": {
+     "o0": {
+      "repr": "class Vehicle",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "class AutoRickshaw",
+      "type": "class"
+     },
+     "o2": {
+      "fields": [
+       [
+        "wheels",
+        "o3"
+       ],
+       [
+        "meter",
+        "o4"
+       ]
+      ],
+      "type": "AutoRickshaw"
+     },
+     "o3": {
+      "repr": "3",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "0",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Vehicle",
+        "ref": "o0"
+       },
+       {
+        "name": "AutoRickshaw",
+        "ref": "o1"
+       },
+       {
+        "name": "auto",
+        "ref": "o2"
+       }
+      ]
+     },
+     {
+      "name": "describe()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "class Vehicle",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "class AutoRickshaw",
+      "type": "class"
+     },
+     "o2": {
+      "fields": [
+       [
+        "wheels",
+        "o3"
+       ],
+       [
+        "meter",
+        "o4"
+       ]
+      ],
+      "type": "AutoRickshaw"
+     },
+     "o3": {
+      "repr": "3",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "0",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Vehicle",
+        "ref": "o0"
+       },
+       {
+        "name": "AutoRickshaw",
+        "ref": "o1"
+       },
+       {
+        "name": "auto",
+        "ref": "o2"
+       }
+      ]
+     },
+     {
+      "name": "describe()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "func": "describe",
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "class Vehicle",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "class AutoRickshaw",
+      "type": "class"
+     },
+     "o2": {
+      "fields": [
+       [
+        "wheels",
+        "o3"
+       ],
+       [
+        "meter",
+        "o4"
+       ]
+      ],
+      "type": "AutoRickshaw"
+     },
+     "o3": {
+      "repr": "3",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "0",
+      "type": "int"
+     }
+    },
+    "returns": "'3 wheels'",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Vehicle",
+        "ref": "o0"
+       },
+       {
+        "name": "AutoRickshaw",
+        "ref": "o1"
+       },
+       {
+        "name": "auto",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "class Vehicle",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "class AutoRickshaw",
+      "type": "class"
+     },
+     "o2": {
+      "fields": [
+       [
+        "wheels",
+        "o3"
+       ],
+       [
+        "meter",
+        "o4"
+       ]
+      ],
+      "type": "AutoRickshaw"
+     },
+     "o3": {
+      "repr": "3",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "0",
+      "type": "int"
+     }
+    },
+    "stdout": "3 wheels 0\n"
+   }
+  ]
+ },
+ "lab": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 2,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Shape",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "class Shape",
+      "type": "class"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Shape",
+        "ref": "o0"
+       },
+       {
+        "name": "Circle",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 13,
+    "objects": {
+     "o0": {
+      "repr": "class Shape",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "class Circle",
+      "type": "class"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Shape",
+        "ref": "o0"
+       },
+       {
+        "name": "Circle",
+        "ref": "o1"
+       },
+       {
+        "name": "Square",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 20,
+    "objects": {
+     "o0": {
+      "repr": "class Shape",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "class Circle",
+      "type": "class"
+     },
+     "o2": {
+      "repr": "class Square",
+      "type": "class"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Shape",
+        "ref": "o0"
+       },
+       {
+        "name": "Circle",
+        "ref": "o1"
+       },
+       {
+        "name": "Square",
+        "ref": "o2"
+       }
+      ]
+     },
+     {
+      "name": "__init__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o3"
+       },
+       {
+        "name": "r",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 8,
+    "objects": {
+     "o0": {
+      "repr": "class Shape",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "class Circle",
+      "type": "class"
+     },
+     "o2": {
+      "repr": "class Square",
+      "type": "class"
+     },
+     "o3": {
+      "fields": [],
+      "type": "Circle"
+     },
+     "o4": {
+      "repr": "2",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Shape",
+        "ref": "o0"
+       },
+       {
+        "name": "Circle",
+        "ref": "o1"
+       },
+       {
+        "name": "Square",
+        "ref": "o2"
+       }
+      ]
+     },
+     {
+      "name": "__init__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o3"
+       },
+       {
+        "name": "r",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "func": "__init__",
+    "line": 8,
+    "objects": {
+     "o0": {
+      "repr": "class Shape",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "class Circle",
+      "type": "class"
+     },
+     "o2": {
+      "repr": "class Square",
+      "type": "class"
+     },
+     "o3": {
+      "fields": [
+       [
+        "r",
+        "o4"
+       ]
+      ],
+      "type": "Circle"
+     },
+     "o4": {
+      "repr": "2",
+      "type": "int"
+     }
+    },
+    "returns": "None",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Shape",
+        "ref": "o0"
+       },
+       {
+        "name": "Circle",
+        "ref": "o1"
+       },
+       {
+        "name": "Square",
+        "ref": "o2"
+       }
+      ]
+     },
+     {
+      "name": "__init__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o5"
+       },
+       {
+        "name": "s",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 15,
+    "objects": {
+     "o0": {
+      "repr": "class Shape",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "class Circle",
+      "type": "class"
+     },
+     "o2": {
+      "repr": "class Square",
+      "type": "class"
+     },
+     "o5": {
+      "fields": [],
+      "type": "Square"
+     },
+     "o6": {
+      "repr": "3",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Shape",
+        "ref": "o0"
+       },
+       {
+        "name": "Circle",
+        "ref": "o1"
+       },
+       {
+        "name": "Square",
+        "ref": "o2"
+       }
+      ]
+     },
+     {
+      "name": "__init__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o5"
+       },
+       {
+        "name": "s",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "func": "__init__",
+    "line": 15,
+    "objects": {
+     "o0": {
+      "repr": "class Shape",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "class Circle",
+      "type": "class"
+     },
+     "o2": {
+      "repr": "class Square",
+      "type": "class"
+     },
+     "o5": {
+      "fields": [
+       [
+        "s",
+        "o6"
+       ]
+      ],
+      "type": "Square"
+     },
+     "o6": {
+      "repr": "3",
+      "type": "int"
+     }
+    },
+    "returns": "None",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Shape",
+        "ref": "o0"
+       },
+       {
+        "name": "Circle",
+        "ref": "o1"
+       },
+       {
+        "name": "Square",
+        "ref": "o2"
+       },
+       {
+        "name": "shape",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 21,
+    "objects": {
+     "o0": {
+      "repr": "class Shape",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "class Circle",
+      "type": "class"
+     },
+     "o2": {
+      "repr": "class Square",
+      "type": "class"
+     },
+     "o3": {
+      "fields": [
+       [
+        "r",
+        "o4"
+       ]
+      ],
+      "type": "Circle"
+     },
+     "o4": {
+      "repr": "2",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Shape",
+        "ref": "o0"
+       },
+       {
+        "name": "Circle",
+        "ref": "o1"
+       },
+       {
+        "name": "Square",
+        "ref": "o2"
+       },
+       {
+        "name": "shape",
+        "ref": "o3"
+       }
+      ]
+     },
+     {
+      "name": "describe()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "class Shape",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "class Circle",
+      "type": "class"
+     },
+     "o2": {
+      "repr": "class Square",
+      "type": "class"
+     },
+     "o3": {
+      "fields": [
+       [
+        "r",
+        "o4"
+       ]
+      ],
+      "type": "Circle"
+     },
+     "o4": {
+      "repr": "2",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Shape",
+        "ref": "o0"
+       },
+       {
+        "name": "Circle",
+        "ref": "o1"
+       },
+       {
+        "name": "Square",
+        "ref": "o2"
+       },
+       {
+        "name": "shape",
+        "ref": "o3"
+       }
+      ]
+     },
+     {
+      "name": "describe()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o3"
+       }
+      ]
+     },
+     {
+      "name": "area()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 11,
+    "objects": {
+     "o0": {
+      "repr": "class Shape",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "class Circle",
+      "type": "class"
+     },
+     "o2": {
+      "repr": "class Square",
+      "type": "class"
+     },
+     "o3": {
+      "fields": [
+       [
+        "r",
+        "o4"
+       ]
+      ],
+      "type": "Circle"
+     },
+     "o4": {
+      "repr": "2",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Shape",
+        "ref": "o0"
+       },
+       {
+        "name": "Circle",
+        "ref": "o1"
+       },
+       {
+        "name": "Square",
+        "ref": "o2"
+       },
+       {
+        "name": "shape",
+        "ref": "o3"
+       }
+      ]
+     },
+     {
+      "name": "describe()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o3"
+       }
+      ]
+     },
+     {
+      "name": "area()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "func": "area",
+    "line": 11,
+    "objects": {
+     "o0": {
+      "repr": "class Shape",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "class Circle",
+      "type": "class"
+     },
+     "o2": {
+      "repr": "class Square",
+      "type": "class"
+     },
+     "o3": {
+      "fields": [
+       [
+        "r",
+        "o4"
+       ]
+      ],
+      "type": "Circle"
+     },
+     "o4": {
+      "repr": "2",
+      "type": "int"
+     }
+    },
+    "returns": "12.56636",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Shape",
+        "ref": "o0"
+       },
+       {
+        "name": "Circle",
+        "ref": "o1"
+       },
+       {
+        "name": "Square",
+        "ref": "o2"
+       },
+       {
+        "name": "shape",
+        "ref": "o3"
+       }
+      ]
+     },
+     {
+      "name": "describe()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "func": "describe",
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "class Shape",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "class Circle",
+      "type": "class"
+     },
+     "o2": {
+      "repr": "class Square",
+      "type": "class"
+     },
+     "o3": {
+      "fields": [
+       [
+        "r",
+        "o4"
+       ]
+      ],
+      "type": "Circle"
+     },
+     "o4": {
+      "repr": "2",
+      "type": "int"
+     }
+    },
+    "returns": "'Circle with area 12.6'",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Shape",
+        "ref": "o0"
+       },
+       {
+        "name": "Circle",
+        "ref": "o1"
+       },
+       {
+        "name": "Square",
+        "ref": "o2"
+       },
+       {
+        "name": "shape",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 20,
+    "objects": {
+     "o0": {
+      "repr": "class Shape",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "class Circle",
+      "type": "class"
+     },
+     "o2": {
+      "repr": "class Square",
+      "type": "class"
+     },
+     "o3": {
+      "fields": [
+       [
+        "r",
+        "o4"
+       ]
+      ],
+      "type": "Circle"
+     },
+     "o4": {
+      "repr": "2",
+      "type": "int"
+     }
+    },
+    "stdout": "Circle with area 12.6\n"
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Shape",
+        "ref": "o0"
+       },
+       {
+        "name": "Circle",
+        "ref": "o1"
+       },
+       {
+        "name": "Square",
+        "ref": "o2"
+       },
+       {
+        "name": "shape",
+        "ref": "o5"
+       }
+      ]
+     }
+    ],
+    "line": 21,
+    "objects": {
+     "o0": {
+      "repr": "class Shape",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "class Circle",
+      "type": "class"
+     },
+     "o2": {
+      "repr": "class Square",
+      "type": "class"
+     },
+     "o5": {
+      "fields": [
+       [
+        "s",
+        "o6"
+       ]
+      ],
+      "type": "Square"
+     },
+     "o6": {
+      "repr": "3",
+      "type": "int"
+     }
+    },
+    "stdout": "Circle with area 12.6\n"
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Shape",
+        "ref": "o0"
+       },
+       {
+        "name": "Circle",
+        "ref": "o1"
+       },
+       {
+        "name": "Square",
+        "ref": "o2"
+       },
+       {
+        "name": "shape",
+        "ref": "o5"
+       }
+      ]
+     },
+     {
+      "name": "describe()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o5"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "class Shape",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "class Circle",
+      "type": "class"
+     },
+     "o2": {
+      "repr": "class Square",
+      "type": "class"
+     },
+     "o5": {
+      "fields": [
+       [
+        "s",
+        "o6"
+       ]
+      ],
+      "type": "Square"
+     },
+     "o6": {
+      "repr": "3",
+      "type": "int"
+     }
+    },
+    "stdout": "Circle with area 12.6\n"
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Shape",
+        "ref": "o0"
+       },
+       {
+        "name": "Circle",
+        "ref": "o1"
+       },
+       {
+        "name": "Square",
+        "ref": "o2"
+       },
+       {
+        "name": "shape",
+        "ref": "o5"
+       }
+      ]
+     },
+     {
+      "name": "describe()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o5"
+       }
+      ]
+     },
+     {
+      "name": "area()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o5"
+       }
+      ]
+     }
+    ],
+    "line": 18,
+    "objects": {
+     "o0": {
+      "repr": "class Shape",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "class Circle",
+      "type": "class"
+     },
+     "o2": {
+      "repr": "class Square",
+      "type": "class"
+     },
+     "o5": {
+      "fields": [
+       [
+        "s",
+        "o6"
+       ]
+      ],
+      "type": "Square"
+     },
+     "o6": {
+      "repr": "3",
+      "type": "int"
+     }
+    },
+    "stdout": "Circle with area 12.6\n"
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Shape",
+        "ref": "o0"
+       },
+       {
+        "name": "Circle",
+        "ref": "o1"
+       },
+       {
+        "name": "Square",
+        "ref": "o2"
+       },
+       {
+        "name": "shape",
+        "ref": "o5"
+       }
+      ]
+     },
+     {
+      "name": "describe()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o5"
+       }
+      ]
+     },
+     {
+      "name": "area()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o5"
+       }
+      ]
+     }
+    ],
+    "func": "area",
+    "line": 18,
+    "objects": {
+     "o0": {
+      "repr": "class Shape",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "class Circle",
+      "type": "class"
+     },
+     "o2": {
+      "repr": "class Square",
+      "type": "class"
+     },
+     "o5": {
+      "fields": [
+       [
+        "s",
+        "o6"
+       ]
+      ],
+      "type": "Square"
+     },
+     "o6": {
+      "repr": "3",
+      "type": "int"
+     }
+    },
+    "returns": "9",
+    "stdout": "Circle with area 12.6\n"
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Shape",
+        "ref": "o0"
+       },
+       {
+        "name": "Circle",
+        "ref": "o1"
+       },
+       {
+        "name": "Square",
+        "ref": "o2"
+       },
+       {
+        "name": "shape",
+        "ref": "o5"
+       }
+      ]
+     },
+     {
+      "name": "describe()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o5"
+       }
+      ]
+     }
+    ],
+    "func": "describe",
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "class Shape",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "class Circle",
+      "type": "class"
+     },
+     "o2": {
+      "repr": "class Square",
+      "type": "class"
+     },
+     "o5": {
+      "fields": [
+       [
+        "s",
+        "o6"
+       ]
+      ],
+      "type": "Square"
+     },
+     "o6": {
+      "repr": "3",
+      "type": "int"
+     }
+    },
+    "returns": "'Square with area 9.0'",
+    "stdout": "Circle with area 12.6\n"
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Shape",
+        "ref": "o0"
+       },
+       {
+        "name": "Circle",
+        "ref": "o1"
+       },
+       {
+        "name": "Square",
+        "ref": "o2"
+       },
+       {
+        "name": "shape",
+        "ref": "o5"
+       }
+      ]
+     }
+    ],
+    "line": 20,
+    "objects": {
+     "o0": {
+      "repr": "class Shape",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "class Circle",
+      "type": "class"
+     },
+     "o2": {
+      "repr": "class Square",
+      "type": "class"
+     },
+     "o5": {
+      "fields": [
+       [
+        "s",
+        "o6"
+       ]
+      ],
+      "type": "Square"
+     },
+     "o6": {
+      "repr": "3",
+      "type": "int"
+     }
+    },
+    "stdout": "Circle with area 12.6\nSquare with area 9.0\n"
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Shape",
+        "ref": "o0"
+       },
+       {
+        "name": "Circle",
+        "ref": "o1"
+       },
+       {
+        "name": "Square",
+        "ref": "o2"
+       },
+       {
+        "name": "shape",
+        "ref": "o5"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "class Shape",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "class Circle",
+      "type": "class"
+     },
+     "o2": {
+      "repr": "class Square",
+      "type": "class"
+     },
+     "o5": {
+      "fields": [
+       [
+        "s",
+        "o6"
+       ]
+      ],
+      "type": "Square"
+     },
+     "o6": {
+      "repr": "3",
+      "type": "int"
+     }
+    },
+    "stdout": "Circle with area 12.6\nSquare with area 9.0\n"
+   }
+  ]
+ },
+ "override": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Fare",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "class Fare",
+      "type": "class"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Fare",
+        "ref": "o0"
+       },
+       {
+        "name": "NightFare",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 9,
+    "objects": {
+     "o0": {
+      "repr": "class Fare",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "class NightFare",
+      "type": "class"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Fare",
+        "ref": "o0"
+       },
+       {
+        "name": "NightFare",
+        "ref": "o1"
+       },
+       {
+        "name": "f",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 10,
+    "objects": {
+     "o0": {
+      "repr": "class Fare",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "class NightFare",
+      "type": "class"
+     },
+     "o2": {
+      "fields": [],
+      "type": "Fare"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Fare",
+        "ref": "o0"
+       },
+       {
+        "name": "NightFare",
+        "ref": "o1"
+       },
+       {
+        "name": "f",
+        "ref": "o2"
+       }
+      ]
+     },
+     {
+      "name": "price()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o2"
+       },
+       {
+        "name": "km",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "class Fare",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "class NightFare",
+      "type": "class"
+     },
+     "o2": {
+      "fields": [],
+      "type": "Fare"
+     },
+     "o3": {
+      "repr": "4",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Fare",
+        "ref": "o0"
+       },
+       {
+        "name": "NightFare",
+        "ref": "o1"
+       },
+       {
+        "name": "f",
+        "ref": "o2"
+       }
+      ]
+     },
+     {
+      "name": "price()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o2"
+       },
+       {
+        "name": "km",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "func": "price",
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "class Fare",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "class NightFare",
+      "type": "class"
+     },
+     "o2": {
+      "fields": [],
+      "type": "Fare"
+     },
+     "o3": {
+      "repr": "4",
+      "type": "int"
+     }
+    },
+    "returns": "90",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Fare",
+        "ref": "o0"
+       },
+       {
+        "name": "NightFare",
+        "ref": "o1"
+       },
+       {
+        "name": "f",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 9,
+    "objects": {
+     "o0": {
+      "repr": "class Fare",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "class NightFare",
+      "type": "class"
+     },
+     "o2": {
+      "fields": [],
+      "type": "Fare"
+     }
+    },
+    "stdout": "Fare 90\n"
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Fare",
+        "ref": "o0"
+       },
+       {
+        "name": "NightFare",
+        "ref": "o1"
+       },
+       {
+        "name": "f",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 10,
+    "objects": {
+     "o0": {
+      "repr": "class Fare",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "class NightFare",
+      "type": "class"
+     },
+     "o4": {
+      "fields": [],
+      "type": "NightFare"
+     }
+    },
+    "stdout": "Fare 90\n"
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Fare",
+        "ref": "o0"
+       },
+       {
+        "name": "NightFare",
+        "ref": "o1"
+       },
+       {
+        "name": "f",
+        "ref": "o4"
+       }
+      ]
+     },
+     {
+      "name": "price()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o4"
+       },
+       {
+        "name": "km",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 7,
+    "objects": {
+     "o0": {
+      "repr": "class Fare",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "class NightFare",
+      "type": "class"
+     },
+     "o3": {
+      "repr": "4",
+      "type": "int"
+     },
+     "o4": {
+      "fields": [],
+      "type": "NightFare"
+     }
+    },
+    "stdout": "Fare 90\n"
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Fare",
+        "ref": "o0"
+       },
+       {
+        "name": "NightFare",
+        "ref": "o1"
+       },
+       {
+        "name": "f",
+        "ref": "o4"
+       }
+      ]
+     },
+     {
+      "name": "price()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o4"
+       },
+       {
+        "name": "km",
+        "ref": "o3"
+       }
+      ]
+     },
+     {
+      "name": "price()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o4"
+       },
+       {
+        "name": "km",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "class Fare",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "class NightFare",
+      "type": "class"
+     },
+     "o3": {
+      "repr": "4",
+      "type": "int"
+     },
+     "o4": {
+      "fields": [],
+      "type": "NightFare"
+     }
+    },
+    "stdout": "Fare 90\n"
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Fare",
+        "ref": "o0"
+       },
+       {
+        "name": "NightFare",
+        "ref": "o1"
+       },
+       {
+        "name": "f",
+        "ref": "o4"
+       }
+      ]
+     },
+     {
+      "name": "price()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o4"
+       },
+       {
+        "name": "km",
+        "ref": "o3"
+       }
+      ]
+     },
+     {
+      "name": "price()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o4"
+       },
+       {
+        "name": "km",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "func": "price",
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "class Fare",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "class NightFare",
+      "type": "class"
+     },
+     "o3": {
+      "repr": "4",
+      "type": "int"
+     },
+     "o4": {
+      "fields": [],
+      "type": "NightFare"
+     }
+    },
+    "returns": "90",
+    "stdout": "Fare 90\n"
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Fare",
+        "ref": "o0"
+       },
+       {
+        "name": "NightFare",
+        "ref": "o1"
+       },
+       {
+        "name": "f",
+        "ref": "o4"
+       }
+      ]
+     },
+     {
+      "name": "price()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o4"
+       },
+       {
+        "name": "km",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "func": "price",
+    "line": 7,
+    "objects": {
+     "o0": {
+      "repr": "class Fare",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "class NightFare",
+      "type": "class"
+     },
+     "o3": {
+      "repr": "4",
+      "type": "int"
+     },
+     "o4": {
+      "fields": [],
+      "type": "NightFare"
+     }
+    },
+    "returns": "135",
+    "stdout": "Fare 90\n"
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Fare",
+        "ref": "o0"
+       },
+       {
+        "name": "NightFare",
+        "ref": "o1"
+       },
+       {
+        "name": "f",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 9,
+    "objects": {
+     "o0": {
+      "repr": "class Fare",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "class NightFare",
+      "type": "class"
+     },
+     "o4": {
+      "fields": [],
+      "type": "NightFare"
+     }
+    },
+    "stdout": "Fare 90\nNightFare 135\n"
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Fare",
+        "ref": "o0"
+       },
+       {
+        "name": "NightFare",
+        "ref": "o1"
+       },
+       {
+        "name": "f",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "class Fare",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "class NightFare",
+      "type": "class"
+     },
+     "o4": {
+      "fields": [],
+      "type": "NightFare"
+     }
+    },
+    "stdout": "Fare 90\nNightFare 135\n"
+   }
+  ]
+ }
+}

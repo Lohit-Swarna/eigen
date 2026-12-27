@@ -1,0 +1,4 @@
+{
+ "hello": "name = \"Asha\"\nprint(\"Hello,\", name)\nprint(\"Python is running.\")\n",
+ "lab": "# Your first program. Change the name and the message, then press Run.\nname = \"Asha\"\ncity = \"Chennai\"\nprint(\"Hello,\", name)\nprint(\"Greetings from\", city)\nprint(2026 - 2005, \"years since 2005\")\n"
+}

@@ -1,0 +1,7 @@
+{
+ "compare": "marks = 72\npassed = marks >= 40\ndistinction = marks >= 75\nprint(passed, distinction, marks == 72, marks != 72)\n",
+ "ifelif": "marks = 72\nif marks >= 75:\n    grade = \"distinction\"\nelif marks >= 60:\n    grade = \"first class\"\nelif marks >= 40:\n    grade = \"pass\"\nelse:\n    grade = \"fail\"\nprint(grade)\n",
+ "logic": "age = 17\nwith_parent = True\nticket = 120\ncan_enter = age >= 18 or with_parent\ndiscount = age < 18 and ticket > 100\nprint(can_enter, discount, not discount)\n",
+ "truthy": "name = \"\"\nitems = []\ncount = 0\nif not name:\n    name = \"guest\"\nif items:\n    print(\"has items\")\nprint(name, bool(count), bool(\"0\"))\n",
+ "lab": "# Railway fare rules. Change the age and distance.\nage = 63\ndistance = 420\nfare = distance * 0.5\nif age >= 60:\n    fare = fare * 0.6\nelif age < 12:\n    fare = fare * 0.5\nif distance > 500:\n    fare = fare + 30\nprint(round(fare, 2))\n"
+}

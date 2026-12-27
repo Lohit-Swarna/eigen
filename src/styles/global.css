@@ -418,3 +418,5 @@ input[type='range']:hover::-webkit-slider-thumb { background: var(--vermilion); 
 .stepper-out { border-top: 1px solid var(--rule); padding: 8px 14px; background: var(--paper); display: flex; gap: 14px; align-items: baseline; }
 .stepper-out pre { margin: 0; font-family: var(--mono); font-size: 12.5px; color: var(--ink); white-space: pre-wrap; }
 .stepper-code { max-height: 52%; overflow: auto; flex: none; }
+.track-toc li.with-part { margin-top: 34px; position: relative; }
+.track-toc li.with-part::before { content: attr(data-part); position: absolute; top: -26px; left: 0; font-family: var(--sans); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--vermilion); }

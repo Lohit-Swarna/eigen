@@ -1,0 +1,6 @@
+{
+ "print": "print(\"tea\", \"coffee\", \"juice\")\nprint(\"tea\", \"coffee\", sep=\" | \")\nprint(\"loading\", end=\"...\")\nprint(\"done\")\n",
+ "format": "item = \"Notebook\"\nprice = 1249.5\nshare = 0.125\nprint(f\"{item:<10}|{price:>10.2f}|\")\nprint(f\"{price:,.2f} {share:.1%}\")\n",
+ "convert": "typed = \"21\"\nage = int(typed)\nnext_year = age + 1\nprint(f\"Next year you will be {next_year}.\")\n",
+ "lab": "# A tiny receipt. Add an item and run it.\nitems = [(\"Notebook\", 60, 3), (\"Pen set\", 120, 1)]\nfor name, price, qty in items:\n    print(f\"{name:<10}{qty:>3} x {price:>6.2f} = {price * qty:>8.2f}\")\nprint(f\"{'Total':<10}{sum(p * q for _, p, q in items):>22.2f}\")\n"
+}

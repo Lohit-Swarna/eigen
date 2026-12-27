@@ -1,0 +1,1614 @@
+{
+ "convert": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "typed",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "'21'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "typed",
+        "ref": "o0"
+       },
+       {
+        "name": "age",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "'21'",
+      "type": "str"
+     },
+     "o1": {
+      "repr": "21",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "typed",
+        "ref": "o0"
+       },
+       {
+        "name": "age",
+        "ref": "o1"
+       },
+       {
+        "name": "next_year",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "'21'",
+      "type": "str"
+     },
+     "o1": {
+      "repr": "21",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "22",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "typed",
+        "ref": "o0"
+       },
+       {
+        "name": "age",
+        "ref": "o1"
+       },
+       {
+        "name": "next_year",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "'21'",
+      "type": "str"
+     },
+     "o1": {
+      "repr": "21",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "22",
+      "type": "int"
+     }
+    },
+    "stdout": "Next year you will be 22.\n"
+   }
+  ]
+ },
+ "format": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "item",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "'Notebook'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "item",
+        "ref": "o0"
+       },
+       {
+        "name": "price",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "'Notebook'",
+      "type": "str"
+     },
+     "o1": {
+      "repr": "1249.5",
+      "type": "float"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "item",
+        "ref": "o0"
+       },
+       {
+        "name": "price",
+        "ref": "o1"
+       },
+       {
+        "name": "share",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "'Notebook'",
+      "type": "str"
+     },
+     "o1": {
+      "repr": "1249.5",
+      "type": "float"
+     },
+     "o2": {
+      "repr": "0.125",
+      "type": "float"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "item",
+        "ref": "o0"
+       },
+       {
+        "name": "price",
+        "ref": "o1"
+       },
+       {
+        "name": "share",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "'Notebook'",
+      "type": "str"
+     },
+     "o1": {
+      "repr": "1249.5",
+      "type": "float"
+     },
+     "o2": {
+      "repr": "0.125",
+      "type": "float"
+     }
+    },
+    "stdout": "Notebook  |   1249.50|\n"
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "item",
+        "ref": "o0"
+       },
+       {
+        "name": "price",
+        "ref": "o1"
+       },
+       {
+        "name": "share",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "'Notebook'",
+      "type": "str"
+     },
+     "o1": {
+      "repr": "1249.5",
+      "type": "float"
+     },
+     "o2": {
+      "repr": "0.125",
+      "type": "float"
+     }
+    },
+    "stdout": "Notebook  |   1249.50|\n1,249.50 12.5%\n"
+   }
+  ]
+ },
+ "lab": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 2,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "items",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o5"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o3",
+       "o4"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o2": {
+      "repr": "'Notebook'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "60",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "3",
+      "type": "int"
+     },
+     "o5": {
+      "items": [
+       "o6",
+       "o7",
+       "o8"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o6": {
+      "repr": "'Pen set'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "120",
+      "type": "int"
+     },
+     "o8": {
+      "repr": "1",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "items",
+        "ref": "o0"
+       },
+       {
+        "name": "name",
+        "ref": "o2"
+       },
+       {
+        "name": "price",
+        "ref": "o3"
+       },
+       {
+        "name": "qty",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o5"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o3",
+       "o4"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o2": {
+      "repr": "'Notebook'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "60",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "3",
+      "type": "int"
+     },
+     "o5": {
+      "items": [
+       "o6",
+       "o7",
+       "o8"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o6": {
+      "repr": "'Pen set'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "120",
+      "type": "int"
+     },
+     "o8": {
+      "repr": "1",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "items",
+        "ref": "o0"
+       },
+       {
+        "name": "name",
+        "ref": "o2"
+       },
+       {
+        "name": "price",
+        "ref": "o3"
+       },
+       {
+        "name": "qty",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o5"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o3",
+       "o4"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o2": {
+      "repr": "'Notebook'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "60",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "3",
+      "type": "int"
+     },
+     "o5": {
+      "items": [
+       "o6",
+       "o7",
+       "o8"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o6": {
+      "repr": "'Pen set'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "120",
+      "type": "int"
+     },
+     "o8": {
+      "repr": "1",
+      "type": "int"
+     }
+    },
+    "stdout": "Notebook    3 x  60.00 =   180.00\n"
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "items",
+        "ref": "o0"
+       },
+       {
+        "name": "name",
+        "ref": "o6"
+       },
+       {
+        "name": "price",
+        "ref": "o7"
+       },
+       {
+        "name": "qty",
+        "ref": "o8"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o5"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o3",
+       "o4"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o2": {
+      "repr": "'Notebook'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "60",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "3",
+      "type": "int"
+     },
+     "o5": {
+      "items": [
+       "o6",
+       "o7",
+       "o8"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o6": {
+      "repr": "'Pen set'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "120",
+      "type": "int"
+     },
+     "o8": {
+      "repr": "1",
+      "type": "int"
+     }
+    },
+    "stdout": "Notebook    3 x  60.00 =   180.00\n"
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "items",
+        "ref": "o0"
+       },
+       {
+        "name": "name",
+        "ref": "o6"
+       },
+       {
+        "name": "price",
+        "ref": "o7"
+       },
+       {
+        "name": "qty",
+        "ref": "o8"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o5"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o3",
+       "o4"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o2": {
+      "repr": "'Notebook'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "60",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "3",
+      "type": "int"
+     },
+     "o5": {
+      "items": [
+       "o6",
+       "o7",
+       "o8"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o6": {
+      "repr": "'Pen set'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "120",
+      "type": "int"
+     },
+     "o8": {
+      "repr": "1",
+      "type": "int"
+     }
+    },
+    "stdout": "Notebook    3 x  60.00 =   180.00\nPen set     1 x 120.00 =   120.00\n"
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "items",
+        "ref": "o0"
+       },
+       {
+        "name": "name",
+        "ref": "o6"
+       },
+       {
+        "name": "price",
+        "ref": "o7"
+       },
+       {
+        "name": "qty",
+        "ref": "o8"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o5"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o3",
+       "o4"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o2": {
+      "repr": "'Notebook'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "60",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "3",
+      "type": "int"
+     },
+     "o5": {
+      "items": [
+       "o6",
+       "o7",
+       "o8"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o6": {
+      "repr": "'Pen set'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "120",
+      "type": "int"
+     },
+     "o8": {
+      "repr": "1",
+      "type": "int"
+     }
+    },
+    "stdout": "Notebook    3 x  60.00 =   180.00\nPen set     1 x 120.00 =   120.00\n"
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "items",
+        "ref": "o0"
+       },
+       {
+        "name": "name",
+        "ref": "o6"
+       },
+       {
+        "name": "price",
+        "ref": "o7"
+       },
+       {
+        "name": "qty",
+        "ref": "o8"
+       }
+      ]
+     },
+     {
+      "name": "<genexpr>()",
+      "names": [
+       {
+        "name": ".0",
+        "ref": "o9"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o5"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o3",
+       "o4"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o2": {
+      "repr": "'Notebook'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "60",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "3",
+      "type": "int"
+     },
+     "o5": {
+      "items": [
+       "o6",
+       "o7",
+       "o8"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o6": {
+      "repr": "'Pen set'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "120",
+      "type": "int"
+     },
+     "o8": {
+      "repr": "1",
+      "type": "int"
+     },
+     "o9": {
+      "repr": "<list_iterator object>",
+      "type": "list_iterator"
+     }
+    },
+    "stdout": "Notebook    3 x  60.00 =   180.00\nPen set     1 x 120.00 =   120.00\n"
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "items",
+        "ref": "o0"
+       },
+       {
+        "name": "name",
+        "ref": "o6"
+       },
+       {
+        "name": "price",
+        "ref": "o7"
+       },
+       {
+        "name": "qty",
+        "ref": "o8"
+       }
+      ]
+     },
+     {
+      "name": "<genexpr>()",
+      "names": [
+       {
+        "name": ".0",
+        "ref": "o9"
+       },
+       {
+        "name": "_",
+        "ref": "o2"
+       },
+       {
+        "name": "p",
+        "ref": "o3"
+       },
+       {
+        "name": "q",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "func": "<genexpr>",
+    "line": 5,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o5"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o3",
+       "o4"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o2": {
+      "repr": "'Notebook'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "60",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "3",
+      "type": "int"
+     },
+     "o5": {
+      "items": [
+       "o6",
+       "o7",
+       "o8"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o6": {
+      "repr": "'Pen set'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "120",
+      "type": "int"
+     },
+     "o8": {
+      "repr": "1",
+      "type": "int"
+     },
+     "o9": {
+      "repr": "<list_iterator object>",
+      "type": "list_iterator"
+     }
+    },
+    "returns": "180",
+    "stdout": "Notebook    3 x  60.00 =   180.00\nPen set     1 x 120.00 =   120.00\n"
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "items",
+        "ref": "o0"
+       },
+       {
+        "name": "name",
+        "ref": "o6"
+       },
+       {
+        "name": "price",
+        "ref": "o7"
+       },
+       {
+        "name": "qty",
+        "ref": "o8"
+       }
+      ]
+     },
+     {
+      "name": "<genexpr>()",
+      "names": [
+       {
+        "name": ".0",
+        "ref": "o9"
+       },
+       {
+        "name": "_",
+        "ref": "o2"
+       },
+       {
+        "name": "p",
+        "ref": "o3"
+       },
+       {
+        "name": "q",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o5"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o3",
+       "o4"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o2": {
+      "repr": "'Notebook'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "60",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "3",
+      "type": "int"
+     },
+     "o5": {
+      "items": [
+       "o6",
+       "o7",
+       "o8"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o6": {
+      "repr": "'Pen set'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "120",
+      "type": "int"
+     },
+     "o8": {
+      "repr": "1",
+      "type": "int"
+     },
+     "o9": {
+      "repr": "<list_iterator object>",
+      "type": "list_iterator"
+     }
+    },
+    "stdout": "Notebook    3 x  60.00 =   180.00\nPen set     1 x 120.00 =   120.00\n"
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "items",
+        "ref": "o0"
+       },
+       {
+        "name": "name",
+        "ref": "o6"
+       },
+       {
+        "name": "price",
+        "ref": "o7"
+       },
+       {
+        "name": "qty",
+        "ref": "o8"
+       }
+      ]
+     },
+     {
+      "name": "<genexpr>()",
+      "names": [
+       {
+        "name": ".0",
+        "ref": "o9"
+       },
+       {
+        "name": "_",
+        "ref": "o6"
+       },
+       {
+        "name": "p",
+        "ref": "o7"
+       },
+       {
+        "name": "q",
+        "ref": "o8"
+       }
+      ]
+     }
+    ],
+    "func": "<genexpr>",
+    "line": 5,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o5"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o3",
+       "o4"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o2": {
+      "repr": "'Notebook'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "60",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "3",
+      "type": "int"
+     },
+     "o5": {
+      "items": [
+       "o6",
+       "o7",
+       "o8"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o6": {
+      "repr": "'Pen set'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "120",
+      "type": "int"
+     },
+     "o8": {
+      "repr": "1",
+      "type": "int"
+     },
+     "o9": {
+      "repr": "<list_iterator object>",
+      "type": "list_iterator"
+     }
+    },
+    "returns": "120",
+    "stdout": "Notebook    3 x  60.00 =   180.00\nPen set     1 x 120.00 =   120.00\n"
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "items",
+        "ref": "o0"
+       },
+       {
+        "name": "name",
+        "ref": "o6"
+       },
+       {
+        "name": "price",
+        "ref": "o7"
+       },
+       {
+        "name": "qty",
+        "ref": "o8"
+       }
+      ]
+     },
+     {
+      "name": "<genexpr>()",
+      "names": [
+       {
+        "name": ".0",
+        "ref": "o9"
+       },
+       {
+        "name": "_",
+        "ref": "o6"
+       },
+       {
+        "name": "p",
+        "ref": "o7"
+       },
+       {
+        "name": "q",
+        "ref": "o8"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o5"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o3",
+       "o4"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o2": {
+      "repr": "'Notebook'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "60",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "3",
+      "type": "int"
+     },
+     "o5": {
+      "items": [
+       "o6",
+       "o7",
+       "o8"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o6": {
+      "repr": "'Pen set'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "120",
+      "type": "int"
+     },
+     "o8": {
+      "repr": "1",
+      "type": "int"
+     },
+     "o9": {
+      "repr": "<list_iterator object>",
+      "type": "list_iterator"
+     }
+    },
+    "stdout": "Notebook    3 x  60.00 =   180.00\nPen set     1 x 120.00 =   120.00\n"
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "items",
+        "ref": "o0"
+       },
+       {
+        "name": "name",
+        "ref": "o6"
+       },
+       {
+        "name": "price",
+        "ref": "o7"
+       },
+       {
+        "name": "qty",
+        "ref": "o8"
+       }
+      ]
+     },
+     {
+      "name": "<genexpr>()",
+      "names": [
+       {
+        "name": ".0",
+        "ref": "o9"
+       },
+       {
+        "name": "_",
+        "ref": "o6"
+       },
+       {
+        "name": "p",
+        "ref": "o7"
+       },
+       {
+        "name": "q",
+        "ref": "o8"
+       }
+      ]
+     }
+    ],
+    "func": "<genexpr>",
+    "line": 5,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o5"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o3",
+       "o4"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o2": {
+      "repr": "'Notebook'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "60",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "3",
+      "type": "int"
+     },
+     "o5": {
+      "items": [
+       "o6",
+       "o7",
+       "o8"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o6": {
+      "repr": "'Pen set'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "120",
+      "type": "int"
+     },
+     "o8": {
+      "repr": "1",
+      "type": "int"
+     },
+     "o9": {
+      "repr": "<list_iterator object>",
+      "type": "list_iterator"
+     }
+    },
+    "returns": "None",
+    "stdout": "Notebook    3 x  60.00 =   180.00\nPen set     1 x 120.00 =   120.00\n"
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "items",
+        "ref": "o0"
+       },
+       {
+        "name": "name",
+        "ref": "o6"
+       },
+       {
+        "name": "price",
+        "ref": "o7"
+       },
+       {
+        "name": "qty",
+        "ref": "o8"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o5"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o3",
+       "o4"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o2": {
+      "repr": "'Notebook'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "60",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "3",
+      "type": "int"
+     },
+     "o5": {
+      "items": [
+       "o6",
+       "o7",
+       "o8"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o6": {
+      "repr": "'Pen set'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "120",
+      "type": "int"
+     },
+     "o8": {
+      "repr": "1",
+      "type": "int"
+     }
+    },
+    "stdout": "Notebook    3 x  60.00 =   180.00\nPen set     1 x 120.00 =   120.00\nTotal                     300.00\n"
+   }
+  ]
+ },
+ "print": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 2,
+    "objects": {},
+    "stdout": "tea coffee juice\n"
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 3,
+    "objects": {},
+    "stdout": "tea coffee juice\ntea | coffee\n"
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 4,
+    "objects": {},
+    "stdout": "tea coffee juice\ntea | coffee\nloading..."
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 0,
+    "objects": {},
+    "stdout": "tea coffee juice\ntea | coffee\nloading...done\n"
+   }
+  ]
+ }
+}

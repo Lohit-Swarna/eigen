@@ -6,13 +6,13 @@ Manifold is a visual companion to *Data Science for Beginners* by Andrew Park (4
 
 Contents: **provisional**. Structure taken from the publisher's description of the 4 Books in 1 edition. Topics carry no chapter numbers until the printed table of contents is checked (see docs/BOOK_CONTENTS.md).
 
-**28** of **28** topics have a lesson · **7** log entries
+**28** of **28** topics have a lesson · **8** log entries
 
 ## Next to build
 
 Every book topic has a lesson. Daily work now alternates (see docs/ADDING_A_CHAPTER.md, “When every topic has a lesson”):
 
-1. **A new track lesson.** The track with fewest lessons is **Python** (2). Next track to open: **TypeScript**.
+1. **A new track lesson.** The track with fewest lessons is **SQL** (2). Next track to open: **TypeScript**.
 2. **Deepen a book lesson.** Add checks, exercises or a clearer figure to the oldest lesson that lacks a Check yourself section.
 3. **Chapter numbers.** As soon as photos of the printed contents arrive, follow docs/BOOK_CONTENTS.md to verify topics and add chapter numbers.
 
@@ -72,7 +72,7 @@ Separate from the book. Data: `src/data/tracks.ts`; lessons: `src/tracks/<track>
 
 | Track | Status | Code | Lessons |
 | --- | --- | --- | --- |
-| Python | open | runs in the page | Cleaning names from a sign-up form (`text-cleaning`)<br>Counting votes with dictionaries (`counting-with-dicts`) |
+| Python | open | runs in the page | Installing Python and running your first program (`install-and-run`)<br>Variables: names for values (`variables`)<br>Numbers and arithmetic (`numbers`)<br>Strings: cleaning names from a sign-up form (`text-cleaning`)<br>Input, output and f-strings (`input-output`)<br>Conditions: if, elif and else (`conditions`)<br>Loops: for and while (`loops`)<br>Lists (`lists`)<br>Tuples and sets (`tuples-and-sets`)<br>Dictionaries: counting votes (`counting-with-dicts`)<br>Comprehensions (`comprehensions`)<br>Functions (`functions`)<br>Arguments, scope and lambdas (`arguments-and-scope`)<br>Modules, packages and pip (`modules-and-packages`)<br>Files: text, CSV and JSON (`files`)<br>Errors and exceptions (`errors`)<br>Classes and objects (`classes`)<br>Inheritance and special methods (`inheritance`)<br>Iterators and generators (`iterators-and-generators`)<br>Decorators and context managers (`decorators-and-context-managers`)<br>Dates and times (`dates-and-times`)<br>Testing your code (`testing`)<br>Type hints and dataclasses (`type-hints-and-dataclasses`)<br>Final project: an expense tracker (`final-project`) |
 | SQL | open | runs in the page | Reading a railway timetable (`finding-trains`)<br>Orders, customers and joins (`joining-orders`) |
 | JavaScript | open | runs in the page | A shopping cart that adds itself up (`cart-totals`)<br>Waiting without freezing (`waiting-for-food`) |
 | Rust | open | prepared step-through | Ownership: one book, one borrower (`ownership`)<br>Maybe there’s a booking: Option and Result (`maybe-and-errors`) |
@@ -86,6 +86,14 @@ Separate from the book. Data: `src/data/tracks.ts`; lessons: `src/tracks/<track>
 | Swift | planned | prepared step-through | — |
 
 ## Daily development log
+
+### 2026-12-27 · The Python track becomes a complete course
+Lessons: `track/python/install-and-run`, `track/python/variables`, `track/python/numbers`, `track/python/input-output`, `track/python/conditions`, `track/python/loops`, `track/python/lists`, `track/python/tuples-and-sets`, `track/python/comprehensions`, `track/python/functions`, `track/python/arguments-and-scope`, `track/python/modules-and-packages`, `track/python/files`, `track/python/errors`, `track/python/classes`, `track/python/inheritance`, `track/python/iterators-and-generators`, `track/python/decorators-and-context-managers`, `track/python/dates-and-times`, `track/python/testing`, `track/python/type-hints-and-dataclasses`, `track/python/final-project`
+
+- Twenty-four lessons in six parts plus a project: installing Python, variables, numbers and strings, through loops, collections, functions, modules, files, errors, classes, generators, decorators, dates, testing and type hints.
+- Every lesson traces real Python line by line, has a lab to edit and run, and ends with practice problems tested in the page. Practice can now check that code raises the right error.
+- The final project, an expense tracker, uses a piece from every part.
+- Traced values no longer show memory addresses, so snapshot checks give the same result on every machine.
 
 ### 2026-12-27 · Language tracks: Python, SQL, JavaScript, Rust and Go
 Lessons: `track/python/text-cleaning`, `track/python/counting-with-dicts`, `track/sql/finding-trains`, `track/sql/joining-orders`, `track/javascript/cart-totals`, `track/javascript/waiting-for-food`, `track/rust/ownership`, `track/rust/maybe-and-errors`, `track/go/ticket-counter`, `track/go/payments`

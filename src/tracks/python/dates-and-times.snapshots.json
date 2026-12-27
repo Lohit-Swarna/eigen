@@ -1,0 +1,799 @@
+{
+ "add": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "date",
+        "ref": "o0"
+       },
+       {
+        "name": "timedelta",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "class date",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "class timedelta",
+      "type": "class"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "date",
+        "ref": "o0"
+       },
+       {
+        "name": "timedelta",
+        "ref": "o1"
+       },
+       {
+        "name": "borrowed",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "class date",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "class timedelta",
+      "type": "class"
+     },
+     "o2": {
+      "repr": "datetime.date(2026, 12, 27)",
+      "type": "date"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "date",
+        "ref": "o0"
+       },
+       {
+        "name": "timedelta",
+        "ref": "o1"
+       },
+       {
+        "name": "borrowed",
+        "ref": "o2"
+       },
+       {
+        "name": "due",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "class date",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "class timedelta",
+      "type": "class"
+     },
+     "o2": {
+      "repr": "datetime.date(2026, 12, 27)",
+      "type": "date"
+     },
+     "o3": {
+      "repr": "datetime.date(2027, 1, 10)",
+      "type": "date"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "date",
+        "ref": "o0"
+       },
+       {
+        "name": "timedelta",
+        "ref": "o1"
+       },
+       {
+        "name": "borrowed",
+        "ref": "o2"
+       },
+       {
+        "name": "due",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "class date",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "class timedelta",
+      "type": "class"
+     },
+     "o2": {
+      "repr": "datetime.date(2026, 12, 27)",
+      "type": "date"
+     },
+     "o3": {
+      "repr": "datetime.date(2027, 1, 10)",
+      "type": "date"
+     }
+    },
+    "stdout": "2027-01-10 6\n"
+   }
+  ]
+ },
+ "date": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "date",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "class date",
+      "type": "class"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "date",
+        "ref": "o0"
+       },
+       {
+        "name": "exam",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "class date",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "datetime.date(2027, 3, 15)",
+      "type": "date"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "date",
+        "ref": "o0"
+       },
+       {
+        "name": "exam",
+        "ref": "o1"
+       },
+       {
+        "name": "today",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "class date",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "datetime.date(2027, 3, 15)",
+      "type": "date"
+     },
+     "o2": {
+      "repr": "datetime.date(2026, 12, 27)",
+      "type": "date"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "date",
+        "ref": "o0"
+       },
+       {
+        "name": "exam",
+        "ref": "o1"
+       },
+       {
+        "name": "today",
+        "ref": "o2"
+       },
+       {
+        "name": "left",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "class date",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "datetime.date(2027, 3, 15)",
+      "type": "date"
+     },
+     "o2": {
+      "repr": "datetime.date(2026, 12, 27)",
+      "type": "date"
+     },
+     "o3": {
+      "repr": "datetime.timedelta(days=78)",
+      "type": "timedelta"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "date",
+        "ref": "o0"
+       },
+       {
+        "name": "exam",
+        "ref": "o1"
+       },
+       {
+        "name": "today",
+        "ref": "o2"
+       },
+       {
+        "name": "left",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "class date",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "datetime.date(2027, 3, 15)",
+      "type": "date"
+     },
+     "o2": {
+      "repr": "datetime.date(2026, 12, 27)",
+      "type": "date"
+     },
+     "o3": {
+      "repr": "datetime.timedelta(days=78)",
+      "type": "timedelta"
+     }
+    },
+    "stdout": "78 Monday, 15 March 2027\n"
+   }
+  ]
+ },
+ "lab": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 2,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "date",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "class date",
+      "type": "class"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "date",
+        "ref": "o0"
+       },
+       {
+        "name": "born",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "class date",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "datetime.date(2005, 8, 15)",
+      "type": "date"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "date",
+        "ref": "o0"
+       },
+       {
+        "name": "born",
+        "ref": "o1"
+       },
+       {
+        "name": "today",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "class date",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "datetime.date(2005, 8, 15)",
+      "type": "date"
+     },
+     "o2": {
+      "repr": "datetime.date(2026, 12, 27)",
+      "type": "date"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "date",
+        "ref": "o0"
+       },
+       {
+        "name": "born",
+        "ref": "o1"
+       },
+       {
+        "name": "today",
+        "ref": "o2"
+       },
+       {
+        "name": "years",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 7,
+    "objects": {
+     "o0": {
+      "repr": "class date",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "datetime.date(2005, 8, 15)",
+      "type": "date"
+     },
+     "o2": {
+      "repr": "datetime.date(2026, 12, 27)",
+      "type": "date"
+     },
+     "o3": {
+      "repr": "21",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "date",
+        "ref": "o0"
+       },
+       {
+        "name": "born",
+        "ref": "o1"
+       },
+       {
+        "name": "today",
+        "ref": "o2"
+       },
+       {
+        "name": "years",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "class date",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "datetime.date(2005, 8, 15)",
+      "type": "date"
+     },
+     "o2": {
+      "repr": "datetime.date(2026, 12, 27)",
+      "type": "date"
+     },
+     "o3": {
+      "repr": "21",
+      "type": "int"
+     }
+    },
+    "stdout": "21 years, 7804 days\n"
+   }
+  ]
+ },
+ "parse": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "datetime",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "class datetime",
+      "type": "class"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "datetime",
+        "ref": "o0"
+       },
+       {
+        "name": "text",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "class datetime",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "'27/12/2026 18:45'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "datetime",
+        "ref": "o0"
+       },
+       {
+        "name": "text",
+        "ref": "o1"
+       },
+       {
+        "name": "when",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "class datetime",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "'27/12/2026 18:45'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "datetime.datetime(2026, 12, 2...",
+      "type": "datetime"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "datetime",
+        "ref": "o0"
+       },
+       {
+        "name": "text",
+        "ref": "o1"
+       },
+       {
+        "name": "when",
+        "ref": "o2"
+       },
+       {
+        "name": "later",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "class datetime",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "'27/12/2026 18:45'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "datetime.datetime(2026, 12, 2...",
+      "type": "datetime"
+     },
+     "o3": {
+      "repr": "datetime.datetime(2026, 12, 2...",
+      "type": "datetime"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "datetime",
+        "ref": "o0"
+       },
+       {
+        "name": "text",
+        "ref": "o1"
+       },
+       {
+        "name": "when",
+        "ref": "o2"
+       },
+       {
+        "name": "later",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "class datetime",
+      "type": "class"
+     },
+     "o1": {
+      "repr": "'27/12/2026 18:45'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "datetime.datetime(2026, 12, 2...",
+      "type": "datetime"
+     },
+     "o3": {
+      "repr": "datetime.datetime(2026, 12, 2...",
+      "type": "datetime"
+     }
+    },
+    "stdout": "18 09:45 PM\n"
+   }
+  ]
+ }
+}

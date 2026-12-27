@@ -1,0 +1,1277 @@
+{
+ "assert": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "discount",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "function discount()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "discount",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "discount()",
+      "names": [
+       {
+        "name": "price",
+        "ref": "o1"
+       },
+       {
+        "name": "percent",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "function discount()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "200",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "10",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "discount",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "discount()",
+      "names": [
+       {
+        "name": "price",
+        "ref": "o1"
+       },
+       {
+        "name": "percent",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "func": "discount",
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "function discount()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "200",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "10",
+      "type": "int"
+     }
+    },
+    "returns": "180.0",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "discount",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "function discount()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "discount",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "discount()",
+      "names": [
+       {
+        "name": "price",
+        "ref": "o3"
+       },
+       {
+        "name": "percent",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "function discount()",
+      "type": "function"
+     },
+     "o3": {
+      "repr": "99",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "0",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "discount",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "discount()",
+      "names": [
+       {
+        "name": "price",
+        "ref": "o3"
+       },
+       {
+        "name": "percent",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "func": "discount",
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "function discount()",
+      "type": "function"
+     },
+     "o3": {
+      "repr": "99",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "0",
+      "type": "int"
+     }
+    },
+    "returns": "99.0",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "discount",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "function discount()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "discount",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "function discount()",
+      "type": "function"
+     }
+    },
+    "stdout": "all checks passed\n"
+   }
+  ]
+ },
+ "fail": {
+  "error": "ZeroDivisionError: division by zero",
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "average",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "function average()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "average",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "average()",
+      "names": [
+       {
+        "name": "values",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "function average()",
+      "type": "function"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o3"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o2": {
+      "repr": "2",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "4",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "average",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "average()",
+      "names": [
+       {
+        "name": "values",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "func": "average",
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "function average()",
+      "type": "function"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o3"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o2": {
+      "repr": "2",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "4",
+      "type": "int"
+     }
+    },
+    "returns": "3.0",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "average",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "function average()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "average",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "average()",
+      "names": [
+       {
+        "name": "values",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "function average()",
+      "type": "function"
+     },
+     "o4": {
+      "items": [],
+      "len": 0,
+      "type": "list"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "average",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "average()",
+      "names": [
+       {
+        "name": "values",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "func": "average",
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "function average()",
+      "type": "function"
+     },
+     "o4": {
+      "items": [],
+      "len": 0,
+      "type": "list"
+     }
+    },
+    "returns": "None",
+    "stdout": ""
+   },
+   {
+    "error": "ZeroDivisionError: division by zero",
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "average",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "function average()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   }
+  ]
+ },
+ "fixed": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "average",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "function average()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "average",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "average()",
+      "names": [
+       {
+        "name": "values",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "function average()",
+      "type": "function"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o3"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o2": {
+      "repr": "2",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "4",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "average",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "average()",
+      "names": [
+       {
+        "name": "values",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "function average()",
+      "type": "function"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o3"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o2": {
+      "repr": "2",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "4",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "average",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "average()",
+      "names": [
+       {
+        "name": "values",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "func": "average",
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "function average()",
+      "type": "function"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o3"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o2": {
+      "repr": "2",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "4",
+      "type": "int"
+     }
+    },
+    "returns": "3.0",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "average",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 7,
+    "objects": {
+     "o0": {
+      "repr": "function average()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "average",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "average()",
+      "names": [
+       {
+        "name": "values",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "function average()",
+      "type": "function"
+     },
+     "o4": {
+      "items": [],
+      "len": 0,
+      "type": "list"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "average",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "average()",
+      "names": [
+       {
+        "name": "values",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "function average()",
+      "type": "function"
+     },
+     "o4": {
+      "items": [],
+      "len": 0,
+      "type": "list"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "average",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "average()",
+      "names": [
+       {
+        "name": "values",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "func": "average",
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "function average()",
+      "type": "function"
+     },
+     "o4": {
+      "items": [],
+      "len": 0,
+      "type": "list"
+     }
+    },
+    "returns": "0",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "average",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 8,
+    "objects": {
+     "o0": {
+      "repr": "function average()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "average",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "function average()",
+      "type": "function"
+     }
+    },
+    "stdout": "all checks passed\n"
+   }
+  ]
+ },
+ "lab": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 2,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "is_valid_pin",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "function is_valid_pin()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "is_valid_pin",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "is_valid_pin()",
+      "names": [
+       {
+        "name": "pin",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "function is_valid_pin()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "'600020'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "is_valid_pin",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "is_valid_pin()",
+      "names": [
+       {
+        "name": "pin",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "func": "is_valid_pin",
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "function is_valid_pin()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "'600020'",
+      "type": "str"
+     }
+    },
+    "returns": "True",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "is_valid_pin",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "function is_valid_pin()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "is_valid_pin",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "is_valid_pin()",
+      "names": [
+       {
+        "name": "pin",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "function is_valid_pin()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "'6000'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "is_valid_pin",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "is_valid_pin()",
+      "names": [
+       {
+        "name": "pin",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "func": "is_valid_pin",
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "function is_valid_pin()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "'6000'",
+      "type": "str"
+     }
+    },
+    "returns": "False",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "is_valid_pin",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 7,
+    "objects": {
+     "o0": {
+      "repr": "function is_valid_pin()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "is_valid_pin",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "is_valid_pin()",
+      "names": [
+       {
+        "name": "pin",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "function is_valid_pin()",
+      "type": "function"
+     },
+     "o3": {
+      "repr": "'60002a'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "is_valid_pin",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "is_valid_pin()",
+      "names": [
+       {
+        "name": "pin",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "func": "is_valid_pin",
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "function is_valid_pin()",
+      "type": "function"
+     },
+     "o3": {
+      "repr": "'60002a'",
+      "type": "str"
+     }
+    },
+    "returns": "False",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "is_valid_pin",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 8,
+    "objects": {
+     "o0": {
+      "repr": "function is_valid_pin()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "is_valid_pin",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "function is_valid_pin()",
+      "type": "function"
+     }
+    },
+    "stdout": "PIN code checks pass\n"
+   }
+  ]
+ }
+}

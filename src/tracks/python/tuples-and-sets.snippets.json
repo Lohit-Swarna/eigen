@@ -1,0 +1,7 @@
+{
+ "tuple": "point = (12.97, 77.59)\nlat, lon = point\nprint(lat, lon, len(point))\n",
+ "return": "def min_max(values):\n    return min(values), max(values)\n\nlow, high = min_max([31, 28, 35, 30])\nprint(low, high)\n",
+ "set": "visitors = {\"asha\", \"ravi\"}\nvisitors.add(\"meera\")\nvisitors.add(\"asha\")\nprint(len(visitors), \"ravi\" in visitors)\n",
+ "ops": "maths = {\"asha\", \"ravi\", \"dev\"}\nart = {\"ravi\", \"meera\"}\nboth = maths & art\neither = maths | art\nonly_maths = maths - art\nprint(both, sorted(either), sorted(only_maths))\n",
+ "lab": "# Who came on both days?\nmonday = [\"asha\", \"ravi\", \"dev\", \"asha\"]\ntuesday = [\"ravi\", \"meera\", \"dev\"]\nboth = set(monday) & set(tuesday)\nprint(sorted(both))\nprint(len(set(monday)), \"different people on Monday\")\n"
+}

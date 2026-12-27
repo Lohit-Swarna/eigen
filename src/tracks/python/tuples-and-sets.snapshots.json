@@ -1,0 +1,1326 @@
+{
+ "lab": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 2,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "monday",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3",
+       "o1"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "'asha'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'ravi'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'dev'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "monday",
+        "ref": "o0"
+       },
+       {
+        "name": "tuesday",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3",
+       "o1"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "'asha'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'ravi'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'dev'",
+      "type": "str"
+     },
+     "o4": {
+      "items": [
+       "o2",
+       "o5",
+       "o3"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o5": {
+      "repr": "'meera'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "monday",
+        "ref": "o0"
+       },
+       {
+        "name": "tuesday",
+        "ref": "o4"
+       },
+       {
+        "name": "both",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3",
+       "o1"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "'asha'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'ravi'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'dev'",
+      "type": "str"
+     },
+     "o4": {
+      "items": [
+       "o2",
+       "o5",
+       "o3"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o5": {
+      "repr": "'meera'",
+      "type": "str"
+     },
+     "o6": {
+      "items": [
+       "o3",
+       "o2"
+      ],
+      "len": 2,
+      "type": "set"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "monday",
+        "ref": "o0"
+       },
+       {
+        "name": "tuesday",
+        "ref": "o4"
+       },
+       {
+        "name": "both",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3",
+       "o1"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "'asha'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'ravi'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'dev'",
+      "type": "str"
+     },
+     "o4": {
+      "items": [
+       "o2",
+       "o5",
+       "o3"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o5": {
+      "repr": "'meera'",
+      "type": "str"
+     },
+     "o6": {
+      "items": [
+       "o3",
+       "o2"
+      ],
+      "len": 2,
+      "type": "set"
+     }
+    },
+    "stdout": "['dev', 'ravi']\n"
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "monday",
+        "ref": "o0"
+       },
+       {
+        "name": "tuesday",
+        "ref": "o4"
+       },
+       {
+        "name": "both",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3",
+       "o1"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "'asha'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'ravi'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'dev'",
+      "type": "str"
+     },
+     "o4": {
+      "items": [
+       "o2",
+       "o5",
+       "o3"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o5": {
+      "repr": "'meera'",
+      "type": "str"
+     },
+     "o6": {
+      "items": [
+       "o3",
+       "o2"
+      ],
+      "len": 2,
+      "type": "set"
+     }
+    },
+    "stdout": "['dev', 'ravi']\n3 different people on Monday\n"
+   }
+  ]
+ },
+ "ops": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "maths",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3"
+      ],
+      "len": 3,
+      "type": "set"
+     },
+     "o1": {
+      "repr": "'asha'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'dev'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'ravi'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "maths",
+        "ref": "o0"
+       },
+       {
+        "name": "art",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3"
+      ],
+      "len": 3,
+      "type": "set"
+     },
+     "o1": {
+      "repr": "'asha'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'dev'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'ravi'",
+      "type": "str"
+     },
+     "o4": {
+      "items": [
+       "o5",
+       "o3"
+      ],
+      "len": 2,
+      "type": "set"
+     },
+     "o5": {
+      "repr": "'meera'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "maths",
+        "ref": "o0"
+       },
+       {
+        "name": "art",
+        "ref": "o4"
+       },
+       {
+        "name": "both",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3"
+      ],
+      "len": 3,
+      "type": "set"
+     },
+     "o1": {
+      "repr": "'asha'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'dev'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'ravi'",
+      "type": "str"
+     },
+     "o4": {
+      "items": [
+       "o5",
+       "o3"
+      ],
+      "len": 2,
+      "type": "set"
+     },
+     "o5": {
+      "repr": "'meera'",
+      "type": "str"
+     },
+     "o6": {
+      "items": [
+       "o3"
+      ],
+      "len": 1,
+      "type": "set"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "maths",
+        "ref": "o0"
+       },
+       {
+        "name": "art",
+        "ref": "o4"
+       },
+       {
+        "name": "both",
+        "ref": "o6"
+       },
+       {
+        "name": "either",
+        "ref": "o7"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3"
+      ],
+      "len": 3,
+      "type": "set"
+     },
+     "o1": {
+      "repr": "'asha'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'dev'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'ravi'",
+      "type": "str"
+     },
+     "o4": {
+      "items": [
+       "o5",
+       "o3"
+      ],
+      "len": 2,
+      "type": "set"
+     },
+     "o5": {
+      "repr": "'meera'",
+      "type": "str"
+     },
+     "o6": {
+      "items": [
+       "o3"
+      ],
+      "len": 1,
+      "type": "set"
+     },
+     "o7": {
+      "items": [
+       "o1",
+       "o2",
+       "o5",
+       "o3"
+      ],
+      "len": 4,
+      "type": "set"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "maths",
+        "ref": "o0"
+       },
+       {
+        "name": "art",
+        "ref": "o4"
+       },
+       {
+        "name": "both",
+        "ref": "o6"
+       },
+       {
+        "name": "either",
+        "ref": "o7"
+       },
+       {
+        "name": "only_maths",
+        "ref": "o8"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3"
+      ],
+      "len": 3,
+      "type": "set"
+     },
+     "o1": {
+      "repr": "'asha'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'dev'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'ravi'",
+      "type": "str"
+     },
+     "o4": {
+      "items": [
+       "o5",
+       "o3"
+      ],
+      "len": 2,
+      "type": "set"
+     },
+     "o5": {
+      "repr": "'meera'",
+      "type": "str"
+     },
+     "o6": {
+      "items": [
+       "o3"
+      ],
+      "len": 1,
+      "type": "set"
+     },
+     "o7": {
+      "items": [
+       "o1",
+       "o2",
+       "o5",
+       "o3"
+      ],
+      "len": 4,
+      "type": "set"
+     },
+     "o8": {
+      "items": [
+       "o1",
+       "o2"
+      ],
+      "len": 2,
+      "type": "set"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "maths",
+        "ref": "o0"
+       },
+       {
+        "name": "art",
+        "ref": "o4"
+       },
+       {
+        "name": "both",
+        "ref": "o6"
+       },
+       {
+        "name": "either",
+        "ref": "o7"
+       },
+       {
+        "name": "only_maths",
+        "ref": "o8"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3"
+      ],
+      "len": 3,
+      "type": "set"
+     },
+     "o1": {
+      "repr": "'asha'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'dev'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'ravi'",
+      "type": "str"
+     },
+     "o4": {
+      "items": [
+       "o5",
+       "o3"
+      ],
+      "len": 2,
+      "type": "set"
+     },
+     "o5": {
+      "repr": "'meera'",
+      "type": "str"
+     },
+     "o6": {
+      "items": [
+       "o3"
+      ],
+      "len": 1,
+      "type": "set"
+     },
+     "o7": {
+      "items": [
+       "o1",
+       "o2",
+       "o5",
+       "o3"
+      ],
+      "len": 4,
+      "type": "set"
+     },
+     "o8": {
+      "items": [
+       "o1",
+       "o2"
+      ],
+      "len": 2,
+      "type": "set"
+     }
+    },
+    "stdout": "{'ravi'} ['asha', 'dev', 'meera', 'ravi'] ['asha', 'dev']\n"
+   }
+  ]
+ },
+ "return": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "min_max",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "function min_max()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "min_max",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "min_max()",
+      "names": [
+       {
+        "name": "values",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "function min_max()",
+      "type": "function"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o3",
+       "o4",
+       "o5"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o2": {
+      "repr": "31",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "28",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "35",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "30",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "min_max",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "min_max()",
+      "names": [
+       {
+        "name": "values",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "func": "min_max",
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "function min_max()",
+      "type": "function"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o3",
+       "o4",
+       "o5"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o2": {
+      "repr": "31",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "28",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "35",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "30",
+      "type": "int"
+     }
+    },
+    "returns": "(28, 35)",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "min_max",
+        "ref": "o0"
+       },
+       {
+        "name": "low",
+        "ref": "o3"
+       },
+       {
+        "name": "high",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "function min_max()",
+      "type": "function"
+     },
+     "o3": {
+      "repr": "28",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "35",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "min_max",
+        "ref": "o0"
+       },
+       {
+        "name": "low",
+        "ref": "o3"
+       },
+       {
+        "name": "high",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "function min_max()",
+      "type": "function"
+     },
+     "o3": {
+      "repr": "28",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "35",
+      "type": "int"
+     }
+    },
+    "stdout": "28 35\n"
+   }
+  ]
+ },
+ "set": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "visitors",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2"
+      ],
+      "len": 2,
+      "type": "set"
+     },
+     "o1": {
+      "repr": "'asha'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'ravi'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "visitors",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o3",
+       "o2"
+      ],
+      "len": 3,
+      "type": "set"
+     },
+     "o1": {
+      "repr": "'asha'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'ravi'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'meera'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "visitors",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o3",
+       "o2"
+      ],
+      "len": 3,
+      "type": "set"
+     },
+     "o1": {
+      "repr": "'asha'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'ravi'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'meera'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "visitors",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o3",
+       "o2"
+      ],
+      "len": 3,
+      "type": "set"
+     },
+     "o1": {
+      "repr": "'asha'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'ravi'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'meera'",
+      "type": "str"
+     }
+    },
+    "stdout": "3 True\n"
+   }
+  ]
+ },
+ "tuple": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "point",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o1": {
+      "repr": "12.97",
+      "type": "float"
+     },
+     "o2": {
+      "repr": "77.59",
+      "type": "float"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "point",
+        "ref": "o0"
+       },
+       {
+        "name": "lat",
+        "ref": "o1"
+       },
+       {
+        "name": "lon",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o1": {
+      "repr": "12.97",
+      "type": "float"
+     },
+     "o2": {
+      "repr": "77.59",
+      "type": "float"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "point",
+        "ref": "o0"
+       },
+       {
+        "name": "lat",
+        "ref": "o1"
+       },
+       {
+        "name": "lon",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o1": {
+      "repr": "12.97",
+      "type": "float"
+     },
+     "o2": {
+      "repr": "77.59",
+      "type": "float"
+     }
+    },
+    "stdout": "12.97 77.59 2\n"
+   }
+  ]
+ }
+}

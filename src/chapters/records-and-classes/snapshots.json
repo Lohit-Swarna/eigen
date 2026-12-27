@@ -5311,7 +5311,7 @@
       "type": "function"
      }
     },
-    "returns": "<__main__.Dataset object at 0...",
+    "returns": "<__main__.Dataset object>",
     "stdout": ""
    },
    {

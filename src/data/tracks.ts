@@ -17,6 +17,8 @@ export interface TrackLesson {
   summary: string
   minutes: number
   released: string
+  /** optional heading that groups lessons on the track page */
+  part?: string
 }
 
 export interface Track {
@@ -35,13 +37,35 @@ export const tracks: Track[] = [
   {
     id: 'python',
     name: 'Python',
-    tagline: 'The language of data work, scripts and automation.',
+    tagline: 'The language of data work, scripts and automation. A complete course, from installing it to a finished project.',
     run: 'live',
     runNote: 'Real Python 3 runs in the page.',
     status: 'open',
     lessons: [
-      { id: 'text-cleaning', title: 'Cleaning names from a sign-up form', world: 'A college fest’s registration form, full of messy typing', summary: 'Strip, slice, split and f-strings, traced in memory, until three hundred messy names are badge-ready.', minutes: 12, released: '2026-12-27' },
-      { id: 'counting-with-dicts', title: 'Counting votes with dictionaries', world: 'A class election counted from paper slips', summary: 'Tallies, Counter, ranking by value and a tally per classroom, step by step.', minutes: 11, released: '2026-12-27' },
+      { part: 'Part 1 · First steps', id: 'install-and-run', title: 'Installing Python and running your first program', world: 'Thirty lab laptops being set up for a Python course', summary: 'Checking for Python, installing it properly, the >>> prompt, .py files, and a first program traced line by line.', minutes: 12, released: '2026-12-27' },
+      { part: 'Part 1 · First steps', id: 'variables', title: 'Variables: names for values', world: 'A bus conductor keeping count of seats', summary: 'Names, values and types; reassigning, swapping, and when two names share one list.', minutes: 11, released: '2026-12-27' },
+      { part: 'Part 1 · First steps', id: 'numbers', title: 'Numbers and arithmetic', world: 'A canteen totting up bills and trays', summary: 'The seven operators, why 0.1 + 0.2 isn’t 0.3, converting text to numbers, and splitting a bill.', minutes: 12, released: '2026-12-27' },
+      { part: 'Part 1 · First steps', id: 'text-cleaning', title: 'Strings: cleaning names from a sign-up form', world: 'A college fest’s registration form, full of messy typing', summary: 'Strip, slice, split and f-strings, traced in memory, until three hundred messy names are badge-ready.', minutes: 12, released: '2026-12-27' },
+      { part: 'Part 1 · First steps', id: 'input-output', title: 'Input, output and f-strings', world: 'A billing screen that lines up its columns', summary: 'print’s options, formatting numbers in f-strings, and input() returning text.', minutes: 10, released: '2026-12-27' },
+      { part: 'Part 2 · Decisions and repetition', id: 'conditions', title: 'Conditions: if, elif and else', world: 'A results portal turning marks into grades', summary: 'Comparisons, if/elif/else, and/or/not, and why empty values count as false.', minutes: 12, released: '2026-12-27' },
+      { part: 'Part 2 · Decisions and repetition', id: 'loops', title: 'Loops: for and while', world: 'A restaurant adding up the day’s orders', summary: 'for, range, while, break and continue, and enumerate, with every pass traced.', minutes: 13, released: '2026-12-27' },
+      { part: 'Part 3 · Collections', id: 'lists', title: 'Lists', world: 'A music app’s playlist', summary: 'Indexing, changing, slicing and sorting a list, and the classic .sort() mistake.', minutes: 11, released: '2026-12-27' },
+      { part: 'Part 3 · Collections', id: 'tuples-and-sets', title: 'Tuples and sets', world: 'Map locations and a website’s unique visitors', summary: 'Fixed records, returning several values, sets for one-of-each and comparing groups.', minutes: 10, released: '2026-12-27' },
+      { part: 'Part 3 · Collections', id: 'counting-with-dicts', title: 'Dictionaries: counting votes', world: 'A class election counted from paper slips', summary: 'Tallies, Counter, ranking by value and a tally per classroom, step by step.', minutes: 11, released: '2026-12-27' },
+      { part: 'Part 3 · Collections', id: 'comprehensions', title: 'Comprehensions', world: 'A shop adding GST to every price', summary: 'Lists, dicts and sets built in one readable line, with filters and choices.', minutes: 10, released: '2026-12-27' },
+      { part: 'Part 4 · Functions and modules', id: 'functions', title: 'Functions', world: 'A billing app reusing one tax calculation', summary: 'def, return, None, functions calling functions, and returning early.', minutes: 12, released: '2026-12-27' },
+      { part: 'Part 4 · Functions and modules', id: 'arguments-and-scope', title: 'Arguments, scope and lambdas', world: 'A café taking “one regular, please”', summary: 'Defaults, named arguments, *args, **kwargs, local and global names, and lambda.', minutes: 12, released: '2026-12-27' },
+      { part: 'Part 4 · Functions and modules', id: 'modules-and-packages', title: 'Modules, packages and pip', world: 'A weather app pulling in libraries', summary: 'import, from, as, the standard library, pip and virtual environments, and your own modules.', minutes: 12, released: '2026-12-27' },
+      { part: 'Part 5 · Real programs', id: 'files', title: 'Files: text, CSV and JSON', world: 'A notes app that remembers your list', summary: 'Writing, appending and reading files, tables in CSV and settings in JSON.', minutes: 12, released: '2026-12-27' },
+      { part: 'Part 5 · Real programs', id: 'errors', title: 'Errors and exceptions', world: 'A price list scraped with gaps in it', summary: 'Reading errors, try and except, catching the right kind, and raising your own.', minutes: 12, released: '2026-12-27' },
+      { part: 'Part 5 · Real programs', id: 'classes', title: 'Classes and objects', world: 'A wallet app with millions of accounts', summary: 'Classes, objects, __init__, self, methods, and class attributes.', minutes: 12, released: '2026-12-27' },
+      { part: 'Part 5 · Real programs', id: 'inheritance', title: 'Inheritance and special methods', world: 'A transport app with cars, bikes and autos', summary: 'Subclasses, super(), overriding, polymorphism, and __len__ and __repr__.', minutes: 12, released: '2026-12-27' },
+      { part: 'Part 6 · Going further', id: 'iterators-and-generators', title: 'Iterators and generators', world: 'A bank’s token display calling one customer at a time', summary: 'What for really does, yield, lazy pipelines and generator expressions.', minutes: 12, released: '2026-12-27' },
+      { part: 'Part 6 · Going further', id: 'decorators-and-context-managers', title: 'Decorators and context managers', world: 'A payments team logging every calculation', summary: 'Functions as values, @decorators, with, and writing your own context manager.', minutes: 13, released: '2026-12-27' },
+      { part: 'Part 6 · Going further', id: 'dates-and-times', title: 'Dates and times', world: 'A study planner counting down to exams', summary: 'date, datetime and timedelta; formatting and parsing; and why time zones matter.', minutes: 11, released: '2026-12-27' },
+      { part: 'Part 6 · Going further', id: 'testing', title: 'Testing your code', world: 'A shop’s discount code that can’t afford mistakes', summary: 'assert, testing the edges, regression tests, and pytest.', minutes: 11, released: '2026-12-27' },
+      { part: 'Part 6 · Going further', id: 'type-hints-and-dataclasses', title: 'Type hints and dataclasses', world: 'A food app passing orders around its code', summary: 'Hints for people and tools, @dataclass, comparing by value and frozen records.', minutes: 11, released: '2026-12-27' },
+      { part: 'Project', id: 'final-project', title: 'Final project: an expense tracker', world: 'A student’s allowance that runs out by the 20th', summary: 'Everything together: dataclasses, a tracker class, errors, summaries and saving to CSV.', minutes: 20, released: '2026-12-27' },
     ],
   },
   {

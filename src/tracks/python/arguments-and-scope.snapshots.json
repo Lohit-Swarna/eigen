@@ -1,0 +1,3117 @@
+{
+ "defaults": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "order",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "function order()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "order",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "order()",
+      "names": [
+       {
+        "name": "item",
+        "ref": "o1"
+       },
+       {
+        "name": "qty",
+        "ref": "o2"
+       },
+       {
+        "name": "size",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "function order()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "'coffee'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "1",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "'regular'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "order",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "order()",
+      "names": [
+       {
+        "name": "item",
+        "ref": "o1"
+       },
+       {
+        "name": "qty",
+        "ref": "o2"
+       },
+       {
+        "name": "size",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "func": "order",
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "function order()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "'coffee'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "1",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "'regular'",
+      "type": "str"
+     }
+    },
+    "returns": "'1 x regular coffee'",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "order",
+        "ref": "o0"
+       },
+       {
+        "name": "a",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "function order()",
+      "type": "function"
+     },
+     "o4": {
+      "repr": "'1 x regular coffee'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "order",
+        "ref": "o0"
+       },
+       {
+        "name": "a",
+        "ref": "o4"
+       }
+      ]
+     },
+     {
+      "name": "order()",
+      "names": [
+       {
+        "name": "item",
+        "ref": "o5"
+       },
+       {
+        "name": "qty",
+        "ref": "o6"
+       },
+       {
+        "name": "size",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "function order()",
+      "type": "function"
+     },
+     "o3": {
+      "repr": "'regular'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'1 x regular coffee'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "'tea'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "2",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "order",
+        "ref": "o0"
+       },
+       {
+        "name": "a",
+        "ref": "o4"
+       }
+      ]
+     },
+     {
+      "name": "order()",
+      "names": [
+       {
+        "name": "item",
+        "ref": "o5"
+       },
+       {
+        "name": "qty",
+        "ref": "o6"
+       },
+       {
+        "name": "size",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "func": "order",
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "function order()",
+      "type": "function"
+     },
+     "o3": {
+      "repr": "'regular'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'1 x regular coffee'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "'tea'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "2",
+      "type": "int"
+     }
+    },
+    "returns": "'2 x regular tea'",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "order",
+        "ref": "o0"
+       },
+       {
+        "name": "a",
+        "ref": "o4"
+       },
+       {
+        "name": "b",
+        "ref": "o7"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "function order()",
+      "type": "function"
+     },
+     "o4": {
+      "repr": "'1 x regular coffee'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "'2 x regular tea'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "order",
+        "ref": "o0"
+       },
+       {
+        "name": "a",
+        "ref": "o4"
+       },
+       {
+        "name": "b",
+        "ref": "o7"
+       }
+      ]
+     },
+     {
+      "name": "order()",
+      "names": [
+       {
+        "name": "item",
+        "ref": "o8"
+       },
+       {
+        "name": "qty",
+        "ref": "o2"
+       },
+       {
+        "name": "size",
+        "ref": "o9"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "function order()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "1",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "'1 x regular coffee'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "'2 x regular tea'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'juice'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "'large'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "order",
+        "ref": "o0"
+       },
+       {
+        "name": "a",
+        "ref": "o4"
+       },
+       {
+        "name": "b",
+        "ref": "o7"
+       }
+      ]
+     },
+     {
+      "name": "order()",
+      "names": [
+       {
+        "name": "item",
+        "ref": "o8"
+       },
+       {
+        "name": "qty",
+        "ref": "o2"
+       },
+       {
+        "name": "size",
+        "ref": "o9"
+       }
+      ]
+     }
+    ],
+    "func": "order",
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "function order()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "1",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "'1 x regular coffee'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "'2 x regular tea'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'juice'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "'large'",
+      "type": "str"
+     }
+    },
+    "returns": "'1 x large juice'",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "order",
+        "ref": "o0"
+       },
+       {
+        "name": "a",
+        "ref": "o4"
+       },
+       {
+        "name": "b",
+        "ref": "o7"
+       },
+       {
+        "name": "c",
+        "ref": "o10"
+       }
+      ]
+     }
+    ],
+    "line": 7,
+    "objects": {
+     "o0": {
+      "repr": "function order()",
+      "type": "function"
+     },
+     "o10": {
+      "repr": "'1 x large juice'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'1 x regular coffee'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "'2 x regular tea'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "order",
+        "ref": "o0"
+       },
+       {
+        "name": "a",
+        "ref": "o4"
+       },
+       {
+        "name": "b",
+        "ref": "o7"
+       },
+       {
+        "name": "c",
+        "ref": "o10"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "function order()",
+      "type": "function"
+     },
+     "o10": {
+      "repr": "'1 x large juice'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'1 x regular coffee'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "'2 x regular tea'",
+      "type": "str"
+     }
+    },
+    "stdout": "1 x regular coffee | 2 x regular tea | 1 x large juice\n"
+   }
+  ]
+ },
+ "kwargs": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "profile",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "function profile()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "profile",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "profile()",
+      "names": [
+       {
+        "name": "name",
+        "ref": "o1"
+       },
+       {
+        "name": "details",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "function profile()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o2": {
+      "len": 2,
+      "pairs": [
+       [
+        "o3",
+        "o4"
+       ],
+       [
+        "o5",
+        "o6"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o3": {
+      "repr": "'city'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'Pune'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "'age'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "21",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "profile",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "profile()",
+      "names": [
+       {
+        "name": "name",
+        "ref": "o1"
+       },
+       {
+        "name": "details",
+        "ref": "o2"
+       },
+       {
+        "name": "k",
+        "ref": "o3"
+       },
+       {
+        "name": "v",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "function profile()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o2": {
+      "len": 2,
+      "pairs": [
+       [
+        "o3",
+        "o4"
+       ],
+       [
+        "o5",
+        "o6"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o3": {
+      "repr": "'city'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'Pune'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "'age'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "21",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "profile",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "profile()",
+      "names": [
+       {
+        "name": "name",
+        "ref": "o1"
+       },
+       {
+        "name": "details",
+        "ref": "o2"
+       },
+       {
+        "name": "k",
+        "ref": "o5"
+       },
+       {
+        "name": "v",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "function profile()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o2": {
+      "len": 2,
+      "pairs": [
+       [
+        "o3",
+        "o4"
+       ],
+       [
+        "o5",
+        "o6"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o3": {
+      "repr": "'city'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'Pune'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "'age'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "21",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "profile",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "profile()",
+      "names": [
+       {
+        "name": "name",
+        "ref": "o1"
+       },
+       {
+        "name": "details",
+        "ref": "o2"
+       },
+       {
+        "name": "parts",
+        "ref": "o7"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "function profile()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o2": {
+      "len": 2,
+      "pairs": [
+       [
+        "o3",
+        "o4"
+       ],
+       [
+        "o5",
+        "o6"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o3": {
+      "repr": "'city'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'Pune'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "'age'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "21",
+      "type": "int"
+     },
+     "o7": {
+      "items": [
+       "o8",
+       "o9"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o8": {
+      "repr": "'city=Pune'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "'age=21'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "profile",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "profile()",
+      "names": [
+       {
+        "name": "name",
+        "ref": "o1"
+       },
+       {
+        "name": "details",
+        "ref": "o2"
+       },
+       {
+        "name": "parts",
+        "ref": "o7"
+       }
+      ]
+     }
+    ],
+    "func": "profile",
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "function profile()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o2": {
+      "len": 2,
+      "pairs": [
+       [
+        "o3",
+        "o4"
+       ],
+       [
+        "o5",
+        "o6"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o3": {
+      "repr": "'city'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'Pune'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "'age'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "21",
+      "type": "int"
+     },
+     "o7": {
+      "items": [
+       "o8",
+       "o9"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o8": {
+      "repr": "'city=Pune'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "'age=21'",
+      "type": "str"
+     }
+    },
+    "returns": "'Asha: city=Pune, age=21'",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "profile",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "function profile()",
+      "type": "function"
+     }
+    },
+    "stdout": "Asha: city=Pune, age=21\n"
+   }
+  ]
+ },
+ "lab": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 2,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "pizza",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "function pizza()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "pizza",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "pizza()",
+      "names": [
+       {
+        "name": "size",
+        "ref": "o1"
+       },
+       {
+        "name": "cheese",
+        "ref": "o2"
+       },
+       {
+        "name": "toppings",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "function pizza()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "'medium'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "True",
+      "type": "bool"
+     },
+     "o3": {
+      "items": [],
+      "len": 0,
+      "type": "tuple"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "pizza",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "pizza()",
+      "names": [
+       {
+        "name": "size",
+        "ref": "o1"
+       },
+       {
+        "name": "cheese",
+        "ref": "o2"
+       },
+       {
+        "name": "toppings",
+        "ref": "o3"
+       },
+       {
+        "name": "extra",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "function pizza()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "'medium'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "True",
+      "type": "bool"
+     },
+     "o3": {
+      "items": [],
+      "len": 0,
+      "type": "tuple"
+     },
+     "o4": {
+      "repr": "'plain'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "pizza",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "pizza()",
+      "names": [
+       {
+        "name": "size",
+        "ref": "o1"
+       },
+       {
+        "name": "cheese",
+        "ref": "o2"
+       },
+       {
+        "name": "toppings",
+        "ref": "o3"
+       },
+       {
+        "name": "extra",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "func": "pizza",
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "function pizza()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "'medium'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "True",
+      "type": "bool"
+     },
+     "o3": {
+      "items": [],
+      "len": 0,
+      "type": "tuple"
+     },
+     "o4": {
+      "repr": "'plain'",
+      "type": "str"
+     }
+    },
+    "returns": "'medium pizza: plain with che...",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "pizza",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 7,
+    "objects": {
+     "o0": {
+      "repr": "function pizza()",
+      "type": "function"
+     }
+    },
+    "stdout": "medium pizza: plain with cheese\n"
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "pizza",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "pizza()",
+      "names": [
+       {
+        "name": "size",
+        "ref": "o5"
+       },
+       {
+        "name": "cheese",
+        "ref": "o6"
+       },
+       {
+        "name": "toppings",
+        "ref": "o7"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "function pizza()",
+      "type": "function"
+     },
+     "o5": {
+      "repr": "'large'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "False",
+      "type": "bool"
+     },
+     "o7": {
+      "items": [
+       "o8",
+       "o9"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o8": {
+      "repr": "'paneer'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "'onion'",
+      "type": "str"
+     }
+    },
+    "stdout": "medium pizza: plain with cheese\n"
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "pizza",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "pizza()",
+      "names": [
+       {
+        "name": "size",
+        "ref": "o5"
+       },
+       {
+        "name": "cheese",
+        "ref": "o6"
+       },
+       {
+        "name": "toppings",
+        "ref": "o7"
+       },
+       {
+        "name": "extra",
+        "ref": "o10"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "function pizza()",
+      "type": "function"
+     },
+     "o10": {
+      "repr": "'paneer + onion'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "'large'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "False",
+      "type": "bool"
+     },
+     "o7": {
+      "items": [
+       "o8",
+       "o9"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o8": {
+      "repr": "'paneer'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "'onion'",
+      "type": "str"
+     }
+    },
+    "stdout": "medium pizza: plain with cheese\n"
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "pizza",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "pizza()",
+      "names": [
+       {
+        "name": "size",
+        "ref": "o5"
+       },
+       {
+        "name": "cheese",
+        "ref": "o6"
+       },
+       {
+        "name": "toppings",
+        "ref": "o7"
+       },
+       {
+        "name": "extra",
+        "ref": "o10"
+       }
+      ]
+     }
+    ],
+    "func": "pizza",
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "function pizza()",
+      "type": "function"
+     },
+     "o10": {
+      "repr": "'paneer + onion'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "'large'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "False",
+      "type": "bool"
+     },
+     "o7": {
+      "items": [
+       "o8",
+       "o9"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o8": {
+      "repr": "'paneer'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "'onion'",
+      "type": "str"
+     }
+    },
+    "returns": "'large pizza: paneer + onion'",
+    "stdout": "medium pizza: plain with cheese\n"
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "pizza",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "function pizza()",
+      "type": "function"
+     }
+    },
+    "stdout": "medium pizza: plain with cheese\nlarge pizza: paneer + onion\n"
+   }
+  ]
+ },
+ "lambda": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "orders",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o4",
+       "o7"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o3"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o2": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "240",
+      "type": "int"
+     },
+     "o4": {
+      "items": [
+       "o5",
+       "o6"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o5": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "410",
+      "type": "int"
+     },
+     "o7": {
+      "items": [
+       "o8",
+       "o9"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o8": {
+      "repr": "'Meera'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "180",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "orders",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "<lambda>()",
+      "names": [
+       {
+        "name": "o",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o4",
+       "o7"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o3"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o2": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "240",
+      "type": "int"
+     },
+     "o4": {
+      "items": [
+       "o5",
+       "o6"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o5": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "410",
+      "type": "int"
+     },
+     "o7": {
+      "items": [
+       "o8",
+       "o9"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o8": {
+      "repr": "'Meera'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "180",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "orders",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "<lambda>()",
+      "names": [
+       {
+        "name": "o",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "func": "<lambda>",
+    "line": 2,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o4",
+       "o7"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o3"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o2": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "240",
+      "type": "int"
+     },
+     "o4": {
+      "items": [
+       "o5",
+       "o6"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o5": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "410",
+      "type": "int"
+     },
+     "o7": {
+      "items": [
+       "o8",
+       "o9"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o8": {
+      "repr": "'Meera'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "180",
+      "type": "int"
+     }
+    },
+    "returns": "240",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "orders",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "<lambda>()",
+      "names": [
+       {
+        "name": "o",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o4",
+       "o7"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o3"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o2": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "240",
+      "type": "int"
+     },
+     "o4": {
+      "items": [
+       "o5",
+       "o6"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o5": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "410",
+      "type": "int"
+     },
+     "o7": {
+      "items": [
+       "o8",
+       "o9"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o8": {
+      "repr": "'Meera'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "180",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "orders",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "<lambda>()",
+      "names": [
+       {
+        "name": "o",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "func": "<lambda>",
+    "line": 2,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o4",
+       "o7"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o3"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o2": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "240",
+      "type": "int"
+     },
+     "o4": {
+      "items": [
+       "o5",
+       "o6"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o5": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "410",
+      "type": "int"
+     },
+     "o7": {
+      "items": [
+       "o8",
+       "o9"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o8": {
+      "repr": "'Meera'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "180",
+      "type": "int"
+     }
+    },
+    "returns": "410",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "orders",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "<lambda>()",
+      "names": [
+       {
+        "name": "o",
+        "ref": "o7"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o4",
+       "o7"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o3"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o2": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "240",
+      "type": "int"
+     },
+     "o4": {
+      "items": [
+       "o5",
+       "o6"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o5": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "410",
+      "type": "int"
+     },
+     "o7": {
+      "items": [
+       "o8",
+       "o9"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o8": {
+      "repr": "'Meera'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "180",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "orders",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "<lambda>()",
+      "names": [
+       {
+        "name": "o",
+        "ref": "o7"
+       }
+      ]
+     }
+    ],
+    "func": "<lambda>",
+    "line": 2,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o4",
+       "o7"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o3"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o2": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "240",
+      "type": "int"
+     },
+     "o4": {
+      "items": [
+       "o5",
+       "o6"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o5": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "410",
+      "type": "int"
+     },
+     "o7": {
+      "items": [
+       "o8",
+       "o9"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o8": {
+      "repr": "'Meera'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "180",
+      "type": "int"
+     }
+    },
+    "returns": "180",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "orders",
+        "ref": "o0"
+       },
+       {
+        "name": "by_amount",
+        "ref": "o10"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o4",
+       "o7"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o3"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o10": {
+      "items": [
+       "o4",
+       "o1",
+       "o7"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o2": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "240",
+      "type": "int"
+     },
+     "o4": {
+      "items": [
+       "o5",
+       "o6"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o5": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "410",
+      "type": "int"
+     },
+     "o7": {
+      "items": [
+       "o8",
+       "o9"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o8": {
+      "repr": "'Meera'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "180",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "orders",
+        "ref": "o0"
+       },
+       {
+        "name": "by_amount",
+        "ref": "o10"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o4",
+       "o7"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o3"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o10": {
+      "items": [
+       "o4",
+       "o1",
+       "o7"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o2": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "240",
+      "type": "int"
+     },
+     "o4": {
+      "items": [
+       "o5",
+       "o6"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o5": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "410",
+      "type": "int"
+     },
+     "o7": {
+      "items": [
+       "o8",
+       "o9"
+      ],
+      "len": 2,
+      "type": "tuple"
+     },
+     "o8": {
+      "repr": "'Meera'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "180",
+      "type": "int"
+     }
+    },
+    "stdout": "('Ravi', 410)\n"
+   }
+  ]
+ },
+ "scope": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "count",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "0",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "count",
+        "ref": "o0"
+       },
+       {
+        "name": "visit",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 9,
+    "objects": {
+     "o0": {
+      "repr": "0",
+      "type": "int"
+     },
+     "o1": {
+      "repr": "function visit()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "count",
+        "ref": "o0"
+       },
+       {
+        "name": "visit",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "visit()",
+      "names": []
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "0",
+      "type": "int"
+     },
+     "o1": {
+      "repr": "function visit()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "count",
+        "ref": "o2"
+       },
+       {
+        "name": "visit",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "visit()",
+      "names": []
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o1": {
+      "repr": "function visit()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "1",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "count",
+        "ref": "o2"
+       },
+       {
+        "name": "visit",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "visit()",
+      "names": [
+       {
+        "name": "local_note",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 7,
+    "objects": {
+     "o1": {
+      "repr": "function visit()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "1",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "'seen'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "count",
+        "ref": "o2"
+       },
+       {
+        "name": "visit",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "visit()",
+      "names": [
+       {
+        "name": "local_note",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "func": "visit",
+    "line": 7,
+    "objects": {
+     "o1": {
+      "repr": "function visit()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "1",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "'seen'",
+      "type": "str"
+     }
+    },
+    "returns": "'seen'",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "count",
+        "ref": "o2"
+       },
+       {
+        "name": "visit",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 10,
+    "objects": {
+     "o1": {
+      "repr": "function visit()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "1",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "count",
+        "ref": "o2"
+       },
+       {
+        "name": "visit",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "visit()",
+      "names": []
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o1": {
+      "repr": "function visit()",
+      "type": "function"
+     },
+     "o2": {
+      "repr": "1",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "count",
+        "ref": "o4"
+       },
+       {
+        "name": "visit",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "visit()",
+      "names": []
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o1": {
+      "repr": "function visit()",
+      "type": "function"
+     },
+     "o4": {
+      "repr": "2",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "count",
+        "ref": "o4"
+       },
+       {
+        "name": "visit",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "visit()",
+      "names": [
+       {
+        "name": "local_note",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 7,
+    "objects": {
+     "o1": {
+      "repr": "function visit()",
+      "type": "function"
+     },
+     "o3": {
+      "repr": "'seen'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "2",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "count",
+        "ref": "o4"
+       },
+       {
+        "name": "visit",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "visit()",
+      "names": [
+       {
+        "name": "local_note",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "func": "visit",
+    "line": 7,
+    "objects": {
+     "o1": {
+      "repr": "function visit()",
+      "type": "function"
+     },
+     "o3": {
+      "repr": "'seen'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "2",
+      "type": "int"
+     }
+    },
+    "returns": "'seen'",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "count",
+        "ref": "o4"
+       },
+       {
+        "name": "visit",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 11,
+    "objects": {
+     "o1": {
+      "repr": "function visit()",
+      "type": "function"
+     },
+     "o4": {
+      "repr": "2",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "count",
+        "ref": "o4"
+       },
+       {
+        "name": "visit",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o1": {
+      "repr": "function visit()",
+      "type": "function"
+     },
+     "o4": {
+      "repr": "2",
+      "type": "int"
+     }
+    },
+    "stdout": "2\n"
+   }
+  ]
+ },
+ "star": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "total",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "function total()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "total",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "total()",
+      "names": [
+       {
+        "name": "discount",
+        "ref": "o1"
+       },
+       {
+        "name": "prices",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "function total()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "0",
+      "type": "int"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4",
+       "o5"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o3": {
+      "repr": "100",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "250",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "50",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "total",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "total()",
+      "names": [
+       {
+        "name": "discount",
+        "ref": "o1"
+       },
+       {
+        "name": "prices",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "func": "total",
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "function total()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "0",
+      "type": "int"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4",
+       "o5"
+      ],
+      "len": 3,
+      "type": "tuple"
+     },
+     "o3": {
+      "repr": "100",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "250",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "50",
+      "type": "int"
+     }
+    },
+    "returns": "400.0",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "total",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "function total()",
+      "type": "function"
+     }
+    },
+    "stdout": "400.0\n"
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "total",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "total()",
+      "names": [
+       {
+        "name": "discount",
+        "ref": "o6"
+       },
+       {
+        "name": "prices",
+        "ref": "o7"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "function total()",
+      "type": "function"
+     },
+     "o3": {
+      "repr": "100",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "250",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "10",
+      "type": "int"
+     },
+     "o7": {
+      "items": [
+       "o3",
+       "o4"
+      ],
+      "len": 2,
+      "type": "tuple"
+     }
+    },
+    "stdout": "400.0\n"
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "total",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "total()",
+      "names": [
+       {
+        "name": "discount",
+        "ref": "o6"
+       },
+       {
+        "name": "prices",
+        "ref": "o7"
+       }
+      ]
+     }
+    ],
+    "func": "total",
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "function total()",
+      "type": "function"
+     },
+     "o3": {
+      "repr": "100",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "250",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "10",
+      "type": "int"
+     },
+     "o7": {
+      "items": [
+       "o3",
+       "o4"
+      ],
+      "len": 2,
+      "type": "tuple"
+     }
+    },
+    "returns": "315.0",
+    "stdout": "400.0\n"
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "total",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "function total()",
+      "type": "function"
+     }
+    },
+    "stdout": "400.0\n315.0\n"
+   }
+  ]
+ }
+}

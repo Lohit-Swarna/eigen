@@ -1,0 +1,964 @@
+{
+ "bind": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "seats",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "40",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "seats",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "40",
+      "type": "int"
+     }
+    },
+    "stdout": "40\n"
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "seats",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o1": {
+      "repr": "37",
+      "type": "int"
+     }
+    },
+    "stdout": "40\n"
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "seats",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o1": {
+      "repr": "37",
+      "type": "int"
+     }
+    },
+    "stdout": "40\n37\n"
+   }
+  ]
+ },
+ "lab": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 2,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "seats",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "40",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "seats",
+        "ref": "o0"
+       },
+       {
+        "name": "booked",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "40",
+      "type": "int"
+     },
+     "o1": {
+      "repr": "0",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "seats",
+        "ref": "o0"
+       },
+       {
+        "name": "booked",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "40",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "12",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "seats",
+        "ref": "o0"
+       },
+       {
+        "name": "booked",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "40",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "21",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "seats",
+        "ref": "o0"
+       },
+       {
+        "name": "booked",
+        "ref": "o3"
+       },
+       {
+        "name": "left",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 7,
+    "objects": {
+     "o0": {
+      "repr": "40",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "21",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "19",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "seats",
+        "ref": "o0"
+       },
+       {
+        "name": "booked",
+        "ref": "o3"
+       },
+       {
+        "name": "left",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "40",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "21",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "19",
+      "type": "int"
+     }
+    },
+    "stdout": "booked: 21 left: 19\n"
+   }
+  ]
+ },
+ "many": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "city",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "'Pune'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "city",
+        "ref": "o0"
+       },
+       {
+        "name": "temp",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "'Pune'",
+      "type": "str"
+     },
+     "o1": {
+      "repr": "31.5",
+      "type": "float"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "city",
+        "ref": "o0"
+       },
+       {
+        "name": "temp",
+        "ref": "o1"
+       },
+       {
+        "name": "raining",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "'Pune'",
+      "type": "str"
+     },
+     "o1": {
+      "repr": "31.5",
+      "type": "float"
+     },
+     "o2": {
+      "repr": "False",
+      "type": "bool"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "city",
+        "ref": "o3"
+       },
+       {
+        "name": "temp",
+        "ref": "o4"
+       },
+       {
+        "name": "raining",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o2": {
+      "repr": "False",
+      "type": "bool"
+     },
+     "o3": {
+      "repr": "'Shimla'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "12.0",
+      "type": "float"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "city",
+        "ref": "o3"
+       },
+       {
+        "name": "temp",
+        "ref": "o4"
+       },
+       {
+        "name": "raining",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o2": {
+      "repr": "False",
+      "type": "bool"
+     },
+     "o3": {
+      "repr": "'Shimla'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "12.0",
+      "type": "float"
+     }
+    },
+    "stdout": "Shimla 12.0 False\n"
+   }
+  ]
+ },
+ "shared": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "a",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "1",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "2",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "a",
+        "ref": "o0"
+       },
+       {
+        "name": "b",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "1",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "2",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "a",
+        "ref": "o0"
+       },
+       {
+        "name": "b",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "1",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "2",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "3",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "a",
+        "ref": "o0"
+       },
+       {
+        "name": "b",
+        "ref": "o0"
+       },
+       {
+        "name": "c",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "1",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "2",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "3",
+      "type": "int"
+     },
+     "o4": {
+      "items": [
+       "o1",
+       "o2",
+       "o3"
+      ],
+      "len": 3,
+      "type": "list"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "a",
+        "ref": "o0"
+       },
+       {
+        "name": "b",
+        "ref": "o0"
+       },
+       {
+        "name": "c",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "1",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "2",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "3",
+      "type": "int"
+     },
+     "o4": {
+      "items": [
+       "o1",
+       "o2",
+       "o3",
+       "o5"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o5": {
+      "repr": "4",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "a",
+        "ref": "o0"
+       },
+       {
+        "name": "b",
+        "ref": "o0"
+       },
+       {
+        "name": "c",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "1",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "2",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "3",
+      "type": "int"
+     },
+     "o4": {
+      "items": [
+       "o1",
+       "o2",
+       "o3",
+       "o5"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o5": {
+      "repr": "4",
+      "type": "int"
+     }
+    },
+    "stdout": "[1, 2, 3] [1, 2, 3] [1, 2, 3, 4]\n"
+   }
+  ]
+ },
+ "swap": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "left",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "'tea'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "left",
+        "ref": "o0"
+       },
+       {
+        "name": "right",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "'tea'",
+      "type": "str"
+     },
+     "o1": {
+      "repr": "'coffee'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "left",
+        "ref": "o1"
+       },
+       {
+        "name": "right",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "'tea'",
+      "type": "str"
+     },
+     "o1": {
+      "repr": "'coffee'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "left",
+        "ref": "o1"
+       },
+       {
+        "name": "right",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "'tea'",
+      "type": "str"
+     },
+     "o1": {
+      "repr": "'coffee'",
+      "type": "str"
+     }
+    },
+    "stdout": "coffee tea\n"
+   }
+  ]
+ }
+}

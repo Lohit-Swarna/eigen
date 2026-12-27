@@ -1,0 +1,8 @@
+{
+ "defaults": "def order(item, qty=1, size=\"regular\"):\n    return f\"{qty} x {size} {item}\"\n\na = order(\"coffee\")\nb = order(\"tea\", 2)\nc = order(\"juice\", size=\"large\")\nprint(a, \"|\", b, \"|\", c)\n",
+ "star": "def total(*prices, discount=0):\n    return sum(prices) * (100 - discount) / 100\n\nprint(total(100, 250, 50))\nprint(total(100, 250, discount=10))\n",
+ "kwargs": "def profile(name, **details):\n    parts = [f\"{k}={v}\" for k, v in details.items()]\n    return name + \": \" + \", \".join(parts)\n\nprint(profile(\"Asha\", city=\"Pune\", age=21))\n",
+ "scope": "count = 0\n\ndef visit():\n    global count\n    count = count + 1\n    local_note = \"seen\"\n    return local_note\n\nvisit()\nvisit()\nprint(count)\n",
+ "lambda": "orders = [(\"Asha\", 240), (\"Ravi\", 410), (\"Meera\", 180)]\nby_amount = sorted(orders, key=lambda o: o[1], reverse=True)\nprint(by_amount[0])\n",
+ "lab": "# A pizza order with defaults and extras.\ndef pizza(size=\"medium\", *toppings, cheese=True):\n    extra = \" + \".join(toppings) or \"plain\"\n    return f\"{size} pizza: {extra}\" + (\" with cheese\" if cheese else \"\")\n\nprint(pizza())\nprint(pizza(\"large\", \"paneer\", \"onion\", cheese=False))\n"
+}

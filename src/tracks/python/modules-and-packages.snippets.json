@@ -1,0 +1,6 @@
+{
+ "import": "import math\nimport statistics\n\nradius = 7\narea = math.pi * radius ** 2\nmarks = [72, 91, 64, 88]\nprint(round(area, 1), statistics.median(marks))\n",
+ "from": "from random import choice, seed\nfrom datetime import date\n\nseed(3)\nwinner = choice([\"Asha\", \"Ravi\", \"Meera\"])\nexam = date(2027, 3, 15)\nprint(winner, exam.strftime(\"%d %b %Y\"))\n",
+ "alias": "import json as js\n\norder = {\"item\": \"dosa\", \"qty\": 2}\ntext = js.dumps(order)\nback = js.loads(text)\nprint(text, back[\"qty\"])\n",
+ "lab": "# The standard library has a lot. Explore it.\nimport math, statistics, string\n\nprint(math.gcd(84, 36), math.sqrt(2))\nprint(statistics.mean([3, 4, 8]))\nprint(string.ascii_uppercase[:5])\n"
+}
