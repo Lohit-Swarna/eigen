@@ -47,21 +47,23 @@ export function Practice({ id, n, item }: { id: string; n: number; item: Practic
 }
 
 function Choose({ item, onAnswer }: { item: Extract<PracticeItem, { kind: 'choose' }>; onAnswer: (ok: boolean) => void }) {
-  const [picked, setPicked] = useState<number | null>(null)
+  const [tried, setTried] = useState<number[]>([])
+  const picked = tried.includes(item.answer) ? item.answer : tried.length ? tried[tried.length - 1] : null
+  const right = picked === item.answer
   return (
     <>
       {item.code && <CodeBlock code={item.code} lang={item.lang} />}
       <ol className="check-options">
         {item.options.map((o, i) => {
-          const st = picked === null ? '' : i === item.answer ? ' right' : i === picked ? ' wrong' : ' dim'
+          const st = right ? (i === item.answer ? ' right' : ' dim') : tried.includes(i) ? ' wrong' : ''
           return (
             <li key={i}>
               <button
                 type="button"
                 className={'check-option' + st}
-                disabled={picked !== null}
+                disabled={right || tried.includes(i)}
                 onClick={() => {
-                  setPicked(i)
+                  setTried([...tried, i])
                   onAnswer(i === item.answer)
                 }}
               >
@@ -73,31 +75,31 @@ function Choose({ item, onAnswer }: { item: Extract<PracticeItem, { kind: 'choos
         })}
       </ol>
       {picked !== null && (
-        <div className="check-explain">
-          <strong>{picked === item.answer ? 'Right.' : 'Not quite.'}</strong> {item.explain}
-        </div>
+        <div className="check-explain">{right ? <><strong>Right.</strong> {item.explain}</> : <strong>Not quite. Think it through and try another.</strong>}</div>
       )}
     </>
   )
 }
 
 function Lines({ item, onAnswer }: { item: Extract<PracticeItem, { kind: 'lines' }>; onAnswer: (ok: boolean) => void }) {
-  const [picked, setPicked] = useState<number | null>(null)
+  const [tried, setTried] = useState<number[]>([])
+  const right = tried.includes(item.answer)
+  const picked = right ? item.answer : tried.length ? tried[tried.length - 1] : null
   const lines = item.code.replace(/\n$/, '').split('\n')
   return (
     <>
       <div className="code pick-lines">
         <pre>
           {lines.map((l, i) => {
-            const st = picked === null ? '' : i + 1 === item.answer ? ' right' : i + 1 === picked ? ' wrong' : ''
+            const st = right && i + 1 === item.answer ? ' right' : !right && tried.includes(i + 1) ? ' wrong' : ''
             return (
               <button
                 key={i}
                 type="button"
                 className={'pick-line' + st}
-                disabled={picked !== null}
+                disabled={right || tried.includes(i + 1)}
                 onClick={() => {
-                  setPicked(i + 1)
+                  setTried([...tried, i + 1])
                   onAnswer(i + 1 === item.answer)
                 }}
               >
@@ -110,7 +112,7 @@ function Lines({ item, onAnswer }: { item: Extract<PracticeItem, { kind: 'lines'
       </div>
       {picked !== null && (
         <div className="check-explain">
-          <strong>{picked === item.answer ? 'Right.' : `Not quite, it’s line ${item.answer}.`}</strong> {item.explain}
+          {right ? <><strong>Right.</strong> {item.explain}</> : <strong>Not that line. Try another.</strong>}
         </div>
       )}
     </>

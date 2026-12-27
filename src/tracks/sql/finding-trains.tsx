@@ -1,139 +1,149 @@
-import { Aside, Try, type Step } from '../../components/ChapterShell'
-import { TrackShell } from '../../components/TrackShell'
+import type { PracticeItem } from '../../components/Practice'
+import { PictureLesson } from '../../components/picture/PictureLesson'
+import { beats, framesPicture } from '../../components/picture/frames'
+import { C } from '../../components/picture/kit'
+import { paint, table, where } from '../../components/picture/table'
 import { SqlLab } from '../../components/sql/SqlLab'
-import { TRAINS } from './trains'
+import { shown } from './data'
+import { TRAINS, TRAINS_ROWS } from './trains'
 
-const Q = [
-  `SELECT number, name, departs\nFROM trains;`,
-  `SELECT number, name, departs, fare\nFROM trains\nWHERE origin = 'Chennai'\n  AND dest = 'Bengaluru';`,
-  `SELECT number, name, departs, fare\nFROM trains\nWHERE origin = 'Chennai' AND dest = 'Bengaluru'\nORDER BY fare\nLIMIT 2;`,
-  `SELECT number, name, departs\nFROM trains\nWHERE name LIKE '%Rajdhani%'\n  AND departs BETWEEN '16:00' AND '20:00';`,
-  `SELECT name, origin, dest,\n       minutes / 60 AS hours,\n       fare\nFROM trains\nWHERE dest = 'Delhi'\nORDER BY minutes;`,
-  `-- The fastest train from Chennai to anywhere, in hours\nSELECT name, dest, ROUND(minutes / 60.0, 1) AS hours\nFROM trains\nWHERE origin = 'Chennai'\nORDER BY minutes\nLIMIT 3;`,
+const Q = {
+  and: `SELECT name, departs, fare\nFROM trains\nWHERE origin = 'Chennai'\n  AND dest = 'Bengaluru';`,
+  or: `SELECT name, dest, fare\nFROM trains\nWHERE dest = 'Delhi'\n   OR fare < 400;`,
+  compare: `SELECT name, departs, fare\nFROM trains\nWHERE fare <= 1000\n  AND departs >= '20:00';`,
+  lab: `-- Which trains would you take? Change the test and run it.\nSELECT number, name, departs, fare\nFROM trains\nWHERE origin = 'Kolkata';`,
+}
+const rows = shown(TRAINS_ROWS)
+const R = TRAINS_ROWS
+const t = table('t', ['number', 'name', 'from', 'to', 'leaves', 'mins', '₹'], rows, { x: 30, y: 16, h: 27, size: 11, w: [0, 150, 90, 130, 64, 0, 64] })
+const cols = [1, 2, 3, 4, 6]
+const chennai = where(R, (r) => r[2] === 'Chennai')
+const both = where(R, (r) => r[2] === 'Chennai' && r[3] === 'Bengaluru')
+const delhi = where(R, (r) => r[3] === 'Delhi')
+const cheap = where(R, (r) => (r[6] as number) < 400)
+const night = where(R, (r) => (r[6] as number) <= 1000 && String(r[4]) >= '20:00')
+const cap = (text: string, c: string = C.ink3) => ({ cap: { k: 'text' as const, x: 320, y: 392, text, size: 13, c } })
+
+const andPic = framesPicture(
+  beats(
+    { ...t.at({ cols }), ...cap('the whole timetable') },
+    { ...t.view({ cols, fill: paint(chennai, C.ochreSoft) }), ...cap('origin = Chennai: these pass the first test') },
+    { ...t.view({ cols, rows: chennai, fill: paint(both, C.sageSoft) }), ...cap('AND dest = Bengaluru: both tests must pass') },
+    { ...t.view({ cols: [1, 4, 6], rows: both, fill: paint(both, C.sageSoft) }), ...cap('four trains, three columns', C.sage) },
+  ),
+  'A timetable filtered to trains from Chennai to Bengaluru',
+)
+
+const orPic = framesPicture(
+  beats(
+    { ...t.at({ cols }), ...cap('the whole timetable') },
+    { ...t.view({ cols, fill: paint(delhi, C.blueSoft) }), ...cap('dest = Delhi') },
+    { ...t.view({ cols, fill: { ...paint(delhi, C.blueSoft), ...paint(cheap, C.ochreSoft) } }), ...cap('OR fare < 400: either test is enough') },
+    { ...t.view({ cols: [1, 3, 6], rows: [...new Set([...delhi, ...cheap])].sort((a, b) => a - b), fill: { ...paint(delhi, C.blueSoft), ...paint(cheap, C.ochreSoft) } }), ...cap('five trains pass one test or the other') },
+  ),
+  'Trains that go to Delhi or cost under 400 rupees',
+)
+
+const cmpPic = framesPicture(
+  beats(
+    { ...t.at({ cols }), ...cap('the whole timetable') },
+    { ...t.view({ cols, fill: paint(where(R, (r) => (r[6] as number) <= 1000), C.ochreSoft) }), ...cap('fare <= 1000') },
+    { ...t.view({ cols: [1, 4, 6], rows: night, fill: paint(night, C.sageSoft) }), ...cap('and leaving at 20:00 or later', C.sage) },
+  ),
+  'Cheap trains leaving late in the evening',
+)
+
+const practice: PracticeItem[] = [
+  {
+    kind: 'sql',
+    prompt: 'List the number and name of every train that departs from Kolkata.',
+    setup: TRAINS,
+    starter: `SELECT number, name\nFROM trains\nWHERE ...;`,
+    expected: `SELECT number, name FROM trains WHERE origin = 'Kolkata';`,
+    hint: <>Text values go in single quotes: <code>origin = 'Kolkata'</code>.</>,
+  },
+  {
+    kind: 'sql',
+    prompt: 'List the number and departure time of every train to Bengaluru that costs under ₹500.',
+    setup: TRAINS,
+    starter: `SELECT number, departs\nFROM trains\n`,
+    expected: `SELECT number, departs FROM trains WHERE dest = 'Bengaluru' AND fare < 500;`,
+  },
+  {
+    kind: 'sql',
+    prompt: 'List the name of every train that goes to Delhi or to Mumbai.',
+    setup: TRAINS,
+    starter: `SELECT name\nFROM trains\n`,
+    expected: `SELECT name FROM trains WHERE dest = 'Delhi' OR dest = 'Mumbai';`,
+  },
+  {
+    kind: 'choose',
+    prompt: 'How many rows can WHERE a AND b return, compared with WHERE a alone?',
+    options: ['More', 'The same or fewer', 'Always the same'],
+    answer: 1,
+    explain: 'AND adds a second test, so a row must pass both. It can only keep the same rows or drop some.',
+  },
 ]
 
+export const checks = { setup: TRAINS, queries: Object.values(Q).map((sql) => ({ sql })), practice }
+
 export default function FindingTrains() {
-  const steps: Step[] = [
-    {
-      title: 'A timetable is a table',
-      caption: 'Every train, three columns',
-      body: (
-        <>
-          <p>
-            A railway enquiry counter answers the same questions all day. Which trains go from Chennai to Bengaluru? Which is cheapest? Which leaves in the evening? Behind the counter, the timetable lives in a database table, one row per train.
-          </p>
-          <p>
-            <code>SELECT</code> names the columns you want; <code>FROM</code> names the table. The figure is a real SQLite database in this page: edit the query and press Run.
-          </p>
-        </>
-      ),
-    },
-    {
-      title: 'Asking for some rows',
-      caption: 'WHERE keeps the matching trains',
-      body: (
-        <>
-          <p>
-            <code>WHERE</code> keeps only rows that pass a test. Combine tests with <code>AND</code> (both must hold) and <code>OR</code> (either may). Text goes in single quotes.
-          </p>
-          <Try>Change Bengaluru to Mysuru and run it again.</Try>
-        </>
-      ),
-    },
-    {
-      title: 'Sorting and taking the top',
-      caption: 'The two cheapest',
-      body: (
-        <>
-          <p>
-            <code>ORDER BY fare</code> sorts from cheapest up; add <code>DESC</code> for the other way. <code>LIMIT 2</code> keeps the first two rows of the sorted result.
-          </p>
-          <Aside>Without ORDER BY, a database may return rows in any order it likes. If order matters, always say so.</Aside>
-        </>
-      ),
-    },
-    {
-      title: 'Patterns and ranges',
-      caption: 'Rajdhanis leaving between 4 and 8 pm',
-      body: (
-        <>
-          <p>
-            <code>LIKE '%Rajdhani%'</code> matches any name containing “Rajdhani”: <code>%</code> stands for any run of characters. <code>BETWEEN</code> tests a range, ends included.
-          </p>
-          <p>Times stored as text like '16:50' still compare correctly, because they have the same shape and sort in clock order.</p>
-        </>
-      ),
-    },
-    {
-      title: 'Calculated columns',
-      caption: 'Minutes turned into hours',
-      body: (
-        <>
-          <p>
-            A column in <code>SELECT</code> can be a calculation, and <code>AS hours</code> names the result. These Delhi journeys happen to be whole hours. A 370-minute trip would show 6, not 6.17, because dividing two whole numbers drops the fraction in SQLite.
-          </p>
-          <p>
-            Write <code>60.0</code> to get decimals, as the next scene does.
-          </p>
-        </>
-      ),
-    },
-    {
-      title: 'Your turn',
-      caption: 'Ask the timetable anything',
-      body: <p>The lab asks for the three quickest trains out of Chennai. Try your own question: every train under ₹500, or every overnight train leaving after 22:00.</p>,
-    },
-  ]
-  const stage = (active: number) => <SqlLab key={active} setup={TRAINS} initial={Q[active]} autorun={active < 5} />
+  const run = (q: string) => <SqlLab setup={TRAINS} initial={q} autorun />
   return (
-    <TrackShell
+    <PictureLesson
       track="sql"
       lesson="finding-trains"
-      steps={steps}
-      stage={stage}
-      hint="Edit a query and run it"
-      takeaways={[
-        'SELECT picks columns, FROM picks the table.',
-        'WHERE keeps the rows that pass a test; combine tests with AND and OR.',
-        'ORDER BY sorts (DESC for largest first); LIMIT keeps the first rows.',
-        'LIKE matches patterns with %; BETWEEN tests a range, ends included.',
-        'Columns can be calculations, named with AS; divide by 60.0 to keep decimals.',
-      ]}
-      practice={[
+      scenes={[
         {
-          kind: 'sql',
-          prompt: 'List the number and name of every train that departs from Kolkata.',
-          setup: TRAINS,
-          starter: `SELECT number, name\nFROM trains\nWHERE ...;`,
-          expected: `SELECT number, name FROM trains WHERE origin = 'Kolkata';`,
-          hint: <>Text values go in single quotes: <code>origin = 'Kolkata'</code>.</>,
+          title: 'Keep the rows that match',
+          say: 'WHERE keeps only rows that pass a test. AND means both tests must pass.',
+          code: Q.and,
+          beats: [
+            { line: 2, note: 'Twelve trains.' },
+            { line: 3, note: 'First test: leaving from Chennai.' },
+            { line: 4, note: 'Second test: going to Bengaluru.' },
+            { line: 1, note: 'Then show three columns of what’s left.' },
+          ],
+          picture: andPic,
+          inside: run(Q.and),
+          insideLabel: 'Run it',
         },
         {
-          kind: 'sql',
-          prompt: 'Show the name and fare of the three most expensive trains, most expensive first.',
-          setup: TRAINS,
-          starter: `SELECT name, fare\nFROM trains\n`,
-          expected: `SELECT name, fare FROM trains ORDER BY fare DESC LIMIT 3;`,
-          ordered: true,
-          hint: <><code>ORDER BY fare DESC</code>, then <code>LIMIT 3</code>.</>,
+          title: 'Either one will do',
+          say: 'OR keeps a row if it passes either test.',
+          code: Q.or,
+          beats: [
+            { line: 2, note: 'Twelve trains.' },
+            { line: 3, note: 'Trains to Delhi.' },
+            { line: 4, note: 'Or anything under ₹400.' },
+            { line: 1, note: 'Five trains pass.' },
+          ],
+          picture: orPic,
+          inside: run(Q.or),
+          insideLabel: 'Run it',
         },
         {
-          kind: 'sql',
-          prompt: 'List the number and departure time of every train to Bengaluru that costs under ₹500.',
-          setup: TRAINS,
-          starter: `SELECT number, departs\nFROM trains\n`,
-          expected: `SELECT number, departs FROM trains WHERE dest = 'Bengaluru' AND fare < 500;`,
-        },
-        {
-          kind: 'choose',
-          prompt: 'What does this return for a 370-minute journey?',
-          code: `SELECT 370 / 60;`,
-          lang: 'sql',
-          options: ['6', '6.17', '7'],
-          answer: 0,
-          explain: 'Two whole numbers divide to a whole number in SQLite, dropping the fraction. 370 / 60.0 gives 6.1666….',
+          title: 'More, less, later',
+          say: 'Compare with < <= > >= and <>. Times like 20:00 compare in clock order.',
+          code: Q.compare,
+          beats: [
+            { line: 2, note: 'Twelve trains.' },
+            { line: 3, note: 'Up to ₹1000.' },
+            { line: 4, note: 'Leaving at 8 pm or later.' },
+          ],
+          picture: cmpPic,
+          inside: run(Q.compare),
+          insideLabel: 'Run it',
         },
       ]}
+      examples={[
+        { where: 'Flight search filters', code: "WHERE stops = 0 AND price < 6000" },
+        { where: 'Unread emails', code: 'WHERE read = 0' },
+        { where: 'Orders to deliver today', code: "WHERE status <> 'delivered'" },
+      ]}
+      lab={{ prompt: 'Which trains would you take? Change the test and run it.', node: <SqlLab setup={TRAINS} initial={Q.lab} /> }}
+      remember={['WHERE test keeps matching rows.', 'AND: both must pass. OR: either is enough.', 'Text goes in single quotes: dest = \'Delhi\'.']}
+      practice={practice}
     />
   )
 }

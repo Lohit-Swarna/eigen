@@ -3,6 +3,7 @@ import { create } from 'zustand'
 import { persist } from 'zustand/middleware'
 import { accountsEnabled } from './account/client'
 import { useAccount } from './account/store'
+import { useProgress } from './progress'
 
 /** How many lessons a visitor can open before signing in. Change it here. */
 export const FREE_LESSONS: number = 2
@@ -43,4 +44,35 @@ export function useLessonAccess(id: string): Access {
     if (accountsEnabled && ready && !user && free) open(id)
   }, [ready, user, free, id, open])
   return access
+}
+
+/** How many of a lesson's practice problems are solved. */
+export function useSolved(id: string, count: number) {
+  return useProgress((s) => {
+    let n = 0
+    for (let i = 0; i < count; i++) if (s.practice[`${id}:p${i}`]) n++
+    return n
+  })
+}
+
+/**
+ * A lesson is finished only when the reader has reached its end and solved
+ * every practice problem. Until then the next lesson stays locked.
+ */
+export function useFinishWhenSolved(id: string, title: string, count: number, endSeen: boolean, onFinish?: () => void) {
+  const solved = useSolved(id, count)
+  const complete = useProgress((s) => s.complete)
+  const done = useProgress((s) => !!s.lessons[id]?.completed)
+  useEffect(() => {
+    if (!done && endSeen && solved >= count) {
+      complete(id, title)
+      onFinish?.()
+    }
+  }, [done, endSeen, solved, count, id, title, complete, onFinish])
+  return { solved, done }
+}
+
+/** Lessons in a track open one at a time: each needs the one before it finished. */
+export function lessonUnlocked(lessons: Record<string, { completed?: string }>, track: string, ids: string[], i: number) {
+  return i <= 0 || !!lessons[`track/${track}/${ids[i - 1]}`]?.completed
 }

@@ -5,6 +5,7 @@ import { useProgress } from '../lib/progress'
 import { trackComponents } from '../tracks/registry'
 import { Footer } from './Home'
 import { LessonGate } from '../components/LessonGate'
+import { lessonUnlocked } from '../lib/access'
 
 export function TrackIndex() {
   const { track = '' } = useParams()
@@ -40,19 +41,21 @@ export function TrackIndex() {
         <section className="section">
           <ol className="toc track-toc">
             {t.lessons.map((l, i) => {
+              const ids = t.lessons.map((x) => x.id)
               const head = l.part && l.part !== t.lessons[i - 1]?.part ? l.part : null
               const r = rec[recordId(t.id, l.id)]
               const solved = Object.entries(practice).filter(([k, v]) => v && k.startsWith(recordId(t.id, l.id) + ':')).length
+              const open = lessonUnlocked(rec, t.id, ids, i)
               return (
                 <li key={l.id} className={head ? 'with-part' : undefined} data-part={head ?? undefined}>
                   <span className="n">{String(i + 1).padStart(2, '0')}</span>
                   <span className="t">
-                    <Link to={`/track/${t.id}/${l.id}`}>{l.title}</Link>
+                    {open ? <Link to={`/track/${t.id}/${l.id}`}>{l.title}</Link> : <span className="locked-title">{l.title}</span>}
                     <span className="world">{l.world}</span>
                   </span>
                   <span className="leader" aria-hidden="true" />
-                  <span className={'s open' + (r?.completed ? ' read' : r?.seen.length ? ' started' : '')}>
-                    {r?.completed ? 'Read' : r?.seen.length ? 'Started' : 'Open'}
+                  <span className={'s open' + (r?.completed ? ' read' : !open ? ' locked' : r?.seen.length ? ' started' : '')}>
+                    {r?.completed ? 'Finished' : !open ? 'Locked' : r?.seen.length ? 'Started' : 'Open'}
                     {solved > 0 ? ` · ${solved} solved` : ''}
                   </span>
                 </li>
@@ -86,7 +89,33 @@ export function TrackLessonPage() {
   const { track = '', lesson = '' } = useParams()
   const Comp = trackComponents[`${track}/${lesson}`]
   const t = trackById(track)
+  const rec = useProgress((s) => s.lessons)
   if (!Comp || !t?.lessons.some((l) => l.id === lesson)) return <Missing />
+  const ids = t.lessons.map((l) => l.id)
+  const i = ids.indexOf(lesson)
+  if (!lessonUnlocked(rec, track, ids, i)) {
+    // the first lesson not yet finished is where the reader picks up
+    const at = ids.findIndex((_, k) => !lessonUnlocked(rec, track, ids, k + 1))
+    const here = t.lessons[Math.max(0, at)]
+    return (
+      <>
+        <div className="frame doc">
+          <div className="doc-grid">
+            <span className="label">Locked</span>
+            <div className="body account gate">
+              <p className="label gate-next">Lesson {i + 1}: {t.lessons[i].title}</p>
+              <h1>One lesson at a time.</h1>
+              <p>Each lesson opens once you’ve finished the one before it: every scene seen and every practice problem solved. You’re up to {here.title}.</p>
+              <Link className="btn solid" to={`/track/${track}/${here.id}`}>
+                Continue with {here.title}
+              </Link>
+            </div>
+          </div>
+        </div>
+        <Footer />
+      </>
+    )
+  }
   return (
     <>
       <LessonGate id={recordId(track, lesson)} title={t.lessons.find((l) => l.id === lesson)?.title}>

@@ -1,7 +1,8 @@
-import { useEffect, useRef, useState, type ReactNode } from 'react'
+import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react'
 import { Link } from 'react-router-dom'
 import { allGroups } from '../../data/groups'
 import { findTrackLesson, recordId } from '../../data/tracks'
+import { useFinishWhenSolved } from '../../lib/access'
 import { useProgress } from '../../lib/progress'
 import { Practice, type PracticeItem } from '../Practice'
 import { highlightAs, type Lang } from '../python/highlight'
@@ -147,11 +148,14 @@ export function PictureLesson({ track, lesson, scenes, examples, lab, remember, 
   const found = findTrackLesson(track, lesson)
   const id = recordId(track, lesson)
   const seeScene = useProgress((s) => s.seeScene)
-  const complete = useProgress((s) => s.complete)
   const award = useProgress((s) => s.award)
   const record = useProgress((s) => s.lessons[id])
   const endRef = useRef<HTMLElement | null>(null)
   const title = found?.lesson.title ?? ''
+  const [endSeen, setEndSeen] = useState(false)
+  const count = practice?.length ?? 0
+  const finish = useCallback(() => award(allGroups()), [award])
+  const { solved, done } = useFinishWhenSolved(id, title, count, endSeen, finish)
 
   useEffect(() => {
     document.title = `${title} · Eigen`
@@ -162,14 +166,11 @@ export function PictureLesson({ track, lesson, scenes, examples, lab, remember, 
     const el = endRef.current
     if (!el) return
     const io = new IntersectionObserver((es) => {
-      if (es.some((e) => e.isIntersecting)) {
-        complete(id, title)
-        award(allGroups())
-      }
+      if (es.some((e) => e.isIntersecting)) setEndSeen(true)
     })
     io.observe(el)
     return () => io.disconnect()
-  }, [id, title, complete, award])
+  }, [])
 
   if (!found) return null
   const { track: t, lesson: l, index } = found
@@ -257,10 +258,19 @@ export function PictureLesson({ track, lesson, scenes, examples, lab, remember, 
         ) : (
           <span />
         )}
-        <Link to={next ? `/track/${t.id}/${next.id}` : `/track/${t.id}`}>
-          <span className="label">{next ? 'Next' : 'Back to'}</span>
-          <span className="t">{next ? next.title : `The ${t.name} track`}</span>
-        </Link>
+        {next && !done ? (
+          <div className="pager-locked" aria-live="polite">
+            <span className="label">Next lesson locked</span>
+            <span className="t">
+              {count > 0 ? `Solve every practice problem to open ${next.title}. ${solved} of ${count} solved.` : `Reach the end to open ${next.title}.`}
+            </span>
+          </div>
+        ) : (
+          <Link to={next ? `/track/${t.id}/${next.id}` : `/track/${t.id}`}>
+            <span className="label">{next ? 'Next' : 'Back to'}</span>
+            <span className="t">{next ? next.title : `The ${t.name} track`}</span>
+          </Link>
+        )}
       </nav>
     </article>
   )

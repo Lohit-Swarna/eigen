@@ -537,3 +537,11 @@ input[type='range']:hover::-webkit-slider-thumb { background: var(--vermilion); 
   .pic-stage { position: static; }
   .pic-examples { grid-template-columns: 1fr; }
 }
+
+/* One lesson at a time: locked next lesson and locked rows */
+.pager-locked { padding: 22px 0 22px 20px; border-left: 1px solid var(--rule); text-align: right; }
+.pager-locked .t { font-size: 16px; display: block; margin-top: 6px; color: var(--ink-2); }
+.pager-locked .label { color: var(--vermilion); }
+.toc .locked-title { color: var(--ink-3); }
+.toc .s.locked { color: var(--ink-3); }
+.toc .s.locked::before { content: ''; display: inline-block; width: 6px; height: 8px; border: 1px solid var(--ink-3); border-top-width: 3px; margin-right: 6px; transform: translateY(-1px); }

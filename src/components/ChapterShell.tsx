@@ -1,8 +1,9 @@
-import { Fragment, useEffect, useRef, useState, type ReactNode } from 'react'
+import { Fragment, useCallback, useEffect, useRef, useState, type ReactNode } from 'react'
 import { Link } from 'react-router-dom'
 import { book, partOf, readingOrder, topicByLesson, topicIndex } from '../data/curriculum'
 import { allGroups } from '../data/groups'
 import { Practice, type PracticeItem } from './Practice'
+import { useFinishWhenSolved } from '../lib/access'
 import { useProgress } from '../lib/progress'
 import { Check } from './Check'
 
@@ -106,7 +107,6 @@ export function LessonShell(props: ShellProps & { head: LessonHead }) {
   const refs = useRef<(HTMLElement | null)[]>([])
   const endRef = useRef<HTMLElement | null>(null)
   const seeScene = useProgress((s) => s.seeScene)
-  const complete = useProgress((s) => s.complete)
   const award = useProgress((s) => s.award)
   const record = useProgress((s) => s.lessons[props.id])
 
@@ -115,19 +115,20 @@ export function LessonShell(props: ShellProps & { head: LessonHead }) {
     seeScene(props.id, active, props.steps.length)
   }, [props.id, active, props.steps.length, seeScene])
 
-  // Reaching the summary finishes the lesson.
+  // Reaching the end, with every practice problem solved, finishes the lesson.
+  const [endSeen, setEndSeen] = useState(false)
+  const count = props.practice?.length ?? 0
+  const finish = useCallback(() => award(head.groups()), [award, head.groups])
+  const { solved, done } = useFinishWhenSolved(props.id, head.title, count, endSeen, finish)
   useEffect(() => {
     const el = endRef.current
     if (!el) return
     const io = new IntersectionObserver((entries) => {
-      if (entries.some((e) => e.isIntersecting)) {
-        complete(props.id, head.title)
-        award(head.groups())
-      }
+      if (entries.some((e) => e.isIntersecting)) setEndSeen(true)
     })
     io.observe(el)
     return () => io.disconnect()
-  }, [props.id, head.title, head.groups, complete, award])
+  }, [])
 
   useEffect(() => {
     const io = new IntersectionObserver(
@@ -289,10 +290,17 @@ export function LessonShell(props: ShellProps & { head: LessonHead }) {
         ) : (
           <span />
         )}
-        <Link to={head.next.to}>
-          <span className="label">{head.next.label ?? 'Next'}</span>
-          <span className="t">{head.next.title}</span>
-        </Link>
+        {head.next.to.startsWith('/track/') && !head.next.label && !done ? (
+          <div className="pager-locked" aria-live="polite">
+            <span className="label">Next lesson locked</span>
+            <span className="t">{count > 0 ? `Solve every practice problem to open ${head.next.title}. ${solved} of ${count} solved.` : `Reach the end to open ${head.next.title}.`}</span>
+          </div>
+        ) : (
+          <Link to={head.next.to}>
+            <span className="label">{head.next.label ?? 'Next'}</span>
+            <span className="t">{head.next.title}</span>
+          </Link>
+        )}
       </nav>
     </article>
   )
