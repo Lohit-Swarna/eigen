@@ -171,8 +171,20 @@ export const topics: Topic[] = [
   }),
 
   // ── Book III · Python Machine Learning ─────────────────────────────────
-  t('b3-what-is-ml', 3, 'Machine learning: concepts and applications', 'next'),
-  t('b3-ml-dl-ai', 3, 'Machine learning, deep learning and AI compared'),
+  t('b3-what-is-ml', 3, 'Machine learning: concepts and applications', 'live', {
+    id: 'what-is-machine-learning',
+    title: 'Learning from examples',
+    summary: "Hand-written rules against learned ones: neighbours vote on a new fruit, and k-means finds groups with no labels.",
+    minutes: 13,
+    released: '2026-12-27',
+  }),
+  t('b3-ml-dl-ai', 3, 'Machine learning, deep learning and AI compared', 'live', {
+    id: 'ai-ml-dl',
+    title: 'AI, machine learning and deep learning',
+    summary: "Three nested rings, what sets each apart, and where everyday examples belong.",
+    minutes: 9,
+    released: '2026-12-27',
+  }),
   t('b3-training', 3, 'Training models', 'live', {
     id: 'gradient-descent',
     title: 'How a model learns: descending the loss',
@@ -187,8 +199,20 @@ export const topics: Topic[] = [
     minutes: 14,
     released: '2026-12-27',
   }),
-  t('b3-lists-modules', 3, 'Lists and modules'),
-  t('b3-libraries', 3, 'Twelve essential machine learning libraries'),
+  t('b3-lists-modules', 3, 'Lists and modules', 'live', {
+    id: 'lists-and-modules',
+    title: 'Lists and modules',
+    summary: "List methods, comprehensions, nested lists, and the modules that bring in maths and randomness.",
+    minutes: 11,
+    released: '2026-12-27',
+  }),
+  t('b3-libraries', 3, 'Twelve essential machine learning libraries', 'live', {
+    id: 'ml-libraries',
+    title: 'The machine learning library map',
+    summary: "Widely used libraries grouped by the job they do, with the shape of each one’s code.",
+    minutes: 9,
+    released: '2026-12-27',
+  }),
   t('b3-ann', 3, 'Artificial neural networks', 'live', {
     id: 'neural-network',
     title: 'Inside an artificial neural network',
@@ -198,7 +222,7 @@ export const topics: Topic[] = [
   }),
 
   // ── Book IV · Python Data Science ──────────────────────────────────────
-  t('b4-business', 4, 'Data science in business'),
+  t('b4-business', 4, 'Data science in business', 'next'),
   t('b4-why-python', 4, 'Why Python for data science'),
   t('b4-structures-oop', 4, 'Data structures and object-oriented programming'),
   t('b4-algorithms', 4, 'Seven key algorithms and models'),

@@ -22,8 +22,8 @@ function changedNames(trace: Trace, i: number): Set<string> {
   return out
 }
 
-function describeStep(s: TraceStep) {
-  if (s.event === 'end') return s.error ? 'Stopped with an error' : 'Finished'
+function describeStep(s: TraceStep, truncated?: number) {
+  if (s.event === 'end') return s.error ? 'Stopped with an error' : truncated ? `Finished (the figure shows the first ${truncated} steps, then the end)` : 'Finished'
   if (s.event === 'return') return `${s.func}() returns ${s.returns}`
   return `Next: line ${s.line}`
 }
@@ -92,7 +92,7 @@ export function TracePlayer({ code, trace, autoplay = true }: { code: string; tr
         )}
         <div className="code-bar">
           <span>
-            {describeStep(step)} · step {i + 1} of {last + 1}
+            {describeStep(step, trace.truncated)} · step {i + 1} of {last + 1}
           </span>
           <span style={{ display: 'flex', gap: 6 }}>
             <button className="btn small" onClick={() => (setPlaying(false), setI((v) => Math.max(0, v - 1)))} aria-label="Previous step">

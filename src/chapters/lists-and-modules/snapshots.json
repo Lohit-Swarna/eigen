@@ -1,0 +1,5015 @@
+{
+ "comp": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "prices",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "120",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "45",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "80",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "p",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o1": {
+      "repr": "120",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "p",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o2": {
+      "repr": "45",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "p",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o3": {
+      "repr": "80",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "prices",
+        "ref": "o0"
+       },
+       {
+        "name": "with_tax",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "120",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "45",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "80",
+      "type": "int"
+     },
+     "o4": {
+      "items": [
+       "o5",
+       "o6",
+       "o7"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o5": {
+      "repr": "141.6",
+      "type": "float"
+     },
+     "o6": {
+      "repr": "53.1",
+      "type": "float"
+     },
+     "o7": {
+      "repr": "94.4",
+      "type": "float"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "p",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o1": {
+      "repr": "120",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "p",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o2": {
+      "repr": "45",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "p",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o3": {
+      "repr": "80",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "prices",
+        "ref": "o0"
+       },
+       {
+        "name": "with_tax",
+        "ref": "o4"
+       },
+       {
+        "name": "big",
+        "ref": "o8"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "120",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "45",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "80",
+      "type": "int"
+     },
+     "o4": {
+      "items": [
+       "o5",
+       "o6",
+       "o7"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o5": {
+      "repr": "141.6",
+      "type": "float"
+     },
+     "o6": {
+      "repr": "53.1",
+      "type": "float"
+     },
+     "o7": {
+      "repr": "94.4",
+      "type": "float"
+     },
+     "o8": {
+      "items": [
+       "o1",
+       "o3"
+      ],
+      "len": 2,
+      "type": "list"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "prices",
+        "ref": "o0"
+       },
+       {
+        "name": "with_tax",
+        "ref": "o4"
+       },
+       {
+        "name": "big",
+        "ref": "o8"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "120",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "45",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "80",
+      "type": "int"
+     },
+     "o4": {
+      "items": [
+       "o5",
+       "o6",
+       "o7"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o5": {
+      "repr": "141.6",
+      "type": "float"
+     },
+     "o6": {
+      "repr": "53.1",
+      "type": "float"
+     },
+     "o7": {
+      "repr": "94.4",
+      "type": "float"
+     },
+     "o8": {
+      "items": [
+       "o1",
+       "o3"
+      ],
+      "len": 2,
+      "type": "list"
+     }
+    },
+    "stdout": "[141.6, 53.1, 94.4] [120, 80]\n"
+   }
+  ]
+ },
+ "grid": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "grid",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o5"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o3",
+       "o4"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o2": {
+      "repr": "1",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "2",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "3",
+      "type": "int"
+     },
+     "o5": {
+      "items": [
+       "o6",
+       "o7",
+       "o8"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o6": {
+      "repr": "4",
+      "type": "int"
+     },
+     "o7": {
+      "repr": "5",
+      "type": "int"
+     },
+     "o8": {
+      "repr": "6",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "grid",
+        "ref": "o0"
+       },
+       {
+        "name": "row",
+        "ref": "o5"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o5"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o3",
+       "o4"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o2": {
+      "repr": "1",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "2",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "3",
+      "type": "int"
+     },
+     "o5": {
+      "items": [
+       "o6",
+       "o7",
+       "o8"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o6": {
+      "repr": "4",
+      "type": "int"
+     },
+     "o7": {
+      "repr": "5",
+      "type": "int"
+     },
+     "o8": {
+      "repr": "6",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "grid",
+        "ref": "o0"
+       },
+       {
+        "name": "row",
+        "ref": "o5"
+       },
+       {
+        "name": "cell",
+        "ref": "o8"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o5"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o3",
+       "o4"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o2": {
+      "repr": "1",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "2",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "3",
+      "type": "int"
+     },
+     "o5": {
+      "items": [
+       "o6",
+       "o7",
+       "o8"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o6": {
+      "repr": "4",
+      "type": "int"
+     },
+     "o7": {
+      "repr": "5",
+      "type": "int"
+     },
+     "o8": {
+      "repr": "6",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "grid",
+        "ref": "o0"
+       },
+       {
+        "name": "row",
+        "ref": "o5"
+       },
+       {
+        "name": "cell",
+        "ref": "o8"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o5"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o3",
+       "o4"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o2": {
+      "repr": "1",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "2",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "3",
+      "type": "int"
+     },
+     "o5": {
+      "items": [
+       "o6",
+       "o7",
+       "o8"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o6": {
+      "repr": "4",
+      "type": "int"
+     },
+     "o7": {
+      "repr": "5",
+      "type": "int"
+     },
+     "o8": {
+      "repr": "6",
+      "type": "int"
+     }
+    },
+    "stdout": "[4, 5, 6] 6\n"
+   }
+  ]
+ },
+ "import": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "math",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "module math",
+      "type": "module"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "math",
+        "ref": "o0"
+       },
+       {
+        "name": "radius",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "module math",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "3",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "math",
+        "ref": "o0"
+       },
+       {
+        "name": "radius",
+        "ref": "o1"
+       },
+       {
+        "name": "area",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "module math",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "3",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "28.274333882308138",
+      "type": "float"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "math",
+        "ref": "o0"
+       },
+       {
+        "name": "radius",
+        "ref": "o1"
+       },
+       {
+        "name": "area",
+        "ref": "o2"
+       },
+       {
+        "name": "side",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "module math",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "3",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "28.274333882308138",
+      "type": "float"
+     },
+     "o3": {
+      "repr": "4.0",
+      "type": "float"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "math",
+        "ref": "o0"
+       },
+       {
+        "name": "radius",
+        "ref": "o1"
+       },
+       {
+        "name": "area",
+        "ref": "o2"
+       },
+       {
+        "name": "side",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "module math",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "3",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "28.274333882308138",
+      "type": "float"
+     },
+     "o3": {
+      "repr": "4.0",
+      "type": "float"
+     }
+    },
+    "stdout": "28.27 4.0\n"
+   }
+  ]
+ },
+ "lab": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 2,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "random",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "module random",
+      "type": "module"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "random",
+        "ref": "o0"
+       },
+       {
+        "name": "statistics",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "module random",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "module statistics",
+      "type": "module"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "random",
+        "ref": "o0"
+       },
+       {
+        "name": "statistics",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "module random",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "module statistics",
+      "type": "module"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o2": {
+      "repr": "0",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o3": {
+      "repr": "1",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o4": {
+      "repr": "2",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o5"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o5": {
+      "repr": "3",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o6": {
+      "repr": "4",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o7"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o7": {
+      "repr": "5",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o8"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o8": {
+      "repr": "6",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o9"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o9": {
+      "repr": "7",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o10"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o10": {
+      "repr": "8",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o11"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o11": {
+      "repr": "9",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o12"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o12": {
+      "repr": "10",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o13"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o13": {
+      "repr": "11",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o14"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o14": {
+      "repr": "12",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o15"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o15": {
+      "repr": "13",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o16"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o16": {
+      "repr": "14",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o17"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o17": {
+      "repr": "15",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o18"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o18": {
+      "repr": "16",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o19"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o19": {
+      "repr": "17",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o20"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o20": {
+      "repr": "18",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o21"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o21": {
+      "repr": "19",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o22"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o22": {
+      "repr": "20",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o23"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o23": {
+      "repr": "21",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o24"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o24": {
+      "repr": "22",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o25"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o25": {
+      "repr": "23",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o26"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o26": {
+      "repr": "24",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o27"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o27": {
+      "repr": "25",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o28"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o28": {
+      "repr": "26",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o29"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o29": {
+      "repr": "27",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o30"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o30": {
+      "repr": "28",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o31"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o31": {
+      "repr": "29",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o32"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o32": {
+      "repr": "30",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o33"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o33": {
+      "repr": "31",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o34"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o34": {
+      "repr": "32",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o35"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o35": {
+      "repr": "33",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o36"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o36": {
+      "repr": "34",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o37"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o37": {
+      "repr": "35",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o38"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o38": {
+      "repr": "36",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o39"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o39": {
+      "repr": "37",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o40"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o40": {
+      "repr": "38",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o41"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o41": {
+      "repr": "39",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o42"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o42": {
+      "repr": "40",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o43"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o43": {
+      "repr": "41",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o44"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o44": {
+      "repr": "42",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o45"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o45": {
+      "repr": "43",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o46"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o46": {
+      "repr": "44",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o47"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o47": {
+      "repr": "45",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o48"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o48": {
+      "repr": "46",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o49"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o49": {
+      "repr": "47",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o50"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o50": {
+      "repr": "48",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o51"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o51": {
+      "repr": "49",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o52"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o52": {
+      "repr": "50",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o53"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o53": {
+      "repr": "51",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o54"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o54": {
+      "repr": "52",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o55"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o55": {
+      "repr": "53",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o56"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o56": {
+      "repr": "54",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o57"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o57": {
+      "repr": "55",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o58"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o58": {
+      "repr": "56",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o59"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o59": {
+      "repr": "57",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o60"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o60": {
+      "repr": "58",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o61"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o61": {
+      "repr": "59",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o62"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o62": {
+      "repr": "60",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o63"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o63": {
+      "repr": "61",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o64"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o64": {
+      "repr": "62",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o65"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o65": {
+      "repr": "63",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o66"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o66": {
+      "repr": "64",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o67"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o67": {
+      "repr": "65",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o68"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o68": {
+      "repr": "66",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o69"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o69": {
+      "repr": "67",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o70"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o70": {
+      "repr": "68",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o71"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o71": {
+      "repr": "69",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o72"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o72": {
+      "repr": "70",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o73"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o73": {
+      "repr": "71",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o74"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o74": {
+      "repr": "72",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o75"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o75": {
+      "repr": "73",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o76"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o76": {
+      "repr": "74",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o77"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o77": {
+      "repr": "75",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o78"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o78": {
+      "repr": "76",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o79"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o79": {
+      "repr": "77",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o80"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o80": {
+      "repr": "78",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o81"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o81": {
+      "repr": "79",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o82"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o82": {
+      "repr": "80",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o83"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o83": {
+      "repr": "81",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o84"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o84": {
+      "repr": "82",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o85"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o85": {
+      "repr": "83",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o86"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o86": {
+      "repr": "84",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o87"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o87": {
+      "repr": "85",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o88"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o88": {
+      "repr": "86",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o89"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o89": {
+      "repr": "87",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o90"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o90": {
+      "repr": "88",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o91"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o91": {
+      "repr": "89",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o92"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o92": {
+      "repr": "90",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o93"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o93": {
+      "repr": "91",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o94"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o94": {
+      "repr": "92",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o95"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o95": {
+      "repr": "93",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o96"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o96": {
+      "repr": "94",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o97"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o97": {
+      "repr": "95",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o98"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o98": {
+      "repr": "96",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o99"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o99": {
+      "repr": "97",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o100"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o100": {
+      "repr": "98",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o101"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o101": {
+      "repr": "99",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o102"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o102": {
+      "repr": "100",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o103"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o103": {
+      "repr": "101",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o104"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o104": {
+      "repr": "102",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o105"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o105": {
+      "repr": "103",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o106"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o106": {
+      "repr": "104",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o107"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o107": {
+      "repr": "105",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o108"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o108": {
+      "repr": "106",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o109"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o109": {
+      "repr": "107",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o110"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o110": {
+      "repr": "108",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o111"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o111": {
+      "repr": "109",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o112"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o112": {
+      "repr": "110",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o113"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o113": {
+      "repr": "111",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o114"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o114": {
+      "repr": "112",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o115"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o115": {
+      "repr": "113",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o116"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o116": {
+      "repr": "114",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o117"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o117": {
+      "repr": "115",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o118"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o118": {
+      "repr": "116",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o119"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o119": {
+      "repr": "117",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o120"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o120": {
+      "repr": "118",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o121"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o121": {
+      "repr": "119",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o122"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o122": {
+      "repr": "120",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o123"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o123": {
+      "repr": "121",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o124"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o124": {
+      "repr": "122",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o125"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o125": {
+      "repr": "123",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o126"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o126": {
+      "repr": "124",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o127"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o127": {
+      "repr": "125",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o128"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o128": {
+      "repr": "126",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o129"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o129": {
+      "repr": "127",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o130"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o130": {
+      "repr": "128",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o131"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o131": {
+      "repr": "129",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o132"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o132": {
+      "repr": "130",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o133"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o133": {
+      "repr": "131",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o134"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o134": {
+      "repr": "132",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o135"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o135": {
+      "repr": "133",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o136"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o136": {
+      "repr": "134",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o137"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o137": {
+      "repr": "135",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o138"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o138": {
+      "repr": "136",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o139"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o139": {
+      "repr": "137",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o140"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o140": {
+      "repr": "138",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o141"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o141": {
+      "repr": "139",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o142"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o142": {
+      "repr": "140",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o143"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o143": {
+      "repr": "141",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o144"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o144": {
+      "repr": "142",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o145"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o145": {
+      "repr": "143",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o146"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o146": {
+      "repr": "144",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "_",
+        "ref": "o147"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o147": {
+      "repr": "145",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "random",
+        "ref": "o0"
+       },
+       {
+        "name": "statistics",
+        "ref": "o1"
+       },
+       {
+        "name": "rolls",
+        "ref": "o148"
+       },
+       {
+        "name": "sixes",
+        "ref": "o149"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "module random",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "module statistics",
+      "type": "module"
+     },
+     "o148": {
+      "items": [
+       "o5",
+       "o4",
+       "o6",
+       "o8",
+       "o3",
+       "o3",
+       "o7",
+       "o3",
+       "o5",
+       "o7",
+       "o3",
+       "o7"
+      ],
+      "len": 1000,
+      "type": "list"
+     },
+     "o149": {
+      "repr": "156",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "1",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "2",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "3",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "4",
+      "type": "int"
+     },
+     "o7": {
+      "repr": "5",
+      "type": "int"
+     },
+     "o8": {
+      "repr": "6",
+      "type": "int"
+     }
+    },
+    "stdout": "sixes: 156\nmean: 3.435\n"
+   }
+  ],
+  "truncated": 150
+ },
+ "methods": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "marks",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3",
+       "o4"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "72",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "85",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "64",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "90",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "marks",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "items": [
+       "o3",
+       "o1",
+       "o2",
+       "o4"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "72",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "85",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "64",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "90",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "marks",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "items": [
+       "o5",
+       "o3",
+       "o1",
+       "o2",
+       "o4"
+      ],
+      "len": 5,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "72",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "85",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "64",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "90",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "50",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "marks",
+        "ref": "o0"
+       },
+       {
+        "name": "lowest",
+        "ref": "o5"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "items": [
+       "o3",
+       "o1",
+       "o2",
+       "o4"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "72",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "85",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "64",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "90",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "50",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "marks",
+        "ref": "o0"
+       },
+       {
+        "name": "lowest",
+        "ref": "o5"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "items": [
+       "o3",
+       "o1",
+       "o2",
+       "o4"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "72",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "85",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "64",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "90",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "50",
+      "type": "int"
+     }
+    },
+    "stdout": "[64, 72, 85, 90] 50\n"
+   }
+  ]
+ },
+ "random": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "random",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "module random",
+      "type": "module"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "random",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "module random",
+      "type": "module"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "random",
+        "ref": "o0"
+       },
+       {
+        "name": "names",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "module random",
+      "type": "module"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o3",
+       "o4"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o2": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'Meera'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "random",
+        "ref": "o0"
+       },
+       {
+        "name": "names",
+        "ref": "o1"
+       },
+       {
+        "name": "picked",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "module random",
+      "type": "module"
+     },
+     "o1": {
+      "items": [
+       "o2",
+       "o3",
+       "o4"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o2": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'Meera'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "random",
+        "ref": "o0"
+       },
+       {
+        "name": "names",
+        "ref": "o1"
+       },
+       {
+        "name": "picked",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "module random",
+      "type": "module"
+     },
+     "o1": {
+      "items": [
+       "o3",
+       "o2",
+       "o4"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o2": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'Meera'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "random",
+        "ref": "o0"
+       },
+       {
+        "name": "names",
+        "ref": "o1"
+       },
+       {
+        "name": "picked",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "module random",
+      "type": "module"
+     },
+     "o1": {
+      "items": [
+       "o3",
+       "o2",
+       "o4"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o2": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'Meera'",
+      "type": "str"
+     }
+    },
+    "stdout": "Asha ['Ravi', 'Asha', 'Meera']\n"
+   }
+  ]
+ }
+}

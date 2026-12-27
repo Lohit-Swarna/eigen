@@ -12,6 +12,15 @@ export interface DevlogEntry {
 export const devlog: DevlogEntry[] = [
   {
     date: '2026-12-27',
+    title: 'Book III complete',
+    lessons: ['what-is-machine-learning', 'ai-ml-dl', 'lists-and-modules', 'ml-libraries'],
+    notes: [
+      'Every topic in Book III now has a lesson: nearest neighbours and k-means, the AI / ML / DL rings, lists and modules traced in memory, and a map of machine learning libraries.',
+      'Fixed lesson figures being rebuilt differently between computers, which had stopped the last two deploys.',
+    ],
+  },
+  {
+    date: '2026-12-27',
     title: 'Book II complete',
     lessons: ['what-is-data-analysis', 'analysis-steps', 'perceptron', 'data-analysis-libraries', 'matplotlib-charts', 'analysis-in-industry'],
     notes: [

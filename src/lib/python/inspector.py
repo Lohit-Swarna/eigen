@@ -4,16 +4,18 @@
 # pre-compute lesson figures at build time) and in Pyodide (live labs).
 import ast, io, json, sys, types
 
-def _manifold_trace(src, max_items=12, max_steps=150):
+def _manifold_trace(src, max_items=12, max_steps=150, max_events=300000):
     keys = {}
     steps = []
     out = io.StringIO()
 
     def key(o):
+        # Keep a reference to every object we name, so Python can't reuse its
+        # address for a new object; otherwise two objects could share a name.
         k = id(o)
         if k not in keys:
-            keys[k] = 'o%d' % len(keys)
-        return keys[k]
+            keys[k] = ('o%d' % len(keys), o)
+        return keys[k][0]
 
     def describe(o, objects, depth):
         k = key(o)
@@ -77,6 +79,8 @@ def _manifold_trace(src, max_items=12, max_steps=150):
     class TooLong(Exception):
         pass
 
+    budget = [0]
+
     def is_class_body(code):
         # Function code is 'optimized' (flag 0x1); module and class bodies are not.
         return code.co_name != '<module>' and not (code.co_flags & 0x1)
@@ -86,7 +90,11 @@ def _manifold_trace(src, max_items=12, max_steps=150):
             return None
         if event in ('line', 'return'):
             if len(steps) >= max_steps:
-                raise TooLong()
+                # Stop drawing, but let the program finish, up to a hard limit for endless loops.
+                budget[0] += 1
+                if budget[0] > max_events:
+                    raise TooLong()
+                return tracer
             snapshot(frame, frame.f_lineno, event)
             if event == 'return':
                 r = repr(arg)
@@ -107,7 +115,7 @@ def _manifold_trace(src, max_items=12, max_steps=150):
         sys.settrace(tracer)
         exec(code, g)
     except TooLong:
-        error = 'Stopped after %d steps (the program may loop forever).' % max_steps
+        error = 'Stopped: the program ran for too long (it may loop forever).'
     except BaseException as e:
         tb = e.__traceback__
         while tb is not None:
@@ -130,4 +138,7 @@ def _manifold_trace(src, max_items=12, max_steps=150):
     objects = {}
     names = [{'name': n, 'ref': describe(v, objects, 0)} for n, v in g.items() if not n.startswith('__')]
     steps.append({'line': last_line, 'event': 'end', 'frames': [{'name': 'Global', 'names': names}], 'objects': objects, 'stdout': out.getvalue(), 'error': error})
-    return json.dumps({'steps': steps, 'error': error})
+    result = {'steps': steps, 'error': error}
+    if budget[0]:
+        result['truncated'] = max_steps
+    return json.dumps(result)

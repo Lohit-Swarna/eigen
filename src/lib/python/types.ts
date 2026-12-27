@@ -29,4 +29,6 @@ export interface TraceStep {
 export interface Trace {
   steps: TraceStep[]
   error: string | null
+  /** Set when only the first N steps were drawn; the program still ran to the end. */
+  truncated?: number
 }

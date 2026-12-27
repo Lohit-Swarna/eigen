@@ -6,11 +6,11 @@ Manifold is a visual companion to *Data Science for Beginners* by Andrew Park (4
 
 Contents: **provisional**. Structure taken from the publisher's description of the 4 Books in 1 edition. Topics carry no chapter numbers until the printed table of contents is checked (see docs/BOOK_CONTENTS.md).
 
-**18** of **28** topics have a lesson · **4** log entries
+**22** of **28** topics have a lesson · **5** log entries
 
 ## Next to build
 
-Book III, topic 1: **Machine learning: concepts and applications** (topic id `b3-what-is-ml`)
+Book IV, topic 1: **Data science in business** (topic id `b4-business`)
 
 ## Contents and status
 
@@ -43,19 +43,19 @@ Book III, topic 1: **Machine learning: concepts and applications** (topic id `b3
 
 | # | Topic | Status | Lesson | Published |
 | ---: | --- | --- | --- | --- |
-| 1 | Machine learning: concepts and applications | next |  |  |
-| 2 | Machine learning, deep learning and AI compared | to do |  |  |
+| 1 | Machine learning: concepts and applications | done | Learning from examples (`src/chapters/what-is-machine-learning`) | 2026-12-27 |
+| 2 | Machine learning, deep learning and AI compared | done | AI, machine learning and deep learning (`src/chapters/ai-ml-dl`) | 2026-12-27 |
 | 3 | Training models | done | How a model learns: descending the loss (`src/chapters/gradient-descent`) | 2026-12-27 |
 | 4 | Regression and linear regression | done | Linear regression, seen as a shadow (`src/chapters/least-squares`) | 2026-12-27 |
-| 5 | Lists and modules | to do |  |  |
-| 6 | Twelve essential machine learning libraries | to do |  |  |
+| 5 | Lists and modules | done | Lists and modules (`src/chapters/lists-and-modules`) | 2026-12-27 |
+| 6 | Twelve essential machine learning libraries | done | The machine learning library map (`src/chapters/ml-libraries`) | 2026-12-27 |
 | 7 | Artificial neural networks | done | Inside an artificial neural network (`src/chapters/neural-network`) | 2026-12-27 |
 
 ### Book IV · Python Data Science
 
 | # | Topic | Status | Lesson | Published |
 | ---: | --- | --- | --- | --- |
-| 1 | Data science in business | to do |  |  |
+| 1 | Data science in business | next |  |  |
 | 2 | Why Python for data science | to do |  |  |
 | 3 | Data structures and object-oriented programming | to do |  |  |
 | 4 | Seven key algorithms and models | to do |  |  |
@@ -63,6 +63,12 @@ Book III, topic 1: **Machine learning: concepts and applications** (topic id `b3
 | 6 | Nine data mining techniques | to do |  |  |
 
 ## Daily development log
+
+### 2026-12-27 · Book III complete
+Lessons: `what-is-machine-learning`, `ai-ml-dl`, `lists-and-modules`, `ml-libraries`
+
+- Every topic in Book III now has a lesson: nearest neighbours and k-means, the AI / ML / DL rings, lists and modules traced in memory, and a map of machine learning libraries.
+- Fixed lesson figures being rebuilt differently between computers, which had stopped the last two deploys.
 
 ### 2026-12-27 · Book II complete
 Lessons: `what-is-data-analysis`, `analysis-steps`, `perceptron`, `data-analysis-libraries`, `matplotlib-charts`, `analysis-in-industry`

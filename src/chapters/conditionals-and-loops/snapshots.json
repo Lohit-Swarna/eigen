@@ -3373,7 +3373,7 @@
       "names": [
        {
         "name": "balance",
-        "ref": "o2"
+        "ref": "o6"
        },
        {
         "name": "years",
@@ -3384,13 +3384,13 @@
     ],
     "line": 5,
     "objects": {
-     "o2": {
-      "repr": "1331.0",
-      "type": "float"
-     },
      "o5": {
       "repr": "2",
       "type": "int"
+     },
+     "o6": {
+      "repr": "1331.0",
+      "type": "float"
      }
     },
     "stdout": ""
@@ -3404,22 +3404,22 @@
       "names": [
        {
         "name": "balance",
-        "ref": "o2"
+        "ref": "o6"
        },
        {
         "name": "years",
-        "ref": "o6"
+        "ref": "o7"
        }
       ]
      }
     ],
     "line": 3,
     "objects": {
-     "o2": {
+     "o6": {
       "repr": "1331.0",
       "type": "float"
      },
-     "o6": {
+     "o7": {
       "repr": "3",
       "type": "int"
      }
@@ -3435,22 +3435,22 @@
       "names": [
        {
         "name": "balance",
-        "ref": "o2"
+        "ref": "o6"
        },
        {
         "name": "years",
-        "ref": "o6"
+        "ref": "o7"
        }
       ]
      }
     ],
     "line": 6,
     "objects": {
-     "o2": {
+     "o6": {
       "repr": "1331.0",
       "type": "float"
      },
-     "o6": {
+     "o7": {
       "repr": "3",
       "type": "int"
      }
@@ -3466,22 +3466,22 @@
       "names": [
        {
         "name": "balance",
-        "ref": "o2"
+        "ref": "o6"
        },
        {
         "name": "years",
-        "ref": "o6"
+        "ref": "o7"
        }
       ]
      }
     ],
     "line": 0,
     "objects": {
-     "o2": {
+     "o6": {
       "repr": "1331.0",
       "type": "float"
      },
-     "o6": {
+     "o7": {
       "repr": "3",
       "type": "int"
      }
