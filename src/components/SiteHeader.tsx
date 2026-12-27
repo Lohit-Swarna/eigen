@@ -1,6 +1,18 @@
 import { useEffect, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
 import { Mark } from './Mark'
+import { accountsEnabled } from '../lib/account/client'
+import { useAccount } from '../lib/account/store'
+
+function AccountLink() {
+  const profile = useAccount((s) => s.profile)
+  if (!accountsEnabled) return null
+  return (
+    <NavLink to="/account" className={({ isActive }) => 'account-link' + (isActive ? ' active' : '')} aria-label={profile ? `Account: ${profile.name}` : 'Sign in'}>
+      {profile ? profile.avatar ? <img src={profile.avatar} alt="" width={22} height={22} referrerPolicy="no-referrer" /> : <span className="initial">{profile.name.slice(0, 1)}</span> : 'Sign in'}
+    </NavLink>
+  )
+}
 
 function useReadProgress(active: boolean) {
   const [p, setP] = useState(0)
@@ -40,6 +52,7 @@ export function SiteHeader() {
         <NavLink to="/about" className="hide-sm">
           About
         </NavLink>
+        <AccountLink />
       </nav>
       {inChapter && <span className="read-progress" style={{ width: `${progress * 100}%` }} aria-hidden="true" />}
     </header>

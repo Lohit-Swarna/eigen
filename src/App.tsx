@@ -7,6 +7,7 @@ import { Toast } from './components/Toast'
 const ChapterPage = lazy(() => import('./pages/ChapterPage'))
 const ProgressPage = lazy(() => import('./pages/ProgressPage'))
 const AboutPage = lazy(() => import('./pages/AboutPage'))
+const AccountPage = lazy(() => import('./pages/AccountPage'))
 const NotFound = lazy(() => import('./pages/NotFound'))
 const TracksPage = lazy(() => import('./pages/TracksPage'))
 const TrackIndex = lazy(() => import('./pages/TrackPage').then((m) => ({ default: m.TrackIndex })))
@@ -29,6 +30,7 @@ export function App() {
             <Route path="/track/:track/:lesson" element={<TrackLessonPage />} />
             <Route path="/progress" element={<ProgressPage />} />
             <Route path="/about" element={<AboutPage />} />
+            <Route path="/account" element={<AccountPage />} />
             <Route path="/roadmap" element={<Navigate to="/about" replace />} />
             <Route path="*" element={<NotFound />} />
           </Routes>

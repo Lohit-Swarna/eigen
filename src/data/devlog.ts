@@ -12,6 +12,16 @@ export interface DevlogEntry {
 export const devlog: DevlogEntry[] = [
   {
     date: '2026-12-27',
+    title: 'Accounts: sign in with Google or GitHub',
+    lessons: [],
+    notes: [
+      'An Account page with Continue with Google and Continue with GitHub, built on Supabase Auth; no passwords are stored.',
+      'A database keeps each reader’s profile and reading record, locked so only they can read it; signing in merges this browser’s progress with the saved one.',
+      'Switches on once the Supabase project and the two repository variables are set (docs/ACCOUNTS.md).',
+    ],
+  },
+  {
+    date: '2026-12-27',
     title: 'The Python track becomes a complete course',
     lessons: ['track/python/install-and-run', 'track/python/variables', 'track/python/numbers', 'track/python/input-output', 'track/python/conditions', 'track/python/loops', 'track/python/lists', 'track/python/tuples-and-sets', 'track/python/comprehensions', 'track/python/functions', 'track/python/arguments-and-scope', 'track/python/modules-and-packages', 'track/python/files', 'track/python/errors', 'track/python/classes', 'track/python/inheritance', 'track/python/iterators-and-generators', 'track/python/decorators-and-context-managers', 'track/python/dates-and-times', 'track/python/testing', 'track/python/type-hints-and-dataclasses', 'track/python/final-project'],
     notes: [

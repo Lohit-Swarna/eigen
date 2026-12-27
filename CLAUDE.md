@@ -10,3 +10,5 @@ Manifold is a visual companion to Andrew Park's *Data Science for Beginners*, de
 - **Architecture:** `docs/ARCHITECTURE.md`.
 - **Before pushing:** `npm test && npm run build` must pass. Keep lesson ids stable; don't rebuild finished lessons.
 - `src/archive/` holds lessons outside the book's topics; they are not routed. Leave them alone.
+
+- **Accounts (optional):** Google/GitHub sign-in via Supabase, switched on by the `SUPABASE_URL` and `SUPABASE_ANON_KEY` repository variables. Schema in `supabase/migrations/`, code in `src/lib/account/`, setup in `docs/ACCOUNTS.md`. Never commit a service-role key or any secret; never store passwords.

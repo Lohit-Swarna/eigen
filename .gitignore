@@ -5,3 +5,7 @@ dist
 *.tsbuildinfo
 coverage
 public/pyodide
+
+# local secrets
+.env.local
+.env.*.local

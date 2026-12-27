@@ -420,3 +420,20 @@ input[type='range']:hover::-webkit-slider-thumb { background: var(--vermilion); 
 .stepper-code { max-height: 52%; overflow: auto; flex: none; }
 .track-toc li.with-part { margin-top: 34px; position: relative; }
 .track-toc li.with-part::before { content: attr(data-part); position: absolute; top: -26px; left: 0; font-family: var(--sans); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--vermilion); }
+
+/* Account */
+.account h1 { font-size: clamp(36px, 5vw, 64px); }
+.signin-buttons { display: flex; flex-wrap: wrap; gap: 12px; margin: 28px 0 20px; }
+.btn.signin { display: inline-flex; align-items: center; gap: 10px; padding: 12px 20px; }
+.btn.signin:hover svg path[fill='currentColor'] { fill: var(--paper); }
+.account .fine { font-size: 14px; color: var(--ink-3); max-width: 56ch; }
+.account .err { color: var(--vermilion); }
+.account .muted { color: var(--ink-3); }
+.account .who { display: flex; gap: 20px; align-items: center; margin-bottom: 28px; }
+.account .who img, .account .who .initial { width: 56px; height: 56px; border: 1px solid var(--rule); }
+.account .facts { display: grid; grid-template-columns: max-content 1fr; gap: 8px 24px; border-top: 1px solid var(--rule); padding-top: 20px; margin: 0 0 24px; font-size: 15px; }
+.account .facts dt { color: var(--ink-3); }
+.account .facts dd { margin: 0; }
+.initial { display: inline-grid; place-items: center; font-family: var(--serif); background: var(--paper-2); color: var(--ink); }
+.nav .account-link { display: inline-flex; align-items: center; }
+.nav .account-link img, .nav .account-link .initial { width: 22px; height: 22px; border: 1px solid var(--rule); font-size: 13px; }

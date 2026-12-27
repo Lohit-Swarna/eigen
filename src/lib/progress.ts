@@ -3,8 +3,8 @@ import { persist } from 'zustand/middleware'
 import { tracks } from '../data/tracks'
 
 /**
- * The reader's record, kept only in this browser (localStorage).
- * Nothing is sent anywhere.
+ * The reader's record, kept in this browser (localStorage). When the reader
+ * signs in, src/lib/account/store.ts also saves it to their account.
  */
 export interface LessonRecord {
   seen: number[]

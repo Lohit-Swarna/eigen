@@ -6,7 +6,7 @@ Manifold is a visual companion to *Data Science for Beginners* by Andrew Park (4
 
 Contents: **provisional**. Structure taken from the publisher's description of the 4 Books in 1 edition. Topics carry no chapter numbers until the printed table of contents is checked (see docs/BOOK_CONTENTS.md).
 
-**28** of **28** topics have a lesson · **8** log entries
+**28** of **28** topics have a lesson · **9** log entries
 
 ## Next to build
 
@@ -86,6 +86,12 @@ Separate from the book. Data: `src/data/tracks.ts`; lessons: `src/tracks/<track>
 | Swift | planned | prepared step-through | — |
 
 ## Daily development log
+
+### 2026-12-27 · Accounts: sign in with Google or GitHub
+
+- An Account page with Continue with Google and Continue with GitHub, built on Supabase Auth; no passwords are stored.
+- A database keeps each reader’s profile and reading record, locked so only they can read it; signing in merges this browser’s progress with the saved one.
+- Switches on once the Supabase project and the two repository variables are set (docs/ACCOUNTS.md).
 
 ### 2026-12-27 · The Python track becomes a complete course
 Lessons: `track/python/install-and-run`, `track/python/variables`, `track/python/numbers`, `track/python/input-output`, `track/python/conditions`, `track/python/loops`, `track/python/lists`, `track/python/tuples-and-sets`, `track/python/comprehensions`, `track/python/functions`, `track/python/arguments-and-scope`, `track/python/modules-and-packages`, `track/python/files`, `track/python/errors`, `track/python/classes`, `track/python/inheritance`, `track/python/iterators-and-generators`, `track/python/decorators-and-context-managers`, `track/python/dates-and-times`, `track/python/testing`, `track/python/type-hints-and-dataclasses`, `track/python/final-project`
