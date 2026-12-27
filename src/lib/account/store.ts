@@ -106,13 +106,17 @@ export function initAccount() {
   if (!supabase) return
   // After Google or GitHub sends the reader back, drop ?code= from the address
   // and return to the page they signed in from.
+  // Supabase exchanges ?code= and cleans the address itself, so go by the
+  // page saved before leaving for Google or GitHub.
   supabase.auth.onAuthStateChange((event, session) => {
     onSession(session)
-    if (event === 'SIGNED_IN' && window.location.search.includes('code=')) {
-      const back = sessionStorage.getItem('manifold-return') ?? '#/'
+    const back = sessionStorage.getItem('manifold-return')
+    if (session && back && (event === 'SIGNED_IN' || event === 'INITIAL_SESSION')) {
       sessionStorage.removeItem('manifold-return')
-      window.history.replaceState(null, '', returnAddress() + back)
-      window.dispatchEvent(new HashChangeEvent('hashchange'))
+      if (window.location.hash !== back) {
+        window.history.replaceState(null, '', returnAddress() + back)
+        window.dispatchEvent(new HashChangeEvent('hashchange'))
+      }
     }
   })
   void supabase.auth.getSession().then(({ data }) => onSession(data.session))
