@@ -15,7 +15,14 @@ const challenges: TraceChallenge[] = [
         <g>
           <rect x={200} y={300} width={16} height={70} fill={C.ink2} />
           <rect x={424} y={300} width={16} height={70} fill={C.ink2} />
-          <rect x={216} y={318} width={208} height={12} fill={open ? C.sage : C.red} style={{ transform: `rotate(${open ? -70 : 0}deg)`, transformOrigin: '216px 324px', transformBox: 'view-box', transition: 'transform .8s cubic-bezier(.2,.7,.2,1), fill .4s' }} />
+          <rect
+            x={216}
+            y={318}
+            width={208}
+            height={12}
+            fill={open ? C.sage : C.red}
+            style={{ transform: `rotate(${open ? -70 : 0}deg)`, transformOrigin: '216px 324px', transformBox: 'view-box', transition: 'transform .8s cubic-bezier(.2,.7,.2,1), fill .4s' }}
+          />
           <T x={320} y={292} size={13} c={open ? C.sage : C.red}>
             {open ? 'gate open' : 'gate closed'}
           </T>

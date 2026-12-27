@@ -5,6 +5,7 @@ import { pyInside } from '../../components/picture/py'
 import { PythonLab } from '../../components/python/TracePlayer'
 import snapshots from './functions.snapshots.json'
 import snippets from './functions.snippets.json'
+import { functionsPlay } from './functions.play'
 
 const inside = (k: string) => pyInside(snippets, snapshots, k)
 const machine = {
@@ -281,6 +282,12 @@ export default function Functions() {
           insideLabel: 'Inside Python',
         },
       ]}
+      play={{
+        title: "Build little machines",
+        prompt: "Real Python runs as you type. Each call runs the function’s lines again; watch the ×.",
+        count: 3,
+        node: functionsPlay,
+      }}
       examples={[
         {
           where: 'Converting temperatures',

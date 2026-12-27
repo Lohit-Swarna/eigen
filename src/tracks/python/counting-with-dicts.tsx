@@ -5,6 +5,7 @@ import { pyInside } from '../../components/picture/py'
 import { PythonLab } from '../../components/python/TracePlayer'
 import snapshots from './counting-with-dicts.snapshots.json'
 import snippets from './counting-with-dicts.snippets.json'
+import { countingWithDictsPlay } from './counting-with-dicts.play'
 
 const inside = (k: string) => pyInside(snippets, snapshots, k)
 const votes = ['Asha', 'Ravi', 'Asha', 'Meera', 'Asha', 'Ravi']
@@ -200,6 +201,12 @@ export default function CountingWithDicts() {
           insideLabel: 'Inside Python',
         },
       ]}
+      play={{
+        title: "Count the votes",
+        prompt: "Real Python runs as you type. The dictionary is drawn as name → count rows.",
+        count: 3,
+        node: countingWithDictsPlay,
+      }}
       examples={[
         {
           where: 'A phone’s contacts',

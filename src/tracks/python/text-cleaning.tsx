@@ -5,6 +5,7 @@ import { pyInside } from '../../components/picture/py'
 import { PythonLab } from '../../components/python/TracePlayer'
 import snapshots from './text-cleaning.snapshots.json'
 import snippets from './text-cleaning.snippets.json'
+import { textCleaningPlay } from './text-cleaning.play'
 
 const inside = (k: string) => pyInside(snippets, snapshots, k)
 const chars = (s: string, y: number, x0: number, fill: string = C.paper, prefix = 'c') =>
@@ -258,6 +259,12 @@ export default function TextCleaning() {
           insideLabel: 'Inside Python',
         },
       ]}
+      play={{
+        title: "Clean up what people typed",
+        prompt: "Real Python runs as you type. Watch the text crate change with each step.",
+        count: 3,
+        node: textCleaningPlay,
+      }}
       examples={[
         {
           where: 'Search that ignores capitals',

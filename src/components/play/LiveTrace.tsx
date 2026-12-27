@@ -68,6 +68,10 @@ function Obj({ o, objects, x, y }: { o: PyObject; objects: Record<string, PyObje
       </g>
     )
   }
+  if (o.type === 'function') {
+    const name = /function (\w+)/.exec(o.repr ?? '')?.[1] ?? 'f'
+    return <Crate x={x} y={y} value={`${cut(name, 12)}()`} kind="a function" w={170} h={64} size={16} fill={C.ochreSoft} />
+  }
   const text = o.repr ?? o.type
   return <Crate x={x} y={y} value={cut(text, 12)} kind={o.type} w={150} h={64} size={text.length > 7 ? 16 : 24} fill={FILL[o.type] ?? C.paper} />
 }
@@ -80,15 +84,41 @@ function Memory({ step, order, scene }: { step?: TraceStep; order: string[]; sce
     const r = names.find((x) => x.name === n)?.ref
     if (r && !refs.includes(r)) refs.push(r)
   }
-  const pos = (i: number) => ({ x: 30 + (i % 2) * 310, y: 70 + Math.floor(i / 2) * 120 })
+  // Flow the values left to right, wrapping to a new row when one won't fit.
+  const sizeOf = (r: string) => {
+    const o = step?.objects[r]
+    if (!o) return { w: 150, h: 64 }
+    if (o.type === 'list' || o.type === 'tuple') return { w: Math.max(1, Math.min(8, o.items?.length ?? 0)) * 54 + 70, h: 80 }
+    if (o.type === 'dict') return { w: 210, h: Math.max(1, Math.min(5, o.pairs?.length ?? 0)) * 30 }
+    return { w: o.type === 'function' ? 170 : 150, h: 64 }
+  }
+  const spots: { x: number; y: number }[] = []
+  {
+    let x = 30
+    let y = 70
+    let rowH = 0
+    for (const r of refs) {
+      const { w, h } = sizeOf(r)
+      if (x > 30 && x + w > 620) {
+        x = 30
+        y += rowH + 62
+        rowH = 0
+      }
+      spots.push({ x, y })
+      x += w + 40
+      rowH = Math.max(rowH, h)
+    }
+  }
+  const pos = (i: number) => spots[i]
   const per = new Map<string, number>()
   return (
     <Stage label="Your program's names and values">
       {scene}
-      {refs.slice(0, 6).map((r, i) => {
+      {refs.map((r, i) => {
         const o = step?.objects[r]
         if (!o) return null
         const p = pos(i)
+        if (p.y > 360) return null
         return (
           <At key={r} x={0} y={0}>
             <Obj o={o} objects={step!.objects} x={p.x} y={p.y} />
@@ -98,7 +128,7 @@ function Memory({ step, order, scene }: { step?: TraceStep; order: string[]; sce
       {order.map((n, k) => {
         const r = names.find((x) => x.name === n)?.ref
         const i = r ? refs.indexOf(r) : -1
-        if (i < 0 || i >= 6) return null
+        if (i < 0 || !spots[i] || spots[i].y > 360) return null
         const c = per.get(r!) ?? 0
         per.set(r!, c + 1)
         const p = pos(i)

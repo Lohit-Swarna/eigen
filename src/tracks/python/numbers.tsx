@@ -5,6 +5,7 @@ import { pyInside } from '../../components/picture/py'
 import { PythonLab } from '../../components/python/TracePlayer'
 import snapshots from './numbers.snapshots.json'
 import snippets from './numbers.snippets.json'
+import { numbersPlay } from './numbers.play'
 
 const inside = (k: string) => pyInside(snippets, snapshots, k)
 const sweet = (i: number, x: number, y: number, fill: string = C.ochreSoft) => [`s${i}`, { k: 'token' as const, x, y, r: 13, fill }] as const
@@ -219,6 +220,12 @@ export default function Numbers() {
           insideLabel: 'Inside Python',
         },
       ]}
+      play={{
+        title: "Do the shop’s maths",
+        prompt: "Real Python runs as you type. The crates show every number as it changes.",
+        count: 3,
+        node: numbersPlay,
+      }}
       examples={[
         {
           where: 'Hours and minutes in a train app',

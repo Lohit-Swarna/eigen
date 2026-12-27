@@ -5,6 +5,7 @@ import { pyInside } from '../../components/picture/py'
 import { PythonLab } from '../../components/python/TracePlayer'
 import snapshots from './comprehensions.snapshots.json'
 import snippets from './comprehensions.snippets.json'
+import { comprehensionsPlay } from './comprehensions.play'
 
 const inside = (k: string) => pyInside(snippets, snapshots, k)
 const prices = [120, 45, 80, 310]
@@ -159,6 +160,12 @@ export default function Comprehensions() {
           insideLabel: 'Inside Python',
         },
       ]}
+      play={{
+        title: "One line, whole list",
+        prompt: "Real Python runs as you type. Compare the list before and after.",
+        count: 3,
+        node: comprehensionsPlay,
+      }}
       examples={[
         { where: 'Prices in dollars', code: 'usd = [p / 83 for p in prices]' },
         {

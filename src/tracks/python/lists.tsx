@@ -5,6 +5,7 @@ import { pyInside } from '../../components/picture/py'
 import { PythonLab } from '../../components/python/TracePlayer'
 import snapshots from './lists.snapshots.json'
 import snippets from './lists.snippets.json'
+import { listsPlay } from './lists.play'
 
 const inside = (k: string) => pyInside(snippets, snapshots, k)
 const car = (x: number, y: number, value: string, w = 130, fill: string = C.paper) => ({ k: 'crate' as const, x, y, value, w, h: 64, size: 15, fill })
@@ -219,6 +220,12 @@ export default function Lists() {
           insideLabel: 'Inside Python',
         },
       ]}
+      play={{
+        title: "Run a playlist",
+        prompt: "Real Python runs as you type. The list is drawn as a row of numbered boxes.",
+        count: 3,
+        node: listsPlay,
+      }}
       examples={[
         {
           where: 'A shopping list',
