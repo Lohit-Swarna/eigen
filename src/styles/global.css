@@ -592,3 +592,19 @@ input[type='range']:hover::-webkit-slider-thumb { background: var(--vermilion); 
 .journey-next a { text-decoration: none; }
 .journey-next a:hover { color: var(--vermilion); }
 @media (max-width: 700px) { .journey .stop-t, .journey .stop-part { display: none; } .journey .stop-n { font-size: 22px; } }
+
+/* 3D table view of a picture scene */
+.w3 { position: relative; aspect-ratio: 16 / 10; width: 100%; background: #f3f0e8; }
+.w3 canvas { touch-action: none; }
+.w3-loading { display: grid; place-items: center; font-family: var(--sans); font-size: 14px; color: #4a4740; }
+.w3-hint { position: absolute; left: 10px; bottom: 6px; margin: 0; font-family: var(--sans); font-size: 12px; color: #86827a; pointer-events: none; }
+.w3-label { pointer-events: none; white-space: nowrap; color: #17160f; font-family: var(--sans); user-select: none; }
+.w3-value { font-family: var(--mono); font-size: 18px; font-weight: 500; }
+.w3-kind { font-family: var(--mono); font-size: 11px; color: #4a4740; }
+.w3-token { font-family: var(--mono); font-size: 13px; }
+.w3-tag { background: #c8401c; color: #fff; font-family: var(--mono); font-size: 12px; padding: 2px 8px; }
+.w3-text { font-size: 13px; color: #4a4740; }
+.w3-text.mono { font-family: var(--mono); }
+.w3-bubble { background: #faf8f3; border: 1px solid #17160f; padding: 4px 10px; font-family: var(--mono); font-size: 14px; }
+.w3-label.gone { opacity: 0; } .w3-label { transition: opacity .4s; }
+.w3-value.on-dark { color: #faf8f3; }

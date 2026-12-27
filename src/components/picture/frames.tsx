@@ -63,7 +63,9 @@ function draw(o: Obj, base: { x: number; y: number }): ReactNode {
 }
 
 /** Renders beat b of a frame list; `back` is drawn under everything and never moves. */
-export function framesPicture(frames: Frame[], label: string, back?: ReactNode) {
+export type FramesPicture = ((b: number) => ReactNode) & { frames: Frame[]; label: string }
+
+export function framesPicture(frames: Frame[], label: string, back?: ReactNode): FramesPicture {
   const ids: string[] = []
   const first: Record<string, Obj> = {}
   for (const f of frames)
@@ -72,7 +74,7 @@ export function framesPicture(frames: Frame[], label: string, back?: ReactNode) 
         ids.push(id)
         first[id] = o
       }
-  return (b: number) => {
+  const pic = (b: number) => {
     const f = frames[Math.min(b, frames.length - 1)]
     return (
       <Stage label={label}>
@@ -96,4 +98,5 @@ export function framesPicture(frames: Frame[], label: string, back?: ReactNode) 
       </Stage>
     )
   }
+  return Object.assign(pic, { frames, label })
 }
