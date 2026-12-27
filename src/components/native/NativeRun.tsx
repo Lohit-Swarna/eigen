@@ -11,7 +11,7 @@ export function Output({ out, lang }: { out: NativeOut; lang: 'rust' | 'go' }) {
   return (
     <div className="term native-out">
       <div className="code-bar" style={{ borderTop: 0 }}>
-        <span>{out.error && !out.stdout ? 'The compiler says' : 'When it runs'}</span>
+        <span>{out.error && !out.stdout && !/^(fatal error|panic|thread)/.test(out.error) ? 'The compiler says' : 'When it runs'}</span>
         <span className="label">{lang === 'rust' ? 'rustc 1.x' : 'go 1.x'}</span>
       </div>
       <pre>

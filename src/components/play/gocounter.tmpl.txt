@@ -1,0 +1,30 @@
+package main
+
+import (
+	"fmt"
+	"sync"
+	"time"
+)
+
+func main() {
+	queue := make(chan int, 12)
+	for t := 1; t <= 12; t++ {
+		queue <- t
+	}
+	close(queue)
+
+	var wg sync.WaitGroup
+	served := make(chan int, 12)
+	for c := 1; c <= 9; c++ {
+		wg.Add(1)
+		go func() {
+			defer wg.Done()
+			for t := range queue {
+				time.Sleep(20 * time.Millisecond)
+				served <- t
+			}
+		}()
+	}
+	wg.Wait()
+	fmt.Println("served:", len(served))
+}

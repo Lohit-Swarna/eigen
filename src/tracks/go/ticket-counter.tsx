@@ -6,6 +6,7 @@ import { C } from '../../components/picture/kit'
 import { cap, shows } from './common'
 import out from './ticket-counter.out.json'
 import S from './ticket-counter.snippets.json'
+import { ticketCounterPlay } from './ticket-counter.play'
 
 const inside = shows(out)
 const go3 = framesPicture(
@@ -108,6 +109,12 @@ export default function TicketCounter() {
         },
       ]}
       guesses={{ 2: { at: 1, q: 'Clerk A might serve 4 or 2. What does the total always come to?', options: ['6', 'It varies'], answer: 0 } }}
+      play={{
+        title: 'Run the booking office',
+        prompt: 'Set up the clerks and press Run. The picture plays it out, and the output is what Go printed for exactly this program.',
+        count: 3,
+        node: ticketCounterPlay,
+      }}
       examples={[
         { where: 'A web server', code: 'go handle(conn) // one goroutine per visitor' },
         { where: 'Fetching in parallel', code: 'for _, u := range urls { go fetch(u, results) }' },

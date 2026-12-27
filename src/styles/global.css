@@ -699,3 +699,8 @@ input[type='range']:hover::-webkit-slider-thumb { background: var(--vermilion); 
 .play-editor textarea { min-width: 0; width: 100%; }
 .tl-result, .play-right:has(.tl-table) { overflow-x: auto; }
 @media (max-width: 860px) { .play-goal { font-size: 20px; } .own-ops .btn { font-size: 12px; } }
+.go-controls { display: flex; align-items: center; gap: 8px; margin-bottom: 12px; }
+.go-controls .label { margin-right: 6px; }
+.go-toggle { display: flex; align-items: center; gap: 8px; font-family: var(--sans); font-size: 15px; margin: 6px 0; cursor: pointer; }
+.go-toggle input { width: 16px; height: 16px; accent-color: var(--vermilion); }
+.go-code { font-size: 12.5px; max-height: 420px; overflow: auto; margin-top: 14px; }
