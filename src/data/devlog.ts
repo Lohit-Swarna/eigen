@@ -12,6 +12,15 @@ export interface DevlogEntry {
 export const devlog: DevlogEntry[] = [
   {
     date: '2026-12-27',
+    title: 'Book IV complete: every topic in the book has a lesson',
+    lessons: ['data-science-in-business', 'why-python', 'records-and-classes', 'key-algorithms', 'aggregation-and-databases', 'data-mining'],
+    notes: [
+      'A churn campaign with a profit curve; why Python, traced; records to dataclasses to a Dataset class; a gallery of classifiers on the same data; SQL running in the page; association rules, anomalies and sequences.',
+      'SQLite now runs in the browser (sql.js), served from this site.',
+    ],
+  },
+  {
+    date: '2026-12-27',
     title: 'Book III complete',
     lessons: ['what-is-machine-learning', 'ai-ml-dl', 'lists-and-modules', 'ml-libraries'],
     notes: [

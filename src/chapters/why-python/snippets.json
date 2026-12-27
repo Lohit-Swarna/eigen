@@ -1,0 +1,6 @@
+{
+ "readable": "scores = [72, 85, 64, 90]\naverage = sum(scores) / len(scores)\nbest = max(scores)\nprint(average, best)\n",
+ "csv": "import csv\nimport io\n\ntext = \"city,temp\\nDelhi,31\\nChennai,33\\nShimla,18\\n\"\nrows = list(csv.DictReader(io.StringIO(text)))\nhot = [r[\"city\"] for r in rows if int(r[\"temp\"]) > 30]\nprint(hot)\n",
+ "automate": "cities = {\"Delhi\": 31, \"Chennai\": 33, \"Shimla\": 18}\nwith open(\"report.txt\", \"w\") as f:\n    for city, temp in cities.items():\n        f.write(city + \": \" + str(temp) + \" C\\n\")\nwith open(\"report.txt\") as f:\n    print(f.read())\n",
+ "lab": "# Summarise a small CSV with only the standard library.\nimport csv\nimport io\nimport statistics\n\ntext = \"\"\"name,dept,salary\nAsha,data,72000\nRavi,sales,51000\nMeera,data,88000\nDev,sales,67000\n\"\"\"\nrows = list(csv.DictReader(io.StringIO(text)))\ndata = [int(r[\"salary\"]) for r in rows if r[\"dept\"] == \"data\"]\nprint(\"data team median:\", statistics.median(data))\n"
+}

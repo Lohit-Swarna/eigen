@@ -1,0 +1,3016 @@
+{
+ "automate": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "cities",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "len": 3,
+      "pairs": [
+       [
+        "o1",
+        "o2"
+       ],
+       [
+        "o3",
+        "o4"
+       ],
+       [
+        "o5",
+        "o6"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o1": {
+      "repr": "'Delhi'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "31",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "'Chennai'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "33",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "'Shimla'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "18",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "cities",
+        "ref": "o0"
+       },
+       {
+        "name": "f",
+        "ref": "o7"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "len": 3,
+      "pairs": [
+       [
+        "o1",
+        "o2"
+       ],
+       [
+        "o3",
+        "o4"
+       ],
+       [
+        "o5",
+        "o6"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o1": {
+      "repr": "'Delhi'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "31",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "'Chennai'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "33",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "'Shimla'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "18",
+      "type": "int"
+     },
+     "o7": {
+      "fields": [
+       [
+        "mode",
+        "o8"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o8": {
+      "repr": "'w'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "cities",
+        "ref": "o0"
+       },
+       {
+        "name": "f",
+        "ref": "o7"
+       },
+       {
+        "name": "city",
+        "ref": "o1"
+       },
+       {
+        "name": "temp",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "len": 3,
+      "pairs": [
+       [
+        "o1",
+        "o2"
+       ],
+       [
+        "o3",
+        "o4"
+       ],
+       [
+        "o5",
+        "o6"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o1": {
+      "repr": "'Delhi'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "31",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "'Chennai'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "33",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "'Shimla'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "18",
+      "type": "int"
+     },
+     "o7": {
+      "fields": [
+       [
+        "mode",
+        "o8"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o8": {
+      "repr": "'w'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "cities",
+        "ref": "o0"
+       },
+       {
+        "name": "f",
+        "ref": "o7"
+       },
+       {
+        "name": "city",
+        "ref": "o1"
+       },
+       {
+        "name": "temp",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "len": 3,
+      "pairs": [
+       [
+        "o1",
+        "o2"
+       ],
+       [
+        "o3",
+        "o4"
+       ],
+       [
+        "o5",
+        "o6"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o1": {
+      "repr": "'Delhi'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "31",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "'Chennai'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "33",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "'Shimla'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "18",
+      "type": "int"
+     },
+     "o7": {
+      "fields": [
+       [
+        "mode",
+        "o8"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o8": {
+      "repr": "'w'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "cities",
+        "ref": "o0"
+       },
+       {
+        "name": "f",
+        "ref": "o7"
+       },
+       {
+        "name": "city",
+        "ref": "o3"
+       },
+       {
+        "name": "temp",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "len": 3,
+      "pairs": [
+       [
+        "o1",
+        "o2"
+       ],
+       [
+        "o3",
+        "o4"
+       ],
+       [
+        "o5",
+        "o6"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o1": {
+      "repr": "'Delhi'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "31",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "'Chennai'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "33",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "'Shimla'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "18",
+      "type": "int"
+     },
+     "o7": {
+      "fields": [
+       [
+        "mode",
+        "o8"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o8": {
+      "repr": "'w'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "cities",
+        "ref": "o0"
+       },
+       {
+        "name": "f",
+        "ref": "o7"
+       },
+       {
+        "name": "city",
+        "ref": "o3"
+       },
+       {
+        "name": "temp",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "len": 3,
+      "pairs": [
+       [
+        "o1",
+        "o2"
+       ],
+       [
+        "o3",
+        "o4"
+       ],
+       [
+        "o5",
+        "o6"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o1": {
+      "repr": "'Delhi'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "31",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "'Chennai'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "33",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "'Shimla'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "18",
+      "type": "int"
+     },
+     "o7": {
+      "fields": [
+       [
+        "mode",
+        "o8"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o8": {
+      "repr": "'w'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "cities",
+        "ref": "o0"
+       },
+       {
+        "name": "f",
+        "ref": "o7"
+       },
+       {
+        "name": "city",
+        "ref": "o5"
+       },
+       {
+        "name": "temp",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "len": 3,
+      "pairs": [
+       [
+        "o1",
+        "o2"
+       ],
+       [
+        "o3",
+        "o4"
+       ],
+       [
+        "o5",
+        "o6"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o1": {
+      "repr": "'Delhi'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "31",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "'Chennai'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "33",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "'Shimla'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "18",
+      "type": "int"
+     },
+     "o7": {
+      "fields": [
+       [
+        "mode",
+        "o8"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o8": {
+      "repr": "'w'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "cities",
+        "ref": "o0"
+       },
+       {
+        "name": "f",
+        "ref": "o7"
+       },
+       {
+        "name": "city",
+        "ref": "o5"
+       },
+       {
+        "name": "temp",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "len": 3,
+      "pairs": [
+       [
+        "o1",
+        "o2"
+       ],
+       [
+        "o3",
+        "o4"
+       ],
+       [
+        "o5",
+        "o6"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o1": {
+      "repr": "'Delhi'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "31",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "'Chennai'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "33",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "'Shimla'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "18",
+      "type": "int"
+     },
+     "o7": {
+      "fields": [
+       [
+        "mode",
+        "o8"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o8": {
+      "repr": "'w'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "cities",
+        "ref": "o0"
+       },
+       {
+        "name": "f",
+        "ref": "o7"
+       },
+       {
+        "name": "city",
+        "ref": "o5"
+       },
+       {
+        "name": "temp",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "len": 3,
+      "pairs": [
+       [
+        "o1",
+        "o2"
+       ],
+       [
+        "o3",
+        "o4"
+       ],
+       [
+        "o5",
+        "o6"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o1": {
+      "repr": "'Delhi'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "31",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "'Chennai'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "33",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "'Shimla'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "18",
+      "type": "int"
+     },
+     "o7": {
+      "fields": [
+       [
+        "mode",
+        "o8"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o8": {
+      "repr": "'w'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "cities",
+        "ref": "o0"
+       },
+       {
+        "name": "f",
+        "ref": "o7"
+       },
+       {
+        "name": "city",
+        "ref": "o5"
+       },
+       {
+        "name": "temp",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "len": 3,
+      "pairs": [
+       [
+        "o1",
+        "o2"
+       ],
+       [
+        "o3",
+        "o4"
+       ],
+       [
+        "o5",
+        "o6"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o1": {
+      "repr": "'Delhi'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "31",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "'Chennai'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "33",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "'Shimla'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "18",
+      "type": "int"
+     },
+     "o7": {
+      "fields": [
+       [
+        "mode",
+        "o8"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     },
+     "o8": {
+      "repr": "'w'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "cities",
+        "ref": "o0"
+       },
+       {
+        "name": "f",
+        "ref": "o9"
+       },
+       {
+        "name": "city",
+        "ref": "o5"
+       },
+       {
+        "name": "temp",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "len": 3,
+      "pairs": [
+       [
+        "o1",
+        "o2"
+       ],
+       [
+        "o3",
+        "o4"
+       ],
+       [
+        "o5",
+        "o6"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o1": {
+      "repr": "'Delhi'",
+      "type": "str"
+     },
+     "o10": {
+      "repr": "'r'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "31",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "'Chennai'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "33",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "'Shimla'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "18",
+      "type": "int"
+     },
+     "o9": {
+      "fields": [
+       [
+        "mode",
+        "o10"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "cities",
+        "ref": "o0"
+       },
+       {
+        "name": "f",
+        "ref": "o9"
+       },
+       {
+        "name": "city",
+        "ref": "o5"
+       },
+       {
+        "name": "temp",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "len": 3,
+      "pairs": [
+       [
+        "o1",
+        "o2"
+       ],
+       [
+        "o3",
+        "o4"
+       ],
+       [
+        "o5",
+        "o6"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o1": {
+      "repr": "'Delhi'",
+      "type": "str"
+     },
+     "o10": {
+      "repr": "'r'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "31",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "'Chennai'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "33",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "'Shimla'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "18",
+      "type": "int"
+     },
+     "o9": {
+      "fields": [
+       [
+        "mode",
+        "o10"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     }
+    },
+    "stdout": "Delhi: 31 C\nChennai: 33 C\nShimla: 18 C\n\n"
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "cities",
+        "ref": "o0"
+       },
+       {
+        "name": "f",
+        "ref": "o9"
+       },
+       {
+        "name": "city",
+        "ref": "o5"
+       },
+       {
+        "name": "temp",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "len": 3,
+      "pairs": [
+       [
+        "o1",
+        "o2"
+       ],
+       [
+        "o3",
+        "o4"
+       ],
+       [
+        "o5",
+        "o6"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o1": {
+      "repr": "'Delhi'",
+      "type": "str"
+     },
+     "o10": {
+      "repr": "'r'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "31",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "'Chennai'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "33",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "'Shimla'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "18",
+      "type": "int"
+     },
+     "o9": {
+      "fields": [
+       [
+        "mode",
+        "o10"
+       ]
+      ],
+      "type": "TextIOWrapper"
+     }
+    },
+    "stdout": "Delhi: 31 C\nChennai: 33 C\nShimla: 18 C\n\n"
+   }
+  ]
+ },
+ "csv": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "io",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "module io",
+      "type": "module"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "io",
+        "ref": "o1"
+       },
+       {
+        "name": "text",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "module io",
+      "type": "module"
+     },
+     "o2": {
+      "repr": "'city,temp\\nDelhi,31\\nChennai...",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "io",
+        "ref": "o1"
+       },
+       {
+        "name": "text",
+        "ref": "o2"
+       },
+       {
+        "name": "rows",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "module io",
+      "type": "module"
+     },
+     "o10": {
+      "repr": "'Chennai'",
+      "type": "str"
+     },
+     "o11": {
+      "repr": "'33'",
+      "type": "str"
+     },
+     "o12": {
+      "len": 2,
+      "pairs": [
+       [
+        "o5",
+        "o13"
+       ],
+       [
+        "o7",
+        "o14"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o13": {
+      "repr": "'Shimla'",
+      "type": "str"
+     },
+     "o14": {
+      "repr": "'18'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "'city,temp\\nDelhi,31\\nChennai...",
+      "type": "str"
+     },
+     "o3": {
+      "items": [
+       "o4",
+       "o9",
+       "o12"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o4": {
+      "len": 2,
+      "pairs": [
+       [
+        "o5",
+        "o6"
+       ],
+       [
+        "o7",
+        "o8"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o5": {
+      "repr": "'city'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "'Delhi'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "'temp'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'31'",
+      "type": "str"
+     },
+     "o9": {
+      "len": 2,
+      "pairs": [
+       [
+        "o5",
+        "o10"
+       ],
+       [
+        "o7",
+        "o11"
+       ]
+      ],
+      "type": "dict"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "r",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o4": {
+      "len": 2,
+      "pairs": [
+       [
+        "o5",
+        "o6"
+       ],
+       [
+        "o7",
+        "o8"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o5": {
+      "repr": "'city'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "'Delhi'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "'temp'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'31'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "r",
+        "ref": "o9"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o10": {
+      "repr": "'Chennai'",
+      "type": "str"
+     },
+     "o11": {
+      "repr": "'33'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "'city'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "'temp'",
+      "type": "str"
+     },
+     "o9": {
+      "len": 2,
+      "pairs": [
+       [
+        "o5",
+        "o10"
+       ],
+       [
+        "o7",
+        "o11"
+       ]
+      ],
+      "type": "dict"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "r",
+        "ref": "o12"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o12": {
+      "len": 2,
+      "pairs": [
+       [
+        "o5",
+        "o13"
+       ],
+       [
+        "o7",
+        "o14"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o13": {
+      "repr": "'Shimla'",
+      "type": "str"
+     },
+     "o14": {
+      "repr": "'18'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "'city'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "'temp'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "io",
+        "ref": "o1"
+       },
+       {
+        "name": "text",
+        "ref": "o2"
+       },
+       {
+        "name": "rows",
+        "ref": "o3"
+       },
+       {
+        "name": "hot",
+        "ref": "o15"
+       }
+      ]
+     }
+    ],
+    "line": 7,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "module io",
+      "type": "module"
+     },
+     "o10": {
+      "repr": "'Chennai'",
+      "type": "str"
+     },
+     "o11": {
+      "repr": "'33'",
+      "type": "str"
+     },
+     "o12": {
+      "len": 2,
+      "pairs": [
+       [
+        "o5",
+        "o13"
+       ],
+       [
+        "o7",
+        "o14"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o13": {
+      "repr": "'Shimla'",
+      "type": "str"
+     },
+     "o14": {
+      "repr": "'18'",
+      "type": "str"
+     },
+     "o15": {
+      "items": [
+       "o6",
+       "o10"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o2": {
+      "repr": "'city,temp\\nDelhi,31\\nChennai...",
+      "type": "str"
+     },
+     "o3": {
+      "items": [
+       "o4",
+       "o9",
+       "o12"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o4": {
+      "len": 2,
+      "pairs": [
+       [
+        "o5",
+        "o6"
+       ],
+       [
+        "o7",
+        "o8"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o5": {
+      "repr": "'city'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "'Delhi'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "'temp'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'31'",
+      "type": "str"
+     },
+     "o9": {
+      "len": 2,
+      "pairs": [
+       [
+        "o5",
+        "o10"
+       ],
+       [
+        "o7",
+        "o11"
+       ]
+      ],
+      "type": "dict"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "io",
+        "ref": "o1"
+       },
+       {
+        "name": "text",
+        "ref": "o2"
+       },
+       {
+        "name": "rows",
+        "ref": "o3"
+       },
+       {
+        "name": "hot",
+        "ref": "o15"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "module io",
+      "type": "module"
+     },
+     "o10": {
+      "repr": "'Chennai'",
+      "type": "str"
+     },
+     "o11": {
+      "repr": "'33'",
+      "type": "str"
+     },
+     "o12": {
+      "len": 2,
+      "pairs": [
+       [
+        "o5",
+        "o13"
+       ],
+       [
+        "o7",
+        "o14"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o13": {
+      "repr": "'Shimla'",
+      "type": "str"
+     },
+     "o14": {
+      "repr": "'18'",
+      "type": "str"
+     },
+     "o15": {
+      "items": [
+       "o6",
+       "o10"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o2": {
+      "repr": "'city,temp\\nDelhi,31\\nChennai...",
+      "type": "str"
+     },
+     "o3": {
+      "items": [
+       "o4",
+       "o9",
+       "o12"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o4": {
+      "len": 2,
+      "pairs": [
+       [
+        "o5",
+        "o6"
+       ],
+       [
+        "o7",
+        "o8"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o5": {
+      "repr": "'city'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "'Delhi'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "'temp'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'31'",
+      "type": "str"
+     },
+     "o9": {
+      "len": 2,
+      "pairs": [
+       [
+        "o5",
+        "o10"
+       ],
+       [
+        "o7",
+        "o11"
+       ]
+      ],
+      "type": "dict"
+     }
+    },
+    "stdout": "['Delhi', 'Chennai']\n"
+   }
+  ]
+ },
+ "lab": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 2,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "io",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "module io",
+      "type": "module"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "io",
+        "ref": "o1"
+       },
+       {
+        "name": "statistics",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "module io",
+      "type": "module"
+     },
+     "o2": {
+      "repr": "module statistics",
+      "type": "module"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "io",
+        "ref": "o1"
+       },
+       {
+        "name": "statistics",
+        "ref": "o2"
+       },
+       {
+        "name": "text",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 12,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "module io",
+      "type": "module"
+     },
+     "o2": {
+      "repr": "module statistics",
+      "type": "module"
+     },
+     "o3": {
+      "repr": "'name,dept,salary\\nAsha,data,...",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "io",
+        "ref": "o1"
+       },
+       {
+        "name": "statistics",
+        "ref": "o2"
+       },
+       {
+        "name": "text",
+        "ref": "o3"
+       },
+       {
+        "name": "rows",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 13,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "module io",
+      "type": "module"
+     },
+     "o10": {
+      "repr": "'salary'",
+      "type": "str"
+     },
+     "o11": {
+      "repr": "'72000'",
+      "type": "str"
+     },
+     "o12": {
+      "len": 3,
+      "pairs": [
+       [
+        "o6",
+        "o13"
+       ],
+       [
+        "o8",
+        "o14"
+       ],
+       [
+        "o10",
+        "o15"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o13": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o14": {
+      "repr": "'sales'",
+      "type": "str"
+     },
+     "o15": {
+      "repr": "'51000'",
+      "type": "str"
+     },
+     "o16": {
+      "len": 3,
+      "pairs": [
+       [
+        "o6",
+        "o17"
+       ],
+       [
+        "o8",
+        "o18"
+       ],
+       [
+        "o10",
+        "o19"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o17": {
+      "repr": "'Meera'",
+      "type": "str"
+     },
+     "o18": {
+      "repr": "'data'",
+      "type": "str"
+     },
+     "o19": {
+      "repr": "'88000'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "module statistics",
+      "type": "module"
+     },
+     "o20": {
+      "len": 3,
+      "pairs": [
+       [
+        "o6",
+        "o21"
+       ],
+       [
+        "o8",
+        "o22"
+       ],
+       [
+        "o10",
+        "o23"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o21": {
+      "repr": "'Dev'",
+      "type": "str"
+     },
+     "o22": {
+      "repr": "'sales'",
+      "type": "str"
+     },
+     "o23": {
+      "repr": "'67000'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'name,dept,salary\\nAsha,data,...",
+      "type": "str"
+     },
+     "o4": {
+      "items": [
+       "o5",
+       "o12",
+       "o16",
+       "o20"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o5": {
+      "len": 3,
+      "pairs": [
+       [
+        "o6",
+        "o7"
+       ],
+       [
+        "o8",
+        "o9"
+       ],
+       [
+        "o10",
+        "o11"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o6": {
+      "repr": "'name'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'dept'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "'data'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "r",
+        "ref": "o5"
+       }
+      ]
+     }
+    ],
+    "line": 13,
+    "objects": {
+     "o10": {
+      "repr": "'salary'",
+      "type": "str"
+     },
+     "o11": {
+      "repr": "'72000'",
+      "type": "str"
+     },
+     "o5": {
+      "len": 3,
+      "pairs": [
+       [
+        "o6",
+        "o7"
+       ],
+       [
+        "o8",
+        "o9"
+       ],
+       [
+        "o10",
+        "o11"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o6": {
+      "repr": "'name'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'dept'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "'data'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "r",
+        "ref": "o12"
+       }
+      ]
+     }
+    ],
+    "line": 13,
+    "objects": {
+     "o10": {
+      "repr": "'salary'",
+      "type": "str"
+     },
+     "o12": {
+      "len": 3,
+      "pairs": [
+       [
+        "o6",
+        "o13"
+       ],
+       [
+        "o8",
+        "o14"
+       ],
+       [
+        "o10",
+        "o15"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o13": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o14": {
+      "repr": "'sales'",
+      "type": "str"
+     },
+     "o15": {
+      "repr": "'51000'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "'name'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'dept'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "r",
+        "ref": "o16"
+       }
+      ]
+     }
+    ],
+    "line": 13,
+    "objects": {
+     "o10": {
+      "repr": "'salary'",
+      "type": "str"
+     },
+     "o16": {
+      "len": 3,
+      "pairs": [
+       [
+        "o6",
+        "o17"
+       ],
+       [
+        "o8",
+        "o18"
+       ],
+       [
+        "o10",
+        "o19"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o17": {
+      "repr": "'Meera'",
+      "type": "str"
+     },
+     "o18": {
+      "repr": "'data'",
+      "type": "str"
+     },
+     "o19": {
+      "repr": "'88000'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "'name'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'dept'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "r",
+        "ref": "o20"
+       }
+      ]
+     }
+    ],
+    "line": 13,
+    "objects": {
+     "o10": {
+      "repr": "'salary'",
+      "type": "str"
+     },
+     "o20": {
+      "len": 3,
+      "pairs": [
+       [
+        "o6",
+        "o21"
+       ],
+       [
+        "o8",
+        "o22"
+       ],
+       [
+        "o10",
+        "o23"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o21": {
+      "repr": "'Dev'",
+      "type": "str"
+     },
+     "o22": {
+      "repr": "'sales'",
+      "type": "str"
+     },
+     "o23": {
+      "repr": "'67000'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "'name'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'dept'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "io",
+        "ref": "o1"
+       },
+       {
+        "name": "statistics",
+        "ref": "o2"
+       },
+       {
+        "name": "text",
+        "ref": "o3"
+       },
+       {
+        "name": "rows",
+        "ref": "o4"
+       },
+       {
+        "name": "data",
+        "ref": "o24"
+       }
+      ]
+     }
+    ],
+    "line": 14,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "module io",
+      "type": "module"
+     },
+     "o10": {
+      "repr": "'salary'",
+      "type": "str"
+     },
+     "o11": {
+      "repr": "'72000'",
+      "type": "str"
+     },
+     "o12": {
+      "len": 3,
+      "pairs": [
+       [
+        "o6",
+        "o13"
+       ],
+       [
+        "o8",
+        "o14"
+       ],
+       [
+        "o10",
+        "o15"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o13": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o14": {
+      "repr": "'sales'",
+      "type": "str"
+     },
+     "o15": {
+      "repr": "'51000'",
+      "type": "str"
+     },
+     "o16": {
+      "len": 3,
+      "pairs": [
+       [
+        "o6",
+        "o17"
+       ],
+       [
+        "o8",
+        "o18"
+       ],
+       [
+        "o10",
+        "o19"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o17": {
+      "repr": "'Meera'",
+      "type": "str"
+     },
+     "o18": {
+      "repr": "'data'",
+      "type": "str"
+     },
+     "o19": {
+      "repr": "'88000'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "module statistics",
+      "type": "module"
+     },
+     "o20": {
+      "len": 3,
+      "pairs": [
+       [
+        "o6",
+        "o21"
+       ],
+       [
+        "o8",
+        "o22"
+       ],
+       [
+        "o10",
+        "o23"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o21": {
+      "repr": "'Dev'",
+      "type": "str"
+     },
+     "o22": {
+      "repr": "'sales'",
+      "type": "str"
+     },
+     "o23": {
+      "repr": "'67000'",
+      "type": "str"
+     },
+     "o24": {
+      "items": [
+       "o25",
+       "o26"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o25": {
+      "repr": "72000",
+      "type": "int"
+     },
+     "o26": {
+      "repr": "88000",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "'name,dept,salary\\nAsha,data,...",
+      "type": "str"
+     },
+     "o4": {
+      "items": [
+       "o5",
+       "o12",
+       "o16",
+       "o20"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o5": {
+      "len": 3,
+      "pairs": [
+       [
+        "o6",
+        "o7"
+       ],
+       [
+        "o8",
+        "o9"
+       ],
+       [
+        "o10",
+        "o11"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o6": {
+      "repr": "'name'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'dept'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "'data'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "csv",
+        "ref": "o0"
+       },
+       {
+        "name": "io",
+        "ref": "o1"
+       },
+       {
+        "name": "statistics",
+        "ref": "o2"
+       },
+       {
+        "name": "text",
+        "ref": "o3"
+       },
+       {
+        "name": "rows",
+        "ref": "o4"
+       },
+       {
+        "name": "data",
+        "ref": "o24"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "module csv",
+      "type": "module"
+     },
+     "o1": {
+      "repr": "module io",
+      "type": "module"
+     },
+     "o10": {
+      "repr": "'salary'",
+      "type": "str"
+     },
+     "o11": {
+      "repr": "'72000'",
+      "type": "str"
+     },
+     "o12": {
+      "len": 3,
+      "pairs": [
+       [
+        "o6",
+        "o13"
+       ],
+       [
+        "o8",
+        "o14"
+       ],
+       [
+        "o10",
+        "o15"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o13": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o14": {
+      "repr": "'sales'",
+      "type": "str"
+     },
+     "o15": {
+      "repr": "'51000'",
+      "type": "str"
+     },
+     "o16": {
+      "len": 3,
+      "pairs": [
+       [
+        "o6",
+        "o17"
+       ],
+       [
+        "o8",
+        "o18"
+       ],
+       [
+        "o10",
+        "o19"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o17": {
+      "repr": "'Meera'",
+      "type": "str"
+     },
+     "o18": {
+      "repr": "'data'",
+      "type": "str"
+     },
+     "o19": {
+      "repr": "'88000'",
+      "type": "str"
+     },
+     "o2": {
+      "repr": "module statistics",
+      "type": "module"
+     },
+     "o20": {
+      "len": 3,
+      "pairs": [
+       [
+        "o6",
+        "o21"
+       ],
+       [
+        "o8",
+        "o22"
+       ],
+       [
+        "o10",
+        "o23"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o21": {
+      "repr": "'Dev'",
+      "type": "str"
+     },
+     "o22": {
+      "repr": "'sales'",
+      "type": "str"
+     },
+     "o23": {
+      "repr": "'67000'",
+      "type": "str"
+     },
+     "o24": {
+      "items": [
+       "o25",
+       "o26"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o25": {
+      "repr": "72000",
+      "type": "int"
+     },
+     "o26": {
+      "repr": "88000",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "'name,dept,salary\\nAsha,data,...",
+      "type": "str"
+     },
+     "o4": {
+      "items": [
+       "o5",
+       "o12",
+       "o16",
+       "o20"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o5": {
+      "len": 3,
+      "pairs": [
+       [
+        "o6",
+        "o7"
+       ],
+       [
+        "o8",
+        "o9"
+       ],
+       [
+        "o10",
+        "o11"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o6": {
+      "repr": "'name'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "'dept'",
+      "type": "str"
+     },
+     "o9": {
+      "repr": "'data'",
+      "type": "str"
+     }
+    },
+    "stdout": "data team median: 80000.0\n"
+   }
+  ]
+ },
+ "readable": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "scores",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 2,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3",
+       "o4"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "72",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "85",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "64",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "90",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "scores",
+        "ref": "o0"
+       },
+       {
+        "name": "average",
+        "ref": "o5"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3",
+       "o4"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "72",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "85",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "64",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "90",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "77.75",
+      "type": "float"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "scores",
+        "ref": "o0"
+       },
+       {
+        "name": "average",
+        "ref": "o5"
+       },
+       {
+        "name": "best",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3",
+       "o4"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "72",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "85",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "64",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "90",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "77.75",
+      "type": "float"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "scores",
+        "ref": "o0"
+       },
+       {
+        "name": "average",
+        "ref": "o5"
+       },
+       {
+        "name": "best",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o2",
+       "o3",
+       "o4"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o1": {
+      "repr": "72",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "85",
+      "type": "int"
+     },
+     "o3": {
+      "repr": "64",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "90",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "77.75",
+      "type": "float"
+     }
+    },
+    "stdout": "77.75 90\n"
+   }
+  ]
+ }
+}

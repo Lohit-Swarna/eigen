@@ -1,0 +1,7 @@
+{
+ "dicts": "people = [\n    {\"name\": \"Asha\", \"age\": 21},\n    {\"name\": \"Ravi\", \"age\": 34},\n]\ntotal = 0\nfor p in people:\n    total = total + p[\"age\"]\nprint(total / len(people))\n",
+ "dataclass": "from dataclasses import dataclass\n\n@dataclass\nclass Person:\n    name: str\n    age: int\n\nasha = Person(\"Asha\", 21)\nravi = Person(\"Ravi\", 34)\nprint(ravi)\n",
+ "dataset": "class Dataset:\n    def __init__(self, rows):\n        self.rows = rows\n\n    def column(self, key):\n        return [r[key] for r in self.rows]\n\n    def mean(self, key):\n        values = self.column(key)\n        return sum(values) / len(values)\n\nd = Dataset([{\"age\": 21}, {\"age\": 34}, {\"age\": 29}])\nprint(d.mean(\"age\"))\n",
+ "special": "class Dataset:\n    def __init__(self, rows):\n        self.rows = rows\n\n    def __len__(self):\n        return len(self.rows)\n\n    def where(self, test):\n        return Dataset([r for r in self.rows if test(r)])\n\nd = Dataset([21, 34, 29, 45])\nolder = d.where(lambda age: age > 30)\nprint(len(d), len(older))\n",
+ "lab": "# Add a method, then use it.\nclass Dataset:\n    def __init__(self, rows):\n        self.rows = rows\n\n    def column(self, key):\n        return [r[key] for r in self.rows]\n\n    def biggest(self, key):\n        return max(self.column(key))\n\nsales = Dataset([{\"item\": \"tea\", \"units\": 12}, {\"item\": \"coffee\", \"units\": 18}])\nprint(sales.biggest(\"units\"))\n"
+}

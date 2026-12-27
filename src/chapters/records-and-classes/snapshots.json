@@ -1,0 +1,5857 @@
+{
+ "dataclass": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "dataclass",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "function dataclass()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "dataclass",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "function dataclass()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "dataclass",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "function dataclass()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "dataclass",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "function dataclass()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "dataclass",
+        "ref": "o0"
+       },
+       {
+        "name": "Person",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 8,
+    "objects": {
+     "o0": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "class Person",
+      "type": "class"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "dataclass",
+        "ref": "o0"
+       },
+       {
+        "name": "Person",
+        "ref": "o1"
+       },
+       {
+        "name": "asha",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 9,
+    "objects": {
+     "o0": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "class Person",
+      "type": "class"
+     },
+     "o2": {
+      "fields": [
+       [
+        "name",
+        "o3"
+       ],
+       [
+        "age",
+        "o4"
+       ]
+      ],
+      "type": "Person"
+     },
+     "o3": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "21",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "dataclass",
+        "ref": "o0"
+       },
+       {
+        "name": "Person",
+        "ref": "o1"
+       },
+       {
+        "name": "asha",
+        "ref": "o2"
+       },
+       {
+        "name": "ravi",
+        "ref": "o5"
+       }
+      ]
+     }
+    ],
+    "line": 10,
+    "objects": {
+     "o0": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "class Person",
+      "type": "class"
+     },
+     "o2": {
+      "fields": [
+       [
+        "name",
+        "o3"
+       ],
+       [
+        "age",
+        "o4"
+       ]
+      ],
+      "type": "Person"
+     },
+     "o3": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "21",
+      "type": "int"
+     },
+     "o5": {
+      "fields": [
+       [
+        "name",
+        "o6"
+       ],
+       [
+        "age",
+        "o7"
+       ]
+      ],
+      "type": "Person"
+     },
+     "o6": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "34",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "dataclass",
+        "ref": "o0"
+       },
+       {
+        "name": "Person",
+        "ref": "o1"
+       },
+       {
+        "name": "asha",
+        "ref": "o2"
+       },
+       {
+        "name": "ravi",
+        "ref": "o5"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "function dataclass()",
+      "type": "function"
+     },
+     "o1": {
+      "repr": "class Person",
+      "type": "class"
+     },
+     "o2": {
+      "fields": [
+       [
+        "name",
+        "o3"
+       ],
+       [
+        "age",
+        "o4"
+       ]
+      ],
+      "type": "Person"
+     },
+     "o3": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "21",
+      "type": "int"
+     },
+     "o5": {
+      "fields": [
+       [
+        "name",
+        "o6"
+       ],
+       [
+        "age",
+        "o7"
+       ]
+      ],
+      "type": "Person"
+     },
+     "o6": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "34",
+      "type": "int"
+     }
+    },
+    "stdout": "Person(name='Ravi', age=34)\n"
+   }
+  ]
+ },
+ "dataset": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Dataset",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 12,
+    "objects": {
+     "o0": {
+      "repr": "class Dataset",
+      "type": "class"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Dataset",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "__init__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "rows",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "class Dataset",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [],
+      "type": "Dataset"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o6",
+       "o8"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o3": {
+      "len": 1,
+      "pairs": [
+       [
+        "o4",
+        "o5"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o4": {
+      "repr": "'age'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "21",
+      "type": "int"
+     },
+     "o6": {
+      "len": 1,
+      "pairs": [
+       [
+        "o4",
+        "o7"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o7": {
+      "repr": "34",
+      "type": "int"
+     },
+     "o8": {
+      "len": 1,
+      "pairs": [
+       [
+        "o4",
+        "o9"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o9": {
+      "repr": "29",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Dataset",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "__init__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "rows",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "func": "__init__",
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "class Dataset",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "rows",
+        "o2"
+       ]
+      ],
+      "type": "Dataset"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o6",
+       "o8"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o3": {
+      "len": 1,
+      "pairs": [
+       [
+        "o4",
+        "o5"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o4": {
+      "repr": "'age'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "21",
+      "type": "int"
+     },
+     "o6": {
+      "len": 1,
+      "pairs": [
+       [
+        "o4",
+        "o7"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o7": {
+      "repr": "34",
+      "type": "int"
+     },
+     "o8": {
+      "len": 1,
+      "pairs": [
+       [
+        "o4",
+        "o9"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o9": {
+      "repr": "29",
+      "type": "int"
+     }
+    },
+    "returns": "None",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Dataset",
+        "ref": "o0"
+       },
+       {
+        "name": "d",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 13,
+    "objects": {
+     "o0": {
+      "repr": "class Dataset",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "rows",
+        "o2"
+       ]
+      ],
+      "type": "Dataset"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o6",
+       "o8"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o3": {
+      "len": 1,
+      "pairs": [
+       [
+        "o4",
+        "o5"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o4": {
+      "repr": "'age'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "21",
+      "type": "int"
+     },
+     "o6": {
+      "len": 1,
+      "pairs": [
+       [
+        "o4",
+        "o7"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o7": {
+      "repr": "34",
+      "type": "int"
+     },
+     "o8": {
+      "len": 1,
+      "pairs": [
+       [
+        "o4",
+        "o9"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o9": {
+      "repr": "29",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Dataset",
+        "ref": "o0"
+       },
+       {
+        "name": "d",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "mean()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "key",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 9,
+    "objects": {
+     "o0": {
+      "repr": "class Dataset",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "rows",
+        "o2"
+       ]
+      ],
+      "type": "Dataset"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o6",
+       "o8"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o3": {
+      "len": 1,
+      "pairs": [
+       [
+        "o4",
+        "o5"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o4": {
+      "repr": "'age'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "21",
+      "type": "int"
+     },
+     "o6": {
+      "len": 1,
+      "pairs": [
+       [
+        "o4",
+        "o7"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o7": {
+      "repr": "34",
+      "type": "int"
+     },
+     "o8": {
+      "len": 1,
+      "pairs": [
+       [
+        "o4",
+        "o9"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o9": {
+      "repr": "29",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Dataset",
+        "ref": "o0"
+       },
+       {
+        "name": "d",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "mean()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "key",
+        "ref": "o4"
+       }
+      ]
+     },
+     {
+      "name": "column()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "key",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "class Dataset",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "rows",
+        "o2"
+       ]
+      ],
+      "type": "Dataset"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o6",
+       "o8"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o3": {
+      "len": 1,
+      "pairs": [
+       [
+        "o4",
+        "o5"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o4": {
+      "repr": "'age'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "21",
+      "type": "int"
+     },
+     "o6": {
+      "len": 1,
+      "pairs": [
+       [
+        "o4",
+        "o7"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o7": {
+      "repr": "34",
+      "type": "int"
+     },
+     "o8": {
+      "len": 1,
+      "pairs": [
+       [
+        "o4",
+        "o9"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o9": {
+      "repr": "29",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Dataset",
+        "ref": "o0"
+       },
+       {
+        "name": "d",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "mean()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "key",
+        "ref": "o4"
+       }
+      ]
+     },
+     {
+      "name": "column()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "key",
+        "ref": "o4"
+       },
+       {
+        "name": "r",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "class Dataset",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "rows",
+        "o2"
+       ]
+      ],
+      "type": "Dataset"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o6",
+       "o8"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o3": {
+      "len": 1,
+      "pairs": [
+       [
+        "o4",
+        "o5"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o4": {
+      "repr": "'age'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "21",
+      "type": "int"
+     },
+     "o6": {
+      "len": 1,
+      "pairs": [
+       [
+        "o4",
+        "o7"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o7": {
+      "repr": "34",
+      "type": "int"
+     },
+     "o8": {
+      "len": 1,
+      "pairs": [
+       [
+        "o4",
+        "o9"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o9": {
+      "repr": "29",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Dataset",
+        "ref": "o0"
+       },
+       {
+        "name": "d",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "mean()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "key",
+        "ref": "o4"
+       }
+      ]
+     },
+     {
+      "name": "column()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "key",
+        "ref": "o4"
+       },
+       {
+        "name": "r",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "class Dataset",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "rows",
+        "o2"
+       ]
+      ],
+      "type": "Dataset"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o6",
+       "o8"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o3": {
+      "len": 1,
+      "pairs": [
+       [
+        "o4",
+        "o5"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o4": {
+      "repr": "'age'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "21",
+      "type": "int"
+     },
+     "o6": {
+      "len": 1,
+      "pairs": [
+       [
+        "o4",
+        "o7"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o7": {
+      "repr": "34",
+      "type": "int"
+     },
+     "o8": {
+      "len": 1,
+      "pairs": [
+       [
+        "o4",
+        "o9"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o9": {
+      "repr": "29",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Dataset",
+        "ref": "o0"
+       },
+       {
+        "name": "d",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "mean()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "key",
+        "ref": "o4"
+       }
+      ]
+     },
+     {
+      "name": "column()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "key",
+        "ref": "o4"
+       },
+       {
+        "name": "r",
+        "ref": "o8"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "class Dataset",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "rows",
+        "o2"
+       ]
+      ],
+      "type": "Dataset"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o6",
+       "o8"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o3": {
+      "len": 1,
+      "pairs": [
+       [
+        "o4",
+        "o5"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o4": {
+      "repr": "'age'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "21",
+      "type": "int"
+     },
+     "o6": {
+      "len": 1,
+      "pairs": [
+       [
+        "o4",
+        "o7"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o7": {
+      "repr": "34",
+      "type": "int"
+     },
+     "o8": {
+      "len": 1,
+      "pairs": [
+       [
+        "o4",
+        "o9"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o9": {
+      "repr": "29",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Dataset",
+        "ref": "o0"
+       },
+       {
+        "name": "d",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "mean()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "key",
+        "ref": "o4"
+       }
+      ]
+     },
+     {
+      "name": "column()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "key",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "func": "column",
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "class Dataset",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "rows",
+        "o2"
+       ]
+      ],
+      "type": "Dataset"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o6",
+       "o8"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o3": {
+      "len": 1,
+      "pairs": [
+       [
+        "o4",
+        "o5"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o4": {
+      "repr": "'age'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "21",
+      "type": "int"
+     },
+     "o6": {
+      "len": 1,
+      "pairs": [
+       [
+        "o4",
+        "o7"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o7": {
+      "repr": "34",
+      "type": "int"
+     },
+     "o8": {
+      "len": 1,
+      "pairs": [
+       [
+        "o4",
+        "o9"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o9": {
+      "repr": "29",
+      "type": "int"
+     }
+    },
+    "returns": "[21, 34, 29]",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Dataset",
+        "ref": "o0"
+       },
+       {
+        "name": "d",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "mean()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "key",
+        "ref": "o4"
+       },
+       {
+        "name": "values",
+        "ref": "o10"
+       }
+      ]
+     }
+    ],
+    "line": 10,
+    "objects": {
+     "o0": {
+      "repr": "class Dataset",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "rows",
+        "o2"
+       ]
+      ],
+      "type": "Dataset"
+     },
+     "o10": {
+      "items": [
+       "o5",
+       "o7",
+       "o9"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o6",
+       "o8"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o3": {
+      "len": 1,
+      "pairs": [
+       [
+        "o4",
+        "o5"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o4": {
+      "repr": "'age'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "21",
+      "type": "int"
+     },
+     "o6": {
+      "len": 1,
+      "pairs": [
+       [
+        "o4",
+        "o7"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o7": {
+      "repr": "34",
+      "type": "int"
+     },
+     "o8": {
+      "len": 1,
+      "pairs": [
+       [
+        "o4",
+        "o9"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o9": {
+      "repr": "29",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Dataset",
+        "ref": "o0"
+       },
+       {
+        "name": "d",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "mean()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "key",
+        "ref": "o4"
+       },
+       {
+        "name": "values",
+        "ref": "o10"
+       }
+      ]
+     }
+    ],
+    "func": "mean",
+    "line": 10,
+    "objects": {
+     "o0": {
+      "repr": "class Dataset",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "rows",
+        "o2"
+       ]
+      ],
+      "type": "Dataset"
+     },
+     "o10": {
+      "items": [
+       "o5",
+       "o7",
+       "o9"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o6",
+       "o8"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o3": {
+      "len": 1,
+      "pairs": [
+       [
+        "o4",
+        "o5"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o4": {
+      "repr": "'age'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "21",
+      "type": "int"
+     },
+     "o6": {
+      "len": 1,
+      "pairs": [
+       [
+        "o4",
+        "o7"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o7": {
+      "repr": "34",
+      "type": "int"
+     },
+     "o8": {
+      "len": 1,
+      "pairs": [
+       [
+        "o4",
+        "o9"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o9": {
+      "repr": "29",
+      "type": "int"
+     }
+    },
+    "returns": "28.0",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Dataset",
+        "ref": "o0"
+       },
+       {
+        "name": "d",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "class Dataset",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "rows",
+        "o2"
+       ]
+      ],
+      "type": "Dataset"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o6",
+       "o8"
+      ],
+      "len": 3,
+      "type": "list"
+     },
+     "o3": {
+      "len": 1,
+      "pairs": [
+       [
+        "o4",
+        "o5"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o4": {
+      "repr": "'age'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "21",
+      "type": "int"
+     },
+     "o6": {
+      "len": 1,
+      "pairs": [
+       [
+        "o4",
+        "o7"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o7": {
+      "repr": "34",
+      "type": "int"
+     },
+     "o8": {
+      "len": 1,
+      "pairs": [
+       [
+        "o4",
+        "o9"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o9": {
+      "repr": "29",
+      "type": "int"
+     }
+    },
+    "stdout": "28.0\n"
+   }
+  ]
+ },
+ "dicts": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 2,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 3,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "people",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 5,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o6"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o1": {
+      "len": 2,
+      "pairs": [
+       [
+        "o2",
+        "o3"
+       ],
+       [
+        "o4",
+        "o5"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o2": {
+      "repr": "'name'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'age'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "21",
+      "type": "int"
+     },
+     "o6": {
+      "len": 2,
+      "pairs": [
+       [
+        "o2",
+        "o7"
+       ],
+       [
+        "o4",
+        "o8"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o7": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "34",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "people",
+        "ref": "o0"
+       },
+       {
+        "name": "total",
+        "ref": "o9"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o6"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o1": {
+      "len": 2,
+      "pairs": [
+       [
+        "o2",
+        "o3"
+       ],
+       [
+        "o4",
+        "o5"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o2": {
+      "repr": "'name'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'age'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "21",
+      "type": "int"
+     },
+     "o6": {
+      "len": 2,
+      "pairs": [
+       [
+        "o2",
+        "o7"
+       ],
+       [
+        "o4",
+        "o8"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o7": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "34",
+      "type": "int"
+     },
+     "o9": {
+      "repr": "0",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "people",
+        "ref": "o0"
+       },
+       {
+        "name": "total",
+        "ref": "o9"
+       },
+       {
+        "name": "p",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 7,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o6"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o1": {
+      "len": 2,
+      "pairs": [
+       [
+        "o2",
+        "o3"
+       ],
+       [
+        "o4",
+        "o5"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o2": {
+      "repr": "'name'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'age'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "21",
+      "type": "int"
+     },
+     "o6": {
+      "len": 2,
+      "pairs": [
+       [
+        "o2",
+        "o7"
+       ],
+       [
+        "o4",
+        "o8"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o7": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "34",
+      "type": "int"
+     },
+     "o9": {
+      "repr": "0",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "people",
+        "ref": "o0"
+       },
+       {
+        "name": "total",
+        "ref": "o5"
+       },
+       {
+        "name": "p",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o6"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o1": {
+      "len": 2,
+      "pairs": [
+       [
+        "o2",
+        "o3"
+       ],
+       [
+        "o4",
+        "o5"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o2": {
+      "repr": "'name'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'age'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "21",
+      "type": "int"
+     },
+     "o6": {
+      "len": 2,
+      "pairs": [
+       [
+        "o2",
+        "o7"
+       ],
+       [
+        "o4",
+        "o8"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o7": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "34",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "people",
+        "ref": "o0"
+       },
+       {
+        "name": "total",
+        "ref": "o5"
+       },
+       {
+        "name": "p",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 7,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o6"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o1": {
+      "len": 2,
+      "pairs": [
+       [
+        "o2",
+        "o3"
+       ],
+       [
+        "o4",
+        "o5"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o2": {
+      "repr": "'name'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'age'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "21",
+      "type": "int"
+     },
+     "o6": {
+      "len": 2,
+      "pairs": [
+       [
+        "o2",
+        "o7"
+       ],
+       [
+        "o4",
+        "o8"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o7": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "34",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "people",
+        "ref": "o0"
+       },
+       {
+        "name": "total",
+        "ref": "o10"
+       },
+       {
+        "name": "p",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o6"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o1": {
+      "len": 2,
+      "pairs": [
+       [
+        "o2",
+        "o3"
+       ],
+       [
+        "o4",
+        "o5"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o10": {
+      "repr": "55",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "'name'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'age'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "21",
+      "type": "int"
+     },
+     "o6": {
+      "len": 2,
+      "pairs": [
+       [
+        "o2",
+        "o7"
+       ],
+       [
+        "o4",
+        "o8"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o7": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "34",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "people",
+        "ref": "o0"
+       },
+       {
+        "name": "total",
+        "ref": "o10"
+       },
+       {
+        "name": "p",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 8,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o6"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o1": {
+      "len": 2,
+      "pairs": [
+       [
+        "o2",
+        "o3"
+       ],
+       [
+        "o4",
+        "o5"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o10": {
+      "repr": "55",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "'name'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'age'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "21",
+      "type": "int"
+     },
+     "o6": {
+      "len": 2,
+      "pairs": [
+       [
+        "o2",
+        "o7"
+       ],
+       [
+        "o4",
+        "o8"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o7": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "34",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "people",
+        "ref": "o0"
+       },
+       {
+        "name": "total",
+        "ref": "o10"
+       },
+       {
+        "name": "p",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "items": [
+       "o1",
+       "o6"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o1": {
+      "len": 2,
+      "pairs": [
+       [
+        "o2",
+        "o3"
+       ],
+       [
+        "o4",
+        "o5"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o10": {
+      "repr": "55",
+      "type": "int"
+     },
+     "o2": {
+      "repr": "'name'",
+      "type": "str"
+     },
+     "o3": {
+      "repr": "'Asha'",
+      "type": "str"
+     },
+     "o4": {
+      "repr": "'age'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "21",
+      "type": "int"
+     },
+     "o6": {
+      "len": 2,
+      "pairs": [
+       [
+        "o2",
+        "o7"
+       ],
+       [
+        "o4",
+        "o8"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o7": {
+      "repr": "'Ravi'",
+      "type": "str"
+     },
+     "o8": {
+      "repr": "34",
+      "type": "int"
+     }
+    },
+    "stdout": "27.5\n"
+   }
+  ]
+ },
+ "lab": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 2,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Dataset",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 12,
+    "objects": {
+     "o0": {
+      "repr": "class Dataset",
+      "type": "class"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Dataset",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "__init__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "rows",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "class Dataset",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [],
+      "type": "Dataset"
+     },
+     "o10": {
+      "repr": "18",
+      "type": "int"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o8"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o3": {
+      "len": 2,
+      "pairs": [
+       [
+        "o4",
+        "o5"
+       ],
+       [
+        "o6",
+        "o7"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o4": {
+      "repr": "'item'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "'tea'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "'units'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "12",
+      "type": "int"
+     },
+     "o8": {
+      "len": 2,
+      "pairs": [
+       [
+        "o4",
+        "o9"
+       ],
+       [
+        "o6",
+        "o10"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o9": {
+      "repr": "'coffee'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Dataset",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "__init__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "rows",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "func": "__init__",
+    "line": 4,
+    "objects": {
+     "o0": {
+      "repr": "class Dataset",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "rows",
+        "o2"
+       ]
+      ],
+      "type": "Dataset"
+     },
+     "o10": {
+      "repr": "18",
+      "type": "int"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o8"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o3": {
+      "len": 2,
+      "pairs": [
+       [
+        "o4",
+        "o5"
+       ],
+       [
+        "o6",
+        "o7"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o4": {
+      "repr": "'item'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "'tea'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "'units'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "12",
+      "type": "int"
+     },
+     "o8": {
+      "len": 2,
+      "pairs": [
+       [
+        "o4",
+        "o9"
+       ],
+       [
+        "o6",
+        "o10"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o9": {
+      "repr": "'coffee'",
+      "type": "str"
+     }
+    },
+    "returns": "None",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Dataset",
+        "ref": "o0"
+       },
+       {
+        "name": "sales",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 13,
+    "objects": {
+     "o0": {
+      "repr": "class Dataset",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "rows",
+        "o2"
+       ]
+      ],
+      "type": "Dataset"
+     },
+     "o10": {
+      "repr": "18",
+      "type": "int"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o8"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o3": {
+      "len": 2,
+      "pairs": [
+       [
+        "o4",
+        "o5"
+       ],
+       [
+        "o6",
+        "o7"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o4": {
+      "repr": "'item'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "'tea'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "'units'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "12",
+      "type": "int"
+     },
+     "o8": {
+      "len": 2,
+      "pairs": [
+       [
+        "o4",
+        "o9"
+       ],
+       [
+        "o6",
+        "o10"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o9": {
+      "repr": "'coffee'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Dataset",
+        "ref": "o0"
+       },
+       {
+        "name": "sales",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "biggest()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "key",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 10,
+    "objects": {
+     "o0": {
+      "repr": "class Dataset",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "rows",
+        "o2"
+       ]
+      ],
+      "type": "Dataset"
+     },
+     "o10": {
+      "repr": "18",
+      "type": "int"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o8"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o3": {
+      "len": 2,
+      "pairs": [
+       [
+        "o4",
+        "o5"
+       ],
+       [
+        "o6",
+        "o7"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o4": {
+      "repr": "'item'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "'tea'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "'units'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "12",
+      "type": "int"
+     },
+     "o8": {
+      "len": 2,
+      "pairs": [
+       [
+        "o4",
+        "o9"
+       ],
+       [
+        "o6",
+        "o10"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o9": {
+      "repr": "'coffee'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Dataset",
+        "ref": "o0"
+       },
+       {
+        "name": "sales",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "biggest()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "key",
+        "ref": "o6"
+       }
+      ]
+     },
+     {
+      "name": "column()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "key",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 7,
+    "objects": {
+     "o0": {
+      "repr": "class Dataset",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "rows",
+        "o2"
+       ]
+      ],
+      "type": "Dataset"
+     },
+     "o10": {
+      "repr": "18",
+      "type": "int"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o8"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o3": {
+      "len": 2,
+      "pairs": [
+       [
+        "o4",
+        "o5"
+       ],
+       [
+        "o6",
+        "o7"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o4": {
+      "repr": "'item'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "'tea'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "'units'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "12",
+      "type": "int"
+     },
+     "o8": {
+      "len": 2,
+      "pairs": [
+       [
+        "o4",
+        "o9"
+       ],
+       [
+        "o6",
+        "o10"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o9": {
+      "repr": "'coffee'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Dataset",
+        "ref": "o0"
+       },
+       {
+        "name": "sales",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "biggest()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "key",
+        "ref": "o6"
+       }
+      ]
+     },
+     {
+      "name": "column()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "key",
+        "ref": "o6"
+       },
+       {
+        "name": "r",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 7,
+    "objects": {
+     "o0": {
+      "repr": "class Dataset",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "rows",
+        "o2"
+       ]
+      ],
+      "type": "Dataset"
+     },
+     "o10": {
+      "repr": "18",
+      "type": "int"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o8"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o3": {
+      "len": 2,
+      "pairs": [
+       [
+        "o4",
+        "o5"
+       ],
+       [
+        "o6",
+        "o7"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o4": {
+      "repr": "'item'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "'tea'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "'units'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "12",
+      "type": "int"
+     },
+     "o8": {
+      "len": 2,
+      "pairs": [
+       [
+        "o4",
+        "o9"
+       ],
+       [
+        "o6",
+        "o10"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o9": {
+      "repr": "'coffee'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Dataset",
+        "ref": "o0"
+       },
+       {
+        "name": "sales",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "biggest()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "key",
+        "ref": "o6"
+       }
+      ]
+     },
+     {
+      "name": "column()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "key",
+        "ref": "o6"
+       },
+       {
+        "name": "r",
+        "ref": "o8"
+       }
+      ]
+     }
+    ],
+    "line": 7,
+    "objects": {
+     "o0": {
+      "repr": "class Dataset",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "rows",
+        "o2"
+       ]
+      ],
+      "type": "Dataset"
+     },
+     "o10": {
+      "repr": "18",
+      "type": "int"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o8"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o3": {
+      "len": 2,
+      "pairs": [
+       [
+        "o4",
+        "o5"
+       ],
+       [
+        "o6",
+        "o7"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o4": {
+      "repr": "'item'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "'tea'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "'units'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "12",
+      "type": "int"
+     },
+     "o8": {
+      "len": 2,
+      "pairs": [
+       [
+        "o4",
+        "o9"
+       ],
+       [
+        "o6",
+        "o10"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o9": {
+      "repr": "'coffee'",
+      "type": "str"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Dataset",
+        "ref": "o0"
+       },
+       {
+        "name": "sales",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "biggest()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "key",
+        "ref": "o6"
+       }
+      ]
+     },
+     {
+      "name": "column()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "key",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "func": "column",
+    "line": 7,
+    "objects": {
+     "o0": {
+      "repr": "class Dataset",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "rows",
+        "o2"
+       ]
+      ],
+      "type": "Dataset"
+     },
+     "o10": {
+      "repr": "18",
+      "type": "int"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o8"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o3": {
+      "len": 2,
+      "pairs": [
+       [
+        "o4",
+        "o5"
+       ],
+       [
+        "o6",
+        "o7"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o4": {
+      "repr": "'item'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "'tea'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "'units'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "12",
+      "type": "int"
+     },
+     "o8": {
+      "len": 2,
+      "pairs": [
+       [
+        "o4",
+        "o9"
+       ],
+       [
+        "o6",
+        "o10"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o9": {
+      "repr": "'coffee'",
+      "type": "str"
+     }
+    },
+    "returns": "[12, 18]",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Dataset",
+        "ref": "o0"
+       },
+       {
+        "name": "sales",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "biggest()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "key",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "func": "biggest",
+    "line": 10,
+    "objects": {
+     "o0": {
+      "repr": "class Dataset",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "rows",
+        "o2"
+       ]
+      ],
+      "type": "Dataset"
+     },
+     "o10": {
+      "repr": "18",
+      "type": "int"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o8"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o3": {
+      "len": 2,
+      "pairs": [
+       [
+        "o4",
+        "o5"
+       ],
+       [
+        "o6",
+        "o7"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o4": {
+      "repr": "'item'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "'tea'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "'units'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "12",
+      "type": "int"
+     },
+     "o8": {
+      "len": 2,
+      "pairs": [
+       [
+        "o4",
+        "o9"
+       ],
+       [
+        "o6",
+        "o10"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o9": {
+      "repr": "'coffee'",
+      "type": "str"
+     }
+    },
+    "returns": "18",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Dataset",
+        "ref": "o0"
+       },
+       {
+        "name": "sales",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "class Dataset",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "rows",
+        "o2"
+       ]
+      ],
+      "type": "Dataset"
+     },
+     "o10": {
+      "repr": "18",
+      "type": "int"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o8"
+      ],
+      "len": 2,
+      "type": "list"
+     },
+     "o3": {
+      "len": 2,
+      "pairs": [
+       [
+        "o4",
+        "o5"
+       ],
+       [
+        "o6",
+        "o7"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o4": {
+      "repr": "'item'",
+      "type": "str"
+     },
+     "o5": {
+      "repr": "'tea'",
+      "type": "str"
+     },
+     "o6": {
+      "repr": "'units'",
+      "type": "str"
+     },
+     "o7": {
+      "repr": "12",
+      "type": "int"
+     },
+     "o8": {
+      "len": 2,
+      "pairs": [
+       [
+        "o4",
+        "o9"
+       ],
+       [
+        "o6",
+        "o10"
+       ]
+      ],
+      "type": "dict"
+     },
+     "o9": {
+      "repr": "'coffee'",
+      "type": "str"
+     }
+    },
+    "stdout": "18\n"
+   }
+  ]
+ },
+ "special": {
+  "error": null,
+  "steps": [
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": []
+     }
+    ],
+    "line": 1,
+    "objects": {},
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Dataset",
+        "ref": "o0"
+       }
+      ]
+     }
+    ],
+    "line": 11,
+    "objects": {
+     "o0": {
+      "repr": "class Dataset",
+      "type": "class"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Dataset",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "__init__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "rows",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "class Dataset",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [],
+      "type": "Dataset"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4",
+       "o5",
+       "o6"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "21",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "34",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "29",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "45",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Dataset",
+        "ref": "o0"
+       }
+      ]
+     },
+     {
+      "name": "__init__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "rows",
+        "ref": "o2"
+       }
+      ]
+     }
+    ],
+    "func": "__init__",
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "class Dataset",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "rows",
+        "o2"
+       ]
+      ],
+      "type": "Dataset"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4",
+       "o5",
+       "o6"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "21",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "34",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "29",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "45",
+      "type": "int"
+     }
+    },
+    "returns": "None",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Dataset",
+        "ref": "o0"
+       },
+       {
+        "name": "d",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 12,
+    "objects": {
+     "o0": {
+      "repr": "class Dataset",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "rows",
+        "o2"
+       ]
+      ],
+      "type": "Dataset"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4",
+       "o5",
+       "o6"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "21",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "34",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "29",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "45",
+      "type": "int"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Dataset",
+        "ref": "o0"
+       },
+       {
+        "name": "d",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "where()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "test",
+        "ref": "o7"
+       }
+      ]
+     }
+    ],
+    "line": 9,
+    "objects": {
+     "o0": {
+      "repr": "class Dataset",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "rows",
+        "o2"
+       ]
+      ],
+      "type": "Dataset"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4",
+       "o5",
+       "o6"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "21",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "34",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "29",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "45",
+      "type": "int"
+     },
+     "o7": {
+      "repr": "function <lambda>()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Dataset",
+        "ref": "o0"
+       },
+       {
+        "name": "d",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "where()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "test",
+        "ref": "o7"
+       },
+       {
+        "name": "r",
+        "ref": "o3"
+       }
+      ]
+     },
+     {
+      "name": "<lambda>()",
+      "names": [
+       {
+        "name": "age",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 12,
+    "objects": {
+     "o0": {
+      "repr": "class Dataset",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "rows",
+        "o2"
+       ]
+      ],
+      "type": "Dataset"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4",
+       "o5",
+       "o6"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "21",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "34",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "29",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "45",
+      "type": "int"
+     },
+     "o7": {
+      "repr": "function <lambda>()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Dataset",
+        "ref": "o0"
+       },
+       {
+        "name": "d",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "where()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "test",
+        "ref": "o7"
+       },
+       {
+        "name": "r",
+        "ref": "o3"
+       }
+      ]
+     },
+     {
+      "name": "<lambda>()",
+      "names": [
+       {
+        "name": "age",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "func": "<lambda>",
+    "line": 12,
+    "objects": {
+     "o0": {
+      "repr": "class Dataset",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "rows",
+        "o2"
+       ]
+      ],
+      "type": "Dataset"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4",
+       "o5",
+       "o6"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "21",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "34",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "29",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "45",
+      "type": "int"
+     },
+     "o7": {
+      "repr": "function <lambda>()",
+      "type": "function"
+     }
+    },
+    "returns": "False",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Dataset",
+        "ref": "o0"
+       },
+       {
+        "name": "d",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "where()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "test",
+        "ref": "o7"
+       },
+       {
+        "name": "r",
+        "ref": "o3"
+       }
+      ]
+     }
+    ],
+    "line": 9,
+    "objects": {
+     "o0": {
+      "repr": "class Dataset",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "rows",
+        "o2"
+       ]
+      ],
+      "type": "Dataset"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4",
+       "o5",
+       "o6"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "21",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "34",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "29",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "45",
+      "type": "int"
+     },
+     "o7": {
+      "repr": "function <lambda>()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Dataset",
+        "ref": "o0"
+       },
+       {
+        "name": "d",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "where()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "test",
+        "ref": "o7"
+       },
+       {
+        "name": "r",
+        "ref": "o4"
+       }
+      ]
+     },
+     {
+      "name": "<lambda>()",
+      "names": [
+       {
+        "name": "age",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 12,
+    "objects": {
+     "o0": {
+      "repr": "class Dataset",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "rows",
+        "o2"
+       ]
+      ],
+      "type": "Dataset"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4",
+       "o5",
+       "o6"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "21",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "34",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "29",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "45",
+      "type": "int"
+     },
+     "o7": {
+      "repr": "function <lambda>()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Dataset",
+        "ref": "o0"
+       },
+       {
+        "name": "d",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "where()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "test",
+        "ref": "o7"
+       },
+       {
+        "name": "r",
+        "ref": "o4"
+       }
+      ]
+     },
+     {
+      "name": "<lambda>()",
+      "names": [
+       {
+        "name": "age",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "func": "<lambda>",
+    "line": 12,
+    "objects": {
+     "o0": {
+      "repr": "class Dataset",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "rows",
+        "o2"
+       ]
+      ],
+      "type": "Dataset"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4",
+       "o5",
+       "o6"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "21",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "34",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "29",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "45",
+      "type": "int"
+     },
+     "o7": {
+      "repr": "function <lambda>()",
+      "type": "function"
+     }
+    },
+    "returns": "True",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Dataset",
+        "ref": "o0"
+       },
+       {
+        "name": "d",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "where()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "test",
+        "ref": "o7"
+       },
+       {
+        "name": "r",
+        "ref": "o4"
+       }
+      ]
+     }
+    ],
+    "line": 9,
+    "objects": {
+     "o0": {
+      "repr": "class Dataset",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "rows",
+        "o2"
+       ]
+      ],
+      "type": "Dataset"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4",
+       "o5",
+       "o6"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "21",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "34",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "29",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "45",
+      "type": "int"
+     },
+     "o7": {
+      "repr": "function <lambda>()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Dataset",
+        "ref": "o0"
+       },
+       {
+        "name": "d",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "where()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "test",
+        "ref": "o7"
+       },
+       {
+        "name": "r",
+        "ref": "o5"
+       }
+      ]
+     },
+     {
+      "name": "<lambda>()",
+      "names": [
+       {
+        "name": "age",
+        "ref": "o5"
+       }
+      ]
+     }
+    ],
+    "line": 12,
+    "objects": {
+     "o0": {
+      "repr": "class Dataset",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "rows",
+        "o2"
+       ]
+      ],
+      "type": "Dataset"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4",
+       "o5",
+       "o6"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "21",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "34",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "29",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "45",
+      "type": "int"
+     },
+     "o7": {
+      "repr": "function <lambda>()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Dataset",
+        "ref": "o0"
+       },
+       {
+        "name": "d",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "where()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "test",
+        "ref": "o7"
+       },
+       {
+        "name": "r",
+        "ref": "o5"
+       }
+      ]
+     },
+     {
+      "name": "<lambda>()",
+      "names": [
+       {
+        "name": "age",
+        "ref": "o5"
+       }
+      ]
+     }
+    ],
+    "func": "<lambda>",
+    "line": 12,
+    "objects": {
+     "o0": {
+      "repr": "class Dataset",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "rows",
+        "o2"
+       ]
+      ],
+      "type": "Dataset"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4",
+       "o5",
+       "o6"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "21",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "34",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "29",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "45",
+      "type": "int"
+     },
+     "o7": {
+      "repr": "function <lambda>()",
+      "type": "function"
+     }
+    },
+    "returns": "False",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Dataset",
+        "ref": "o0"
+       },
+       {
+        "name": "d",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "where()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "test",
+        "ref": "o7"
+       },
+       {
+        "name": "r",
+        "ref": "o5"
+       }
+      ]
+     }
+    ],
+    "line": 9,
+    "objects": {
+     "o0": {
+      "repr": "class Dataset",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "rows",
+        "o2"
+       ]
+      ],
+      "type": "Dataset"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4",
+       "o5",
+       "o6"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "21",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "34",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "29",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "45",
+      "type": "int"
+     },
+     "o7": {
+      "repr": "function <lambda>()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Dataset",
+        "ref": "o0"
+       },
+       {
+        "name": "d",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "where()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "test",
+        "ref": "o7"
+       },
+       {
+        "name": "r",
+        "ref": "o6"
+       }
+      ]
+     },
+     {
+      "name": "<lambda>()",
+      "names": [
+       {
+        "name": "age",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 12,
+    "objects": {
+     "o0": {
+      "repr": "class Dataset",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "rows",
+        "o2"
+       ]
+      ],
+      "type": "Dataset"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4",
+       "o5",
+       "o6"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "21",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "34",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "29",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "45",
+      "type": "int"
+     },
+     "o7": {
+      "repr": "function <lambda>()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Dataset",
+        "ref": "o0"
+       },
+       {
+        "name": "d",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "where()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "test",
+        "ref": "o7"
+       },
+       {
+        "name": "r",
+        "ref": "o6"
+       }
+      ]
+     },
+     {
+      "name": "<lambda>()",
+      "names": [
+       {
+        "name": "age",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "func": "<lambda>",
+    "line": 12,
+    "objects": {
+     "o0": {
+      "repr": "class Dataset",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "rows",
+        "o2"
+       ]
+      ],
+      "type": "Dataset"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4",
+       "o5",
+       "o6"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "21",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "34",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "29",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "45",
+      "type": "int"
+     },
+     "o7": {
+      "repr": "function <lambda>()",
+      "type": "function"
+     }
+    },
+    "returns": "True",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Dataset",
+        "ref": "o0"
+       },
+       {
+        "name": "d",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "where()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "test",
+        "ref": "o7"
+       },
+       {
+        "name": "r",
+        "ref": "o6"
+       }
+      ]
+     }
+    ],
+    "line": 9,
+    "objects": {
+     "o0": {
+      "repr": "class Dataset",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "rows",
+        "o2"
+       ]
+      ],
+      "type": "Dataset"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4",
+       "o5",
+       "o6"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "21",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "34",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "29",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "45",
+      "type": "int"
+     },
+     "o7": {
+      "repr": "function <lambda>()",
+      "type": "function"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Dataset",
+        "ref": "o0"
+       },
+       {
+        "name": "d",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "where()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "test",
+        "ref": "o7"
+       }
+      ]
+     },
+     {
+      "name": "__init__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o8"
+       },
+       {
+        "name": "rows",
+        "ref": "o9"
+       }
+      ]
+     }
+    ],
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "class Dataset",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "rows",
+        "o2"
+       ]
+      ],
+      "type": "Dataset"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4",
+       "o5",
+       "o6"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "21",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "34",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "29",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "45",
+      "type": "int"
+     },
+     "o7": {
+      "repr": "function <lambda>()",
+      "type": "function"
+     },
+     "o8": {
+      "fields": [],
+      "type": "Dataset"
+     },
+     "o9": {
+      "items": [
+       "o4",
+       "o6"
+      ],
+      "len": 2,
+      "type": "list"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Dataset",
+        "ref": "o0"
+       },
+       {
+        "name": "d",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "where()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "test",
+        "ref": "o7"
+       }
+      ]
+     },
+     {
+      "name": "__init__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o8"
+       },
+       {
+        "name": "rows",
+        "ref": "o9"
+       }
+      ]
+     }
+    ],
+    "func": "__init__",
+    "line": 3,
+    "objects": {
+     "o0": {
+      "repr": "class Dataset",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "rows",
+        "o2"
+       ]
+      ],
+      "type": "Dataset"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4",
+       "o5",
+       "o6"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "21",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "34",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "29",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "45",
+      "type": "int"
+     },
+     "o7": {
+      "repr": "function <lambda>()",
+      "type": "function"
+     },
+     "o8": {
+      "fields": [
+       [
+        "rows",
+        "o9"
+       ]
+      ],
+      "type": "Dataset"
+     },
+     "o9": {
+      "items": [
+       "o4",
+       "o6"
+      ],
+      "len": 2,
+      "type": "list"
+     }
+    },
+    "returns": "None",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Dataset",
+        "ref": "o0"
+       },
+       {
+        "name": "d",
+        "ref": "o1"
+       }
+      ]
+     },
+     {
+      "name": "where()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       },
+       {
+        "name": "test",
+        "ref": "o7"
+       }
+      ]
+     }
+    ],
+    "func": "where",
+    "line": 9,
+    "objects": {
+     "o0": {
+      "repr": "class Dataset",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "rows",
+        "o2"
+       ]
+      ],
+      "type": "Dataset"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4",
+       "o5",
+       "o6"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "21",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "34",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "29",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "45",
+      "type": "int"
+     },
+     "o7": {
+      "repr": "function <lambda>()",
+      "type": "function"
+     }
+    },
+    "returns": "<__main__.Dataset object at 0...",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Dataset",
+        "ref": "o0"
+       },
+       {
+        "name": "d",
+        "ref": "o1"
+       },
+       {
+        "name": "older",
+        "ref": "o8"
+       }
+      ]
+     }
+    ],
+    "line": 13,
+    "objects": {
+     "o0": {
+      "repr": "class Dataset",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "rows",
+        "o2"
+       ]
+      ],
+      "type": "Dataset"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4",
+       "o5",
+       "o6"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "21",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "34",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "29",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "45",
+      "type": "int"
+     },
+     "o8": {
+      "fields": [
+       [
+        "rows",
+        "o9"
+       ]
+      ],
+      "type": "Dataset"
+     },
+     "o9": {
+      "items": [
+       "o4",
+       "o6"
+      ],
+      "len": 2,
+      "type": "list"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Dataset",
+        "ref": "o0"
+       },
+       {
+        "name": "d",
+        "ref": "o1"
+       },
+       {
+        "name": "older",
+        "ref": "o8"
+       }
+      ]
+     },
+     {
+      "name": "__len__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "class Dataset",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "rows",
+        "o2"
+       ]
+      ],
+      "type": "Dataset"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4",
+       "o5",
+       "o6"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "21",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "34",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "29",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "45",
+      "type": "int"
+     },
+     "o8": {
+      "fields": [
+       [
+        "rows",
+        "o9"
+       ]
+      ],
+      "type": "Dataset"
+     },
+     "o9": {
+      "items": [
+       "o4",
+       "o6"
+      ],
+      "len": 2,
+      "type": "list"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Dataset",
+        "ref": "o0"
+       },
+       {
+        "name": "d",
+        "ref": "o1"
+       },
+       {
+        "name": "older",
+        "ref": "o8"
+       }
+      ]
+     },
+     {
+      "name": "__len__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o1"
+       }
+      ]
+     }
+    ],
+    "func": "__len__",
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "class Dataset",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "rows",
+        "o2"
+       ]
+      ],
+      "type": "Dataset"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4",
+       "o5",
+       "o6"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "21",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "34",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "29",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "45",
+      "type": "int"
+     },
+     "o8": {
+      "fields": [
+       [
+        "rows",
+        "o9"
+       ]
+      ],
+      "type": "Dataset"
+     },
+     "o9": {
+      "items": [
+       "o4",
+       "o6"
+      ],
+      "len": 2,
+      "type": "list"
+     }
+    },
+    "returns": "4",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "line",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Dataset",
+        "ref": "o0"
+       },
+       {
+        "name": "d",
+        "ref": "o1"
+       },
+       {
+        "name": "older",
+        "ref": "o8"
+       }
+      ]
+     },
+     {
+      "name": "__len__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o8"
+       }
+      ]
+     }
+    ],
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "class Dataset",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "rows",
+        "o2"
+       ]
+      ],
+      "type": "Dataset"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4",
+       "o5",
+       "o6"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "21",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "34",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "29",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "45",
+      "type": "int"
+     },
+     "o8": {
+      "fields": [
+       [
+        "rows",
+        "o9"
+       ]
+      ],
+      "type": "Dataset"
+     },
+     "o9": {
+      "items": [
+       "o4",
+       "o6"
+      ],
+      "len": 2,
+      "type": "list"
+     }
+    },
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "return",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Dataset",
+        "ref": "o0"
+       },
+       {
+        "name": "d",
+        "ref": "o1"
+       },
+       {
+        "name": "older",
+        "ref": "o8"
+       }
+      ]
+     },
+     {
+      "name": "__len__()",
+      "names": [
+       {
+        "name": "self",
+        "ref": "o8"
+       }
+      ]
+     }
+    ],
+    "func": "__len__",
+    "line": 6,
+    "objects": {
+     "o0": {
+      "repr": "class Dataset",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "rows",
+        "o2"
+       ]
+      ],
+      "type": "Dataset"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4",
+       "o5",
+       "o6"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "21",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "34",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "29",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "45",
+      "type": "int"
+     },
+     "o8": {
+      "fields": [
+       [
+        "rows",
+        "o9"
+       ]
+      ],
+      "type": "Dataset"
+     },
+     "o9": {
+      "items": [
+       "o4",
+       "o6"
+      ],
+      "len": 2,
+      "type": "list"
+     }
+    },
+    "returns": "2",
+    "stdout": ""
+   },
+   {
+    "error": null,
+    "event": "end",
+    "frames": [
+     {
+      "name": "Global",
+      "names": [
+       {
+        "name": "Dataset",
+        "ref": "o0"
+       },
+       {
+        "name": "d",
+        "ref": "o1"
+       },
+       {
+        "name": "older",
+        "ref": "o8"
+       }
+      ]
+     }
+    ],
+    "line": 0,
+    "objects": {
+     "o0": {
+      "repr": "class Dataset",
+      "type": "class"
+     },
+     "o1": {
+      "fields": [
+       [
+        "rows",
+        "o2"
+       ]
+      ],
+      "type": "Dataset"
+     },
+     "o2": {
+      "items": [
+       "o3",
+       "o4",
+       "o5",
+       "o6"
+      ],
+      "len": 4,
+      "type": "list"
+     },
+     "o3": {
+      "repr": "21",
+      "type": "int"
+     },
+     "o4": {
+      "repr": "34",
+      "type": "int"
+     },
+     "o5": {
+      "repr": "29",
+      "type": "int"
+     },
+     "o6": {
+      "repr": "45",
+      "type": "int"
+     },
+     "o8": {
+      "fields": [
+       [
+        "rows",
+        "o9"
+       ]
+      ],
+      "type": "Dataset"
+     },
+     "o9": {
+      "items": [
+       "o4",
+       "o6"
+      ],
+      "len": 2,
+      "type": "list"
+     }
+    },
+    "stdout": "4 2\n"
+   }
+  ]
+ }
+}

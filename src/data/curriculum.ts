@@ -222,12 +222,48 @@ export const topics: Topic[] = [
   }),
 
   // ── Book IV · Python Data Science ──────────────────────────────────────
-  t('b4-business', 4, 'Data science in business', 'next'),
-  t('b4-why-python', 4, 'Why Python for data science'),
-  t('b4-structures-oop', 4, 'Data structures and object-oriented programming'),
-  t('b4-algorithms', 4, 'Seven key algorithms and models'),
-  t('b4-aggregation-db', 4, 'Data aggregation and databases'),
-  t('b4-mining', 4, 'Nine data mining techniques'),
+  t('b4-business', 4, 'Data science in business', 'live', {
+    id: 'data-science-in-business',
+    title: 'Data science in business',
+    summary: "A churn model only becomes useful with a threshold and the costs of each mistake. Set them and watch the profit move.",
+    minutes: 12,
+    released: '2026-12-27',
+  }),
+  t('b4-why-python', 4, 'Why Python for data science', 'live', {
+    id: 'why-python',
+    title: 'Why Python for data science',
+    summary: "Readable code, a large standard library, and an ecosystem that does heavy work fast, shown with traced programs.",
+    minutes: 9,
+    released: '2026-12-27',
+  }),
+  t('b4-structures-oop', 4, 'Data structures and object-oriented programming', 'live', {
+    id: 'records-and-classes',
+    title: 'Records, dataclasses and a Dataset class',
+    summary: "From dictionaries to dataclasses to a small table class with its own methods, traced in memory.",
+    minutes: 12,
+    released: '2026-12-27',
+  }),
+  t('b4-algorithms', 4, 'Seven key algorithms and models', 'live', {
+    id: 'key-algorithms',
+    title: 'Key algorithms, side by side',
+    summary: "Several classic methods learn a border on the same data, so you can see how each one thinks.",
+    minutes: 12,
+    released: '2026-12-27',
+  }),
+  t('b4-aggregation-db', 4, 'Data aggregation and databases', 'live', {
+    id: 'aggregation-and-databases',
+    title: 'Aggregation and databases',
+    summary: "Group, reduce and join with SQL on a real database running in the page, beside the same steps in pandas.",
+    minutes: 13,
+    released: '2026-12-27',
+  }),
+  t('b4-mining', 4, 'Nine data mining techniques', 'live', {
+    id: 'data-mining',
+    title: 'Data mining techniques',
+    summary: "Association rules, anomalies and sequences drawn, and a map of the other techniques in Manifold.",
+    minutes: 13,
+    released: '2026-12-27',
+  }),
 ]
 
 export const partOf = (no: BookNo) => parts.find((p) => p.no === no)!

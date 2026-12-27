@@ -6,11 +6,7 @@ Manifold is a visual companion to *Data Science for Beginners* by Andrew Park (4
 
 Contents: **provisional**. Structure taken from the publisher's description of the 4 Books in 1 edition. Topics carry no chapter numbers until the printed table of contents is checked (see docs/BOOK_CONTENTS.md).
 
-**22** of **28** topics have a lesson · **5** log entries
-
-## Next to build
-
-Book IV, topic 1: **Data science in business** (topic id `b4-business`)
+**28** of **28** topics have a lesson · **6** log entries
 
 ## Contents and status
 
@@ -55,14 +51,20 @@ Book IV, topic 1: **Data science in business** (topic id `b4-business`)
 
 | # | Topic | Status | Lesson | Published |
 | ---: | --- | --- | --- | --- |
-| 1 | Data science in business | next |  |  |
-| 2 | Why Python for data science | to do |  |  |
-| 3 | Data structures and object-oriented programming | to do |  |  |
-| 4 | Seven key algorithms and models | to do |  |  |
-| 5 | Data aggregation and databases | to do |  |  |
-| 6 | Nine data mining techniques | to do |  |  |
+| 1 | Data science in business | done | Data science in business (`src/chapters/data-science-in-business`) | 2026-12-27 |
+| 2 | Why Python for data science | done | Why Python for data science (`src/chapters/why-python`) | 2026-12-27 |
+| 3 | Data structures and object-oriented programming | done | Records, dataclasses and a Dataset class (`src/chapters/records-and-classes`) | 2026-12-27 |
+| 4 | Seven key algorithms and models | done | Key algorithms, side by side (`src/chapters/key-algorithms`) | 2026-12-27 |
+| 5 | Data aggregation and databases | done | Aggregation and databases (`src/chapters/aggregation-and-databases`) | 2026-12-27 |
+| 6 | Nine data mining techniques | done | Data mining techniques (`src/chapters/data-mining`) | 2026-12-27 |
 
 ## Daily development log
+
+### 2026-12-27 · Book IV complete: every topic in the book has a lesson
+Lessons: `data-science-in-business`, `why-python`, `records-and-classes`, `key-algorithms`, `aggregation-and-databases`, `data-mining`
+
+- A churn campaign with a profit curve; why Python, traced; records to dataclasses to a Dataset class; a gallery of classifiers on the same data; SQL running in the page; association rules, anomalies and sequences.
+- SQLite now runs in the browser (sql.js), served from this site.
 
 ### 2026-12-27 · Book III complete
 Lessons: `what-is-machine-learning`, `ai-ml-dl`, `lists-and-modules`, `ml-libraries`
