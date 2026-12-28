@@ -237,6 +237,7 @@ const LANG: Record<string, Lang> = {
   rust: 'rust',
   go: 'go',
   rattle: 'rust',
+  agents: 'python',
 }
 
 /** A lesson told in pictures: each idea is a daily-life scene, then the code, then practice. */
