@@ -848,6 +848,15 @@ export const tracks: Track[] = [
         minutes: 14,
         released: '2026-12-27',
       },
+      {
+        part: 'Part 4 · Going further',
+        id: 'text-and-runes',
+        title: 'Text: bytes and runes',
+        world: 'A badge printer that breaks Tamil names',
+        summary: 'Strings are bytes, range gives runes, and how to cut text without breaking a letter.',
+        minutes: 8,
+        released: '2026-12-29',
+      },
     ],
   },
   {

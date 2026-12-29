@@ -11,6 +11,18 @@ export interface DevlogEntry {
 
 export const devlog: DevlogEntry[] = [
   {
+    date: '2026-12-29',
+    title: 'Go: text, bytes and runes',
+    lessons: ['track/go/text-and-runes'],
+    notes: ['A badge printer that cuts a Tamil name in half shows why a Go string is bytes, what a rune is, and how to cut text safely. Every output is from real Go.'],
+  },
+  {
+    date: '2026-12-28',
+    title: 'AI Agents track',
+    lessons: ['track/agents/what-are-agents'],
+    notes: ['Nineteen picture lessons on AI agents, retold from Addy Osmani’s Agent Engineer course (Apache 2.0), with playgrounds for tools, context and prompt injection.'],
+  },
+  {
     date: '2026-12-27',
     title: 'Two free lessons, then sign in',
     lessons: [],
@@ -48,7 +60,30 @@ export const devlog: DevlogEntry[] = [
   {
     date: '2026-12-27',
     title: 'The Python track becomes a complete course',
-    lessons: ['track/python/install-and-run', 'track/python/variables', 'track/python/numbers', 'track/python/input-output', 'track/python/conditions', 'track/python/loops', 'track/python/lists', 'track/python/tuples-and-sets', 'track/python/comprehensions', 'track/python/functions', 'track/python/arguments-and-scope', 'track/python/modules-and-packages', 'track/python/files', 'track/python/errors', 'track/python/classes', 'track/python/inheritance', 'track/python/iterators-and-generators', 'track/python/decorators-and-context-managers', 'track/python/dates-and-times', 'track/python/testing', 'track/python/type-hints-and-dataclasses', 'track/python/final-project'],
+    lessons: [
+      'track/python/install-and-run',
+      'track/python/variables',
+      'track/python/numbers',
+      'track/python/input-output',
+      'track/python/conditions',
+      'track/python/loops',
+      'track/python/lists',
+      'track/python/tuples-and-sets',
+      'track/python/comprehensions',
+      'track/python/functions',
+      'track/python/arguments-and-scope',
+      'track/python/modules-and-packages',
+      'track/python/files',
+      'track/python/errors',
+      'track/python/classes',
+      'track/python/inheritance',
+      'track/python/iterators-and-generators',
+      'track/python/decorators-and-context-managers',
+      'track/python/dates-and-times',
+      'track/python/testing',
+      'track/python/type-hints-and-dataclasses',
+      'track/python/final-project',
+    ],
     notes: [
       'Twenty-four lessons in six parts plus a project: installing Python, variables, numbers and strings, through loops, collections, functions, modules, files, errors, classes, generators, decorators, dates, testing and type hints.',
       'Every lesson traces real Python line by line, has a lab to edit and run, and ends with practice problems tested in the page. Practice can now check that code raises the right error.',
@@ -59,7 +94,18 @@ export const devlog: DevlogEntry[] = [
   {
     date: '2026-12-27',
     title: 'Language tracks: Python, SQL, JavaScript, Rust and Go',
-    lessons: ['track/python/text-cleaning', 'track/python/counting-with-dicts', 'track/sql/finding-trains', 'track/sql/joining-orders', 'track/javascript/cart-totals', 'track/javascript/waiting-for-food', 'track/rust/ownership', 'track/rust/maybe-and-errors', 'track/go/ticket-counter', 'track/go/payments'],
+    lessons: [
+      'track/python/text-cleaning',
+      'track/python/counting-with-dicts',
+      'track/sql/finding-trains',
+      'track/sql/joining-orders',
+      'track/javascript/cart-totals',
+      'track/javascript/waiting-for-food',
+      'track/rust/ownership',
+      'track/rust/maybe-and-errors',
+      'track/go/ticket-counter',
+      'track/go/payments',
+    ],
     notes: [
       'A second kind of course, separate from the book: each lesson opens on a real situation, draws the idea, and ends with practice problems checked in the page.',
       'Python, SQL and JavaScript run for real in the browser and practice answers are tested; Rust and Go are stepped through from prepared runs, with prediction and find-the-line problems.',

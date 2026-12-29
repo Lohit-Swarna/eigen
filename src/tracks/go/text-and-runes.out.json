@@ -1,0 +1,18 @@
+{
+ "bytes": {
+  "stdout": "5\n63 61 66 c3 a9 \n",
+  "error": null
+ },
+ "runes": {
+  "stdout": "15 5\n0 த\n3 ம\n6 ி\n9 ழ\n12 ்\n",
+  "error": null
+ },
+ "cut": {
+  "stdout": "\"வ\\xe0\"\nவண\n",
+  "error": null
+ },
+ "lab": {
+  "stdout": "Asha\nZoë Fe…\nनमस्ते…\n",
+  "error": null
+ }
+}

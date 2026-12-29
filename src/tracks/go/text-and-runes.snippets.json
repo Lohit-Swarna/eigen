@@ -1,0 +1,6 @@
+{
+ "bytes": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ts := \"café\"\n\tfmt.Println(len(s))\n\tfor i := 0; i < len(s); i++ {\n\t\tfmt.Printf(\"%x \", s[i])\n\t}\n\tfmt.Println()\n}\n",
+ "runes": "package main\n\nimport (\n\t\"fmt\"\n\t\"unicode/utf8\"\n)\n\nfunc main() {\n\tname := \"தமிழ்\"\n\tfmt.Println(len(name), utf8.RuneCountInString(name))\n\tfor i, r := range name {\n\t\tfmt.Println(i, string(r))\n\t}\n}\n",
+ "cut": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tname := \"வணக்கம்\"\n\tbad := name[:4]\n\tfmt.Printf(\"%q\\n\", bad)\n\tr := []rune(name)\n\tgood := string(r[:2])\n\tfmt.Println(good)\n}\n",
+ "lab": "package main\n\nimport (\n\t\"fmt\"\n\t\"unicode/utf8\"\n)\n\n// badge keeps at most n letters (runes), never half of one.\nfunc badge(name string, n int) string {\n\tif utf8.RuneCountInString(name) <= n {\n\t\treturn name\n\t}\n\tr := []rune(name)\n\treturn string(r[:n]) + \"…\"\n}\n\nfunc main() {\n\tfor _, name := range []string{\"Asha\", \"Zoë Fernandes\", \"नमस्ते दुनिया\"} {\n\t\tfmt.Println(badge(name, 6))\n\t}\n}\n"
+}

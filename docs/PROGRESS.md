@@ -6,13 +6,13 @@ Eigen is a visual school for data science, AI and quantum computing. Its first b
 
 Contents: **provisional**. Structure taken from the publisher's description of the 4 Books in 1 edition. Topics carry no chapter numbers until the printed table of contents is checked (see docs/BOOK_CONTENTS.md).
 
-**28** of **28** topics have a lesson · **12** log entries
+**28** of **28** topics have a lesson · **14** log entries
 
 ## Next to build
 
 Every book topic has a lesson. Daily work now alternates (see docs/ADDING_A_CHAPTER.md, “When every topic has a lesson”):
 
-1. **A new track lesson.** The track with fewest lessons is **SQL** (2). Next track to open: **TypeScript**.
+1. **A new track lesson.** The track with fewest lessons is **Rattle** (8). Next track to open: **TypeScript**.
 2. **Deepen a book lesson.** Add checks, exercises or a clearer figure to the oldest lesson that lacks a Check yourself section.
 3. **Chapter numbers.** As soon as photos of the printed contents arrive, follow docs/BOOK_CONTENTS.md to verify topics and add chapter numbers.
 
@@ -73,10 +73,12 @@ Separate from the book. Data: `src/data/tracks.ts`; lessons: `src/tracks/<track>
 | Track | Status | Code | Lessons |
 | --- | --- | --- | --- |
 | Python | open | runs in the page | Installing Python and running your first program (`install-and-run`)<br>Variables: names for values (`variables`)<br>Numbers and arithmetic (`numbers`)<br>Strings: cleaning names from a sign-up form (`text-cleaning`)<br>Input, output and f-strings (`input-output`)<br>Conditions: if, elif and else (`conditions`)<br>Loops: for and while (`loops`)<br>Lists (`lists`)<br>Tuples and sets (`tuples-and-sets`)<br>Dictionaries: counting votes (`counting-with-dicts`)<br>Comprehensions (`comprehensions`)<br>Functions (`functions`)<br>Arguments, scope and lambdas (`arguments-and-scope`)<br>Modules, packages and pip (`modules-and-packages`)<br>Files: text, CSV and JSON (`files`)<br>Errors and exceptions (`errors`)<br>Classes and objects (`classes`)<br>Inheritance and special methods (`inheritance`)<br>Iterators and generators (`iterators-and-generators`)<br>Decorators and context managers (`decorators-and-context-managers`)<br>Dates and times (`dates-and-times`)<br>Testing your code (`testing`)<br>Type hints and dataclasses (`type-hints-and-dataclasses`)<br>Final project: an expense tracker (`final-project`) |
-| SQL | open | runs in the page | Reading a railway timetable (`finding-trains`)<br>Orders, customers and joins (`joining-orders`) |
-| JavaScript | open | runs in the page | A shopping cart that adds itself up (`cart-totals`)<br>Waiting without freezing (`waiting-for-food`) |
-| Rust | open | prepared step-through | Ownership: one book, one borrower (`ownership`)<br>Maybe there’s a booking: Option and Result (`maybe-and-errors`) |
-| Go | open | prepared step-through | Two clerks, one queue: goroutines and channels (`ticket-counter`)<br>A payment that can fail: structs and errors (`payments`) |
+| SQL | open | runs in the page | Tables, rows and columns (`tables-and-rows`)<br>Filtering rows with WHERE (`finding-trains`)<br>Sorting and the top few (`sorting-and-limits`)<br>Patterns, lists and ranges (`patterns-and-ranges`)<br>Missing values: NULL (`missing-values`)<br>Calculated columns (`calculated-columns`)<br>Counting and totals (`counting-and-totals`)<br>Groups with GROUP BY (`grouping`)<br>Dates in SQL (`dates-in-sql`)<br>Joining tables (`joining-orders`)<br>Questions inside questions (`subqueries`)<br>Creating tables and adding rows (`create-and-insert`)<br>Changing and removing rows (`update-and-delete`)<br>Keys and rules (`keys-and-constraints`)<br>Transactions: all or nothing (`transactions`)<br>Named steps and saved queries (`ctes-and-views`)<br>Ranks and running totals (`window-functions`)<br>Indexes: finding fast (`indexes`)<br>Project: a café’s month in data (`project-cafe`) |
+| JavaScript | open | runs in the page | Hello, browser (`hello-console`)<br>Numbers, text and true or false (`values-and-types`)<br>Decisions (`decisions`)<br>Loops (`loops`)<br>Functions (`functions`)<br>Arrays (`arrays`)<br>Objects (`objects`)<br>filter, map and reduce (`cart-totals`)<br>Copies and shared values (`copies-and-references`)<br>Changing the page (`the-page`)<br>Clicks and typing (`events`)<br>Waiting without freezing (`waiting-for-food`)<br>JSON and talking to servers (`json-and-fetch`)<br>Errors (`errors`)<br>Classes (`classes`)<br>Project: a to-do app (`project-todo`) |
+| Rust | open | prepared step-through | Hello, Rust (`hello-cargo`)<br>Variables and mut (`variables-and-mut`)<br>Numbers and types (`types`)<br>Choices and loops (`control-flow`)<br>Functions (`functions`)<br>Ownership: one book, one owner (`ownership`)<br>Strings and slices (`slices-and-strings`)<br>Structs and methods (`structs`)<br>Enums and match (`enums-and-match`)<br>Option and Result (`maybe-and-errors`)<br>Vec and HashMap (`vectors-and-hashmaps`)<br>Iterators and closures (`iterators-and-closures`)<br>Traits (`traits`)<br>Project: a shop inventory (`project-inventory`) |
+| Go | open | prepared step-through | Hello, Go (`hello-go`)<br>Variables and types (`variables-and-types`)<br>Choices and loops (`control-flow`)<br>Functions (`functions`)<br>Slices (`slices`)<br>Maps (`maps`)<br>Structs and methods (`structs-and-methods`)<br>Pointers (`pointers`)<br>Interfaces (`interfaces`)<br>Errors (`payments`)<br>Goroutines and channels (`ticket-counter`)<br>select and timeouts (`select-and-timeouts`)<br>Project: a shop that takes orders (`project-orders`)<br>Text: bytes and runes (`text-and-runes`) |
+| Rattle | open | prepared step-through | Meet Rattle (`meet-rattle`)<br>Contracts: requires and ensures (`contracts`)<br>Total and unconfined (`total-and-unconfined`)<br>Before and after (`old-and-new`)<br>Operators need proofs (`operators-need-proofs`)<br>Invariants and models (`invariants-and-models`)<br>Reading a proof (`proofs-in-antt`)<br>Building and trust (`building-and-trust`) |
+| AI Agents | open | prepared step-through | What an agent is (`what-are-agents`)<br>How agents think (`how-agents-think`)<br>Tools (`tools`)<br>Design patterns (`patterns`)<br>Memory and context (`memory`)<br>Planning (`planning`)<br>Teams of agents (`multi-agent`)<br>Agentic RAG (`agentic-rag`)<br>Evaluating agents (`evaluating`)<br>Guardrails and safety (`guardrails`)<br>From demo to production (`production`)<br>Google’s agent stack (`vertex-and-adk`)<br>Your first agent (`first-agent`)<br>MCP and A2A (`protocols`)<br>AGENTS.md (`agents-md`)<br>Inside MCP (`mcp-deep-dive`)<br>Agent skills (`skills`)<br>Orchestrators (`orchestrators`)<br>Where to go next (`where-next`) |
 | TypeScript | planned | runs in the page | — |
 | Java | planned | prepared step-through | — |
 | C | planned | prepared step-through | — |
@@ -86,6 +88,16 @@ Separate from the book. Data: `src/data/tracks.ts`; lessons: `src/tracks/<track>
 | Swift | planned | prepared step-through | — |
 
 ## Daily development log
+
+### 2026-12-29 · Go: text, bytes and runes
+Lessons: `track/go/text-and-runes`
+
+- A badge printer that cuts a Tamil name in half shows why a Go string is bytes, what a rune is, and how to cut text safely. Every output is from real Go.
+
+### 2026-12-28 · AI Agents track
+Lessons: `track/agents/what-are-agents`
+
+- Nineteen picture lessons on AI agents, retold from Addy Osmani’s Agent Engineer course (Apache 2.0), with playgrounds for tools, context and prompt injection.
 
 ### 2026-12-27 · Two free lessons, then sign in
 
